@@ -16,7 +16,7 @@ Icons take the text colour (`currentColor`), so they follow your theme, light or
 ## Use it in React
 
 ```sh
-bun add github:markerspoint/Dafyn
+bun add dafyn        # or: pnpm add dafyn · npm install dafyn · yarn add dafyn
 ```
 
 ```tsx
@@ -43,6 +43,10 @@ Icons are written in `src/icons/<category>.json` (see [STYLE.md](STYLE.md)), the
 python3 tools/sheet.py src/icons/<category>.json   # preview one category
 python3 tools/build.py                             # check everything, rebuild svg/, react/ and this README
 ```
+
+## Website
+
+Browse and search every icon at the Dafyn website (`site/`, deployed on Vercel).
 
 ## License
 
