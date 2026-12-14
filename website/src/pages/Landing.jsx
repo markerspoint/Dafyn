@@ -128,7 +128,7 @@ export default function Landing() {
           </form>
           <div className="mini-grid" aria-live="polite">
             {results.map((icon) => (
-              <Link key={icon.n} to={`/icons?q=${encodeURIComponent(icon.n)}`} className="mini" title={icon.n}>
+              <Link key={icon.n} to={`/icons?${query ? `q=${encodeURIComponent(query)}&` : ''}icon=${icon.n}`} className="mini" title={icon.n} aria-label={`Open ${icon.n}`}>
                 <Glyph icon={icon} size={24} />
               </Link>
             ))}

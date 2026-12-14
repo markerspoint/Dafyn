@@ -21,6 +21,7 @@ export default function Icons() {
   const [current, setCurrent] = useState(null);
   const [detailStyle, setDetailStyle] = useState(0);
   const dialog = useRef(null);
+  const wantedIcon = useRef(params.get('icon'));
   const input = useRef(null);
   const copy = useCopy();
 
@@ -57,6 +58,15 @@ export default function Icons() {
     dialog.current?.showModal();
   };
 
+  // /icons?icon=rocket opens that icon straight away (the home page search links here).
+  useEffect(() => {
+    const icon = data && wantedIcon.current && data.icons.find((i) => i.n === wantedIcon.current);
+    if (icon) {
+      wantedIcon.current = null;
+      open(icon);
+    }
+  }, [data]);
+
   return (
     <div className="wrap">
       <Header current="icons" />
@@ -84,11 +94,18 @@ export default function Icons() {
               <path d="m15.5 15.5 4.5 4.5" />
             </g>
           </svg>
-          <input ref={input} type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`Search ${data ? data.icons.length.toLocaleString() : ''} icons`} aria-label="Search icons" />
+          <input ref={input} type="search" value={query} onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && shown[0]) {
+                e.preventDefault();
+                open(shown[0]);
+              }
+            }}
+            placeholder={`Search ${data ? data.icons.length.toLocaleString() : ''} icons`} aria-label="Search icons" />
           <kbd>/</kbd>
         </div>
 
-        <div className="chips" role="tablist" aria-label="Categories">
+        <ScrollRow selected={category}>
           <button className="chip" type="button" role="tab" aria-selected={category === 'all'} onClick={() => setCategory('all')}>
             All<span>{data?.icons.length}</span>
           </button>
@@ -98,7 +115,7 @@ export default function Icons() {
               <span>{c.count}</span>
             </button>
           ))}
-        </div>
+        </ScrollRow>
 
         <div className="grid">
           {shown.map((icon) => (
@@ -165,6 +182,58 @@ export default function Icons() {
           </div>
         )}
       </dialog>
+    </div>
+  );
+}
+
+/** A sideways-scrolling chip row: arrows and edge fades show when there is more, the mouse wheel scrolls it. */
+function ScrollRow({ children, selected }) {
+  const row = useRef(null);
+  const [edges, setEdges] = useState({ start: false, end: false });
+
+  useEffect(() => {
+    const el = row.current;
+    const update = () =>
+      setEdges({ start: el.scrollLeft > 4, end: el.scrollLeft + el.clientWidth < el.scrollWidth - 4 });
+    const onWheel = (event) => {
+      if (Math.abs(event.deltaY) <= Math.abs(event.deltaX) || el.scrollWidth <= el.clientWidth) return;
+      event.preventDefault();
+      el.scrollLeft += event.deltaY;
+    };
+    update();
+    el.addEventListener('scroll', update, { passive: true });
+    el.addEventListener('wheel', onWheel, { passive: false });
+    const resize = new ResizeObserver(update);
+    resize.observe(el);
+    return () => {
+      el.removeEventListener('scroll', update);
+      el.removeEventListener('wheel', onWheel);
+      resize.disconnect();
+    };
+  }, [children]);
+
+  // Keep the picked chip in view, e.g. after opening /icons?cat=weather.
+  useEffect(() => {
+    row.current?.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, [selected]);
+
+  const page = (direction) => {
+    const el = row.current;
+    const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollBy({ left: direction * el.clientWidth * 0.8, behavior: smooth ? 'smooth' : 'auto' });
+  };
+
+  return (
+    <div className={`chip-row${edges.start ? ' has-start' : ''}${edges.end ? ' has-end' : ''}`}>
+      <button type="button" className="chip-arrow is-prev" aria-label="Scroll categories left" tabIndex={-1} onClick={() => page(-1)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
+      </button>
+      <div className="chips" role="tablist" aria-label="Categories" ref={row}>
+        {children}
+      </div>
+      <button type="button" className="chip-arrow is-next" aria-label="Scroll categories right" tabIndex={-1} onClick={() => page(1)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
+      </button>
     </div>
   );
 }

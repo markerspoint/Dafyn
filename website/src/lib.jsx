@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useId, useState, useSyncExternalStore } from 'react';
+import { createContext, useContext, useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
 
 /* ---------- A tiny router: real paths, no library ---------- */
 const listeners = new Set();
@@ -80,19 +80,26 @@ export const useToast = () => useContext(ToastContext);
 export function ToastProvider({ children }) {
   const [message, setMessage] = useState('');
   const [on, setOn] = useState(false);
+  const box = useRef(null);
   useEffect(() => {
     if (!on) return;
     const timer = setTimeout(() => setOn(false), 1600);
     return () => clearTimeout(timer);
   }, [on, message]);
   const show = (text) => {
+    // A modal <dialog> sits in the top layer and would cover the toast; re-opening the popover puts it above.
+    const el = box.current;
+    if (el?.showPopover) {
+      if (el.matches(':popover-open')) el.hidePopover();
+      el.showPopover();
+    }
     setMessage(text);
     setOn(true);
   };
   return (
     <ToastContext.Provider value={show}>
       {children}
-      <div className={`toast${on ? ' is-on' : ''}`} role="status" aria-live="polite">{message}</div>
+      <div ref={box} popover="manual" className={`toast${on ? ' is-on' : ''}`} role="status" aria-live="polite">{message}</div>
     </ToastContext.Provider>
   );
 }

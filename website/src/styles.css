@@ -284,7 +284,7 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 }
 @media (prefers-reduced-motion: reduce) { .sidebar { transition: none; } }
 
-.toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); background: var(--pill); color: var(--pill-ink); padding: 10px 16px; border-radius: 999px; font-weight: 500; font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .3s var(--ease); z-index: 60; }
+.toast { position: fixed; inset: auto; margin: 0; border: 0; overflow: visible; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); background: var(--pill); color: var(--pill-ink); padding: 10px 16px; border-radius: 999px; font-weight: 500; font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .3s var(--ease); z-index: 60; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
 /* Theme switch */
@@ -295,3 +295,23 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .theme-btn:active { transform: none; } }
 :root[data-theme="dark"] .license-list.is-yes li::before { background-color: #17361f; }
 :root[data-theme="dark"] .license-list.is-no li::before { background-color: #3d1d17; }
+
+/* Category chips: one row that scrolls sideways, with arrows and fades at the edges */
+.chip-row { position: relative; margin-top: 12px; }
+.chip-row .chips { margin-top: 0; scroll-behavior: auto; mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-l, 0px), #000 calc(100% - var(--fade-r, 0px)), transparent 100%); }
+.chip-row.has-start .chips { --fade-l: 56px; }
+.chip-row.has-end .chips { --fade-r: 56px; }
+.chip-arrow { position: absolute; z-index: 2; top: 2px; width: 34px; height: 34px; border: 0; border-radius: 999px; background: var(--bg); color: var(--ink); box-shadow: var(--shadow); display: grid; place-items: center; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .2s, transform .15s var(--ease), background .2s; }
+.chip-arrow svg { width: 16px; height: 16px; }
+.chip-arrow:hover { background: var(--card); }
+.chip-arrow:active { transform: scale(.92); }
+.chip-arrow.is-prev { left: 0; }
+.chip-arrow.is-next { right: 0; }
+.chip-row.has-start .is-prev, .chip-row.has-end .is-next { opacity: 1; pointer-events: auto; }
+@media (hover: none) { .chip-arrow { display: none; } }
+@media (prefers-reduced-motion: reduce) { .chip-arrow { transition: none; } .chip-arrow:active { transform: none; } }
+/* Phones: the icon window is a bottom sheet, so the toast drops in from the top instead */
+@media (max-width: 640px) {
+  .toast { bottom: auto; top: calc(16px + env(safe-area-inset-top)); transform: translate(-50%, -20px); }
+  .toast.is-on { transform: translate(-50%, 0); }
+}
