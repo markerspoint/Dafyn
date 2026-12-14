@@ -1,0 +1,1036 @@
+{
+  "category": "devices",
+  "icons": [
+    {
+      "name": "phone-mobile",
+      "tags": [
+        "phone",
+        "mobile",
+        "smartphone",
+        "cell"
+      ],
+      "body": [
+        "<rect x='5.75' y='2.5' width='12.5' height='19' rx='3.75'/>"
+      ],
+      "lines": [
+        "<rect x='5.75' y='2.5' width='12.5' height='19' rx='3.75'/>",
+        "<path d='M10.75 5.75h2.5M10.5 18.25h3'/>"
+      ],
+      "cuts": [
+        "<path d='M10.75 5.75h2.5M10.5 18.25h3'/>"
+      ]
+    },
+    {
+      "name": "tablet",
+      "tags": [
+        "ipad",
+        "device",
+        "screen"
+      ],
+      "body": [
+        "<rect x='3.5' y='3' width='17' height='18' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3' width='17' height='18' rx='4'/>",
+        "<path d='M10.5 17.75h3'/>"
+      ],
+      "cuts": [
+        "<path d='M10.5 17.75h3'/>"
+      ]
+    },
+    {
+      "name": "laptop",
+      "tags": [
+        "computer",
+        "notebook",
+        "portable"
+      ],
+      "body": [
+        "<rect x='4.5' y='3.75' width='15' height='11.75' rx='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='3.75' width='15' height='11.75' rx='2.75'/>",
+        "<path d='M2.5 19.25h19'/>"
+      ],
+      "over": [
+        "<path d='M2.5 19.25h19'/>"
+      ]
+    },
+    {
+      "name": "desktop",
+      "tags": [
+        "computer",
+        "pc",
+        "workstation"
+      ],
+      "body": [
+        "<rect x='2.5' y='4' width='12' height='10.5' rx='2.5'/>",
+        "<rect x='17' y='3.5' width='4.5' height='17' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='4' width='12' height='10.5' rx='2.5'/>",
+        "<rect x='17' y='3.5' width='4.5' height='17' rx='2'/>",
+        "<path d='M8.5 14.5v5M6 20h5'/>",
+        "<path d='M18.5 7h1.5'/>"
+      ],
+      "cuts": [
+        "<path d='M18.5 7h1.5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M8.5 14.5v5M6 20h5'/>"
+      ]
+    },
+    {
+      "name": "monitor",
+      "tags": [
+        "screen",
+        "display"
+      ],
+      "body": [
+        "<rect x='2.5' y='3.5' width='19' height='13' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='3.5' width='19' height='13' rx='3.5'/>",
+        "<path d='M12 16.5v4M8.5 20.5h7'/>"
+      ],
+      "over": [
+        "<path d='M12 16.5v4M8.5 20.5h7'/>"
+      ]
+    },
+    {
+      "name": "tv",
+      "tags": [
+        "television",
+        "screen",
+        "media"
+      ],
+      "body": [
+        "<rect x='2.5' y='7' width='19' height='13.5' rx='3.75'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='7' width='19' height='13.5' rx='3.75'/>",
+        "<path d='M8.5 3 12 6.5 15.5 3'/>"
+      ],
+      "over": [
+        "<path d='M8.5 3 12 6.5 15.5 3'/>"
+      ]
+    },
+    {
+      "name": "keyboard",
+      "tags": [
+        "keys",
+        "typing",
+        "input"
+      ],
+      "body": [
+        "<rect x='2.5' y='5.75' width='19' height='12.5' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='5.75' width='19' height='12.5' rx='3.5'/>",
+        "<path d='M6.75 10h0M10.25 10h0M13.75 10h0M17.25 10h0M8.5 14.25h7'/>"
+      ],
+      "cuts": [
+        "<path d='M6.75 10h0M10.25 10h0M13.75 10h0M17.25 10h0M8.5 14.25h7'/>"
+      ]
+    },
+    {
+      "name": "mouse",
+      "tags": [
+        "pointer",
+        "click",
+        "cursor"
+      ],
+      "body": [
+        "<rect x='6' y='2.5' width='12' height='19' rx='6'/>"
+      ],
+      "lines": [
+        "<rect x='6' y='2.5' width='12' height='19' rx='6'/>",
+        "<path d='M12 6.5v3'/>"
+      ],
+      "cuts": [
+        "<path d='M12 6.5v3'/>"
+      ]
+    },
+    {
+      "name": "printer",
+      "tags": [
+        "print",
+        "paper",
+        "output"
+      ],
+      "body": [
+        "<path d='M7 8V5.5A2.5 2.5 0 0 1 9.5 3h5A2.5 2.5 0 0 1 17 5.5V8z'/>",
+        "<rect x='2.75' y='8' width='18.5' height='9.25' rx='3'/>",
+        "<rect x='7' y='13.5' width='10' height='7.5' rx='1.75'/>"
+      ],
+      "lines": [
+        "<path d='M7 8V5.5A2.5 2.5 0 0 1 9.5 3h5A2.5 2.5 0 0 1 17 5.5V8'/>",
+        "<path d='M7 17.25H5.75a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3h12.5a3 3 0 0 1 3 3v3.25a3 3 0 0 1-3 3H17'/>",
+        "<rect x='7' y='13.5' width='10' height='7.5' rx='1.75'/>",
+        "<path d='M17 11.25h0'/>"
+      ],
+      "cuts": [
+        "<rect x='7' y='13.5' width='10' height='7.5' rx='1.75' stroke-width='4.5' fill='black'/>",
+        "<path d='M17 11.25h0'/>",
+        "<path d='M7 8h10' stroke-width='1.5'/>"
+      ],
+      "overFill": [
+        "<rect x='7' y='13.5' width='10' height='7.5' rx='1.75'/>"
+      ]
+    },
+    {
+      "name": "scanner",
+      "tags": [
+        "scan",
+        "document",
+        "copy"
+      ],
+      "body": [
+        "<rect x='5' y='2.75' width='14' height='18.5' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='5' y='2.75' width='14' height='18.5' rx='4'/>",
+        "<path d='M2.5 12h19'/>",
+        "<path d='M8.75 6.75h6.5M8.75 17.25h4'/>"
+      ],
+      "cuts": [
+        "<path d='M2.5 12h19' stroke-width='4.5'/>",
+        "<path d='M8.75 6.75h6.5M8.75 17.25h4'/>"
+      ],
+      "over": [
+        "<path d='M2.5 12h19'/>"
+      ]
+    },
+    {
+      "name": "camera",
+      "tags": [
+        "photo",
+        "picture",
+        "shoot"
+      ],
+      "body": [
+        "<path d='M2.5 10a3.5 3.5 0 0 1 3.5-3.5h1.6l1.15-1.9A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.25.6l1.15 1.9H18a3.5 3.5 0 0 1 3.5 3.5v7a3.5 3.5 0 0 1-3.5 3.5H6A3.5 3.5 0 0 1 2.5 17z'/>"
+      ],
+      "lines": [
+        "<path d='M2.5 10a3.5 3.5 0 0 1 3.5-3.5h1.6l1.15-1.9A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.25.6l1.15 1.9H18a3.5 3.5 0 0 1 3.5 3.5v7a3.5 3.5 0 0 1-3.5 3.5H6A3.5 3.5 0 0 1 2.5 17z'/>",
+        "<circle cx='12' cy='13.25' r='3.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='13.25' r='3.5'/>"
+      ]
+    },
+    {
+      "name": "webcam",
+      "tags": [
+        "camera",
+        "video call",
+        "meeting"
+      ],
+      "body": [
+        "<circle cx='12' cy='10' r='7.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='10' r='7.5'/>",
+        "<circle cx='12' cy='10' r='2.75'/>",
+        "<path d='M12 17.5v3M8 20.75h8'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='10' r='2.75'/>"
+      ],
+      "over": [
+        "<path d='M12 17.5v3M8 20.75h8'/>"
+      ]
+    },
+    {
+      "name": "headphones",
+      "tags": [
+        "audio",
+        "music",
+        "listen",
+        "headset"
+      ],
+      "body": [
+        "<rect x='3.25' y='13.5' width='5.25' height='7' rx='2.25'/>",
+        "<rect x='15.5' y='13.5' width='5.25' height='7' rx='2.25'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 13.5V12a7.5 7.5 0 0 1 15 0v1.5'/>",
+        "<rect x='3.25' y='13.5' width='5.25' height='7' rx='2.25'/>",
+        "<rect x='15.5' y='13.5' width='5.25' height='7' rx='2.25'/>"
+      ],
+      "over": [
+        "<path d='M4.5 13.5V12a7.5 7.5 0 0 1 15 0v1.5'/>"
+      ]
+    },
+    {
+      "name": "speaker",
+      "tags": [
+        "audio",
+        "sound",
+        "music"
+      ],
+      "body": [
+        "<rect x='5' y='2.5' width='14' height='19' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='5' y='2.5' width='14' height='19' rx='4'/>",
+        "<circle cx='12' cy='14.25' r='3.25'/>",
+        "<path d='M12 7.25h0'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='14.25' r='3.25'/>",
+        "<path d='M12 7.25h0' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "microphone",
+      "tags": [
+        "mic",
+        "record",
+        "voice",
+        "audio"
+      ],
+      "body": [
+        "<rect x='8.5' y='2.5' width='7' height='11.5' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='8.5' y='2.5' width='7' height='11.5' rx='3.5'/>",
+        "<path d='M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v3.5M9 21h6'/>"
+      ],
+      "over": [
+        "<path d='M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v3.5M9 21h6'/>"
+      ]
+    },
+    {
+      "name": "watch-device",
+      "tags": [
+        "smartwatch",
+        "wearable",
+        "watch"
+      ],
+      "body": [
+        "<rect x='5.5' y='5.75' width='13' height='12.5' rx='4'/>",
+        "<path d='M8.75 5.75l.4-2.15A1.35 1.35 0 0 1 10.5 2.5h3a1.35 1.35 0 0 1 1.35 1.1l.4 2.15z'/>",
+        "<path d='M8.75 18.25l.4 2.15a1.35 1.35 0 0 0 1.35 1.1h3a1.35 1.35 0 0 0 1.35-1.1l.4-2.15z'/>"
+      ],
+      "lines": [
+        "<rect x='5.5' y='5.75' width='13' height='12.5' rx='4'/>",
+        "<path d='M8.75 5.75l.4-2.15A1.35 1.35 0 0 1 10.5 2.5h3a1.35 1.35 0 0 1 1.35 1.1l.4 2.15'/>",
+        "<path d='M8.75 18.25l.4 2.15a1.35 1.35 0 0 0 1.35 1.1h3a1.35 1.35 0 0 0 1.35-1.1l.4-2.15'/>",
+        "<path d='M12 9.5V12l1.75 1.25'/>"
+      ],
+      "cuts": [
+        "<path d='M12 9.5V12l1.75 1.25'/>"
+      ]
+    },
+    {
+      "name": "router",
+      "tags": [
+        "modem",
+        "network",
+        "internet"
+      ],
+      "body": [
+        "<rect x='2.5' y='12.5' width='19' height='8' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='12.5' width='19' height='8' rx='3'/>",
+        "<path d='M6.5 12.5 5.25 4.5M17.5 12.5l1.25-8'/>",
+        "<path d='M6.75 16.5h0M10.25 16.5h0'/>"
+      ],
+      "cuts": [
+        "<path d='M6.75 16.5h0M10.25 16.5h0'/>"
+      ],
+      "over": [
+        "<path d='M6.5 12.5 5.25 4.5M17.5 12.5l1.25-8'/>"
+      ]
+    },
+    {
+      "name": "wifi",
+      "tags": [
+        "wireless",
+        "internet",
+        "network",
+        "signal"
+      ],
+      "body": [
+        "<path d='M12 19.5 2.81 10.31a13 13 0 0 1 18.38 0z'/>"
+      ],
+      "lines": [
+        "<path d='M2.81 10.31a13 13 0 0 1 18.38 0M5.81 13.31a8.75 8.75 0 0 1 12.38 0M8.82 16.32a4.5 4.5 0 0 1 6.36 0M12 19.5h0'/>"
+      ],
+      "cuts": [
+        "<path d='M3.69 12.52a10.85 10.85 0 0 1 16.62 0M6.94 15.26a6.6 6.6 0 0 1 10.12 0M10.16 17.96a2.4 2.4 0 0 1 3.68 0'/>"
+      ]
+    },
+    {
+      "name": "wifi-off",
+      "tags": [
+        "no wifi",
+        "offline",
+        "disconnected"
+      ],
+      "body": [
+        "<path d='M12 19.5 2.81 10.31a13 13 0 0 1 18.38 0z'/>"
+      ],
+      "lines": [
+        "<path d='M2.81 10.31a13 13 0 0 1 18.38 0M5.81 13.31a8.75 8.75 0 0 1 12.38 0M8.82 16.32a4.5 4.5 0 0 1 6.36 0M12 19.5h0'/>",
+        "<path d='M3.5 3.5l17 17'/>"
+      ],
+      "cuts": [
+        "<path d='M3.69 12.52a10.85 10.85 0 0 1 16.62 0M6.94 15.26a6.6 6.6 0 0 1 10.12 0M10.16 17.96a2.4 2.4 0 0 1 3.68 0'/>",
+        "<path d='M3.5 3.5l17 17' stroke-width='4.5'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3.5l17 17'/>"
+      ]
+    },
+    {
+      "name": "bluetooth",
+      "tags": [
+        "wireless",
+        "pair",
+        "connect"
+      ],
+      "body": [
+        "<rect x='4.5' y='2.5' width='15' height='19' rx='7.5'/>"
+      ],
+      "lines": [
+        "<path d='M8 8.25l8 7.5-4 3.75V4.5l4 3.75-8 7.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8 8.25l8 7.5-4 3.75V4.5l4 3.75-8 7.5'/>"
+      ]
+    },
+    {
+      "name": "signal",
+      "tags": [
+        "cellular",
+        "reception",
+        "bars",
+        "network"
+      ],
+      "body": [
+        "<rect x='3.25' y='16.5' width='1.5' height='3.5' rx='.75'/>",
+        "<rect x='8.58' y='12.5' width='1.5' height='7.5' rx='.75'/>",
+        "<rect x='13.92' y='8.5' width='1.5' height='11.5' rx='.75'/>",
+        "<rect x='19.25' y='4' width='1.5' height='16' rx='.75'/>"
+      ],
+      "lines": [
+        "<path d='M4 20V16.5M9.33 20V12.5M14.67 20V8.5M20 20V4'/>"
+      ]
+    },
+    {
+      "name": "signal-off",
+      "tags": [
+        "no signal",
+        "no service",
+        "offline"
+      ],
+      "body": [
+        "<rect x='3.25' y='16.5' width='1.5' height='3.5' rx='.75'/>",
+        "<rect x='8.58' y='12.5' width='1.5' height='7.5' rx='.75'/>",
+        "<circle cx='14.67' cy='20' r='.5'/>",
+        "<circle cx='20' cy='20' r='.5'/>"
+      ],
+      "lines": [
+        "<path d='M4 20V16.5M9.33 20V12.5M14.67 20h0M20 20h0'/>",
+        "<path d='M14.75 4.25l5 5M19.75 4.25l-5 5'/>"
+      ],
+      "over": [
+        "<path d='M14.75 4.25l5 5M19.75 4.25l-5 5'/>"
+      ]
+    },
+    {
+      "name": "battery",
+      "tags": [
+        "power",
+        "charge",
+        "full"
+      ],
+      "body": [
+        "<rect x='2.5' y='6.5' width='15.5' height='11' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='6.5' width='15.5' height='11' rx='3.25'/>",
+        "<path d='M21 10.5v3'/>",
+        "<rect x='5.5' y='10' width='9.5' height='4' rx='1' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<rect x='5.5' y='10' width='9.5' height='4' rx='1' stroke-width='4' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M21 10.5v3'/>"
+      ],
+      "overFill": [
+        "<rect x='5.5' y='10' width='9.5' height='4' rx='1'/>"
+      ]
+    },
+    {
+      "name": "battery-low",
+      "tags": [
+        "power",
+        "empty",
+        "charge"
+      ],
+      "body": [
+        "<rect x='2.5' y='6.5' width='15.5' height='11' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='6.5' width='15.5' height='11' rx='3.25'/>",
+        "<path d='M21 10.5v3'/>",
+        "<rect x='5.5' y='10' width='2' height='4' rx='1' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<rect x='5.5' y='10' width='2' height='4' rx='1' stroke-width='4' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M21 10.5v3'/>"
+      ],
+      "overFill": [
+        "<rect x='5.5' y='10' width='2' height='4' rx='1'/>"
+      ]
+    },
+    {
+      "name": "battery-charging",
+      "tags": [
+        "charging",
+        "power",
+        "energy"
+      ],
+      "body": [
+        "<rect x='2.5' y='6.5' width='15.5' height='11' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='6.5' width='15.5' height='11' rx='3.25'/>",
+        "<path d='M21 10.5v3'/>",
+        "<path d='M11.5 8.75 9 12.25h3l-2.25 3.25'/>"
+      ],
+      "cuts": [
+        "<path d='M11.5 8.75 9 12.25h3l-2.25 3.25'/>"
+      ],
+      "over": [
+        "<path d='M21 10.5v3'/>"
+      ]
+    },
+    {
+      "name": "plug",
+      "tags": [
+        "power",
+        "outlet",
+        "electric"
+      ],
+      "body": [
+        "<path d='M6.5 9.25A1.25 1.25 0 0 1 7.75 8h8.5a1.25 1.25 0 0 1 1.25 1.25V12a5.5 5.5 0 0 1-11 0z'/>"
+      ],
+      "lines": [
+        "<path d='M6.5 9.25A1.25 1.25 0 0 1 7.75 8h8.5a1.25 1.25 0 0 1 1.25 1.25V12a5.5 5.5 0 0 1-11 0z'/>",
+        "<path d='M9.5 3.5V8M14.5 3.5V8M12 17.5V21'/>"
+      ],
+      "over": [
+        "<path d='M9.5 3.5V8M14.5 3.5V8M12 17.5V21'/>"
+      ]
+    },
+    {
+      "name": "cable",
+      "tags": [
+        "cord",
+        "wire",
+        "connector"
+      ],
+      "body": [
+        "<rect x='9.25' y='2.5' width='5.5' height='4.25' rx='1'/>",
+        "<rect x='7' y='6.75' width='10' height='8' rx='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='9.25' y='2.5' width='5.5' height='4.25' rx='1'/>",
+        "<rect x='7' y='6.75' width='10' height='8' rx='2.75'/>",
+        "<path d='M12 14.75v2A3.25 3.25 0 0 0 15.25 20h5'/>",
+        "<path d='M10.25 10.75h3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M10.25 10.75h3.5'/>",
+        "<path d='M9.25 6.75h5.5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M12 14.75v2A3.25 3.25 0 0 0 15.25 20h5'/>"
+      ]
+    },
+    {
+      "name": "usb",
+      "tags": [
+        "flash drive",
+        "stick",
+        "storage",
+        "thumb drive"
+      ],
+      "body": [
+        "<rect x='8.25' y='2.5' width='7.5' height='6' rx='1.25'/>",
+        "<rect x='6' y='8.5' width='12' height='13' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='8.25' y='2.5' width='7.5' height='6' rx='1.25'/>",
+        "<rect x='6' y='8.5' width='12' height='13' rx='3.25'/>",
+        "<path d='M10.75 5.5h0M13.25 5.5h0'/>"
+      ],
+      "cuts": [
+        "<path d='M10.75 5.5h0M13.25 5.5h0'/>",
+        "<path d='M8 8.5h8' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "sd-card",
+      "tags": [
+        "memory card",
+        "storage",
+        "card"
+      ],
+      "body": [
+        "<path d='M9 2.5h7.5a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3h-9a3 3 0 0 1-3-3V8z'/>"
+      ],
+      "lines": [
+        "<path d='M9 2.5h7.5a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3h-9a3 3 0 0 1-3-3V8z'/>",
+        "<path d='M10.75 6.25v2.5M13.5 6.25v2.5M16.25 6.25v2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M10.75 6.25v2.5M13.5 6.25v2.5M16.25 6.25v2.5'/>"
+      ]
+    },
+    {
+      "name": "hard-drive",
+      "tags": [
+        "disk",
+        "storage",
+        "hdd",
+        "ssd"
+      ],
+      "body": [
+        "<rect x='2.5' y='5' width='19' height='14' rx='3.75'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='5' width='19' height='14' rx='3.75'/>",
+        "<path d='M2.5 12h19'/>",
+        "<path d='M6.75 15.5h0M10.75 15.5h6.5'/>"
+      ],
+      "cuts": [
+        "<path d='M2.5 12h19' stroke-width='1.5'/>",
+        "<path d='M6.75 15.5h0M10.75 15.5h6.5'/>"
+      ]
+    },
+    {
+      "name": "server",
+      "tags": [
+        "rack",
+        "hosting",
+        "backend"
+      ],
+      "body": [
+        "<rect x='3' y='3' width='18' height='18' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='3' width='18' height='18' rx='4'/>",
+        "<path d='M3 12h18'/>",
+        "<path d='M7 7.5h0M10.5 7.5h0M7 16.5h0M10.5 16.5h0'/>"
+      ],
+      "cuts": [
+        "<path d='M3 12h18' stroke-width='1.5'/>",
+        "<path d='M7 7.5h0M10.5 7.5h0M7 16.5h0M10.5 16.5h0'/>"
+      ]
+    },
+    {
+      "name": "database",
+      "tags": [
+        "data",
+        "storage",
+        "sql",
+        "records"
+      ],
+      "body": [
+        "<path d='M4 6c0-1.8 3.6-3.25 8-3.25S20 4.2 20 6v12c0 1.8-3.6 3.25-8 3.25S4 19.8 4 18z'/>"
+      ],
+      "lines": [
+        "<path d='M4 6c0-1.8 3.6-3.25 8-3.25S20 4.2 20 6v12c0 1.8-3.6 3.25-8 3.25S4 19.8 4 18z'/>",
+        "<path d='M4 6c0 1.8 3.6 3.25 8 3.25S20 7.8 20 6'/>",
+        "<path d='M4 12c0 1.8 3.6 3.25 8 3.25S20 13.8 20 12'/>"
+      ],
+      "cuts": [
+        "<path d='M4 6c0 1.8 3.6 3.25 8 3.25S20 7.8 20 6' stroke-width='1.5'/>",
+        "<path d='M4 12c0 1.8 3.6 3.25 8 3.25S20 13.8 20 12' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "cloud",
+      "tags": [
+        "online",
+        "sync",
+        "weather",
+        "storage"
+      ],
+      "body": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>"
+      ]
+    },
+    {
+      "name": "cloud-upload",
+      "tags": [
+        "upload",
+        "backup",
+        "send"
+      ],
+      "body": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>",
+        "<path d='M12 16.25V10.5M9.5 13l2.5-2.5 2.5 2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 16.25V10.5M9.5 13l2.5-2.5 2.5 2.5'/>"
+      ]
+    },
+    {
+      "name": "cloud-download",
+      "tags": [
+        "download",
+        "save",
+        "restore"
+      ],
+      "body": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>",
+        "<path d='M12 10v5.75M9.5 13.25l2.5 2.5 2.5-2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 10v5.75M9.5 13.25l2.5 2.5 2.5-2.5'/>"
+      ]
+    },
+    {
+      "name": "cloud-off",
+      "tags": [
+        "offline",
+        "no connection",
+        "disconnected"
+      ],
+      "body": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>",
+        "<path d='M3.5 3.5l17 17'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 3.5l17 17' stroke-width='4.5'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3.5l17 17'/>"
+      ]
+    },
+    {
+      "name": "cloud-check",
+      "tags": [
+        "synced",
+        "saved",
+        "backed up"
+      ],
+      "body": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 18.75A4.5 4.5 0 0 1 6.8 9.77A5.75 5.75 0 0 1 18.25 10.37A4.25 4.25 0 0 1 17.25 18.75z'/>",
+        "<path d='M9 13.75l2.25 2.25 4-4'/>"
+      ],
+      "cuts": [
+        "<path d='M9 13.75l2.25 2.25 4-4'/>"
+      ]
+    },
+    {
+      "name": "cpu",
+      "tags": [
+        "processor",
+        "computer",
+        "hardware"
+      ],
+      "body": [
+        "<rect x='5.5' y='5.5' width='13' height='13' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='5.5' y='5.5' width='13' height='13' rx='3'/>",
+        "<path d='M9.5 2.5v3M14.5 2.5v3M9.5 18.5v3M14.5 18.5v3M2.5 9.5h3M2.5 14.5h3M18.5 9.5h3M18.5 14.5h3'/>",
+        "<rect x='9.5' y='9.5' width='5' height='5' rx='1.25'/>"
+      ],
+      "cuts": [
+        "<rect x='9.5' y='9.5' width='5' height='5' rx='1.25'/>"
+      ],
+      "over": [
+        "<path d='M9.5 2.5v3M14.5 2.5v3M9.5 18.5v3M14.5 18.5v3M2.5 9.5h3M2.5 14.5h3M18.5 9.5h3M18.5 14.5h3'/>"
+      ]
+    },
+    {
+      "name": "chip",
+      "tags": [
+        "microchip",
+        "circuit",
+        "electronics",
+        "ic"
+      ],
+      "body": [
+        "<rect x='6.5' y='3' width='11' height='18' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='6.5' y='3' width='11' height='18' rx='3'/>",
+        "<path d='M2.75 7.5h3.75M2.75 12h3.75M2.75 16.5h3.75M17.5 7.5h3.75M17.5 12h3.75M17.5 16.5h3.75'/>",
+        "<path d='M10.25 3a1.75 1.75 0 0 0 3.5 0'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='3' r='1.75' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M2.75 7.5h3.75M2.75 12h3.75M2.75 16.5h3.75M17.5 7.5h3.75M17.5 12h3.75M17.5 16.5h3.75'/>"
+      ]
+    },
+    {
+      "name": "qr-code",
+      "tags": [
+        "qr",
+        "code",
+        "scan",
+        "link"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='7' height='7' rx='2'/>",
+        "<rect x='13.5' y='3.5' width='7' height='7' rx='2'/>",
+        "<rect x='3.5' y='13.5' width='7' height='7' rx='2'/>",
+        "<rect x='14' y='14' width='2.5' height='2.5' rx='.75'/>",
+        "<circle cx='20' cy='14.75' r='.5'/>",
+        "<circle cx='14.75' cy='20' r='.5'/>",
+        "<circle cx='19.75' cy='19.75' r='.75'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='7' height='7' rx='2'/>",
+        "<rect x='13.5' y='3.5' width='7' height='7' rx='2'/>",
+        "<rect x='3.5' y='13.5' width='7' height='7' rx='2'/>",
+        "<rect x='14' y='14' width='2.5' height='2.5' rx='.75'/>",
+        "<path d='M20 14.75h0M14.75 20h0M19.75 19.75h0'/>"
+      ],
+      "cuts": [
+        "<path d='M7 7h0M17 7h0M7 17h0'/>"
+      ]
+    },
+    {
+      "name": "barcode",
+      "tags": [
+        "product",
+        "sku",
+        "inventory",
+        "label"
+      ],
+      "body": [
+        "<rect x='2.5' y='4' width='19' height='16' rx='4'/>"
+      ],
+      "lines": [
+        "<path d='M5.5 7.25v9.5M9 7.25v9.5M18.5 7.25v9.5'/>",
+        "<rect x='12.5' y='7.25' width='2' height='9.5' rx='.25' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M5.5 7.25v9.5M9 7.25v9.5M18.5 7.25v9.5'/>",
+        "<rect x='12.5' y='7.25' width='2' height='9.5' rx='.25' fill='black'/>"
+      ]
+    },
+    {
+      "name": "barcode-scan",
+      "tags": [
+        "scan",
+        "scanner",
+        "inventory",
+        "checkout"
+      ],
+      "body": [
+        "<rect x='7.5' y='7.75' width='9' height='8.5' rx='2'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>",
+        "<path d='M9.25 9.5v5M12 9.5v5M14.75 9.5v5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.75 10v4M12 10v4M14.25 10v4' stroke-width='1.4'/>"
+      ],
+      "over": [
+        "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
+      ]
+    },
+    {
+      "name": "nfc",
+      "tags": [
+        "contactless",
+        "tap",
+        "tag",
+        "wireless"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M9.42 10.39a2.5 2.5 0 0 1 0 3.22M11.71 8.46a5.5 5.5 0 0 1 0 7.08M14.01 6.54a8.5 8.5 0 0 1 0 10.92'/>"
+      ],
+      "cuts": [
+        "<path d='M9.42 10.39a2.5 2.5 0 0 1 0 3.22M11.71 8.46a5.5 5.5 0 0 1 0 7.08M14.01 6.54a8.5 8.5 0 0 1 0 10.92'/>"
+      ]
+    },
+    {
+      "name": "fingerprint",
+      "tags": [
+        "biometric",
+        "touch id",
+        "identity",
+        "unlock"
+      ],
+      "body": [
+        "<ellipse cx='12' cy='12' rx='7' ry='9'/>"
+      ],
+      "lines": [
+        "<ellipse cx='12' cy='12' rx='7' ry='9'/>",
+        "<path d='M8.5 18.25v-6.75a3.5 3.5 0 0 1 7 0v1.75M12 11.5V16M15.5 16.25v1.75'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 18.25v-6.75a3.5 3.5 0 0 1 7 0v1.75M12 11.5V16M15.5 16.25v1.75'/>"
+      ]
+    },
+    {
+      "name": "face-id",
+      "tags": [
+        "face scan",
+        "biometric",
+        "recognition",
+        "unlock"
+      ],
+      "body": [
+        "<rect x='7' y='7' width='10' height='10' rx='3.5'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>",
+        "<path d='M9.75 9.75v1M14.25 9.75v1M9.75 14a3 3 0 0 0 4.5 0'/>"
+      ],
+      "cuts": [
+        "<path d='M9.75 9.75v1M14.25 9.75v1M9.75 14a3 3 0 0 0 4.5 0' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
+      ]
+    },
+    {
+      "name": "rfid",
+      "tags": [
+        "tag",
+        "badge",
+        "access card",
+        "proximity"
+      ],
+      "body": [
+        "<rect x='2.5' y='5' width='19' height='14' rx='3.75'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='5' width='19' height='14' rx='3.75'/>",
+        "<rect x='6' y='9' width='6' height='6' rx='1.5'/>",
+        "<path d='M15.5 9.5a3.5 3.5 0 0 1 0 5M17.75 8a6 6 0 0 1 0 8'/>"
+      ],
+      "cuts": [
+        "<rect x='6' y='9' width='6' height='6' rx='1.5'/>",
+        "<path d='M15.5 9.5a3.5 3.5 0 0 1 0 5M17.75 8a6 6 0 0 1 0 8'/>"
+      ]
+    },
+    {
+      "name": "cctv",
+      "tags": [
+        "security camera",
+        "surveillance",
+        "camera",
+        "monitoring"
+      ],
+      "body": [
+        "<rect x='2.5' y='4.5' width='15' height='8' rx='3' transform='rotate(18 10 8.5)'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='4.5' width='15' height='8' rx='3' transform='rotate(18 10 8.5)'/>",
+        "<path d='M14.75 14.5l1.5 2.25h3.25M20.5 12.75v7.5'/>",
+        "<path d='M6.25 8.5h0' transform='rotate(18 10 8.5)'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 8.5h0' transform='rotate(18 10 8.5)' stroke-width='2.4'/>"
+      ],
+      "over": [
+        "<path d='M14.75 14.5l1.5 2.25h3.25M20.5 12.75v7.5'/>"
+      ]
+    },
+    {
+      "name": "projector",
+      "tags": [
+        "presentation",
+        "beamer",
+        "slides"
+      ],
+      "body": [
+        "<rect x='2.5' y='6.5' width='19' height='10.5' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='6.5' width='19' height='10.5' rx='3.5'/>",
+        "<circle cx='15.5' cy='11.75' r='2.75'/>",
+        "<path d='M6.25 10.5h3'/>",
+        "<path d='M6.5 17v2.5M17.5 17v2.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='15.5' cy='11.75' r='2.75'/>",
+        "<path d='M6.25 10.5h3'/>"
+      ],
+      "over": [
+        "<path d='M6.5 17v2.5M17.5 17v2.5'/>"
+      ]
+    },
+    {
+      "name": "game-controller",
+      "tags": [
+        "gamepad",
+        "gaming",
+        "play",
+        "joystick"
+      ],
+      "body": [
+        "<path d='M8 6h8a5 5 0 0 1 4.9 4l.85 4.4a3 3 0 0 1-5.15 2.6L15 15.5H9l-1.6 1.5a3 3 0 0 1-5.15-2.6L3.1 10A5 5 0 0 1 8 6z'/>"
+      ],
+      "lines": [
+        "<path d='M8 6h8a5 5 0 0 1 4.9 4l.85 4.4a3 3 0 0 1-5.15 2.6L15 15.5H9l-1.6 1.5a3 3 0 0 1-5.15-2.6L3.1 10A5 5 0 0 1 8 6z'/>",
+        "<path d='M8 9.25v3.5M6.25 11h3.5M15.5 10h0M17.5 12h0'/>"
+      ],
+      "cuts": [
+        "<path d='M8 9.25v3.5M6.25 11h3.5M15.5 10h0M17.5 12h0'/>"
+      ]
+    },
+    {
+      "name": "remote",
+      "tags": [
+        "remote control",
+        "tv remote",
+        "controller"
+      ],
+      "body": [
+        "<rect x='7' y='2.5' width='10' height='19' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='7' y='2.5' width='10' height='19' rx='4'/>",
+        "<path d='M12 6h0'/>",
+        "<circle cx='12' cy='11' r='2'/>",
+        "<path d='M10.25 16.5h0M13.75 16.5h0'/>"
+      ],
+      "cuts": [
+        "<path d='M12 6h0'/>",
+        "<circle cx='12' cy='11' r='2'/>",
+        "<path d='M10.25 16.5h0M13.75 16.5h0'/>"
+      ]
+    }
+  ]
+}

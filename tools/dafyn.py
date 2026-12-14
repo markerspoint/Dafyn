@@ -1,0 +1,106 @@
+"""Shared pieces of the Dafyn tools: load the sources, check them, and draw the three styles."""
+
+from __future__ import annotations
+
+import json
+import re
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCES = ROOT / "src" / "icons"
+STYLES = ("line", "solid", "duo")
+LAYERS = ("body", "lines", "cuts", "over", "overFill")
+ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
+ALLOWED_ATTRS = {
+    "d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2",
+    "points", "fill", "stroke", "stroke-width", "transform", "fill-rule", "clip-rule",
+}
+NAME = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+LINE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+SOLID = 'fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+# The two-tone's soft fill: the icon's own colour at 18%, so it works on any colour and in dark mode.
+DUO_OPACITY = ".18"
+
+
+def load() -> list[tuple[str, list[dict]]]:
+    """Every category file, in name order, as (category, icons)."""
+    categories = []
+    for path in sorted(SOURCES.glob("*.json")):
+        data = json.loads(path.read_text())
+        categories.append((path.stem, data["icons"]))
+    return categories
+
+
+def problems(icon: dict) -> list[str]:
+    """What is wrong with one icon's source; empty when it is fine."""
+    found = []
+    name = icon.get("name", "")
+    if not NAME.match(name):
+        found.append(f"name {name!r} is not kebab-case")
+    for layer in ("body", "lines"):
+        if not icon.get(layer):
+            found.append(f"{name}: '{layer}' is required")
+    for layer in LAYERS:
+        for element in icon.get(layer, []):
+            try:
+                node = ET.fromstring(element)
+            except ET.ParseError as error:
+                found.append(f"{name}.{layer}: not valid XML ({error}): {element[:60]}")
+                continue
+            if node.tag not in ALLOWED_TAGS:
+                found.append(f"{name}.{layer}: <{node.tag}> is not allowed")
+            for attribute, value in node.attrib.items():
+                if attribute not in ALLOWED_ATTRS:
+                    found.append(f"{name}.{layer}: attribute {attribute!r} is not allowed")
+                if attribute == "transform" and not re.fullmatch(r"(\s*(rotate|translate)\([^)]*\)\s*)+", value):
+                    found.append(f"{name}.{layer}: only rotate/translate transforms")
+                if attribute in ("fill", "stroke") and value not in ("black", "currentColor", "none"):
+                    found.append(f"{name}.{layer}: colour {value!r} is not allowed")
+    if not isinstance(icon.get("tags", []), list):
+        found.append(f"{name}: tags must be a list")
+    return found
+
+
+def inner(icon: dict, style: str, mask_id: str) -> str:
+    """The SVG markup inside <svg>, for one style. `mask_id` names the solid's cut mask."""
+    if style == "line":
+        return f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
+    if style == "duo":
+        soft = (
+            f'<g fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" '
+            f'fill-opacity="{DUO_OPACITY}" stroke-opacity="{DUO_OPACITY}">' + "".join(icon["body"]) + "</g>"
+        )
+        return soft + f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
+    out = ""
+    cuts = icon.get("cuts", [])
+    if cuts:
+        out += (
+            f'<mask id="{mask_id}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">'
+            '<rect width="24" height="24" fill="white"/>'
+            '<g fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+            + "".join(cuts)
+            + "</g></mask>"
+            + f'<g mask="url(#{mask_id})">'
+        )
+    out += f"<g {SOLID}>" + "".join(icon["body"]) + "</g>"
+    if cuts:
+        out += "</g>"
+    if icon.get("overFill"):
+        out += f"<g {SOLID}>" + "".join(icon["overFill"]) + "</g>"
+    if icon.get("over"):
+        out += f"<g {LINE}>" + "".join(icon["over"]) + "</g>"
+    return out
+
+
+def svg(icon: dict, style: str, size: int = 24, mask_id: str | None = None, extra: str = "") -> str:
+    mask = mask_id or f"dafyn-{icon['name']}-cut"
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24"{extra}>'
+        + inner(icon, style, mask)
+        + "</svg>"
+    )
+
+
+def pascal(name: str) -> str:
+    return "".join(part.capitalize() for part in name.split("-")) + "Icon"

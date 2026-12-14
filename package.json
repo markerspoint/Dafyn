@@ -1,0 +1,32 @@
+{
+  "name": "dafyn",
+  "version": "0.1.0",
+  "description": "1,000 hand-drawn icons in three styles: line, solid and two-tone.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./react/index.js",
+  "types": "./react/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./react/index.d.ts",
+      "default": "./react/index.js"
+    },
+    "./icons.json": "./icons.json",
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "react",
+    "svg",
+    "icons.json"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "scripts": {
+    "build": "python3 -I tools/build.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/markerspoint/Dafyn.git"
+  }
+}

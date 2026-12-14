@@ -1,0 +1,197 @@
+"""Checks every icon, then builds the set:
+
+    svg/line/<name>.svg, svg/solid/<name>.svg, svg/duo/<name>.svg
+    react/<Name>Icon.js (+ .d.ts), react/index.js, react/index.d.ts
+    icons.json (names, categories and tags), previews/<category>.png
+
+    python3 tools/build.py
+"""
+
+from __future__ import annotations
+
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dafyn import ROOT, STYLES, inner, load, pascal, problems, svg  # noqa: E402
+
+CREATE = """import { createElement, useId } from 'react';
+
+const escape = (text) =>
+    String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/**
+ * Makes a Dafyn icon component from its three drawings. `variant` picks the style:
+ * 'line' (default), 'solid' or 'duo'. The icon takes the text colour (currentColor).
+ */
+export default function createIcon(displayName, drawings) {
+    function Icon({ variant = 'line', size = 24, title, ...props }) {
+        // Each icon on the page gets its own mask name, so solid icons never share cut-outs.
+        const id = 'dafyn' + useId().replace(/[^a-zA-Z0-9_-]/g, '');
+        const markup = (title ? '<title>' + escape(title) + '</title>' : '') +
+            (drawings[variant] ?? drawings.line).split('MASK').join(id);
+
+        return createElement('svg', {
+            xmlns: 'http://www.w3.org/2000/svg',
+            width: size,
+            height: size,
+            viewBox: '0 0 24 24',
+            role: title ? 'img' : undefined,
+            'aria-hidden': title ? undefined : true,
+            focusable: 'false',
+            ...props,
+            dangerouslySetInnerHTML: { __html: markup },
+        });
+    }
+    Icon.displayName = displayName;
+
+    return Icon;
+}
+"""
+
+TYPES = """import type { SVGProps } from 'react';
+
+export type DafynVariant = 'line' | 'solid' | 'duo';
+
+export type DafynIconProps = Omit<SVGProps<SVGSVGElement>, 'dangerouslySetInnerHTML'> & {
+    /** 'line' (default), 'solid' or 'duo' (two-tone). */
+    variant?: DafynVariant;
+    /** Width and height in pixels; 24 by default. */
+    size?: number | string;
+    /** A name read by screen readers; without it the icon is hidden from them. */
+    title?: string;
+};
+
+export type DafynIcon = ((props: DafynIconProps) => JSX.Element) & { displayName: string };
+"""
+
+
+def main() -> int:
+    categories = load()
+    issues: list[str] = []
+    seen: dict[str, str] = {}
+    for category, icons in categories:
+        for icon in icons:
+            issues += problems(icon)
+            name = icon.get("name", "")
+            if name in seen:
+                issues.append(f"{name!r} is in both {seen[name]} and {category}")
+            seen[name] = category
+    if issues:
+        for issue in issues:
+            print("PROBLEM:", issue)
+        print(f"{len(issues)} problems; nothing built.")
+        return 1
+
+    for folder in ("svg", "react"):
+        shutil.rmtree(ROOT / folder, ignore_errors=True)
+    for style in STYLES:
+        (ROOT / "svg" / style).mkdir(parents=True)
+    react = ROOT / "react"
+    react.mkdir()
+    (react / "create-icon.js").write_text(CREATE)
+    (react / "types.d.ts").write_text(TYPES)
+
+    index_js, index_dts, manifest = [], ["export type { DafynIcon, DafynIconProps, DafynVariant } from './types';"], []
+    total = 0
+    for category, icons in categories:
+        for icon in icons:
+            name = icon["name"]
+            for style in STYLES:
+                (ROOT / "svg" / style / f"{name}.svg").write_text(svg(icon, style) + "\n")
+                total += 1
+            component = pascal(name)
+            drawings = {style: inner(icon, style, "MASK") for style in STYLES}
+            (react / f"{component}.js").write_text(
+                "import createIcon from './create-icon.js';\n\n"
+                f"export default createIcon('{component}', {json.dumps(drawings)});\n"
+            )
+            (react / f"{component}.d.ts").write_text(
+                "import type { DafynIcon } from './types';\n\n"
+                f"declare const {component}: DafynIcon;\nexport default {component};\n"
+            )
+            index_js.append(f"export {{ default as {component} }} from './{component}.js';")
+            index_dts.append(f"export {{ default as {component} }} from './{component}';")
+            manifest.append({"name": name, "component": component, "category": category, "tags": icon.get("tags", [])})
+    (react / "index.js").write_text("\n".join(index_js) + "\n")
+    (react / "index.d.ts").write_text("\n".join(index_dts) + "\n")
+    (ROOT / "icons.json").write_text(json.dumps(manifest, indent=2) + "\n")
+
+    # Every sheet renders, which also proves every SVG parses.
+    for category, _ in categories:
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "tools" / "sheet.py"), str(ROOT / "src" / "icons" / f"{category}.json")],
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0:
+            print(result.stdout, result.stderr)
+            return 1
+
+    write_readme(categories, len(manifest), total)
+    print(f"{len(manifest)} icons in {len(categories)} categories, {total} SVG files.")
+    return 0
+
+
+def write_readme(categories: list[tuple[str, list[dict]]], icons: int, files: int) -> None:
+    sections = "\n\n".join(
+        f"### {category.replace('-', ' ').capitalize()} ({len(items)})\n\n![{category}](previews/{category}.png)"
+        for category, items in categories
+    )
+    (ROOT / "README.md").write_text(f"""# Dafyn
+
+{icons:,} hand-drawn icons, each in three styles: **{files:,} icons** in all.
+
+Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): chunky rounded shapes that fill a
+24px frame, soft squircle corners, a 2px round line, and three styles built from one drawing.
+
+| Style | Use it for |
+| --- | --- |
+| `line` | the default: pages, buttons, lists |
+| `solid` | the selected state: the tab or page you are on |
+| `duo` | a softer two-tone: menus, tiles, empty states |
+
+Icons take the text colour (`currentColor`), so they follow your theme, light or dark.
+
+## Use it in React
+
+```sh
+bun add github:markerspoint/Dafyn
+```
+
+```tsx
+import {{ HomeIcon, HardHatIcon }} from 'dafyn';
+
+<HomeIcon />                        // line
+<HomeIcon variant="solid" />        // the page you are on
+<HardHatIcon variant="duo" size={{32}} className="text-emerald-700" />
+<HomeIcon title="Home" />           // named for screen readers; hidden from them otherwise
+```
+
+Each icon is its own module, so a page only downloads the icons it uses.
+
+## Plain SVG
+
+Every icon is also a file: `svg/line/<name>.svg`, `svg/solid/<name>.svg`, `svg/duo/<name>.svg`.
+`icons.json` lists every name with its category and search tags.
+
+## Adding or changing an icon
+
+Icons are written in `src/icons/<category>.json` (see [STYLE.md](STYLE.md)), then:
+
+```sh
+python3 tools/sheet.py src/icons/<category>.json   # preview one category
+python3 tools/build.py                             # check everything, rebuild svg/, react/ and this README
+```
+
+## The set
+
+{sections}
+""")
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,1170 @@
+{
+  "category": "transport",
+  "icons": [
+    {
+      "name": "car",
+      "tags": [
+        "auto",
+        "vehicle",
+        "drive"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2v-2.4a2 2 0 0 1 1.6-1.96l2.3-.47 2.4-3.17A2.5 2.5 0 0 1 10.8 6h4.3a2.5 2.5 0 0 1 2 1l2.3 3.05.85.33a2 2 0 0 1 1.25 1.86V15a2 2 0 0 1-2 2z'/>"
+      ],
+      "lines": [
+        "<path d='M6 17H4.5a2 2 0 0 1-2-2v-2.4a2 2 0 0 1 1.6-1.96l2.3-.47 2.4-3.17A2.5 2.5 0 0 1 10.8 6h4.3a2.5 2.5 0 0 1 2 1l2.3 3.05.85.33a2 2 0 0 1 1.25 1.86V15a2 2 0 0 1-2 2H18M10 17h4'/>",
+        "<circle cx='8' cy='17' r='2'/>",
+        "<circle cx='16' cy='17' r='2'/>",
+        "<path d='M13 6.5v3.75'/>"
+      ],
+      "cuts": [
+        "<circle cx='8' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='16' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M13 6.5v3.75' stroke-width='1.6'/>"
+      ],
+      "overFill": [
+        "<circle cx='8' cy='17' r='2'/>",
+        "<circle cx='16' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "car-front",
+      "tags": [
+        "auto",
+        "vehicle",
+        "front"
+      ],
+      "body": [
+        "<path d='M3.5 12.5a2.5 2.5 0 0 1 2-2.45l1.4-3.65A2.5 2.5 0 0 1 9.2 4.75h5.6a2.5 2.5 0 0 1 2.3 1.65l1.4 3.65a2.5 2.5 0 0 1 2 2.45V15a2.5 2.5 0 0 1-2.5 2.5h-12A2.5 2.5 0 0 1 3.5 15z'/>",
+        "<rect x='5.75' y='16' width='2.5' height='4' rx='1.25'/>",
+        "<rect x='15.75' y='16' width='2.5' height='4' rx='1.25'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 12.5a2.5 2.5 0 0 1 2-2.45l1.4-3.65A2.5 2.5 0 0 1 9.2 4.75h5.6a2.5 2.5 0 0 1 2.3 1.65l1.4 3.65a2.5 2.5 0 0 1 2 2.45V15a2.5 2.5 0 0 1-2.5 2.5h-12A2.5 2.5 0 0 1 3.5 15z'/>",
+        "<path d='M5.75 17.5v1.25a1.25 1.25 0 0 0 2.5 0V17.5M15.75 17.5v1.25a1.25 1.25 0 0 0 2.5 0V17.5'/>",
+        "<path d='M6.25 13.5h1.5M16.25 13.5h1.5M5.5 10.25h13'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 13.5h1.5M16.25 13.5h1.5'/>",
+        "<path d='M5.5 10.25h13' stroke-width='1.6'/>",
+        "<path d='M4 17.5h16' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "truck",
+      "tags": [
+        "lorry",
+        "freight",
+        "shipping"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2V7.5A2.5 2.5 0 0 1 5 5h7a2 2 0 0 1 2 2v2h3.3a2 2 0 0 1 1.7.95l2.2 3.5a2 2 0 0 1 .3 1.05V15a2 2 0 0 1-2 2z'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2V7.5A2.5 2.5 0 0 1 5 5h7a2 2 0 0 1 2 2v2h3.3a2 2 0 0 1 1.7.95l2.2 3.5a2 2 0 0 1 .3 1.05V15a2 2 0 0 1-2 2H19M8.5 17h6.5'/>",
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>",
+        "<path d='M14 9v6'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.5' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M14 9v5' stroke-width='1.6'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "pickup",
+      "tags": [
+        "pickup truck",
+        "utility",
+        "vehicle"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2v-3a1.5 1.5 0 0 1 1.5-1.5H10V8a2 2 0 0 1 2-2h3.4a2 2 0 0 1 1.6.8l2.6 3.7 1.1.4a2 2 0 0 1 1.3 1.9V15a2 2 0 0 1-2 2z'/>"
+      ],
+      "lines": [
+        "<path d='M6 17H4.5a2 2 0 0 1-2-2v-3a1.5 1.5 0 0 1 1.5-1.5H10V8a2 2 0 0 1 2-2h3.4a2 2 0 0 1 1.6.8l2.6 3.7 1.1.4a2 2 0 0 1 1.3 1.9V15a2 2 0 0 1-2 2H19M10 17h5'/>",
+        "<circle cx='8' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>",
+        "<path d='M10 10.5v3'/>"
+      ],
+      "cuts": [
+        "<circle cx='8' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M10 10.5v2.5' stroke-width='1.6'/>"
+      ],
+      "overFill": [
+        "<circle cx='8' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "van",
+      "tags": [
+        "minivan",
+        "delivery",
+        "vehicle"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2V8a3 3 0 0 1 3-3h9.6a2 2 0 0 1 1.6.8l3.6 4.7.3.1a2 2 0 0 1 .9 1.7V15a2 2 0 0 1-2 2z'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2V8a3 3 0 0 1 3-3h9.6a2 2 0 0 1 1.6.8l3.6 4.7.3.1a2 2 0 0 1 .9 1.7V15a2 2 0 0 1-2 2H19M8.5 17h6.5'/>",
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>",
+        "<path d='M2.75 10.5h16.75'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.5' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M3.5 10.5h15.75' stroke-width='1.6'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "bus",
+      "tags": [
+        "coach",
+        "public transport",
+        "transit"
+      ],
+      "body": [
+        "<rect x='4.5' y='2.75' width='15' height='15.75' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='2.75' width='15' height='15.75' rx='3.5'/>",
+        "<rect x='7.25' y='6' width='9.5' height='5' rx='1.25'/>",
+        "<path d='M7.75 15h1M15.25 15h1M7.75 18.5v2M16.25 18.5v2'/>"
+      ],
+      "cuts": [
+        "<rect x='7.25' y='6' width='9.5' height='5' rx='1.25' fill='black'/>",
+        "<path d='M7.75 15h1M15.25 15h1'/>"
+      ],
+      "over": [
+        "<path d='M7.75 18.5v2M16.25 18.5v2'/>"
+      ]
+    },
+    {
+      "name": "taxi",
+      "tags": [
+        "cab",
+        "ride",
+        "hire"
+      ],
+      "body": [
+        "<path d='M3.5 12.5a2.5 2.5 0 0 1 2-2.45l1.4-3.65A2.5 2.5 0 0 1 9.2 4.75h5.6a2.5 2.5 0 0 1 2.3 1.65l1.4 3.65a2.5 2.5 0 0 1 2 2.45V15a2.5 2.5 0 0 1-2.5 2.5h-12A2.5 2.5 0 0 1 3.5 15z' transform='translate(0 1.25)'/>",
+        "<rect x='5.75' y='16' width='2.5' height='4' rx='1.25' transform='translate(0 1.25)'/>",
+        "<rect x='15.75' y='16' width='2.5' height='4' rx='1.25' transform='translate(0 1.25)'/>",
+        "<rect x='9.5' y='2.75' width='5' height='3.25' rx='1.25'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 12.5a2.5 2.5 0 0 1 2-2.45l1.4-3.65A2.5 2.5 0 0 1 9.2 4.75h5.6a2.5 2.5 0 0 1 2.3 1.65l1.4 3.65a2.5 2.5 0 0 1 2 2.45V15a2.5 2.5 0 0 1-2.5 2.5h-12A2.5 2.5 0 0 1 3.5 15z' transform='translate(0 1.25)'/>",
+        "<path d='M5.75 17.5v1.25a1.25 1.25 0 0 0 2.5 0V17.5M15.75 17.5v1.25a1.25 1.25 0 0 0 2.5 0V17.5' transform='translate(0 1.25)'/>",
+        "<path d='M6.25 13.5h1.5M16.25 13.5h1.5M5.5 10.25h13' transform='translate(0 1.25)'/>",
+        "<rect x='9.5' y='2.75' width='5' height='3.25' rx='1.25'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 13.5h1.5M16.25 13.5h1.5' transform='translate(0 1.25)'/>",
+        "<path d='M5.5 10.25h13' stroke-width='1.6' transform='translate(0 1.25)'/>",
+        "<path d='M4 17.5h16' stroke-width='1.5' transform='translate(0 1.25)'/>",
+        "<path d='M9 6h6' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "motorcycle",
+      "tags": [
+        "motorbike",
+        "bike",
+        "rider"
+      ],
+      "body": [
+        "<circle cx='5.5' cy='16.25' r='3.25'/>",
+        "<circle cx='18.5' cy='16.25' r='3.25'/>",
+        "<path d='M8.5 10.75h7.75a1.25 1.25 0 0 1 1.2 1.6l-.45 1.5a2 2 0 0 1-1.9 1.4H11a2.5 2.5 0 0 1-2.5-2.5z'/>"
+      ],
+      "lines": [
+        "<circle cx='5.5' cy='16.25' r='3.25'/>",
+        "<circle cx='18.5' cy='16.25' r='3.25'/>",
+        "<path d='M8.5 10.75h7.75a1.25 1.25 0 0 1 1.2 1.6l-.45 1.5a2 2 0 0 1-1.9 1.4H11a2.5 2.5 0 0 1-2.5-2.5z'/>",
+        "<path d='M5.5 16.25 9 10.75h6.25M14.5 6.25h2l2 10'/>"
+      ],
+      "cuts": [
+        "<circle cx='5.5' cy='16.25' r='1' fill='black'/>",
+        "<circle cx='18.5' cy='16.25' r='1' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M5.5 16.25 8.75 11.25M14.5 6.25h2l2 10'/>"
+      ]
+    },
+    {
+      "name": "scooter",
+      "tags": [
+        "kick scooter",
+        "ride",
+        "commute"
+      ],
+      "body": [
+        "<circle cx='5.5' cy='17.75' r='2.25'/>",
+        "<circle cx='18.5' cy='17.75' r='2.25'/>",
+        "<path d='M7.75 15.75h9z'/>"
+      ],
+      "lines": [
+        "<circle cx='5.5' cy='17.75' r='2.25'/>",
+        "<circle cx='18.5' cy='17.75' r='2.25'/>",
+        "<path d='M7.75 15.75h9'/>",
+        "<path d='M16.75 15.75 18.5 4.25M16 4.25h4.5M18.5 15.5v2.25'/>"
+      ],
+      "cuts": [
+        "<circle cx='5.5' cy='17.75' r='0.5' fill='black'/>",
+        "<circle cx='18.5' cy='17.75' r='0.5' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M16.75 14.5 18.5 4.25M16 4.25h4.5M18 15v2.75'/>"
+      ]
+    },
+    {
+      "name": "bicycle",
+      "tags": [
+        "bike",
+        "cycle",
+        "ride"
+      ],
+      "body": [
+        "<circle cx='6' cy='15.75' r='4'/>",
+        "<circle cx='18' cy='15.75' r='4'/>"
+      ],
+      "lines": [
+        "<circle cx='6' cy='15.75' r='4'/>",
+        "<circle cx='18' cy='15.75' r='4'/>",
+        "<path d='M6 15.75 9.5 9.25h6.25L18 15.75M9.5 9.25l2.5 6.5H6M15.75 9.25 12 15.75M8 6.75h3M9.5 6.75v2.5M15 5.75h1.5l2.25 4'/>"
+      ],
+      "cuts": [
+        "<circle cx='6' cy='15.75' r='2' fill='black'/>",
+        "<circle cx='18' cy='15.75' r='2' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M6 15.75 9.5 9.25h6.25L18 15.75M9.5 9.25l2.5 6.5H6M15.75 9.25 12 15.75M8 6.75h3M9.5 6.75v2.5M15 5.75h1.5l2.25 4'/>"
+      ]
+    },
+    {
+      "name": "train",
+      "tags": [
+        "rail",
+        "railway",
+        "locomotive"
+      ],
+      "body": [
+        "<rect x='5' y='2.75' width='14' height='15.5' rx='5'/>"
+      ],
+      "lines": [
+        "<rect x='5' y='2.75' width='14' height='15.5' rx='5'/>",
+        "<rect x='7.75' y='6' width='8.5' height='4.5' rx='1.25'/>",
+        "<path d='M8.25 14.25h1M14.75 14.25h1M8.5 18.25 6.5 21M15.5 18.25l2 2.75'/>"
+      ],
+      "cuts": [
+        "<rect x='7.75' y='6' width='8.5' height='4.5' rx='1.25' fill='black'/>",
+        "<path d='M8.25 14.25h1M14.75 14.25h1'/>"
+      ],
+      "over": [
+        "<path d='M8.5 18.25 6.5 21M15.5 18.25l2 2.75'/>"
+      ]
+    },
+    {
+      "name": "tram",
+      "tags": [
+        "streetcar",
+        "trolley",
+        "light rail"
+      ],
+      "body": [
+        "<rect x='5' y='7' width='14' height='12' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='5' y='7' width='14' height='12' rx='3.5'/>",
+        "<path d='M8.5 3h7M12 3v4'/>",
+        "<rect x='7.75' y='9.5' width='8.5' height='4' rx='1.25'/>",
+        "<path d='M8.25 16.25h1M14.75 16.25h1'/>"
+      ],
+      "cuts": [
+        "<rect x='7.75' y='9.5' width='8.5' height='4' rx='1.25' fill='black'/>",
+        "<path d='M8.25 16.25h1M14.75 16.25h1'/>"
+      ],
+      "over": [
+        "<path d='M8.5 3h7M12 3v4'/>"
+      ]
+    },
+    {
+      "name": "subway",
+      "tags": [
+        "metro",
+        "underground",
+        "rail"
+      ],
+      "body": [
+        "<rect x='4.75' y='2.75' width='14.5' height='15' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='4.75' y='2.75' width='14.5' height='15' rx='5.5'/>",
+        "<path d='M8 7.25a1.5 1.5 0 0 1 1.5-1.5h5a1.5 1.5 0 0 1 1.5 1.5v3.5H8z'/>",
+        "<path d='M8.25 14h1M14.75 14h1'/>",
+        "<path d='M8.5 17.75 7 20.75h10l-1.5-3'/>"
+      ],
+      "cuts": [
+        "<path d='M8 7.25a1.5 1.5 0 0 1 1.5-1.5h5a1.5 1.5 0 0 1 1.5 1.5v3.5H8z' fill='black'/>",
+        "<path d='M8.25 14h1M14.75 14h1'/>"
+      ],
+      "over": [
+        "<path d='M8.5 17.75 7 20.75h10l-1.5-3'/>"
+      ]
+    },
+    {
+      "name": "plane",
+      "tags": [
+        "flight",
+        "airplane",
+        "travel"
+      ],
+      "body": [
+        "<path d='M12 2.75c1.1 0 1.75 1.2 1.75 2.5V9.5l6.9 4.05a1.2 1.2 0 0 1 .6 1.05v.75a.75.75 0 0 1-.95.7l-6.55-1.8V18l2.1 1.6a.8.8 0 0 1 .3.65v.5a.6.6 0 0 1-.8.55L12 20.25l-3.35 1.05a.6.6 0 0 1-.8-.55v-.5a.8.8 0 0 1 .3-.65L10.25 18v-3.75L3.7 16.05a.75.75 0 0 1-.95-.7v-.75a1.2 1.2 0 0 1 .6-1.05l6.9-4.05V5.25c0-1.3.65-2.5 1.75-2.5z' transform='rotate(45 12 12)'/>"
+      ],
+      "lines": [
+        "<path d='M12 2.75c1.1 0 1.75 1.2 1.75 2.5V9.5l6.9 4.05a1.2 1.2 0 0 1 .6 1.05v.75a.75.75 0 0 1-.95.7l-6.55-1.8V18l2.1 1.6a.8.8 0 0 1 .3.65v.5a.6.6 0 0 1-.8.55L12 20.25l-3.35 1.05a.6.6 0 0 1-.8-.55v-.5a.8.8 0 0 1 .3-.65L10.25 18v-3.75L3.7 16.05a.75.75 0 0 1-.95-.7v-.75a1.2 1.2 0 0 1 .6-1.05l6.9-4.05V5.25c0-1.3.65-2.5 1.75-2.5z' transform='rotate(45 12 12)'/>"
+      ]
+    },
+    {
+      "name": "plane-takeoff",
+      "tags": [
+        "departure",
+        "flight",
+        "airport"
+      ],
+      "body": [
+        "<path d='M3.25 6.5h1.1a1 1 0 0 1 .85.45L7.75 10.5h10.5a2.5 2.5 0 0 1 0 5H6.6a2 2 0 0 1-1.9-1.4L2.5 7.75a1 1 0 0 1 .75-1.25z' transform='rotate(-18 12 12)'/>",
+        "<path d='M9.75 15.5 8 19.25h2.25l4-3.75z' transform='rotate(-18 12 12)'/>"
+      ],
+      "lines": [
+        "<path d='M3.25 6.5h1.1a1 1 0 0 1 .85.45L7.75 10.5h10.5a2.5 2.5 0 0 1 0 5H6.6a2 2 0 0 1-1.9-1.4L2.5 7.75a1 1 0 0 1 .75-1.25z' transform='rotate(-18 12 12)'/>",
+        "<path d='M9.75 15.5 8 19.25h2.25l4-3.75' transform='rotate(-18 12 12)'/>",
+        "<path d='M2.75 21h18.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8 15.5h6' transform='rotate(-18 12 12)' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M2.75 21h18.5'/>"
+      ]
+    },
+    {
+      "name": "plane-landing",
+      "tags": [
+        "arrival",
+        "flight",
+        "airport"
+      ],
+      "body": [
+        "<path d='M3.25 6.5h1.1a1 1 0 0 1 .85.45L7.75 10.5h10.5a2.5 2.5 0 0 1 0 5H6.6a2 2 0 0 1-1.9-1.4L2.5 7.75a1 1 0 0 1 .75-1.25z' transform='rotate(14 12 12)'/>",
+        "<path d='M9.75 15.5 8 19.25h2.25l4-3.75z' transform='rotate(14 12 12)'/>"
+      ],
+      "lines": [
+        "<path d='M3.25 6.5h1.1a1 1 0 0 1 .85.45L7.75 10.5h10.5a2.5 2.5 0 0 1 0 5H6.6a2 2 0 0 1-1.9-1.4L2.5 7.75a1 1 0 0 1 .75-1.25z' transform='rotate(14 12 12)'/>",
+        "<path d='M9.75 15.5 8 19.25h2.25l4-3.75' transform='rotate(14 12 12)'/>",
+        "<path d='M2.75 21h18.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8 15.5h6' transform='rotate(14 12 12)' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M2.75 21h18.5'/>"
+      ]
+    },
+    {
+      "name": "helicopter",
+      "tags": [
+        "chopper",
+        "heli",
+        "air"
+      ],
+      "body": [
+        "<path d='M4 11.25A4.75 4.75 0 0 1 8.75 6.5H12a4 4 0 0 1 4 4v3.75a2 2 0 0 1-2 2H8.75A4.75 4.75 0 0 1 4 11.5z'/>"
+      ],
+      "lines": [
+        "<path d='M4 11.25A4.75 4.75 0 0 1 8.75 6.5H12a4 4 0 0 1 4 4v3.75a2 2 0 0 1-2 2H8.75A4.75 4.75 0 0 1 4 11.5z'/>",
+        "<path d='M4.5 3.5h15M12 3.5v3M16 10.75h5M21 9v3.5M6 19.5h11M8.5 16.25v3.25M13.5 16.25v3.25'/>",
+        "<path d='M4.5 11h4V6.75'/>"
+      ],
+      "cuts": [
+        "<path d='M4 11h4.5V6' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M4.5 3.5h15M12 3.5v3M16 10.75h5M21 9v3.5M6 19.5h11M8.5 16.25v3.25M13.5 16.25v3.25'/>"
+      ]
+    },
+    {
+      "name": "ship",
+      "tags": [
+        "vessel",
+        "cargo ship",
+        "sea"
+      ],
+      "body": [
+        "<path d='M2.75 13.5h18.5l-2.05 5.05a2 2 0 0 1-1.85 1.45H6.65a2 2 0 0 1-1.85-1.45z'/>",
+        "<rect x='6.5' y='8.5' width='10' height='5' rx='1.5'/>",
+        "<rect x='12' y='4' width='3' height='4.5' rx='1'/>"
+      ],
+      "lines": [
+        "<path d='M2.75 13.5h18.5l-2.05 5.05a2 2 0 0 1-1.85 1.45H6.65a2 2 0 0 1-1.85-1.45z'/>",
+        "<path d='M6.5 13.5v-3.5A1.5 1.5 0 0 1 8 8.5h7a1.5 1.5 0 0 1 1.5 1.5v3.5'/>",
+        "<path d='M12.5 8.5V5a1 1 0 0 1 1-1h.75a1 1 0 0 1 1 1v3.5'/>",
+        "<path d='M9 11h2'/>"
+      ],
+      "cuts": [
+        "<path d='M9 11h2'/>",
+        "<path d='M4 13.5h16' stroke-width='1.5'/>",
+        "<path d='M11.5 8.5h4' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "boat",
+      "tags": [
+        "motorboat",
+        "speedboat",
+        "water"
+      ],
+      "body": [
+        "<path d='M2.5 13h19l-2.4 5.2a2 2 0 0 1-1.8 1.3H6.7a2 2 0 0 1-1.8-1.3z'/>",
+        "<path d='M6.5 13V9.75A1.75 1.75 0 0 1 8.25 8h3.6a1.5 1.5 0 0 1 1.25.65L16 13z'/>"
+      ],
+      "lines": [
+        "<path d='M2.5 13h19l-2.4 5.2a2 2 0 0 1-1.8 1.3H6.7a2 2 0 0 1-1.8-1.3z'/>",
+        "<path d='M6.5 13V9.75A1.75 1.75 0 0 1 8.25 8h3.6a1.5 1.5 0 0 1 1.25.65L16 13'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 13h17' stroke-width='1.5'/>",
+        "<path d='M9 10.5h2.25'/>"
+      ]
+    },
+    {
+      "name": "sailboat",
+      "tags": [
+        "sail",
+        "yacht",
+        "sea"
+      ],
+      "body": [
+        "<path d='M10.75 2.75v11H4.6a.75.75 0 0 1-.6-1.2z'/>",
+        "<path d='M13.25 5.5l5.6 7.1a.75.75 0 0 1-.6 1.15h-5z'/>",
+        "<path d='M2.75 16.25h18.5l-1.6 3a2 2 0 0 1-1.75 1H6.1a2 2 0 0 1-1.75-1z'/>"
+      ],
+      "lines": [
+        "<path d='M10.75 2.75v11H4.6a.75.75 0 0 1-.6-1.2z'/>",
+        "<path d='M13.25 5.5l5.6 7.1a.75.75 0 0 1-.6 1.15h-5z'/>",
+        "<path d='M2.75 16.25h18.5l-1.6 3a2 2 0 0 1-1.75 1H6.1a2 2 0 0 1-1.75-1z'/>",
+        "<path d='M12 13.75v2.5'/>"
+      ],
+      "over": [
+        "<path d='M12 13.75v2.5'/>"
+      ]
+    },
+    {
+      "name": "ferry",
+      "tags": [
+        "boat",
+        "passenger",
+        "crossing"
+      ],
+      "body": [
+        "<path d='M2.75 13.5h18.5l-2.05 5.05a2 2 0 0 1-1.85 1.45H6.65a2 2 0 0 1-1.85-1.45z'/>",
+        "<rect x='4.75' y='9' width='14.5' height='4.5' rx='1.5'/>",
+        "<rect x='8' y='4.5' width='8' height='4.5' rx='1.5'/>"
+      ],
+      "lines": [
+        "<path d='M2.75 13.5h18.5l-2.05 5.05a2 2 0 0 1-1.85 1.45H6.65a2 2 0 0 1-1.85-1.45z'/>",
+        "<path d='M4.75 13.5v-3A1.5 1.5 0 0 1 6.25 9h11.5a1.5 1.5 0 0 1 1.5 1.5v3'/>",
+        "<path d='M8 9V6a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 1 16 6v3'/>",
+        "<path d='M7.75 11.25h1M11.5 11.25h1M15.25 11.25h1'/>"
+      ],
+      "cuts": [
+        "<path d='M7.75 11.25h1M11.5 11.25h1M15.25 11.25h1'/>",
+        "<path d='M4 13.5h16M6 9h12' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "rocket",
+      "tags": [
+        "launch",
+        "space",
+        "startup"
+      ],
+      "body": [
+        "<path d='M12 2.5c2.9 1.9 4.5 5 4.5 9V16a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-4.5c0-4 1.6-7.1 4.5-9z'/>",
+        "<path d='M7.5 12.25 5.4 14.1a1.5 1.5 0 0 0-.4 1.1v2.8l2.5-1.5zM16.5 12.25l2.1 1.85a1.5 1.5 0 0 1 .4 1.1v2.8l-2.5-1.5z'/>"
+      ],
+      "lines": [
+        "<path d='M12 2.5c2.9 1.9 4.5 5 4.5 9V16a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-4.5c0-4 1.6-7.1 4.5-9z'/>",
+        "<path d='M7.5 12.25 5.4 14.1a1.5 1.5 0 0 0-.4 1.1v2.8l2.5-1.5zM16.5 12.25l2.1 1.85a1.5 1.5 0 0 1 .4 1.1v2.8l-2.5-1.5z'/>",
+        "<circle cx='12' cy='9.5' r='1.75'/>",
+        "<path d='M10.5 19.5v1.5M13.5 19.5v1.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='9.5' r='1.75' fill='black'/>",
+        "<path d='M7.5 12.5V16.5M16.5 12.5V16.5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M10.5 19.5v1.5M13.5 19.5v1.5'/>"
+      ]
+    },
+    {
+      "name": "fuel",
+      "tags": [
+        "jerry can",
+        "petrol",
+        "diesel"
+      ],
+      "body": [
+        "<path d='M5 8.25a2 2 0 0 1 .6-1.4L8.4 4.1A2 2 0 0 1 9.8 3.5h7.7A2.5 2.5 0 0 1 20 6v12.5a2.5 2.5 0 0 1-2.5 2.5h-10A2.5 2.5 0 0 1 5 18.5z'/>"
+      ],
+      "lines": [
+        "<path d='M5 8.25a2 2 0 0 1 .6-1.4L8.4 4.1A2 2 0 0 1 9.8 3.5h7.7A2.5 2.5 0 0 1 20 6v12.5a2.5 2.5 0 0 1-2.5 2.5h-10A2.5 2.5 0 0 1 5 18.5z'/>",
+        "<path d='M12 7h4.5'/>",
+        "<path d='M12.5 10.75c1.65 1.95 2.6 3.3 2.6 4.6a2.6 2.6 0 0 1-5.2 0c0-1.3.95-2.65 2.6-4.6z'/>",
+        "<path d='M3.75 5.25 5.5 3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7h4.5'/>",
+        "<path d='M12.5 10.75c1.65 1.95 2.6 3.3 2.6 4.6a2.6 2.6 0 0 1-5.2 0c0-1.3.95-2.65 2.6-4.6z' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M3.75 5.25 5.5 3.5'/>"
+      ]
+    },
+    {
+      "name": "gas-station",
+      "tags": [
+        "petrol pump",
+        "fuel",
+        "refuel"
+      ],
+      "body": [
+        "<rect x='3.5' y='3' width='10.5' height='17.5' rx='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3' width='10.5' height='17.5' rx='2.75'/>",
+        "<rect x='6.25' y='6' width='5' height='4' rx='1'/>",
+        "<path d='M14 10h1a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 0 3 0V8.25l-2.25-2.5'/>",
+        "<path d='M2.5 20.5h12.5'/>"
+      ],
+      "cuts": [
+        "<rect x='6.25' y='6' width='5' height='4' rx='1' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M14 10h1a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 0 3 0V8.25l-2.25-2.5'/>",
+        "<path d='M2.5 20.5h12.5'/>"
+      ]
+    },
+    {
+      "name": "ev-charger",
+      "tags": [
+        "electric",
+        "charging",
+        "ev"
+      ],
+      "body": [
+        "<rect x='3.5' y='3' width='10.5' height='17.5' rx='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3' width='10.5' height='17.5' rx='2.75'/>",
+        "<path d='M9.75 6.5 7.25 11.5h3.5l-1.75 4.5'/>",
+        "<path d='M14 10h1a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 0 3 0V8.25l-2.25-2.5'/>",
+        "<path d='M2.5 20.5h12.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.75 6.5 7.25 11.5h3.5l-1.75 4.5' stroke-width='2'/>"
+      ],
+      "over": [
+        "<path d='M14 10h1a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 0 3 0V8.25l-2.25-2.5'/>",
+        "<path d='M2.5 20.5h12.5'/>"
+      ]
+    },
+    {
+      "name": "tire",
+      "tags": [
+        "tyre",
+        "wheel",
+        "rubber"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.75'/>",
+        "<circle cx='12' cy='12' r='4.25'/>",
+        "<path d='M16.6 7.4l1.4-1.4M7.4 7.4 6 6M7.4 16.6 6 18M16.6 16.6l1.4 1.4'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='4.25'/>",
+        "<path d='M16.6 7.4l1.4-1.4M7.4 7.4 6 6M7.4 16.6 6 18M16.6 16.6l1.4 1.4' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "steering-wheel",
+      "tags": [
+        "drive",
+        "wheel",
+        "control"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.75'/>",
+        "<circle cx='12' cy='12.5' r='2.25'/>",
+        "<path d='M3.75 11.5 9.75 12.5M14.25 12.5l6-1M12 14.75v5.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='6.25' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M3.75 11.5 9.75 12.5M14.25 12.5l6-1M12 14.75v5.5'/>"
+      ],
+      "overFill": [
+        "<circle cx='12' cy='12.5' r='2.25'/>"
+      ]
+    },
+    {
+      "name": "engine",
+      "tags": [
+        "motor",
+        "mechanic",
+        "service"
+      ],
+      "body": [
+        "<path d='M6.5 9.5a2 2 0 0 1 2-2h6.25a2 2 0 0 1 1.4.6l1.35 1.4V19a1.5 1.5 0 0 1-1.5 1.5H8.5a2 2 0 0 1-2-2z'/>",
+        "<rect x='9' y='3.5' width='6' height='2' rx='1'/>"
+      ],
+      "lines": [
+        "<path d='M6.5 9.5a2 2 0 0 1 2-2h6.25a2 2 0 0 1 1.4.6l1.35 1.4V19a1.5 1.5 0 0 1-1.5 1.5H8.5a2 2 0 0 1-2-2z'/>",
+        "<path d='M9 3.5h6M12 3.5v4M6.5 12.5H3.75v4.5H6.5M17.5 11.5h1.5l1.5-1.5v7.5L19 16h-1.5'/>",
+        "<path d='M12.5 10.5l-2 3.5h3l-2 3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12.5 10.5l-2 3.5h3l-2 3.5' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M9 3.5h6M12 3.5v4M6.5 12.5H3.75v4.5H6.5M17.5 11.5h1.5l1.5-1.5v7.5L19 16h-1.5'/>"
+      ]
+    },
+    {
+      "name": "battery-car",
+      "tags": [
+        "car battery",
+        "12v",
+        "jump start"
+      ],
+      "body": [
+        "<rect x='3' y='7.25' width='18' height='13' rx='3.5'/>",
+        "<rect x='5.5' y='4' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='15' y='4' width='3.5' height='3.5' rx='1'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='7.25' width='18' height='13' rx='3.5'/>",
+        "<path d='M5.5 7.25V5a1 1 0 0 1 1-1H8a1 1 0 0 1 1 1v2.25M15 7.25V5a1 1 0 0 1 1-1h1.5a1 1 0 0 1 1 1v2.25'/>",
+        "<path d='M6.5 13.75h3.5M8.25 12v3.5M14 13.75h3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M6.5 13.75h3.5M8.25 12v3.5M14 13.75h3.5'/>"
+      ]
+    },
+    {
+      "name": "car-key",
+      "tags": [
+        "key fob",
+        "remote",
+        "unlock"
+      ],
+      "body": [
+        "<rect x='3.5' y='3' width='8.5' height='13' rx='4.25'/>",
+        "<path d='M12 8h6.75a1.75 1.75 0 0 1 0 3.5H18v2h-2.75v-2H12z'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3' width='8.5' height='13' rx='4.25'/>",
+        "<path d='M12 8h6.75a1.75 1.75 0 0 1 0 3.5H18v2h-2.75v-2H12'/>",
+        "<path d='M6.25 7.25h3M6.25 10.75h3'/>",
+        "<circle cx='7.75' cy='18.75' r='2.25'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 7.25h3M6.25 10.75h3'/>",
+        "<path d='M12 8v3.5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<circle cx='7.75' cy='18.75' r='2.25'/>"
+      ]
+    },
+    {
+      "name": "traffic-light",
+      "tags": [
+        "signal",
+        "stop",
+        "intersection"
+      ],
+      "body": [
+        "<rect x='7' y='2.75' width='10' height='18.5' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='7' y='2.75' width='10' height='18.5' rx='4.5'/>",
+        "<circle cx='12' cy='7.25' r='1.5'/>",
+        "<circle cx='12' cy='12' r='1.5'/>",
+        "<circle cx='12' cy='16.75' r='1.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='7.25' r='1.5' fill='black'/>",
+        "<circle cx='12' cy='12' r='1.5' fill='black'/>",
+        "<circle cx='12' cy='16.75' r='1.5' fill='black'/>"
+      ]
+    },
+    {
+      "name": "road",
+      "tags": [
+        "street",
+        "highway",
+        "lane"
+      ],
+      "body": [
+        "<path d='M8.9 3h6.2l5.4 18h-17z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 21 8.9 3M20.5 21 15.1 3'/>",
+        "<path d='M12 4.5v2.25M12 10.5v3M12 17.25V21'/>"
+      ],
+      "cuts": [
+        "<path d='M12 4.5v2.25M12 10.5v3M12 17.25V21'/>"
+      ]
+    },
+    {
+      "name": "route",
+      "tags": [
+        "path",
+        "directions",
+        "journey"
+      ],
+      "body": [
+        "<circle cx='5.75' cy='18.25' r='2.75'/>",
+        "<path d='M17.5 11c-2.1-2.1-3.5-3.7-3.5-5.4a3.5 3.5 0 0 1 7 0c0 1.7-1.4 3.3-3.5 5.4z'/>"
+      ],
+      "lines": [
+        "<circle cx='5.75' cy='18.25' r='2.75'/>",
+        "<path d='M17.5 11c-2.1-2.1-3.5-3.7-3.5-5.4a3.5 3.5 0 0 1 7 0c0 1.7-1.4 3.3-3.5 5.4z'/>",
+        "<circle cx='17.5' cy='5.6' r='1'/>",
+        "<path d='M8.5 18.25h7.75a2.75 2.75 0 0 0 0-5.5h-8.5a2.75 2.75 0 0 1 0-5.5H11'/>"
+      ],
+      "cuts": [
+        "<circle cx='17.5' cy='5.6' r='1.1' fill='black' stroke='none'/>",
+        "<circle cx='5.75' cy='18.25' r='0.9' fill='black' stroke='none'/>"
+      ],
+      "over": [
+        "<path d='M8.5 18.25h7.75a2.75 2.75 0 0 0 0-5.5h-8.5a2.75 2.75 0 0 1 0-5.5H11'/>"
+      ]
+    },
+    {
+      "name": "signpost",
+      "tags": [
+        "direction",
+        "sign",
+        "wayfinding"
+      ],
+      "body": [
+        "<path d='M5 3.75h11.25a1.5 1.5 0 0 1 1.1.5l2.15 2.5-2.15 2.5a1.5 1.5 0 0 1-1.1.5H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z'/>",
+        "<path d='M19 11.75H7.75a1.5 1.5 0 0 0-1.1.5L4.5 14.75l2.15 2.5a1.5 1.5 0 0 0 1.1.5H19a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1z'/>"
+      ],
+      "lines": [
+        "<path d='M5 3.75h11.25a1.5 1.5 0 0 1 1.1.5l2.15 2.5-2.15 2.5a1.5 1.5 0 0 1-1.1.5H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z'/>",
+        "<path d='M19 11.75H7.75a1.5 1.5 0 0 0-1.1.5L4.5 14.75l2.15 2.5a1.5 1.5 0 0 0 1.1.5H19a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1z'/>",
+        "<path d='M12 2.5v1.25M12 9.75v2M12 17.75v3.5'/>"
+      ],
+      "over": [
+        "<path d='M12 2.5v1.25M12 9.75v2M12 17.75v3.5'/>"
+      ]
+    },
+    {
+      "name": "parking-sign",
+      "tags": [
+        "parking",
+        "park",
+        "car park"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M9.5 17V7.25h3.5a3.1 3.1 0 0 1 0 6.2H9.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.5 17V7.25h3.5a3.1 3.1 0 0 1 0 6.2H9.5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "speedometer",
+      "tags": [
+        "speed",
+        "gauge",
+        "dashboard"
+      ],
+      "body": [
+        "<path d='M3 15.25a9 9 0 0 1 18 0v.25A2.5 2.5 0 0 1 18.5 18h-13A2.5 2.5 0 0 1 3 15.5z'/>"
+      ],
+      "lines": [
+        "<path d='M3 15.25a9 9 0 0 1 18 0v.25A2.5 2.5 0 0 1 18.5 18h-13A2.5 2.5 0 0 1 3 15.5z'/>",
+        "<path d='M12 14.5l3.5-4'/>",
+        "<circle cx='12' cy='14.5' r='0.9' fill='currentColor'/>",
+        "<path d='M6.5 13.5h.5M17 13.5h.5M12 8.5V9'/>"
+      ],
+      "cuts": [
+        "<path d='M12 14.5l3.5-4'/>",
+        "<circle cx='12' cy='14.5' r='1.5' fill='black' stroke='none'/>",
+        "<path d='M6.5 13.5h.5M17 13.5h.5M12 8.5V9'/>"
+      ]
+    },
+    {
+      "name": "odometer",
+      "tags": [
+        "mileage",
+        "distance",
+        "gauge"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.75'/>",
+        "<path d='M12 10.5 9 7.5'/>",
+        "<circle cx='12' cy='10.5' r='0.9' fill='currentColor'/>",
+        "<rect x='9.25' y='14.75' width='5.5' height='2' rx='1'/>"
+      ],
+      "cuts": [
+        "<path d='M12 10.5 9 7.5'/>",
+        "<circle cx='12' cy='10.5' r='1.5' fill='black' stroke='none'/>",
+        "<rect x='9.25' y='14.75' width='5.5' height='2' rx='1' fill='black'/>"
+      ]
+    },
+    {
+      "name": "trailer",
+      "tags": [
+        "cargo trailer",
+        "haul",
+        "tow"
+      ],
+      "body": [
+        "<rect x='2.75' y='5.5' width='13.5' height='11.5' rx='2.75'/>"
+      ],
+      "lines": [
+        "<path d='M7.5 17H5.5a2.75 2.75 0 0 1-2.75-2.75v-6A2.75 2.75 0 0 1 5.5 5.5h8a2.75 2.75 0 0 1 2.75 2.75v6A2.75 2.75 0 0 1 13.5 17h-2'/>",
+        "<circle cx='9.5' cy='17' r='2'/>",
+        "<path d='M16.25 14.75h5'/>"
+      ],
+      "cuts": [
+        "<circle cx='9.5' cy='17' r='2' stroke-width='5' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M16.25 14.75h5'/>"
+      ],
+      "overFill": [
+        "<circle cx='9.5' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "tow-truck",
+      "tags": [
+        "recovery",
+        "breakdown",
+        "wrecker"
+      ],
+      "body": [
+        "<path d='M9.5 17V9a2 2 0 0 1 2-2h3.6a2 2 0 0 1 1.65.85l3.1 4.4.6.25a2 2 0 0 1 1.3 1.9V15a2 2 0 0 1-2 2z'/>",
+        "<rect x='2.5' y='12.75' width='7' height='4.25' rx='1.5'/>"
+      ],
+      "lines": [
+        "<path d='M9.5 15V9a2 2 0 0 1 2-2h3.6a2 2 0 0 1 1.65.85l3.1 4.4.6.25a2 2 0 0 1 1.3 1.9V15a2 2 0 0 1-2 2H19M9.5 12.75H4a1.5 1.5 0 0 0-1.5 1.5v1.25A1.5 1.5 0 0 0 4 17h.5M8.5 17h6.5'/>",
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>",
+        "<path d='M9.5 9.5 4.25 4.5v4.25'/>",
+        "<path d='M4.25 8.75a1.25 1.25 0 1 0 1.25 1.25'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.5' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M9.5 12.75v3' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M9.5 9.5 4.25 4.5v4.25'/>",
+        "<path d='M4.25 8.75a1.25 1.25 0 1 0 1.25 1.25'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "ambulance",
+      "tags": [
+        "emergency",
+        "medical",
+        "hospital"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2V8a3 3 0 0 1 3-3h9.6a2 2 0 0 1 1.6.8l3.6 4.7.3.1a2 2 0 0 1 .9 1.7V15a2 2 0 0 1-2 2z'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2V8a3 3 0 0 1 3-3h9.6a2 2 0 0 1 1.6.8l3.6 4.7.3.1a2 2 0 0 1 .9 1.7V15a2 2 0 0 1-2 2H19M8.5 17h6.5'/>",
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>",
+        "<path d='M9.25 8.5v4.5M7 10.75h4.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.5' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M9.25 8.5v4.5M7 10.75h4.5'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "fire-truck",
+      "tags": [
+        "fire engine",
+        "emergency",
+        "rescue"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2v-4.5a2 2 0 0 1 2-2h9a1 1 0 0 1 1 1V10h3.1a2 2 0 0 1 1.7.95l2.2 3.5a2 2 0 0 1 .3 1.05V15a2 2 0 0 1-2 2z'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2v-4.5a2 2 0 0 1 2-2h9a1 1 0 0 1 1 1V10h3.1a2 2 0 0 1 1.7.95l2.2 3.5a2 2 0 0 1 .3 1.05V15a2 2 0 0 1-2 2H19M8.5 17h6.5'/>",
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>",
+        "<path d='M3.5 5.5h11M5.5 3.5v4M9 3.5v4M12.5 3.5v4'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.5' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M14.5 10v4.5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M3.5 5.5h11M5.5 3.5v4M9 3.5v4M12.5 3.5v4'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.5' cy='17' r='2'/>",
+        "<circle cx='17' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "police-car",
+      "tags": [
+        "patrol",
+        "police",
+        "law"
+      ],
+      "body": [
+        "<path d='M4.5 17a2 2 0 0 1-2-2v-2.4a2 2 0 0 1 1.6-1.96l2.3-.47 2.4-3.17A2.5 2.5 0 0 1 10.8 6h4.3a2.5 2.5 0 0 1 2 1l2.3 3.05.85.33a2 2 0 0 1 1.25 1.86V15a2 2 0 0 1-2 2z'/>",
+        "<path d='M11.25 6V4.75a1.75 1.75 0 0 1 3.5 0V6z'/>"
+      ],
+      "lines": [
+        "<path d='M6 17H4.5a2 2 0 0 1-2-2v-2.4a2 2 0 0 1 1.6-1.96l2.3-.47 2.4-3.17A2.5 2.5 0 0 1 10.8 6h4.3a2.5 2.5 0 0 1 2 1l2.3 3.05.85.33a2 2 0 0 1 1.25 1.86V15a2 2 0 0 1-2 2H18M10 17h4'/>",
+        "<circle cx='8' cy='17' r='2'/>",
+        "<circle cx='16' cy='17' r='2'/>",
+        "<path d='M11.25 6V4.75a1.75 1.75 0 0 1 3.5 0V6'/>",
+        "<path d='M5.5 13.25h13'/>"
+      ],
+      "cuts": [
+        "<circle cx='8' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<circle cx='16' cy='17' r='2' stroke-width='5' fill='black'/>",
+        "<path d='M5.5 13.25h13'/>"
+      ],
+      "overFill": [
+        "<circle cx='8' cy='17' r='2'/>",
+        "<circle cx='16' cy='17' r='2'/>"
+      ]
+    },
+    {
+      "name": "delivery",
+      "tags": [
+        "shipping",
+        "fast",
+        "dispatch"
+      ],
+      "body": [
+        "<rect x='8.25' y='4.5' width='12.5' height='13.5' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='8.25' y='4.5' width='12.5' height='13.5' rx='3'/>",
+        "<path d='M14.5 4.75v4'/>",
+        "<path d='M2.75 8.5h3M3.75 12.25h2M2.75 16h3'/>"
+      ],
+      "cuts": [
+        "<path d='M14.5 4.75v4' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M2.75 8.5h3M3.75 12.25h2M2.75 16h3'/>"
+      ]
+    },
+    {
+      "name": "package",
+      "tags": [
+        "parcel",
+        "shipment",
+        "order"
+      ],
+      "body": [
+        "<path d='M10.9 3.05a2.25 2.25 0 0 1 2.2 0l6.1 3.4a2 2 0 0 1 1.05 1.75v7.6a2 2 0 0 1-1.05 1.75l-6.1 3.4a2.25 2.25 0 0 1-2.2 0l-6.1-3.4a2 2 0 0 1-1.05-1.75V8.2A2 2 0 0 1 4.8 6.45z'/>"
+      ],
+      "lines": [
+        "<path d='M10.9 3.05a2.25 2.25 0 0 1 2.2 0l6.1 3.4a2 2 0 0 1 1.05 1.75v7.6a2 2 0 0 1-1.05 1.75l-6.1 3.4a2.25 2.25 0 0 1-2.2 0l-6.1-3.4a2 2 0 0 1-1.05-1.75V8.2A2 2 0 0 1 4.8 6.45z'/>",
+        "<path d='M4.25 7.25 12 11.5l7.75-4.25M12 11.5V20.5'/>",
+        "<path d='M8 5.1l7.75 4.3'/>"
+      ],
+      "cuts": [
+        "<path d='M4.25 7.25 12 11.5l7.75-4.25M12 11.5V20.5' stroke-width='1.6'/>",
+        "<path d='M8 5.1l7.75 4.3' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "box",
+      "tags": [
+        "carton",
+        "storage",
+        "archive"
+      ],
+      "body": [
+        "<rect x='2.75' y='3.5' width='18.5' height='5' rx='2'/>",
+        "<rect x='4' y='8.5' width='16' height='12' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='3.5' width='18.5' height='5' rx='2'/>",
+        "<path d='M4 8.5v9.5a2.5 2.5 0 0 0 2.5 2.5h11a2.5 2.5 0 0 0 2.5-2.5V8.5'/>",
+        "<path d='M10 12.25h4'/>"
+      ],
+      "cuts": [
+        "<path d='M10 12.25h4'/>",
+        "<path d='M4 8.5h16' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "boxes",
+      "tags": [
+        "stock",
+        "inventory",
+        "stacked"
+      ],
+      "body": [
+        "<rect x='3' y='12.5' width='8.5' height='8.25' rx='2'/>",
+        "<rect x='12.5' y='12.5' width='8.5' height='8.25' rx='2'/>",
+        "<rect x='7.75' y='3.25' width='8.5' height='8.25' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='12.5' width='8.5' height='8.25' rx='2'/>",
+        "<rect x='12.5' y='12.5' width='8.5' height='8.25' rx='2'/>",
+        "<rect x='7.75' y='3.25' width='8.5' height='8.25' rx='2'/>",
+        "<path d='M7.25 12.75v2M16.75 12.75v2M12 3.5v2'/>"
+      ],
+      "cuts": [
+        "<path d='M7.25 12.75v2M16.75 12.75v2M12 3.5v2'/>",
+        "<path d='M3 11.75h18' stroke-width='1.5'/>",
+        "<path d='M12 12v9' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "pallet",
+      "tags": [
+        "skid",
+        "forklift",
+        "warehouse"
+      ],
+      "body": [
+        "<rect x='4.5' y='3.5' width='15' height='10.5' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='3.5' width='15' height='10.5' rx='2.5'/>",
+        "<path d='M12 3.75v3.5'/>",
+        "<path d='M2.75 17h18.5M2.75 20.75h18.5M5 17v3.75M12 17v3.75M19 17v3.75'/>"
+      ],
+      "cuts": [
+        "<path d='M12 3.75v3.5' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M2.75 17h18.5M2.75 20.75h18.5M5 17v3.75M12 17v3.75M19 17v3.75'/>"
+      ]
+    },
+    {
+      "name": "container",
+      "tags": [
+        "shipping container",
+        "cargo",
+        "freight"
+      ],
+      "body": [
+        "<rect x='2.5' y='5' width='19' height='14' rx='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='5' width='19' height='14' rx='2.75'/>",
+        "<path d='M7 8.75v6.5M10.5 8.75v6.5M14 8.75v6.5M17.5 8.75v6.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7 8.75v6.5M10.5 8.75v6.5M14 8.75v6.5M17.5 8.75v6.5' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "cart-transport",
+      "tags": [
+        "hand truck",
+        "dolly",
+        "moving"
+      ],
+      "body": [
+        "<rect x='10' y='7' width='9.5' height='7.75' rx='2'/>",
+        "<circle cx='7.75' cy='19' r='2'/>"
+      ],
+      "lines": [
+        "<rect x='10' y='7' width='9.5' height='7.75' rx='2'/>",
+        "<path d='M3.5 3h1.75a1.5 1.5 0 0 1 1.5 1.5V17.25h13.75'/>",
+        "<circle cx='7.75' cy='19' r='2'/>",
+        "<path d='M14.75 7.25v2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M14.75 7.25v2.5' stroke-width='2'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3h1.75a1.5 1.5 0 0 1 1.5 1.5V17.25h13.75'/>"
+      ]
+    },
+    {
+      "name": "trip",
+      "tags": [
+        "travel",
+        "suitcase",
+        "luggage"
+      ],
+      "body": [
+        "<rect x='3.5' y='7' width='17' height='13.5' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='7' width='17' height='13.5' rx='3.25'/>",
+        "<path d='M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2'/>",
+        "<path d='M8 7v13.5M16 7v13.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8 7.5v12.5M16 7.5v12.5' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2'/>"
+      ]
+    }
+  ]
+}

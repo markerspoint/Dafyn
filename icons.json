@@ -1,0 +1,10050 @@
+[
+  {
+    "name": "plus",
+    "component": "PlusIcon",
+    "category": "actions",
+    "tags": [
+      "add",
+      "new",
+      "create"
+    ]
+  },
+  {
+    "name": "minus",
+    "component": "MinusIcon",
+    "category": "actions",
+    "tags": [
+      "remove",
+      "subtract",
+      "less"
+    ]
+  },
+  {
+    "name": "close",
+    "component": "CloseIcon",
+    "category": "actions",
+    "tags": [
+      "x",
+      "cancel",
+      "dismiss"
+    ]
+  },
+  {
+    "name": "check",
+    "component": "CheckIcon",
+    "category": "actions",
+    "tags": [
+      "done",
+      "ok",
+      "confirm"
+    ]
+  },
+  {
+    "name": "check-double",
+    "component": "CheckDoubleIcon",
+    "category": "actions",
+    "tags": [
+      "read",
+      "seen",
+      "done all"
+    ]
+  },
+  {
+    "name": "plus-circle",
+    "component": "PlusCircleIcon",
+    "category": "actions",
+    "tags": [
+      "add",
+      "new",
+      "create"
+    ]
+  },
+  {
+    "name": "minus-circle",
+    "component": "MinusCircleIcon",
+    "category": "actions",
+    "tags": [
+      "remove",
+      "subtract",
+      "less"
+    ]
+  },
+  {
+    "name": "close-circle",
+    "component": "CloseCircleIcon",
+    "category": "actions",
+    "tags": [
+      "cancel",
+      "dismiss",
+      "error"
+    ]
+  },
+  {
+    "name": "check-circle",
+    "component": "CheckCircleIcon",
+    "category": "actions",
+    "tags": [
+      "done",
+      "success",
+      "approved"
+    ]
+  },
+  {
+    "name": "plus-square",
+    "component": "PlusSquareIcon",
+    "category": "actions",
+    "tags": [
+      "add",
+      "new",
+      "create"
+    ]
+  },
+  {
+    "name": "minus-square",
+    "component": "MinusSquareIcon",
+    "category": "actions",
+    "tags": [
+      "remove",
+      "subtract",
+      "collapse"
+    ]
+  },
+  {
+    "name": "edit",
+    "component": "EditIcon",
+    "category": "actions",
+    "tags": [
+      "write",
+      "modify",
+      "compose"
+    ]
+  },
+  {
+    "name": "pencil",
+    "component": "PencilIcon",
+    "category": "actions",
+    "tags": [
+      "edit",
+      "write",
+      "draw"
+    ]
+  },
+  {
+    "name": "eraser",
+    "component": "EraserIcon",
+    "category": "actions",
+    "tags": [
+      "clear",
+      "rub out",
+      "delete"
+    ]
+  },
+  {
+    "name": "trash",
+    "component": "TrashIcon",
+    "category": "actions",
+    "tags": [
+      "delete",
+      "remove",
+      "bin"
+    ]
+  },
+  {
+    "name": "copy",
+    "component": "CopyIcon",
+    "category": "actions",
+    "tags": [
+      "duplicate",
+      "clone",
+      "copy"
+    ]
+  },
+  {
+    "name": "paste",
+    "component": "PasteIcon",
+    "category": "actions",
+    "tags": [
+      "clipboard",
+      "insert",
+      "put"
+    ]
+  },
+  {
+    "name": "cut",
+    "component": "CutIcon",
+    "category": "actions",
+    "tags": [
+      "scissors",
+      "trim",
+      "clip"
+    ]
+  },
+  {
+    "name": "clipboard-check",
+    "component": "ClipboardCheckIcon",
+    "category": "actions",
+    "tags": [
+      "task done",
+      "checklist",
+      "approved"
+    ]
+  },
+  {
+    "name": "download",
+    "component": "DownloadIcon",
+    "category": "actions",
+    "tags": [
+      "save",
+      "get",
+      "import"
+    ]
+  },
+  {
+    "name": "upload",
+    "component": "UploadIcon",
+    "category": "actions",
+    "tags": [
+      "send",
+      "put",
+      "export"
+    ]
+  },
+  {
+    "name": "share",
+    "component": "ShareIcon",
+    "category": "actions",
+    "tags": [
+      "social",
+      "network",
+      "send"
+    ]
+  },
+  {
+    "name": "send",
+    "component": "SendIcon",
+    "category": "actions",
+    "tags": [
+      "paper plane",
+      "message",
+      "submit"
+    ]
+  },
+  {
+    "name": "save",
+    "component": "SaveIcon",
+    "category": "actions",
+    "tags": [
+      "floppy",
+      "store",
+      "keep"
+    ]
+  },
+  {
+    "name": "print",
+    "component": "PrintIcon",
+    "category": "actions",
+    "tags": [
+      "printer",
+      "paper",
+      "output"
+    ]
+  },
+  {
+    "name": "link",
+    "component": "LinkIcon",
+    "category": "actions",
+    "tags": [
+      "chain",
+      "url",
+      "connect"
+    ]
+  },
+  {
+    "name": "unlink",
+    "component": "UnlinkIcon",
+    "category": "actions",
+    "tags": [
+      "break link",
+      "disconnect",
+      "detach"
+    ]
+  },
+  {
+    "name": "lock",
+    "component": "LockIcon",
+    "category": "actions",
+    "tags": [
+      "secure",
+      "private",
+      "locked"
+    ]
+  },
+  {
+    "name": "unlock",
+    "component": "UnlockIcon",
+    "category": "actions",
+    "tags": [
+      "open",
+      "unsecure",
+      "unlocked"
+    ]
+  },
+  {
+    "name": "eye",
+    "component": "EyeIcon",
+    "category": "actions",
+    "tags": [
+      "view",
+      "show",
+      "visible"
+    ]
+  },
+  {
+    "name": "eye-off",
+    "component": "EyeOffIcon",
+    "category": "actions",
+    "tags": [
+      "hide",
+      "hidden",
+      "invisible"
+    ]
+  },
+  {
+    "name": "pin-off",
+    "component": "PinOffIcon",
+    "category": "actions",
+    "tags": [
+      "unpin",
+      "detach",
+      "unfix"
+    ]
+  },
+  {
+    "name": "archive",
+    "component": "ArchiveIcon",
+    "category": "actions",
+    "tags": [
+      "box",
+      "store",
+      "keep"
+    ]
+  },
+  {
+    "name": "unarchive",
+    "component": "UnarchiveIcon",
+    "category": "actions",
+    "tags": [
+      "restore",
+      "unbox",
+      "take out"
+    ]
+  },
+  {
+    "name": "duplicate",
+    "component": "DuplicateIcon",
+    "category": "actions",
+    "tags": [
+      "clone",
+      "copy",
+      "add copy"
+    ]
+  },
+  {
+    "name": "drag",
+    "component": "DragIcon",
+    "category": "actions",
+    "tags": [
+      "grip",
+      "move",
+      "reorder"
+    ]
+  },
+  {
+    "name": "select",
+    "component": "SelectIcon",
+    "category": "actions",
+    "tags": [
+      "selection",
+      "marquee",
+      "pick"
+    ]
+  },
+  {
+    "name": "lasso",
+    "component": "LassoIcon",
+    "category": "actions",
+    "tags": [
+      "select",
+      "freeform",
+      "loop"
+    ]
+  },
+  {
+    "name": "crop",
+    "component": "CropIcon",
+    "category": "actions",
+    "tags": [
+      "trim",
+      "resize",
+      "frame"
+    ]
+  },
+  {
+    "name": "magic",
+    "component": "MagicIcon",
+    "category": "actions",
+    "tags": [
+      "wand",
+      "auto",
+      "enhance"
+    ]
+  },
+  {
+    "name": "power",
+    "component": "PowerIcon",
+    "category": "actions",
+    "tags": [
+      "on off",
+      "shut down",
+      "turn off"
+    ]
+  },
+  {
+    "name": "logout-box",
+    "component": "LogoutBoxIcon",
+    "category": "actions",
+    "tags": [
+      "sign out",
+      "exit",
+      "leave"
+    ]
+  },
+  {
+    "name": "login-box",
+    "component": "LoginBoxIcon",
+    "category": "actions",
+    "tags": [
+      "sign in",
+      "enter",
+      "join"
+    ]
+  },
+  {
+    "name": "add-user",
+    "component": "AddUserIcon",
+    "category": "actions",
+    "tags": [
+      "invite",
+      "new member",
+      "user plus"
+    ]
+  },
+  {
+    "name": "remove-user",
+    "component": "RemoveUserIcon",
+    "category": "actions",
+    "tags": [
+      "kick",
+      "remove member",
+      "user minus"
+    ]
+  },
+  {
+    "name": "block",
+    "component": "BlockIcon",
+    "category": "actions",
+    "tags": [
+      "ban",
+      "forbid",
+      "deny"
+    ]
+  },
+  {
+    "name": "restore",
+    "component": "RestoreIcon",
+    "category": "actions",
+    "tags": [
+      "undo",
+      "revert",
+      "back"
+    ]
+  },
+  {
+    "name": "sync",
+    "component": "SyncIcon",
+    "category": "actions",
+    "tags": [
+      "refresh",
+      "reload",
+      "update"
+    ]
+  },
+  {
+    "name": "attach",
+    "component": "AttachIcon",
+    "category": "actions",
+    "tags": [
+      "paperclip",
+      "attachment",
+      "file"
+    ]
+  },
+  {
+    "name": "hand-pointer",
+    "component": "HandPointerIcon",
+    "category": "actions",
+    "tags": [
+      "click",
+      "tap",
+      "cursor"
+    ]
+  },
+  {
+    "name": "arrow-up",
+    "component": "ArrowUpIcon",
+    "category": "arrows",
+    "tags": [
+      "up",
+      "north",
+      "increase"
+    ]
+  },
+  {
+    "name": "arrow-down",
+    "component": "ArrowDownIcon",
+    "category": "arrows",
+    "tags": [
+      "down",
+      "south",
+      "decrease"
+    ]
+  },
+  {
+    "name": "arrow-left",
+    "component": "ArrowLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "left",
+      "west",
+      "previous"
+    ]
+  },
+  {
+    "name": "arrow-right",
+    "component": "ArrowRightIcon",
+    "category": "arrows",
+    "tags": [
+      "right",
+      "east",
+      "next"
+    ]
+  },
+  {
+    "name": "arrow-up-right",
+    "component": "ArrowUpRightIcon",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "northeast",
+      "external"
+    ]
+  },
+  {
+    "name": "arrow-up-left",
+    "component": "ArrowUpLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "northwest"
+    ]
+  },
+  {
+    "name": "arrow-down-right",
+    "component": "ArrowDownRightIcon",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "southeast"
+    ]
+  },
+  {
+    "name": "arrow-down-left",
+    "component": "ArrowDownLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "southwest"
+    ]
+  },
+  {
+    "name": "chevron-up",
+    "component": "ChevronUpIcon",
+    "category": "arrows",
+    "tags": [
+      "up",
+      "collapse",
+      "less"
+    ]
+  },
+  {
+    "name": "chevron-down",
+    "component": "ChevronDownIcon",
+    "category": "arrows",
+    "tags": [
+      "down",
+      "expand",
+      "more"
+    ]
+  },
+  {
+    "name": "chevron-left",
+    "component": "ChevronLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "left",
+      "back",
+      "previous"
+    ]
+  },
+  {
+    "name": "chevron-right",
+    "component": "ChevronRightIcon",
+    "category": "arrows",
+    "tags": [
+      "right",
+      "forward",
+      "next"
+    ]
+  },
+  {
+    "name": "chevrons-up",
+    "component": "ChevronsUpIcon",
+    "category": "arrows",
+    "tags": [
+      "up",
+      "top",
+      "double"
+    ]
+  },
+  {
+    "name": "chevrons-down",
+    "component": "ChevronsDownIcon",
+    "category": "arrows",
+    "tags": [
+      "down",
+      "bottom",
+      "double"
+    ]
+  },
+  {
+    "name": "chevrons-left",
+    "component": "ChevronsLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "left",
+      "first",
+      "rewind"
+    ]
+  },
+  {
+    "name": "chevrons-right",
+    "component": "ChevronsRightIcon",
+    "category": "arrows",
+    "tags": [
+      "right",
+      "last",
+      "fast forward"
+    ]
+  },
+  {
+    "name": "caret-up",
+    "component": "CaretUpIcon",
+    "category": "arrows",
+    "tags": [
+      "up",
+      "sort",
+      "triangle"
+    ]
+  },
+  {
+    "name": "caret-down",
+    "component": "CaretDownIcon",
+    "category": "arrows",
+    "tags": [
+      "down",
+      "dropdown",
+      "triangle"
+    ]
+  },
+  {
+    "name": "caret-left",
+    "component": "CaretLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "left",
+      "triangle"
+    ]
+  },
+  {
+    "name": "caret-right",
+    "component": "CaretRightIcon",
+    "category": "arrows",
+    "tags": [
+      "right",
+      "play",
+      "triangle"
+    ]
+  },
+  {
+    "name": "arrow-circle-up",
+    "component": "ArrowCircleUpIcon",
+    "category": "arrows",
+    "tags": [
+      "up",
+      "upload",
+      "circle"
+    ]
+  },
+  {
+    "name": "arrow-circle-down",
+    "component": "ArrowCircleDownIcon",
+    "category": "arrows",
+    "tags": [
+      "down",
+      "download",
+      "circle"
+    ]
+  },
+  {
+    "name": "arrow-circle-left",
+    "component": "ArrowCircleLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "left",
+      "back",
+      "circle"
+    ]
+  },
+  {
+    "name": "arrow-circle-right",
+    "component": "ArrowCircleRightIcon",
+    "category": "arrows",
+    "tags": [
+      "right",
+      "next",
+      "circle"
+    ]
+  },
+  {
+    "name": "arrows-up-down",
+    "component": "ArrowsUpDownIcon",
+    "category": "arrows",
+    "tags": [
+      "vertical",
+      "height",
+      "resize"
+    ]
+  },
+  {
+    "name": "arrows-left-right",
+    "component": "ArrowsLeftRightIcon",
+    "category": "arrows",
+    "tags": [
+      "horizontal",
+      "width",
+      "resize"
+    ]
+  },
+  {
+    "name": "arrows-expand",
+    "component": "ArrowsExpandIcon",
+    "category": "arrows",
+    "tags": [
+      "maximize",
+      "fullscreen",
+      "enlarge"
+    ]
+  },
+  {
+    "name": "arrows-collapse",
+    "component": "ArrowsCollapseIcon",
+    "category": "arrows",
+    "tags": [
+      "minimize",
+      "shrink",
+      "exit fullscreen"
+    ]
+  },
+  {
+    "name": "refresh",
+    "component": "RefreshIcon",
+    "category": "arrows",
+    "tags": [
+      "reload",
+      "sync",
+      "update"
+    ]
+  },
+  {
+    "name": "rotate-left",
+    "component": "RotateLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "rotate",
+      "counterclockwise",
+      "turn"
+    ]
+  },
+  {
+    "name": "rotate-right",
+    "component": "RotateRightIcon",
+    "category": "arrows",
+    "tags": [
+      "rotate",
+      "clockwise",
+      "turn"
+    ]
+  },
+  {
+    "name": "undo",
+    "component": "UndoIcon",
+    "category": "arrows",
+    "tags": [
+      "back",
+      "revert",
+      "history"
+    ]
+  },
+  {
+    "name": "redo",
+    "component": "RedoIcon",
+    "category": "arrows",
+    "tags": [
+      "again",
+      "repeat",
+      "history"
+    ]
+  },
+  {
+    "name": "repeat",
+    "component": "RepeatIcon",
+    "category": "arrows",
+    "tags": [
+      "loop",
+      "again",
+      "cycle"
+    ]
+  },
+  {
+    "name": "shuffle",
+    "component": "ShuffleIcon",
+    "category": "arrows",
+    "tags": [
+      "random",
+      "mix",
+      "order"
+    ]
+  },
+  {
+    "name": "swap",
+    "component": "SwapIcon",
+    "category": "arrows",
+    "tags": [
+      "exchange",
+      "switch",
+      "transfer"
+    ]
+  },
+  {
+    "name": "reply",
+    "component": "ReplyIcon",
+    "category": "arrows",
+    "tags": [
+      "respond",
+      "answer",
+      "message"
+    ]
+  },
+  {
+    "name": "reply-all",
+    "component": "ReplyAllIcon",
+    "category": "arrows",
+    "tags": [
+      "respond all",
+      "group",
+      "message"
+    ]
+  },
+  {
+    "name": "forward",
+    "component": "ForwardIcon",
+    "category": "arrows",
+    "tags": [
+      "share",
+      "send on",
+      "message"
+    ]
+  },
+  {
+    "name": "corner-up-left",
+    "component": "CornerUpLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "bend",
+      "left"
+    ]
+  },
+  {
+    "name": "corner-up-right",
+    "component": "CornerUpRightIcon",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "bend",
+      "right"
+    ]
+  },
+  {
+    "name": "corner-down-left",
+    "component": "CornerDownLeftIcon",
+    "category": "arrows",
+    "tags": [
+      "return",
+      "enter",
+      "bend"
+    ]
+  },
+  {
+    "name": "corner-down-right",
+    "component": "CornerDownRightIcon",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "bend",
+      "indent"
+    ]
+  },
+  {
+    "name": "move",
+    "component": "MoveIcon",
+    "category": "arrows",
+    "tags": [
+      "drag",
+      "pan",
+      "position"
+    ]
+  },
+  {
+    "name": "trend-up",
+    "component": "TrendUpIcon",
+    "category": "arrows",
+    "tags": [
+      "growth",
+      "increase",
+      "chart"
+    ]
+  },
+  {
+    "name": "trend-down",
+    "component": "TrendDownIcon",
+    "category": "arrows",
+    "tags": [
+      "decline",
+      "decrease",
+      "chart"
+    ]
+  },
+  {
+    "name": "arrow-bar-up",
+    "component": "ArrowBarUpIcon",
+    "category": "arrows",
+    "tags": [
+      "top",
+      "upload",
+      "raise"
+    ]
+  },
+  {
+    "name": "arrow-bar-down",
+    "component": "ArrowBarDownIcon",
+    "category": "arrows",
+    "tags": [
+      "bottom",
+      "download",
+      "lower"
+    ]
+  },
+  {
+    "name": "back",
+    "component": "BackIcon",
+    "category": "arrows",
+    "tags": [
+      "previous",
+      "return",
+      "go back"
+    ]
+  },
+  {
+    "name": "next",
+    "component": "NextIcon",
+    "category": "arrows",
+    "tags": [
+      "continue",
+      "forward",
+      "go on"
+    ]
+  },
+  {
+    "name": "house",
+    "component": "HouseIcon",
+    "category": "buildings",
+    "tags": [
+      "home",
+      "residence",
+      "dwelling"
+    ]
+  },
+  {
+    "name": "apartment",
+    "component": "ApartmentIcon",
+    "category": "buildings",
+    "tags": [
+      "flats",
+      "condo",
+      "residential"
+    ]
+  },
+  {
+    "name": "office",
+    "component": "OfficeIcon",
+    "category": "buildings",
+    "tags": [
+      "corporate",
+      "workplace",
+      "headquarters"
+    ]
+  },
+  {
+    "name": "skyscraper",
+    "component": "SkyscraperIcon",
+    "category": "buildings",
+    "tags": [
+      "tower",
+      "highrise",
+      "city"
+    ]
+  },
+  {
+    "name": "factory",
+    "component": "FactoryIcon",
+    "category": "buildings",
+    "tags": [
+      "industry",
+      "plant",
+      "manufacturing"
+    ]
+  },
+  {
+    "name": "warehouse",
+    "component": "WarehouseIcon",
+    "category": "buildings",
+    "tags": [
+      "storage",
+      "depot",
+      "logistics"
+    ]
+  },
+  {
+    "name": "store",
+    "component": "StoreIcon",
+    "category": "buildings",
+    "tags": [
+      "storefront",
+      "retail",
+      "business"
+    ]
+  },
+  {
+    "name": "shop",
+    "component": "ShopIcon",
+    "category": "buildings",
+    "tags": [
+      "boutique",
+      "retail",
+      "small business"
+    ]
+  },
+  {
+    "name": "hospital",
+    "component": "HospitalIcon",
+    "category": "buildings",
+    "tags": [
+      "clinic",
+      "medical",
+      "health"
+    ]
+  },
+  {
+    "name": "school",
+    "component": "SchoolIcon",
+    "category": "buildings",
+    "tags": [
+      "schoolhouse",
+      "education",
+      "classroom"
+    ]
+  },
+  {
+    "name": "university",
+    "component": "UniversityIcon",
+    "category": "buildings",
+    "tags": [
+      "college",
+      "campus",
+      "academy"
+    ]
+  },
+  {
+    "name": "church",
+    "component": "ChurchIcon",
+    "category": "buildings",
+    "tags": [
+      "chapel",
+      "worship",
+      "christian"
+    ]
+  },
+  {
+    "name": "mosque",
+    "component": "MosqueIcon",
+    "category": "buildings",
+    "tags": [
+      "masjid",
+      "worship",
+      "dome"
+    ]
+  },
+  {
+    "name": "temple",
+    "component": "TempleIcon",
+    "category": "buildings",
+    "tags": [
+      "pagoda",
+      "shrine",
+      "worship"
+    ]
+  },
+  {
+    "name": "bank-building",
+    "component": "BankBuildingIcon",
+    "category": "buildings",
+    "tags": [
+      "bank",
+      "finance",
+      "institution"
+    ]
+  },
+  {
+    "name": "government",
+    "component": "GovernmentIcon",
+    "category": "buildings",
+    "tags": [
+      "capitol",
+      "city hall",
+      "civic"
+    ]
+  },
+  {
+    "name": "museum",
+    "component": "MuseumIcon",
+    "category": "buildings",
+    "tags": [
+      "gallery",
+      "exhibit",
+      "heritage"
+    ]
+  },
+  {
+    "name": "stadium",
+    "component": "StadiumIcon",
+    "category": "buildings",
+    "tags": [
+      "arena",
+      "sports",
+      "venue"
+    ]
+  },
+  {
+    "name": "hotel",
+    "component": "HotelIcon",
+    "category": "buildings",
+    "tags": [
+      "lodging",
+      "inn",
+      "stay"
+    ]
+  },
+  {
+    "name": "restaurant",
+    "component": "RestaurantIcon",
+    "category": "buildings",
+    "tags": [
+      "dining",
+      "food",
+      "eatery"
+    ]
+  },
+  {
+    "name": "cafe",
+    "component": "CafeIcon",
+    "category": "buildings",
+    "tags": [
+      "coffee",
+      "coffee shop",
+      "bistro"
+    ]
+  },
+  {
+    "name": "garage",
+    "component": "GarageIcon",
+    "category": "buildings",
+    "tags": [
+      "carport",
+      "parking",
+      "roll-up door"
+    ]
+  },
+  {
+    "name": "barn",
+    "component": "BarnIcon",
+    "category": "buildings",
+    "tags": [
+      "farm",
+      "ranch",
+      "stable"
+    ]
+  },
+  {
+    "name": "tent",
+    "component": "TentIcon",
+    "category": "buildings",
+    "tags": [
+      "camping",
+      "camp",
+      "shelter"
+    ]
+  },
+  {
+    "name": "cabin",
+    "component": "CabinIcon",
+    "category": "buildings",
+    "tags": [
+      "lodge",
+      "log cabin",
+      "cottage"
+    ]
+  },
+  {
+    "name": "castle",
+    "component": "CastleIcon",
+    "category": "buildings",
+    "tags": [
+      "fortress",
+      "palace",
+      "kingdom"
+    ]
+  },
+  {
+    "name": "tower",
+    "component": "TowerIcon",
+    "category": "buildings",
+    "tags": [
+      "turret",
+      "keep",
+      "fort"
+    ]
+  },
+  {
+    "name": "lighthouse",
+    "component": "LighthouseIcon",
+    "category": "buildings",
+    "tags": [
+      "beacon",
+      "coast",
+      "harbor"
+    ]
+  },
+  {
+    "name": "bridge",
+    "component": "BridgeIcon",
+    "category": "buildings",
+    "tags": [
+      "span",
+      "crossing",
+      "overpass"
+    ]
+  },
+  {
+    "name": "dam",
+    "component": "DamIcon",
+    "category": "buildings",
+    "tags": [
+      "reservoir",
+      "hydro",
+      "water"
+    ]
+  },
+  {
+    "name": "gate",
+    "component": "GateIcon",
+    "category": "buildings",
+    "tags": [
+      "entrance",
+      "entry",
+      "gateway"
+    ]
+  },
+  {
+    "name": "fence",
+    "component": "FenceIcon",
+    "category": "buildings",
+    "tags": [
+      "boundary",
+      "picket",
+      "perimeter"
+    ]
+  },
+  {
+    "name": "door",
+    "component": "DoorIcon",
+    "category": "buildings",
+    "tags": [
+      "entrance",
+      "entry",
+      "doorway"
+    ]
+  },
+  {
+    "name": "door-open",
+    "component": "DoorOpenIcon",
+    "category": "buildings",
+    "tags": [
+      "entrance",
+      "open",
+      "welcome"
+    ]
+  },
+  {
+    "name": "window",
+    "component": "WindowIcon",
+    "category": "buildings",
+    "tags": [
+      "pane",
+      "glass",
+      "frame"
+    ]
+  },
+  {
+    "name": "stairs",
+    "component": "StairsIcon",
+    "category": "buildings",
+    "tags": [
+      "staircase",
+      "steps",
+      "floors"
+    ]
+  },
+  {
+    "name": "elevator",
+    "component": "ElevatorIcon",
+    "category": "buildings",
+    "tags": [
+      "lift",
+      "floors",
+      "up down"
+    ]
+  },
+  {
+    "name": "roof",
+    "component": "RoofIcon",
+    "category": "buildings",
+    "tags": [
+      "rooftop",
+      "roofing",
+      "shelter"
+    ]
+  },
+  {
+    "name": "foundation",
+    "component": "FoundationIcon",
+    "category": "buildings",
+    "tags": [
+      "base",
+      "footing",
+      "slab"
+    ]
+  },
+  {
+    "name": "floor-plan",
+    "component": "FloorPlanIcon",
+    "category": "buildings",
+    "tags": [
+      "blueprint",
+      "layout",
+      "plan"
+    ]
+  },
+  {
+    "name": "room",
+    "component": "RoomIcon",
+    "category": "buildings",
+    "tags": [
+      "interior",
+      "space",
+      "indoor"
+    ]
+  },
+  {
+    "name": "kitchen",
+    "component": "KitchenIcon",
+    "category": "buildings",
+    "tags": [
+      "stove",
+      "oven",
+      "cooking"
+    ]
+  },
+  {
+    "name": "bathroom",
+    "component": "BathroomIcon",
+    "category": "buildings",
+    "tags": [
+      "bath",
+      "tub",
+      "restroom"
+    ]
+  },
+  {
+    "name": "bedroom",
+    "component": "BedroomIcon",
+    "category": "buildings",
+    "tags": [
+      "bed",
+      "sleep",
+      "rest"
+    ]
+  },
+  {
+    "name": "living-room",
+    "component": "LivingRoomIcon",
+    "category": "buildings",
+    "tags": [
+      "sofa",
+      "lounge",
+      "couch"
+    ]
+  },
+  {
+    "name": "pool",
+    "component": "PoolIcon",
+    "category": "buildings",
+    "tags": [
+      "swimming",
+      "swim",
+      "resort"
+    ]
+  },
+  {
+    "name": "parking",
+    "component": "ParkingIcon",
+    "category": "buildings",
+    "tags": [
+      "car park",
+      "lot",
+      "park"
+    ]
+  },
+  {
+    "name": "construction-site",
+    "component": "ConstructionSiteIcon",
+    "category": "buildings",
+    "tags": [
+      "crane",
+      "building site",
+      "work"
+    ]
+  },
+  {
+    "name": "site-office",
+    "component": "SiteOfficeIcon",
+    "category": "buildings",
+    "tags": [
+      "site cabin",
+      "container",
+      "portable office"
+    ]
+  },
+  {
+    "name": "compound",
+    "component": "CompoundIcon",
+    "category": "buildings",
+    "tags": [
+      "premises",
+      "grounds",
+      "enclosure"
+    ]
+  },
+  {
+    "name": "cart",
+    "component": "CartIcon",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "trolley",
+      "buy"
+    ]
+  },
+  {
+    "name": "cart-plus",
+    "component": "CartPlusIcon",
+    "category": "commerce",
+    "tags": [
+      "add to cart",
+      "shopping",
+      "buy"
+    ]
+  },
+  {
+    "name": "cart-check",
+    "component": "CartCheckIcon",
+    "category": "commerce",
+    "tags": [
+      "in cart",
+      "added",
+      "shopping"
+    ]
+  },
+  {
+    "name": "basket",
+    "component": "BasketIcon",
+    "category": "commerce",
+    "tags": [
+      "groceries",
+      "shopping",
+      "market"
+    ]
+  },
+  {
+    "name": "bag",
+    "component": "BagIcon",
+    "category": "commerce",
+    "tags": [
+      "handbag",
+      "purse",
+      "tote"
+    ]
+  },
+  {
+    "name": "shopping-bag",
+    "component": "ShoppingBagIcon",
+    "category": "commerce",
+    "tags": [
+      "shop",
+      "carry bag",
+      "buy"
+    ]
+  },
+  {
+    "name": "store-front",
+    "component": "StoreFrontIcon",
+    "category": "commerce",
+    "tags": [
+      "shop",
+      "store",
+      "retail"
+    ]
+  },
+  {
+    "name": "gift",
+    "component": "GiftIcon",
+    "category": "commerce",
+    "tags": [
+      "present",
+      "reward",
+      "bonus"
+    ]
+  },
+  {
+    "name": "receipt-long",
+    "component": "ReceiptLongIcon",
+    "category": "commerce",
+    "tags": [
+      "receipt",
+      "bill",
+      "invoice"
+    ]
+  },
+  {
+    "name": "order",
+    "component": "OrderIcon",
+    "category": "commerce",
+    "tags": [
+      "order form",
+      "checklist",
+      "request"
+    ]
+  },
+  {
+    "name": "orders",
+    "component": "OrdersIcon",
+    "category": "commerce",
+    "tags": [
+      "order list",
+      "history",
+      "forms"
+    ]
+  },
+  {
+    "name": "purchase",
+    "component": "PurchaseIcon",
+    "category": "commerce",
+    "tags": [
+      "bought",
+      "paid",
+      "order placed"
+    ]
+  },
+  {
+    "name": "purchase-request",
+    "component": "PurchaseRequestIcon",
+    "category": "commerce",
+    "tags": [
+      "pr",
+      "requisition",
+      "request form"
+    ]
+  },
+  {
+    "name": "quote-request",
+    "component": "QuoteRequestIcon",
+    "category": "commerce",
+    "tags": [
+      "quotation",
+      "rfq",
+      "price inquiry"
+    ]
+  },
+  {
+    "name": "supplier",
+    "component": "SupplierIcon",
+    "category": "commerce",
+    "tags": [
+      "vendor",
+      "factory",
+      "manufacturer"
+    ]
+  },
+  {
+    "name": "inventory",
+    "component": "InventoryIcon",
+    "category": "commerce",
+    "tags": [
+      "warehouse",
+      "storage",
+      "stockroom"
+    ]
+  },
+  {
+    "name": "stock",
+    "component": "StockIcon",
+    "category": "commerce",
+    "tags": [
+      "boxes",
+      "goods",
+      "quantity"
+    ]
+  },
+  {
+    "name": "stock-in",
+    "component": "StockInIcon",
+    "category": "commerce",
+    "tags": [
+      "receive",
+      "goods in",
+      "incoming"
+    ]
+  },
+  {
+    "name": "stock-out",
+    "component": "StockOutIcon",
+    "category": "commerce",
+    "tags": [
+      "issue",
+      "goods out",
+      "outgoing"
+    ]
+  },
+  {
+    "name": "barcode-tag",
+    "component": "BarcodeTagIcon",
+    "category": "commerce",
+    "tags": [
+      "barcode",
+      "sku",
+      "label"
+    ]
+  },
+  {
+    "name": "scale",
+    "component": "ScaleIcon",
+    "category": "commerce",
+    "tags": [
+      "weighing scale",
+      "weigh",
+      "kilo"
+    ]
+  },
+  {
+    "name": "weight",
+    "component": "WeightIcon",
+    "category": "commerce",
+    "tags": [
+      "kg",
+      "mass",
+      "load"
+    ]
+  },
+  {
+    "name": "measure",
+    "component": "MeasureIcon",
+    "category": "commerce",
+    "tags": [
+      "ruler",
+      "size",
+      "dimensions"
+    ]
+  },
+  {
+    "name": "crate",
+    "component": "CrateIcon",
+    "category": "commerce",
+    "tags": [
+      "wooden box",
+      "pallet box",
+      "freight"
+    ]
+  },
+  {
+    "name": "shipment",
+    "component": "ShipmentIcon",
+    "category": "commerce",
+    "tags": [
+      "truck",
+      "freight",
+      "transport"
+    ]
+  },
+  {
+    "name": "dispatch",
+    "component": "DispatchIcon",
+    "category": "commerce",
+    "tags": [
+      "send out",
+      "ship",
+      "outbound"
+    ]
+  },
+  {
+    "name": "return",
+    "component": "ReturnIcon",
+    "category": "commerce",
+    "tags": [
+      "refund",
+      "send back",
+      "rma"
+    ]
+  },
+  {
+    "name": "warranty",
+    "component": "WarrantyIcon",
+    "category": "commerce",
+    "tags": [
+      "guarantee",
+      "protection",
+      "cover"
+    ]
+  },
+  {
+    "name": "coupon",
+    "component": "CouponIcon",
+    "category": "commerce",
+    "tags": [
+      "voucher",
+      "discount",
+      "promo code"
+    ]
+  },
+  {
+    "name": "sale",
+    "component": "SaleIcon",
+    "category": "commerce",
+    "tags": [
+      "discount",
+      "percent off",
+      "promo"
+    ]
+  },
+  {
+    "name": "price",
+    "component": "PriceIcon",
+    "category": "commerce",
+    "tags": [
+      "price tag",
+      "cost",
+      "label"
+    ]
+  },
+  {
+    "name": "auction",
+    "component": "AuctionIcon",
+    "category": "commerce",
+    "tags": [
+      "gavel",
+      "bid",
+      "tender"
+    ]
+  },
+  {
+    "name": "catalog",
+    "component": "CatalogIcon",
+    "category": "commerce",
+    "tags": [
+      "lookbook",
+      "brochure",
+      "product list"
+    ]
+  },
+  {
+    "name": "product",
+    "component": "ProductIcon",
+    "category": "commerce",
+    "tags": [
+      "item",
+      "package",
+      "goods"
+    ]
+  },
+  {
+    "name": "products",
+    "component": "ProductsIcon",
+    "category": "commerce",
+    "tags": [
+      "items",
+      "catalogue",
+      "range"
+    ]
+  },
+  {
+    "name": "brand",
+    "component": "BrandIcon",
+    "category": "commerce",
+    "tags": [
+      "trademark",
+      "label",
+      "verified brand"
+    ]
+  },
+  {
+    "name": "membership",
+    "component": "MembershipIcon",
+    "category": "commerce",
+    "tags": [
+      "member card",
+      "id",
+      "club"
+    ]
+  },
+  {
+    "name": "loyalty",
+    "component": "LoyaltyIcon",
+    "category": "commerce",
+    "tags": [
+      "rewards",
+      "points",
+      "repeat customer"
+    ]
+  },
+  {
+    "name": "subscription",
+    "component": "SubscriptionIcon",
+    "category": "commerce",
+    "tags": [
+      "recurring",
+      "renew",
+      "plan"
+    ]
+  },
+  {
+    "name": "checkout",
+    "component": "CheckoutIcon",
+    "category": "commerce",
+    "tags": [
+      "pay",
+      "pos",
+      "card terminal"
+    ]
+  },
+  {
+    "name": "wishlist",
+    "component": "WishlistIcon",
+    "category": "commerce",
+    "tags": [
+      "save for later",
+      "favourite",
+      "wish"
+    ]
+  },
+  {
+    "name": "compare",
+    "component": "CompareIcon",
+    "category": "commerce",
+    "tags": [
+      "side by side",
+      "versus",
+      "difference"
+    ]
+  },
+  {
+    "name": "review",
+    "component": "ReviewIcon",
+    "category": "commerce",
+    "tags": [
+      "feedback",
+      "testimonial",
+      "comment"
+    ]
+  },
+  {
+    "name": "rating",
+    "component": "RatingIcon",
+    "category": "commerce",
+    "tags": [
+      "stars",
+      "score",
+      "rate"
+    ]
+  },
+  {
+    "name": "delivery-time",
+    "component": "DeliveryTimeIcon",
+    "category": "commerce",
+    "tags": [
+      "eta",
+      "shipping time",
+      "lead time"
+    ]
+  },
+  {
+    "name": "pickup-point",
+    "component": "PickupPointIcon",
+    "category": "commerce",
+    "tags": [
+      "collection point",
+      "pick up",
+      "locker"
+    ]
+  },
+  {
+    "name": "sample",
+    "component": "SampleIcon",
+    "category": "commerce",
+    "tags": [
+      "free sample",
+      "tester",
+      "trial"
+    ]
+  },
+  {
+    "name": "bulk",
+    "component": "BulkIcon",
+    "category": "commerce",
+    "tags": [
+      "wholesale",
+      "pallet",
+      "large order"
+    ]
+  },
+  {
+    "name": "restock",
+    "component": "RestockIcon",
+    "category": "commerce",
+    "tags": [
+      "replenish",
+      "reorder",
+      "refill"
+    ]
+  },
+  {
+    "name": "procurement",
+    "component": "ProcurementIcon",
+    "category": "commerce",
+    "tags": [
+      "purchasing",
+      "sourcing",
+      "buying"
+    ]
+  },
+  {
+    "name": "chat",
+    "component": "ChatIcon",
+    "category": "communication",
+    "tags": [
+      "message",
+      "talk",
+      "conversation"
+    ]
+  },
+  {
+    "name": "chat-dots",
+    "component": "ChatDotsIcon",
+    "category": "communication",
+    "tags": [
+      "typing",
+      "message",
+      "talk"
+    ]
+  },
+  {
+    "name": "chats",
+    "component": "ChatsIcon",
+    "category": "communication",
+    "tags": [
+      "conversation",
+      "group chat",
+      "messages"
+    ]
+  },
+  {
+    "name": "chat-text",
+    "component": "ChatTextIcon",
+    "category": "communication",
+    "tags": [
+      "message",
+      "text",
+      "note"
+    ]
+  },
+  {
+    "name": "chat-check",
+    "component": "ChatCheckIcon",
+    "category": "communication",
+    "tags": [
+      "message read",
+      "delivered",
+      "reply"
+    ]
+  },
+  {
+    "name": "chat-plus",
+    "component": "ChatPlusIcon",
+    "category": "communication",
+    "tags": [
+      "new message",
+      "compose",
+      "add"
+    ]
+  },
+  {
+    "name": "message-square",
+    "component": "MessageSquareIcon",
+    "category": "communication",
+    "tags": [
+      "message",
+      "chat",
+      "box"
+    ]
+  },
+  {
+    "name": "messages",
+    "component": "MessagesIcon",
+    "category": "communication",
+    "tags": [
+      "inbox",
+      "conversations",
+      "threads"
+    ]
+  },
+  {
+    "name": "mail",
+    "component": "MailIcon",
+    "category": "communication",
+    "tags": [
+      "email",
+      "inbox",
+      "letter"
+    ]
+  },
+  {
+    "name": "mail-open",
+    "component": "MailOpenIcon",
+    "category": "communication",
+    "tags": [
+      "email read",
+      "opened",
+      "letter"
+    ]
+  },
+  {
+    "name": "mail-plus",
+    "component": "MailPlusIcon",
+    "category": "communication",
+    "tags": [
+      "new email",
+      "compose",
+      "add"
+    ]
+  },
+  {
+    "name": "mail-check",
+    "component": "MailCheckIcon",
+    "category": "communication",
+    "tags": [
+      "email sent",
+      "verified",
+      "read"
+    ]
+  },
+  {
+    "name": "mail-send",
+    "component": "MailSendIcon",
+    "category": "communication",
+    "tags": [
+      "send email",
+      "outgoing",
+      "forward"
+    ]
+  },
+  {
+    "name": "envelope",
+    "component": "EnvelopeIcon",
+    "category": "communication",
+    "tags": [
+      "letter",
+      "post",
+      "sealed"
+    ]
+  },
+  {
+    "name": "at-sign",
+    "component": "AtSignIcon",
+    "category": "communication",
+    "tags": [
+      "email",
+      "address",
+      "at"
+    ]
+  },
+  {
+    "name": "phone",
+    "component": "PhoneIcon",
+    "category": "communication",
+    "tags": [
+      "call",
+      "telephone",
+      "handset"
+    ]
+  },
+  {
+    "name": "phone-call",
+    "component": "PhoneCallIcon",
+    "category": "communication",
+    "tags": [
+      "ringing",
+      "calling",
+      "talk"
+    ]
+  },
+  {
+    "name": "phone-incoming",
+    "component": "PhoneIncomingIcon",
+    "category": "communication",
+    "tags": [
+      "received call",
+      "inbound",
+      "answer"
+    ]
+  },
+  {
+    "name": "phone-outgoing",
+    "component": "PhoneOutgoingIcon",
+    "category": "communication",
+    "tags": [
+      "dialled",
+      "outbound",
+      "calling"
+    ]
+  },
+  {
+    "name": "phone-missed",
+    "component": "PhoneMissedIcon",
+    "category": "communication",
+    "tags": [
+      "missed call",
+      "unanswered",
+      "rejected"
+    ]
+  },
+  {
+    "name": "phone-off",
+    "component": "PhoneOffIcon",
+    "category": "communication",
+    "tags": [
+      "hang up",
+      "muted",
+      "no calls"
+    ]
+  },
+  {
+    "name": "voicemail",
+    "component": "VoicemailIcon",
+    "category": "communication",
+    "tags": [
+      "voice message",
+      "recording",
+      "answering"
+    ]
+  },
+  {
+    "name": "video-call",
+    "component": "VideoCallIcon",
+    "category": "communication",
+    "tags": [
+      "video",
+      "camera",
+      "meeting"
+    ]
+  },
+  {
+    "name": "megaphone",
+    "component": "MegaphoneIcon",
+    "category": "communication",
+    "tags": [
+      "announce",
+      "loudspeaker",
+      "marketing"
+    ]
+  },
+  {
+    "name": "broadcast",
+    "component": "BroadcastIcon",
+    "category": "communication",
+    "tags": [
+      "live",
+      "stream",
+      "signal"
+    ]
+  },
+  {
+    "name": "radio",
+    "component": "RadioIcon",
+    "category": "communication",
+    "tags": [
+      "fm",
+      "tuner",
+      "broadcast"
+    ]
+  },
+  {
+    "name": "antenna",
+    "component": "AntennaIcon",
+    "category": "communication",
+    "tags": [
+      "tower",
+      "signal",
+      "transmitter"
+    ]
+  },
+  {
+    "name": "rss",
+    "component": "RssIcon",
+    "category": "communication",
+    "tags": [
+      "feed",
+      "subscribe",
+      "news"
+    ]
+  },
+  {
+    "name": "announcement",
+    "component": "AnnouncementIcon",
+    "category": "communication",
+    "tags": [
+      "notice",
+      "alert",
+      "important"
+    ]
+  },
+  {
+    "name": "comment",
+    "component": "CommentIcon",
+    "category": "communication",
+    "tags": [
+      "feedback",
+      "reply",
+      "note"
+    ]
+  },
+  {
+    "name": "comments",
+    "component": "CommentsIcon",
+    "category": "communication",
+    "tags": [
+      "discussion",
+      "replies",
+      "thread"
+    ]
+  },
+  {
+    "name": "quote",
+    "component": "QuoteIcon",
+    "category": "communication",
+    "tags": [
+      "citation",
+      "testimonial",
+      "blockquote"
+    ]
+  },
+  {
+    "name": "translate",
+    "component": "TranslateIcon",
+    "category": "communication",
+    "tags": [
+      "language",
+      "localise",
+      "interpret"
+    ]
+  },
+  {
+    "name": "language",
+    "component": "LanguageIcon",
+    "category": "communication",
+    "tags": [
+      "globe",
+      "international",
+      "locale"
+    ]
+  },
+  {
+    "name": "speech",
+    "component": "SpeechIcon",
+    "category": "communication",
+    "tags": [
+      "voice",
+      "talk",
+      "audio"
+    ]
+  },
+  {
+    "name": "microphone-chat",
+    "component": "MicrophoneChatIcon",
+    "category": "communication",
+    "tags": [
+      "voice message",
+      "dictate",
+      "audio note"
+    ]
+  },
+  {
+    "name": "contact-book",
+    "component": "ContactBookIcon",
+    "category": "communication",
+    "tags": [
+      "contacts",
+      "people",
+      "directory"
+    ]
+  },
+  {
+    "name": "address-book",
+    "component": "AddressBookIcon",
+    "category": "communication",
+    "tags": [
+      "addresses",
+      "directory",
+      "book"
+    ]
+  },
+  {
+    "name": "postcard",
+    "component": "PostcardIcon",
+    "category": "communication",
+    "tags": [
+      "card",
+      "mail",
+      "greeting"
+    ]
+  },
+  {
+    "name": "inbox-in",
+    "component": "InboxInIcon",
+    "category": "communication",
+    "tags": [
+      "receive",
+      "download",
+      "incoming"
+    ]
+  },
+  {
+    "name": "inbox-out",
+    "component": "InboxOutIcon",
+    "category": "communication",
+    "tags": [
+      "upload",
+      "send",
+      "outgoing"
+    ]
+  },
+  {
+    "name": "outbox",
+    "component": "OutboxIcon",
+    "category": "communication",
+    "tags": [
+      "sent",
+      "outgoing",
+      "share"
+    ]
+  },
+  {
+    "name": "paper-plane",
+    "component": "PaperPlaneIcon",
+    "category": "communication",
+    "tags": [
+      "send",
+      "submit",
+      "telegram"
+    ]
+  },
+  {
+    "name": "notification",
+    "component": "NotificationIcon",
+    "category": "communication",
+    "tags": [
+      "bell",
+      "alert",
+      "reminder"
+    ]
+  },
+  {
+    "name": "notification-dot",
+    "component": "NotificationDotIcon",
+    "category": "communication",
+    "tags": [
+      "unread",
+      "new alert",
+      "badge"
+    ]
+  },
+  {
+    "name": "mention",
+    "component": "MentionIcon",
+    "category": "communication",
+    "tags": [
+      "tag",
+      "at",
+      "notify"
+    ]
+  },
+  {
+    "name": "hashtag",
+    "component": "HashtagIcon",
+    "category": "communication",
+    "tags": [
+      "tag",
+      "topic",
+      "channel"
+    ]
+  },
+  {
+    "name": "thumbs-up",
+    "component": "ThumbsUpIcon",
+    "category": "communication",
+    "tags": [
+      "like",
+      "approve",
+      "good"
+    ]
+  },
+  {
+    "name": "thumbs-down",
+    "component": "ThumbsDownIcon",
+    "category": "communication",
+    "tags": [
+      "dislike",
+      "reject",
+      "bad"
+    ]
+  },
+  {
+    "name": "smile",
+    "component": "SmileIcon",
+    "category": "communication",
+    "tags": [
+      "emoji",
+      "happy",
+      "reaction"
+    ]
+  },
+  {
+    "name": "crane",
+    "component": "CraneIcon",
+    "category": "construction",
+    "tags": [
+      "tower crane",
+      "lift",
+      "site"
+    ]
+  },
+  {
+    "name": "excavator",
+    "component": "ExcavatorIcon",
+    "category": "construction",
+    "tags": [
+      "digger",
+      "earthworks",
+      "machine"
+    ]
+  },
+  {
+    "name": "bulldozer",
+    "component": "BulldozerIcon",
+    "category": "construction",
+    "tags": [
+      "dozer",
+      "earthworks",
+      "machine"
+    ]
+  },
+  {
+    "name": "dump-truck",
+    "component": "DumpTruckIcon",
+    "category": "construction",
+    "tags": [
+      "truck",
+      "haul",
+      "tipper"
+    ]
+  },
+  {
+    "name": "concrete-mixer",
+    "component": "ConcreteMixerIcon",
+    "category": "construction",
+    "tags": [
+      "mixer truck",
+      "cement",
+      "concrete"
+    ]
+  },
+  {
+    "name": "forklift",
+    "component": "ForkliftIcon",
+    "category": "construction",
+    "tags": [
+      "lift truck",
+      "warehouse",
+      "pallet"
+    ]
+  },
+  {
+    "name": "backhoe",
+    "component": "BackhoeIcon",
+    "category": "construction",
+    "tags": [
+      "loader",
+      "digger",
+      "tractor"
+    ]
+  },
+  {
+    "name": "road-roller",
+    "component": "RoadRollerIcon",
+    "category": "construction",
+    "tags": [
+      "roller",
+      "compactor",
+      "paving"
+    ]
+  },
+  {
+    "name": "scaffold",
+    "component": "ScaffoldIcon",
+    "category": "construction",
+    "tags": [
+      "scaffolding",
+      "frame",
+      "platform"
+    ]
+  },
+  {
+    "name": "brick-wall",
+    "component": "BrickWallIcon",
+    "category": "construction",
+    "tags": [
+      "wall",
+      "masonry",
+      "bricks"
+    ]
+  },
+  {
+    "name": "bricks",
+    "component": "BricksIcon",
+    "category": "construction",
+    "tags": [
+      "masonry",
+      "blocks",
+      "stack"
+    ]
+  },
+  {
+    "name": "trowel",
+    "component": "TrowelIcon",
+    "category": "construction",
+    "tags": [
+      "plaster",
+      "masonry",
+      "spread"
+    ]
+  },
+  {
+    "name": "hammer",
+    "component": "HammerIcon",
+    "category": "construction",
+    "tags": [
+      "build",
+      "nail",
+      "tool"
+    ]
+  },
+  {
+    "name": "screwdriver",
+    "component": "ScrewdriverIcon",
+    "category": "construction",
+    "tags": [
+      "screw",
+      "fix",
+      "tool"
+    ]
+  },
+  {
+    "name": "saw",
+    "component": "SawIcon",
+    "category": "construction",
+    "tags": [
+      "handsaw",
+      "cut",
+      "wood"
+    ]
+  },
+  {
+    "name": "drill",
+    "component": "DrillIcon",
+    "category": "construction",
+    "tags": [
+      "power drill",
+      "bore",
+      "tool"
+    ]
+  },
+  {
+    "name": "pliers",
+    "component": "PliersIcon",
+    "category": "construction",
+    "tags": [
+      "grip",
+      "cut",
+      "tool"
+    ]
+  },
+  {
+    "name": "spanner",
+    "component": "SpannerIcon",
+    "category": "construction",
+    "tags": [
+      "open end wrench",
+      "bolt",
+      "tool"
+    ]
+  },
+  {
+    "name": "tape-measure",
+    "component": "TapeMeasureIcon",
+    "category": "construction",
+    "tags": [
+      "measure",
+      "length",
+      "tape"
+    ]
+  },
+  {
+    "name": "level",
+    "component": "LevelIcon",
+    "category": "construction",
+    "tags": [
+      "spirit level",
+      "align",
+      "bubble"
+    ]
+  },
+  {
+    "name": "ruler",
+    "component": "RulerIcon",
+    "category": "construction",
+    "tags": [
+      "measure",
+      "scale",
+      "length"
+    ]
+  },
+  {
+    "name": "set-square",
+    "component": "SetSquareIcon",
+    "category": "construction",
+    "tags": [
+      "triangle",
+      "angle",
+      "drafting"
+    ]
+  },
+  {
+    "name": "shovel",
+    "component": "ShovelIcon",
+    "category": "construction",
+    "tags": [
+      "spade",
+      "dig",
+      "earth"
+    ]
+  },
+  {
+    "name": "pickaxe",
+    "component": "PickaxeIcon",
+    "category": "construction",
+    "tags": [
+      "pick",
+      "dig",
+      "mining"
+    ]
+  },
+  {
+    "name": "wheelbarrow",
+    "component": "WheelbarrowIcon",
+    "category": "construction",
+    "tags": [
+      "barrow",
+      "haul",
+      "cart"
+    ]
+  },
+  {
+    "name": "ladder",
+    "component": "LadderIcon",
+    "category": "construction",
+    "tags": [
+      "climb",
+      "steps",
+      "access"
+    ]
+  },
+  {
+    "name": "paint-roller",
+    "component": "PaintRollerIcon",
+    "category": "construction",
+    "tags": [
+      "roller",
+      "paint",
+      "decorate"
+    ]
+  },
+  {
+    "name": "paint-brush",
+    "component": "PaintBrushIcon",
+    "category": "construction",
+    "tags": [
+      "brush",
+      "paint",
+      "decorate"
+    ]
+  },
+  {
+    "name": "paint-bucket",
+    "component": "PaintBucketIcon",
+    "category": "construction",
+    "tags": [
+      "paint",
+      "tin",
+      "pail"
+    ]
+  },
+  {
+    "name": "nail",
+    "component": "NailIcon",
+    "category": "construction",
+    "tags": [
+      "fastener",
+      "hammer",
+      "pin"
+    ]
+  },
+  {
+    "name": "screw",
+    "component": "ScrewIcon",
+    "category": "construction",
+    "tags": [
+      "fastener",
+      "thread",
+      "fix"
+    ]
+  },
+  {
+    "name": "bolt",
+    "component": "BoltIcon",
+    "category": "construction",
+    "tags": [
+      "fastener",
+      "hex",
+      "nut"
+    ]
+  },
+  {
+    "name": "cone",
+    "component": "ConeIcon",
+    "category": "construction",
+    "tags": [
+      "traffic cone",
+      "caution",
+      "roadworks"
+    ]
+  },
+  {
+    "name": "barrier",
+    "component": "BarrierIcon",
+    "category": "construction",
+    "tags": [
+      "roadblock",
+      "detour",
+      "closed"
+    ]
+  },
+  {
+    "name": "blueprint",
+    "component": "BlueprintIcon",
+    "category": "construction",
+    "tags": [
+      "plan",
+      "drawing",
+      "design"
+    ]
+  },
+  {
+    "name": "plan",
+    "component": "PlanIcon",
+    "category": "construction",
+    "tags": [
+      "floor plan",
+      "layout",
+      "rooms"
+    ]
+  },
+  {
+    "name": "beam",
+    "component": "BeamIcon",
+    "category": "construction",
+    "tags": [
+      "i-beam",
+      "girder",
+      "steel"
+    ]
+  },
+  {
+    "name": "pipe",
+    "component": "PipeIcon",
+    "category": "construction",
+    "tags": [
+      "plumbing",
+      "elbow",
+      "duct"
+    ]
+  },
+  {
+    "name": "valve",
+    "component": "ValveIcon",
+    "category": "construction",
+    "tags": [
+      "tap",
+      "plumbing",
+      "shut off"
+    ]
+  },
+  {
+    "name": "cement-bag",
+    "component": "CementBagIcon",
+    "category": "construction",
+    "tags": [
+      "sack",
+      "cement",
+      "material"
+    ]
+  },
+  {
+    "name": "gloves",
+    "component": "GlovesIcon",
+    "category": "construction",
+    "tags": [
+      "glove",
+      "hand",
+      "protection"
+    ]
+  },
+  {
+    "name": "safety-vest",
+    "component": "SafetyVestIcon",
+    "category": "construction",
+    "tags": [
+      "hi-vis",
+      "vest",
+      "ppe"
+    ]
+  },
+  {
+    "name": "boots",
+    "component": "BootsIcon",
+    "category": "construction",
+    "tags": [
+      "boot",
+      "footwear",
+      "ppe"
+    ]
+  },
+  {
+    "name": "goggles",
+    "component": "GogglesIcon",
+    "category": "construction",
+    "tags": [
+      "eye protection",
+      "glasses",
+      "ppe"
+    ]
+  },
+  {
+    "name": "ear-protection",
+    "component": "EarProtectionIcon",
+    "category": "construction",
+    "tags": [
+      "earmuffs",
+      "noise",
+      "ppe"
+    ]
+  },
+  {
+    "name": "mask",
+    "component": "MaskIcon",
+    "category": "construction",
+    "tags": [
+      "respirator",
+      "dust",
+      "ppe"
+    ]
+  },
+  {
+    "name": "toolbox",
+    "component": "ToolboxIcon",
+    "category": "construction",
+    "tags": [
+      "tools",
+      "kit",
+      "case"
+    ]
+  },
+  {
+    "name": "workbench",
+    "component": "WorkbenchIcon",
+    "category": "construction",
+    "tags": [
+      "bench",
+      "table",
+      "workshop"
+    ]
+  },
+  {
+    "name": "welding",
+    "component": "WeldingIcon",
+    "category": "construction",
+    "tags": [
+      "weld",
+      "torch",
+      "spark"
+    ]
+  },
+  {
+    "name": "jackhammer",
+    "component": "JackhammerIcon",
+    "category": "construction",
+    "tags": [
+      "breaker",
+      "drill",
+      "demolition"
+    ]
+  },
+  {
+    "name": "chart-bar",
+    "component": "ChartBarIcon",
+    "category": "data",
+    "tags": [
+      "bar chart",
+      "horizontal",
+      "compare"
+    ]
+  },
+  {
+    "name": "chart-column",
+    "component": "ChartColumnIcon",
+    "category": "data",
+    "tags": [
+      "column chart",
+      "vertical bars",
+      "stats"
+    ]
+  },
+  {
+    "name": "chart-line",
+    "component": "ChartLineIcon",
+    "category": "data",
+    "tags": [
+      "line chart",
+      "progress",
+      "stats"
+    ]
+  },
+  {
+    "name": "chart-area",
+    "component": "ChartAreaIcon",
+    "category": "data",
+    "tags": [
+      "area chart",
+      "volume",
+      "stats"
+    ]
+  },
+  {
+    "name": "chart-pie",
+    "component": "ChartPieIcon",
+    "category": "data",
+    "tags": [
+      "pie chart",
+      "share",
+      "proportion"
+    ]
+  },
+  {
+    "name": "chart-donut",
+    "component": "ChartDonutIcon",
+    "category": "data",
+    "tags": [
+      "donut chart",
+      "ring",
+      "share"
+    ]
+  },
+  {
+    "name": "chart-scatter",
+    "component": "ChartScatterIcon",
+    "category": "data",
+    "tags": [
+      "scatter plot",
+      "points",
+      "correlation"
+    ]
+  },
+  {
+    "name": "chart-bubble",
+    "component": "ChartBubbleIcon",
+    "category": "data",
+    "tags": [
+      "bubble chart",
+      "circles",
+      "size"
+    ]
+  },
+  {
+    "name": "chart-gantt",
+    "component": "ChartGanttIcon",
+    "category": "data",
+    "tags": [
+      "gantt",
+      "timeline",
+      "schedule"
+    ]
+  },
+  {
+    "name": "chart-candle",
+    "component": "ChartCandleIcon",
+    "category": "data",
+    "tags": [
+      "candlestick",
+      "stocks",
+      "trading"
+    ]
+  },
+  {
+    "name": "chart-radar",
+    "component": "ChartRadarIcon",
+    "category": "data",
+    "tags": [
+      "radar chart",
+      "spider",
+      "skills"
+    ]
+  },
+  {
+    "name": "chart-funnel",
+    "component": "ChartFunnelIcon",
+    "category": "data",
+    "tags": [
+      "funnel",
+      "conversion",
+      "pipeline"
+    ]
+  },
+  {
+    "name": "chart-waterfall",
+    "component": "ChartWaterfallIcon",
+    "category": "data",
+    "tags": [
+      "waterfall",
+      "bridge",
+      "cumulative"
+    ]
+  },
+  {
+    "name": "graph",
+    "component": "GraphIcon",
+    "category": "data",
+    "tags": [
+      "curve",
+      "distribution",
+      "plot"
+    ]
+  },
+  {
+    "name": "analytics",
+    "component": "AnalyticsIcon",
+    "category": "data",
+    "tags": [
+      "insights",
+      "search data",
+      "inspect"
+    ]
+  },
+  {
+    "name": "report",
+    "component": "ReportIcon",
+    "category": "data",
+    "tags": [
+      "document",
+      "summary",
+      "chart"
+    ]
+  },
+  {
+    "name": "kpi",
+    "component": "KpiIcon",
+    "category": "data",
+    "tags": [
+      "metric",
+      "performance",
+      "indicator"
+    ]
+  },
+  {
+    "name": "gauge",
+    "component": "GaugeIcon",
+    "category": "data",
+    "tags": [
+      "meter",
+      "speed",
+      "performance"
+    ]
+  },
+  {
+    "name": "target",
+    "component": "TargetIcon",
+    "category": "data",
+    "tags": [
+      "goal",
+      "aim",
+      "objective"
+    ]
+  },
+  {
+    "name": "trend",
+    "component": "TrendIcon",
+    "category": "data",
+    "tags": [
+      "trending",
+      "growth",
+      "up"
+    ]
+  },
+  {
+    "name": "table",
+    "component": "TableIcon",
+    "category": "data",
+    "tags": [
+      "grid",
+      "rows",
+      "cells"
+    ]
+  },
+  {
+    "name": "rows",
+    "component": "RowsIcon",
+    "category": "data",
+    "tags": [
+      "list",
+      "stack",
+      "horizontal"
+    ]
+  },
+  {
+    "name": "columns",
+    "component": "ColumnsIcon",
+    "category": "data",
+    "tags": [
+      "layout",
+      "vertical",
+      "split"
+    ]
+  },
+  {
+    "name": "spreadsheet",
+    "component": "SpreadsheetIcon",
+    "category": "data",
+    "tags": [
+      "sheet",
+      "excel",
+      "cells"
+    ]
+  },
+  {
+    "name": "pivot",
+    "component": "PivotIcon",
+    "category": "data",
+    "tags": [
+      "pivot table",
+      "rotate",
+      "transpose"
+    ]
+  },
+  {
+    "name": "sigma",
+    "component": "SigmaIcon",
+    "category": "data",
+    "tags": [
+      "sum",
+      "total",
+      "math"
+    ]
+  },
+  {
+    "name": "function",
+    "component": "FunctionIcon",
+    "category": "data",
+    "tags": [
+      "math",
+      "fn",
+      "calculate"
+    ]
+  },
+  {
+    "name": "formula",
+    "component": "FormulaIcon",
+    "category": "data",
+    "tags": [
+      "fx",
+      "spreadsheet",
+      "calculate"
+    ]
+  },
+  {
+    "name": "hash",
+    "component": "HashIcon",
+    "category": "data",
+    "tags": [
+      "number",
+      "tag",
+      "pound"
+    ]
+  },
+  {
+    "name": "infinity",
+    "component": "InfinityIcon",
+    "category": "data",
+    "tags": [
+      "endless",
+      "loop",
+      "unlimited"
+    ]
+  },
+  {
+    "name": "approx",
+    "component": "ApproxIcon",
+    "category": "data",
+    "tags": [
+      "approximately",
+      "about",
+      "estimate"
+    ]
+  },
+  {
+    "name": "equals",
+    "component": "EqualsIcon",
+    "category": "data",
+    "tags": [
+      "equal",
+      "same",
+      "result"
+    ]
+  },
+  {
+    "name": "divide",
+    "component": "DivideIcon",
+    "category": "data",
+    "tags": [
+      "division",
+      "split",
+      "math"
+    ]
+  },
+  {
+    "name": "multiply",
+    "component": "MultiplyIcon",
+    "category": "data",
+    "tags": [
+      "times",
+      "product",
+      "math"
+    ]
+  },
+  {
+    "name": "plus-minus",
+    "component": "PlusMinusIcon",
+    "category": "data",
+    "tags": [
+      "tolerance",
+      "plus or minus",
+      "math"
+    ]
+  },
+  {
+    "name": "variable",
+    "component": "VariableIcon",
+    "category": "data",
+    "tags": [
+      "x",
+      "unknown",
+      "math"
+    ]
+  },
+  {
+    "name": "dataset",
+    "component": "DatasetIcon",
+    "category": "data",
+    "tags": [
+      "database",
+      "records",
+      "storage"
+    ]
+  },
+  {
+    "name": "query",
+    "component": "QueryIcon",
+    "category": "data",
+    "tags": [
+      "search database",
+      "lookup",
+      "sql"
+    ]
+  },
+  {
+    "name": "filter-data",
+    "component": "FilterDataIcon",
+    "category": "data",
+    "tags": [
+      "filter",
+      "refine",
+      "narrow"
+    ]
+  },
+  {
+    "name": "sort-data",
+    "component": "SortDataIcon",
+    "category": "data",
+    "tags": [
+      "sort",
+      "order",
+      "descending"
+    ]
+  },
+  {
+    "name": "group",
+    "component": "GroupIcon",
+    "category": "data",
+    "tags": [
+      "combine",
+      "select",
+      "bundle"
+    ]
+  },
+  {
+    "name": "ungroup",
+    "component": "UngroupIcon",
+    "category": "data",
+    "tags": [
+      "separate",
+      "break apart",
+      "detach"
+    ]
+  },
+  {
+    "name": "merge",
+    "component": "MergeIcon",
+    "category": "data",
+    "tags": [
+      "join",
+      "combine",
+      "converge"
+    ]
+  },
+  {
+    "name": "split",
+    "component": "SplitIcon",
+    "category": "data",
+    "tags": [
+      "branch",
+      "fork",
+      "diverge"
+    ]
+  },
+  {
+    "name": "flow",
+    "component": "FlowIcon",
+    "category": "data",
+    "tags": [
+      "flowchart",
+      "process",
+      "steps"
+    ]
+  },
+  {
+    "name": "diagram",
+    "component": "DiagramIcon",
+    "category": "data",
+    "tags": [
+      "shapes",
+      "chart",
+      "model"
+    ]
+  },
+  {
+    "name": "tree-structure",
+    "component": "TreeStructureIcon",
+    "category": "data",
+    "tags": [
+      "hierarchy",
+      "org chart",
+      "parent"
+    ]
+  },
+  {
+    "name": "network",
+    "component": "NetworkIcon",
+    "category": "data",
+    "tags": [
+      "connections",
+      "mesh",
+      "nodes"
+    ]
+  },
+  {
+    "name": "node",
+    "component": "NodeIcon",
+    "category": "data",
+    "tags": [
+      "vertex",
+      "point",
+      "commit"
+    ]
+  },
+  {
+    "name": "sitemap",
+    "component": "SitemapIcon",
+    "category": "data",
+    "tags": [
+      "pages",
+      "structure",
+      "hierarchy"
+    ]
+  },
+  {
+    "name": "phone-mobile",
+    "component": "PhoneMobileIcon",
+    "category": "devices",
+    "tags": [
+      "phone",
+      "mobile",
+      "smartphone",
+      "cell"
+    ]
+  },
+  {
+    "name": "tablet",
+    "component": "TabletIcon",
+    "category": "devices",
+    "tags": [
+      "ipad",
+      "device",
+      "screen"
+    ]
+  },
+  {
+    "name": "laptop",
+    "component": "LaptopIcon",
+    "category": "devices",
+    "tags": [
+      "computer",
+      "notebook",
+      "portable"
+    ]
+  },
+  {
+    "name": "desktop",
+    "component": "DesktopIcon",
+    "category": "devices",
+    "tags": [
+      "computer",
+      "pc",
+      "workstation"
+    ]
+  },
+  {
+    "name": "monitor",
+    "component": "MonitorIcon",
+    "category": "devices",
+    "tags": [
+      "screen",
+      "display"
+    ]
+  },
+  {
+    "name": "tv",
+    "component": "TvIcon",
+    "category": "devices",
+    "tags": [
+      "television",
+      "screen",
+      "media"
+    ]
+  },
+  {
+    "name": "keyboard",
+    "component": "KeyboardIcon",
+    "category": "devices",
+    "tags": [
+      "keys",
+      "typing",
+      "input"
+    ]
+  },
+  {
+    "name": "mouse",
+    "component": "MouseIcon",
+    "category": "devices",
+    "tags": [
+      "pointer",
+      "click",
+      "cursor"
+    ]
+  },
+  {
+    "name": "printer",
+    "component": "PrinterIcon",
+    "category": "devices",
+    "tags": [
+      "print",
+      "paper",
+      "output"
+    ]
+  },
+  {
+    "name": "scanner",
+    "component": "ScannerIcon",
+    "category": "devices",
+    "tags": [
+      "scan",
+      "document",
+      "copy"
+    ]
+  },
+  {
+    "name": "camera",
+    "component": "CameraIcon",
+    "category": "devices",
+    "tags": [
+      "photo",
+      "picture",
+      "shoot"
+    ]
+  },
+  {
+    "name": "webcam",
+    "component": "WebcamIcon",
+    "category": "devices",
+    "tags": [
+      "camera",
+      "video call",
+      "meeting"
+    ]
+  },
+  {
+    "name": "headphones",
+    "component": "HeadphonesIcon",
+    "category": "devices",
+    "tags": [
+      "audio",
+      "music",
+      "listen",
+      "headset"
+    ]
+  },
+  {
+    "name": "speaker",
+    "component": "SpeakerIcon",
+    "category": "devices",
+    "tags": [
+      "audio",
+      "sound",
+      "music"
+    ]
+  },
+  {
+    "name": "microphone",
+    "component": "MicrophoneIcon",
+    "category": "devices",
+    "tags": [
+      "mic",
+      "record",
+      "voice",
+      "audio"
+    ]
+  },
+  {
+    "name": "watch-device",
+    "component": "WatchDeviceIcon",
+    "category": "devices",
+    "tags": [
+      "smartwatch",
+      "wearable",
+      "watch"
+    ]
+  },
+  {
+    "name": "router",
+    "component": "RouterIcon",
+    "category": "devices",
+    "tags": [
+      "modem",
+      "network",
+      "internet"
+    ]
+  },
+  {
+    "name": "wifi",
+    "component": "WifiIcon",
+    "category": "devices",
+    "tags": [
+      "wireless",
+      "internet",
+      "network",
+      "signal"
+    ]
+  },
+  {
+    "name": "wifi-off",
+    "component": "WifiOffIcon",
+    "category": "devices",
+    "tags": [
+      "no wifi",
+      "offline",
+      "disconnected"
+    ]
+  },
+  {
+    "name": "bluetooth",
+    "component": "BluetoothIcon",
+    "category": "devices",
+    "tags": [
+      "wireless",
+      "pair",
+      "connect"
+    ]
+  },
+  {
+    "name": "signal",
+    "component": "SignalIcon",
+    "category": "devices",
+    "tags": [
+      "cellular",
+      "reception",
+      "bars",
+      "network"
+    ]
+  },
+  {
+    "name": "signal-off",
+    "component": "SignalOffIcon",
+    "category": "devices",
+    "tags": [
+      "no signal",
+      "no service",
+      "offline"
+    ]
+  },
+  {
+    "name": "battery",
+    "component": "BatteryIcon",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "full"
+    ]
+  },
+  {
+    "name": "battery-low",
+    "component": "BatteryLowIcon",
+    "category": "devices",
+    "tags": [
+      "power",
+      "empty",
+      "charge"
+    ]
+  },
+  {
+    "name": "battery-charging",
+    "component": "BatteryChargingIcon",
+    "category": "devices",
+    "tags": [
+      "charging",
+      "power",
+      "energy"
+    ]
+  },
+  {
+    "name": "plug",
+    "component": "PlugIcon",
+    "category": "devices",
+    "tags": [
+      "power",
+      "outlet",
+      "electric"
+    ]
+  },
+  {
+    "name": "cable",
+    "component": "CableIcon",
+    "category": "devices",
+    "tags": [
+      "cord",
+      "wire",
+      "connector"
+    ]
+  },
+  {
+    "name": "usb",
+    "component": "UsbIcon",
+    "category": "devices",
+    "tags": [
+      "flash drive",
+      "stick",
+      "storage",
+      "thumb drive"
+    ]
+  },
+  {
+    "name": "sd-card",
+    "component": "SdCardIcon",
+    "category": "devices",
+    "tags": [
+      "memory card",
+      "storage",
+      "card"
+    ]
+  },
+  {
+    "name": "hard-drive",
+    "component": "HardDriveIcon",
+    "category": "devices",
+    "tags": [
+      "disk",
+      "storage",
+      "hdd",
+      "ssd"
+    ]
+  },
+  {
+    "name": "server",
+    "component": "ServerIcon",
+    "category": "devices",
+    "tags": [
+      "rack",
+      "hosting",
+      "backend"
+    ]
+  },
+  {
+    "name": "database",
+    "component": "DatabaseIcon",
+    "category": "devices",
+    "tags": [
+      "data",
+      "storage",
+      "sql",
+      "records"
+    ]
+  },
+  {
+    "name": "cloud",
+    "component": "CloudIcon",
+    "category": "devices",
+    "tags": [
+      "online",
+      "sync",
+      "weather",
+      "storage"
+    ]
+  },
+  {
+    "name": "cloud-upload",
+    "component": "CloudUploadIcon",
+    "category": "devices",
+    "tags": [
+      "upload",
+      "backup",
+      "send"
+    ]
+  },
+  {
+    "name": "cloud-download",
+    "component": "CloudDownloadIcon",
+    "category": "devices",
+    "tags": [
+      "download",
+      "save",
+      "restore"
+    ]
+  },
+  {
+    "name": "cloud-off",
+    "component": "CloudOffIcon",
+    "category": "devices",
+    "tags": [
+      "offline",
+      "no connection",
+      "disconnected"
+    ]
+  },
+  {
+    "name": "cloud-check",
+    "component": "CloudCheckIcon",
+    "category": "devices",
+    "tags": [
+      "synced",
+      "saved",
+      "backed up"
+    ]
+  },
+  {
+    "name": "cpu",
+    "component": "CpuIcon",
+    "category": "devices",
+    "tags": [
+      "processor",
+      "computer",
+      "hardware"
+    ]
+  },
+  {
+    "name": "chip",
+    "component": "ChipIcon",
+    "category": "devices",
+    "tags": [
+      "microchip",
+      "circuit",
+      "electronics",
+      "ic"
+    ]
+  },
+  {
+    "name": "qr-code",
+    "component": "QrCodeIcon",
+    "category": "devices",
+    "tags": [
+      "qr",
+      "code",
+      "scan",
+      "link"
+    ]
+  },
+  {
+    "name": "barcode",
+    "component": "BarcodeIcon",
+    "category": "devices",
+    "tags": [
+      "product",
+      "sku",
+      "inventory",
+      "label"
+    ]
+  },
+  {
+    "name": "barcode-scan",
+    "component": "BarcodeScanIcon",
+    "category": "devices",
+    "tags": [
+      "scan",
+      "scanner",
+      "inventory",
+      "checkout"
+    ]
+  },
+  {
+    "name": "nfc",
+    "component": "NfcIcon",
+    "category": "devices",
+    "tags": [
+      "contactless",
+      "tap",
+      "tag",
+      "wireless"
+    ]
+  },
+  {
+    "name": "fingerprint",
+    "component": "FingerprintIcon",
+    "category": "devices",
+    "tags": [
+      "biometric",
+      "touch id",
+      "identity",
+      "unlock"
+    ]
+  },
+  {
+    "name": "face-id",
+    "component": "FaceIdIcon",
+    "category": "devices",
+    "tags": [
+      "face scan",
+      "biometric",
+      "recognition",
+      "unlock"
+    ]
+  },
+  {
+    "name": "rfid",
+    "component": "RfidIcon",
+    "category": "devices",
+    "tags": [
+      "tag",
+      "badge",
+      "access card",
+      "proximity"
+    ]
+  },
+  {
+    "name": "cctv",
+    "component": "CctvIcon",
+    "category": "devices",
+    "tags": [
+      "security camera",
+      "surveillance",
+      "camera",
+      "monitoring"
+    ]
+  },
+  {
+    "name": "projector",
+    "component": "ProjectorIcon",
+    "category": "devices",
+    "tags": [
+      "presentation",
+      "beamer",
+      "slides"
+    ]
+  },
+  {
+    "name": "game-controller",
+    "component": "GameControllerIcon",
+    "category": "devices",
+    "tags": [
+      "gamepad",
+      "gaming",
+      "play",
+      "joystick"
+    ]
+  },
+  {
+    "name": "remote",
+    "component": "RemoteIcon",
+    "category": "devices",
+    "tags": [
+      "remote control",
+      "tv remote",
+      "controller"
+    ]
+  },
+  {
+    "name": "file",
+    "component": "FileIcon",
+    "category": "files",
+    "tags": [
+      "document",
+      "page",
+      "blank"
+    ]
+  },
+  {
+    "name": "file-text",
+    "component": "FileTextIcon",
+    "category": "files",
+    "tags": [
+      "document",
+      "text",
+      "page"
+    ]
+  },
+  {
+    "name": "file-plus",
+    "component": "FilePlusIcon",
+    "category": "files",
+    "tags": [
+      "new",
+      "add",
+      "create"
+    ]
+  },
+  {
+    "name": "file-minus",
+    "component": "FileMinusIcon",
+    "category": "files",
+    "tags": [
+      "remove",
+      "delete",
+      "subtract"
+    ]
+  },
+  {
+    "name": "file-check",
+    "component": "FileCheckIcon",
+    "category": "files",
+    "tags": [
+      "approved",
+      "done",
+      "verified"
+    ]
+  },
+  {
+    "name": "file-x",
+    "component": "FileXIcon",
+    "category": "files",
+    "tags": [
+      "rejected",
+      "error",
+      "close"
+    ]
+  },
+  {
+    "name": "file-search",
+    "component": "FileSearchIcon",
+    "category": "files",
+    "tags": [
+      "find",
+      "lookup",
+      "search"
+    ]
+  },
+  {
+    "name": "file-lock",
+    "component": "FileLockIcon",
+    "category": "files",
+    "tags": [
+      "private",
+      "secure",
+      "locked"
+    ]
+  },
+  {
+    "name": "file-pdf",
+    "component": "FilePdfIcon",
+    "category": "files",
+    "tags": [
+      "pdf",
+      "acrobat",
+      "print"
+    ]
+  },
+  {
+    "name": "file-image",
+    "component": "FileImageIcon",
+    "category": "files",
+    "tags": [
+      "photo",
+      "picture",
+      "image"
+    ]
+  },
+  {
+    "name": "file-video",
+    "component": "FileVideoIcon",
+    "category": "files",
+    "tags": [
+      "movie",
+      "clip",
+      "video"
+    ]
+  },
+  {
+    "name": "file-audio",
+    "component": "FileAudioIcon",
+    "category": "files",
+    "tags": [
+      "music",
+      "sound",
+      "audio"
+    ]
+  },
+  {
+    "name": "file-code",
+    "component": "FileCodeIcon",
+    "category": "files",
+    "tags": [
+      "code",
+      "script",
+      "source"
+    ]
+  },
+  {
+    "name": "file-zip",
+    "component": "FileZipIcon",
+    "category": "files",
+    "tags": [
+      "archive",
+      "compressed",
+      "zip"
+    ]
+  },
+  {
+    "name": "file-spreadsheet",
+    "component": "FileSpreadsheetIcon",
+    "category": "files",
+    "tags": [
+      "sheet",
+      "excel",
+      "table"
+    ]
+  },
+  {
+    "name": "file-chart",
+    "component": "FileChartIcon",
+    "category": "files",
+    "tags": [
+      "report",
+      "graph",
+      "stats"
+    ]
+  },
+  {
+    "name": "files",
+    "component": "FilesIcon",
+    "category": "files",
+    "tags": [
+      "documents",
+      "copies",
+      "pages"
+    ]
+  },
+  {
+    "name": "folder",
+    "component": "FolderIcon",
+    "category": "files",
+    "tags": [
+      "directory",
+      "files",
+      "group"
+    ]
+  },
+  {
+    "name": "folder-open",
+    "component": "FolderOpenIcon",
+    "category": "files",
+    "tags": [
+      "open",
+      "browse",
+      "directory"
+    ]
+  },
+  {
+    "name": "folder-plus",
+    "component": "FolderPlusIcon",
+    "category": "files",
+    "tags": [
+      "new folder",
+      "add",
+      "create"
+    ]
+  },
+  {
+    "name": "folder-minus",
+    "component": "FolderMinusIcon",
+    "category": "files",
+    "tags": [
+      "remove",
+      "delete",
+      "subtract"
+    ]
+  },
+  {
+    "name": "folder-lock",
+    "component": "FolderLockIcon",
+    "category": "files",
+    "tags": [
+      "private",
+      "secure",
+      "locked"
+    ]
+  },
+  {
+    "name": "folder-upload",
+    "component": "FolderUploadIcon",
+    "category": "files",
+    "tags": [
+      "upload",
+      "send",
+      "share"
+    ]
+  },
+  {
+    "name": "folder-download",
+    "component": "FolderDownloadIcon",
+    "category": "files",
+    "tags": [
+      "download",
+      "save",
+      "receive"
+    ]
+  },
+  {
+    "name": "folders",
+    "component": "FoldersIcon",
+    "category": "files",
+    "tags": [
+      "directories",
+      "collection",
+      "archive"
+    ]
+  },
+  {
+    "name": "note",
+    "component": "NoteIcon",
+    "category": "files",
+    "tags": [
+      "sticky",
+      "memo",
+      "reminder"
+    ]
+  },
+  {
+    "name": "notes",
+    "component": "NotesIcon",
+    "category": "files",
+    "tags": [
+      "notepad",
+      "jot",
+      "memo"
+    ]
+  },
+  {
+    "name": "notebook",
+    "component": "NotebookIcon",
+    "category": "files",
+    "tags": [
+      "journal",
+      "diary",
+      "log"
+    ]
+  },
+  {
+    "name": "book",
+    "component": "BookIcon",
+    "category": "files",
+    "tags": [
+      "read",
+      "manual",
+      "guide"
+    ]
+  },
+  {
+    "name": "book-open",
+    "component": "BookOpenIcon",
+    "category": "files",
+    "tags": [
+      "reading",
+      "docs",
+      "guide"
+    ]
+  },
+  {
+    "name": "books",
+    "component": "BooksIcon",
+    "category": "files",
+    "tags": [
+      "library",
+      "shelf",
+      "reading"
+    ]
+  },
+  {
+    "name": "newspaper",
+    "component": "NewspaperIcon",
+    "category": "files",
+    "tags": [
+      "news",
+      "article",
+      "press"
+    ]
+  },
+  {
+    "name": "receipt",
+    "component": "ReceiptIcon",
+    "category": "files",
+    "tags": [
+      "bill",
+      "purchase",
+      "proof"
+    ]
+  },
+  {
+    "name": "invoice",
+    "component": "InvoiceIcon",
+    "category": "files",
+    "tags": [
+      "bill",
+      "billing",
+      "payment due"
+    ]
+  },
+  {
+    "name": "contract",
+    "component": "ContractIcon",
+    "category": "files",
+    "tags": [
+      "agreement",
+      "deal",
+      "legal"
+    ]
+  },
+  {
+    "name": "certificate",
+    "component": "CertificateIcon",
+    "category": "files",
+    "tags": [
+      "award",
+      "diploma",
+      "credential"
+    ]
+  },
+  {
+    "name": "id-card",
+    "component": "IdCardIcon",
+    "category": "files",
+    "tags": [
+      "identity",
+      "employee",
+      "profile"
+    ]
+  },
+  {
+    "name": "badge",
+    "component": "BadgeIcon",
+    "category": "files",
+    "tags": [
+      "name tag",
+      "pass",
+      "staff"
+    ]
+  },
+  {
+    "name": "ticket",
+    "component": "TicketIcon",
+    "category": "files",
+    "tags": [
+      "event",
+      "admission",
+      "pass"
+    ]
+  },
+  {
+    "name": "tag",
+    "component": "TagIcon",
+    "category": "files",
+    "tags": [
+      "price",
+      "label",
+      "sale"
+    ]
+  },
+  {
+    "name": "tags",
+    "component": "TagsIcon",
+    "category": "files",
+    "tags": [
+      "labels",
+      "categories",
+      "prices"
+    ]
+  },
+  {
+    "name": "label",
+    "component": "LabelIcon",
+    "category": "files",
+    "tags": [
+      "sticker",
+      "name",
+      "mark"
+    ]
+  },
+  {
+    "name": "stamp",
+    "component": "StampIcon",
+    "category": "files",
+    "tags": [
+      "approve",
+      "seal",
+      "official"
+    ]
+  },
+  {
+    "name": "signature",
+    "component": "SignatureIcon",
+    "category": "files",
+    "tags": [
+      "sign",
+      "autograph",
+      "approve"
+    ]
+  },
+  {
+    "name": "scroll",
+    "component": "ScrollIcon",
+    "category": "files",
+    "tags": [
+      "parchment",
+      "history",
+      "legal"
+    ]
+  },
+  {
+    "name": "page-break",
+    "component": "PageBreakIcon",
+    "category": "files",
+    "tags": [
+      "split",
+      "divider",
+      "section"
+    ]
+  },
+  {
+    "name": "document-stack",
+    "component": "DocumentStackIcon",
+    "category": "files",
+    "tags": [
+      "pile",
+      "batch",
+      "paperwork"
+    ]
+  },
+  {
+    "name": "clipboard-list",
+    "component": "ClipboardListIcon",
+    "category": "files",
+    "tags": [
+      "checklist",
+      "tasks",
+      "to-do"
+    ]
+  },
+  {
+    "name": "clipboard-text",
+    "component": "ClipboardTextIcon",
+    "category": "files",
+    "tags": [
+      "report",
+      "notes",
+      "summary"
+    ]
+  },
+  {
+    "name": "form",
+    "component": "FormIcon",
+    "category": "files",
+    "tags": [
+      "fields",
+      "input",
+      "application"
+    ]
+  },
+  {
+    "name": "coffee",
+    "component": "CoffeeIcon",
+    "category": "home-life",
+    "tags": [
+      "cafe",
+      "hot drink",
+      "break"
+    ]
+  },
+  {
+    "name": "tea",
+    "component": "TeaIcon",
+    "category": "home-life",
+    "tags": [
+      "teapot",
+      "drink",
+      "brew"
+    ]
+  },
+  {
+    "name": "cup",
+    "component": "CupIcon",
+    "category": "home-life",
+    "tags": [
+      "takeaway",
+      "paper cup",
+      "drink"
+    ]
+  },
+  {
+    "name": "mug",
+    "component": "MugIcon",
+    "category": "home-life",
+    "tags": [
+      "cup",
+      "drink",
+      "favourite"
+    ]
+  },
+  {
+    "name": "food",
+    "component": "FoodIcon",
+    "category": "home-life",
+    "tags": [
+      "meal",
+      "dish",
+      "serve"
+    ]
+  },
+  {
+    "name": "utensils",
+    "component": "UtensilsIcon",
+    "category": "home-life",
+    "tags": [
+      "kitchen",
+      "cooking",
+      "spoon"
+    ]
+  },
+  {
+    "name": "fork-knife",
+    "component": "ForkKnifeIcon",
+    "category": "home-life",
+    "tags": [
+      "restaurant",
+      "dining",
+      "meal"
+    ]
+  },
+  {
+    "name": "pizza",
+    "component": "PizzaIcon",
+    "category": "home-life",
+    "tags": [
+      "slice",
+      "fast food",
+      "meal"
+    ]
+  },
+  {
+    "name": "burger",
+    "component": "BurgerIcon",
+    "category": "home-life",
+    "tags": [
+      "hamburger",
+      "fast food",
+      "meal"
+    ]
+  },
+  {
+    "name": "bread",
+    "component": "BreadIcon",
+    "category": "home-life",
+    "tags": [
+      "loaf",
+      "bakery",
+      "breakfast"
+    ]
+  },
+  {
+    "name": "rice-bowl",
+    "component": "RiceBowlIcon",
+    "category": "home-life",
+    "tags": [
+      "rice",
+      "meal",
+      "asian food"
+    ]
+  },
+  {
+    "name": "noodles",
+    "component": "NoodlesIcon",
+    "category": "home-life",
+    "tags": [
+      "ramen",
+      "soup",
+      "bowl"
+    ]
+  },
+  {
+    "name": "fish",
+    "component": "FishIcon",
+    "category": "home-life",
+    "tags": [
+      "seafood",
+      "meal",
+      "market"
+    ]
+  },
+  {
+    "name": "chicken",
+    "component": "ChickenIcon",
+    "category": "home-life",
+    "tags": [
+      "drumstick",
+      "meat",
+      "meal"
+    ]
+  },
+  {
+    "name": "egg",
+    "component": "EggIcon",
+    "category": "home-life",
+    "tags": [
+      "breakfast",
+      "cooking",
+      "protein"
+    ]
+  },
+  {
+    "name": "apple",
+    "component": "AppleIcon",
+    "category": "home-life",
+    "tags": [
+      "fruit",
+      "healthy",
+      "snack"
+    ]
+  },
+  {
+    "name": "banana",
+    "component": "BananaIcon",
+    "category": "home-life",
+    "tags": [
+      "fruit",
+      "snack",
+      "healthy"
+    ]
+  },
+  {
+    "name": "carrot",
+    "component": "CarrotIcon",
+    "category": "home-life",
+    "tags": [
+      "vegetable",
+      "healthy",
+      "garden"
+    ]
+  },
+  {
+    "name": "ice-cream",
+    "component": "IceCreamIcon",
+    "category": "home-life",
+    "tags": [
+      "dessert",
+      "cone",
+      "sweet"
+    ]
+  },
+  {
+    "name": "cake",
+    "component": "CakeIcon",
+    "category": "home-life",
+    "tags": [
+      "birthday",
+      "dessert",
+      "party"
+    ]
+  },
+  {
+    "name": "candy",
+    "component": "CandyIcon",
+    "category": "home-life",
+    "tags": [
+      "sweet",
+      "treat",
+      "sugar"
+    ]
+  },
+  {
+    "name": "wine",
+    "component": "WineIcon",
+    "category": "home-life",
+    "tags": [
+      "glass",
+      "drink",
+      "celebrate"
+    ]
+  },
+  {
+    "name": "beer",
+    "component": "BeerIcon",
+    "category": "home-life",
+    "tags": [
+      "drink",
+      "pub",
+      "mug"
+    ]
+  },
+  {
+    "name": "water-bottle",
+    "component": "WaterBottleIcon",
+    "category": "home-life",
+    "tags": [
+      "drink",
+      "hydrate",
+      "bottle"
+    ]
+  },
+  {
+    "name": "lunchbox",
+    "component": "LunchboxIcon",
+    "category": "home-life",
+    "tags": [
+      "lunch",
+      "food container",
+      "meal"
+    ]
+  },
+  {
+    "name": "sofa",
+    "component": "SofaIcon",
+    "category": "home-life",
+    "tags": [
+      "couch",
+      "living room",
+      "furniture"
+    ]
+  },
+  {
+    "name": "bed",
+    "component": "BedIcon",
+    "category": "home-life",
+    "tags": [
+      "bedroom",
+      "sleep",
+      "rest"
+    ]
+  },
+  {
+    "name": "chair",
+    "component": "ChairIcon",
+    "category": "home-life",
+    "tags": [
+      "seat",
+      "furniture",
+      "dining"
+    ]
+  },
+  {
+    "name": "table-furniture",
+    "component": "TableFurnitureIcon",
+    "category": "home-life",
+    "tags": [
+      "table",
+      "desk",
+      "furniture"
+    ]
+  },
+  {
+    "name": "lamp",
+    "component": "LampIcon",
+    "category": "home-life",
+    "tags": [
+      "light",
+      "table lamp",
+      "bedside"
+    ]
+  },
+  {
+    "name": "lightbulb",
+    "component": "LightbulbIcon",
+    "category": "home-life",
+    "tags": [
+      "idea",
+      "light",
+      "bulb"
+    ]
+  },
+  {
+    "name": "fan",
+    "component": "FanIcon",
+    "category": "home-life",
+    "tags": [
+      "cooling",
+      "air",
+      "breeze"
+    ]
+  },
+  {
+    "name": "aircon",
+    "component": "AirconIcon",
+    "category": "home-life",
+    "tags": [
+      "air conditioner",
+      "cooling",
+      "climate"
+    ]
+  },
+  {
+    "name": "fridge",
+    "component": "FridgeIcon",
+    "category": "home-life",
+    "tags": [
+      "refrigerator",
+      "kitchen",
+      "appliance"
+    ]
+  },
+  {
+    "name": "washing-machine",
+    "component": "WashingMachineIcon",
+    "category": "home-life",
+    "tags": [
+      "laundry",
+      "washer",
+      "appliance"
+    ]
+  },
+  {
+    "name": "iron",
+    "component": "IronIcon",
+    "category": "home-life",
+    "tags": [
+      "laundry",
+      "clothes",
+      "press"
+    ]
+  },
+  {
+    "name": "broom",
+    "component": "BroomIcon",
+    "category": "home-life",
+    "tags": [
+      "sweep",
+      "clean",
+      "chores"
+    ]
+  },
+  {
+    "name": "bucket",
+    "component": "BucketIcon",
+    "category": "home-life",
+    "tags": [
+      "pail",
+      "clean",
+      "water"
+    ]
+  },
+  {
+    "name": "soap",
+    "component": "SoapIcon",
+    "category": "home-life",
+    "tags": [
+      "wash",
+      "clean",
+      "hygiene"
+    ]
+  },
+  {
+    "name": "toothbrush",
+    "component": "ToothbrushIcon",
+    "category": "home-life",
+    "tags": [
+      "teeth",
+      "hygiene",
+      "bathroom"
+    ]
+  },
+  {
+    "name": "shower",
+    "component": "ShowerIcon",
+    "category": "home-life",
+    "tags": [
+      "bathroom",
+      "wash",
+      "water"
+    ]
+  },
+  {
+    "name": "bathtub",
+    "component": "BathtubIcon",
+    "category": "home-life",
+    "tags": [
+      "bath",
+      "bathroom",
+      "relax"
+    ]
+  },
+  {
+    "name": "toilet",
+    "component": "ToiletIcon",
+    "category": "home-life",
+    "tags": [
+      "wc",
+      "bathroom",
+      "restroom"
+    ]
+  },
+  {
+    "name": "plant-pot",
+    "component": "PlantPotIcon",
+    "category": "home-life",
+    "tags": [
+      "plant",
+      "garden",
+      "decor"
+    ]
+  },
+  {
+    "name": "clothes",
+    "component": "ClothesIcon",
+    "category": "home-life",
+    "tags": [
+      "dress",
+      "fashion",
+      "wardrobe"
+    ]
+  },
+  {
+    "name": "shirt",
+    "component": "ShirtIcon",
+    "category": "home-life",
+    "tags": [
+      "t-shirt",
+      "clothes",
+      "laundry"
+    ]
+  },
+  {
+    "name": "shoe",
+    "component": "ShoeIcon",
+    "category": "home-life",
+    "tags": [
+      "sneaker",
+      "footwear",
+      "walk"
+    ]
+  },
+  {
+    "name": "glasses",
+    "component": "GlassesIcon",
+    "category": "home-life",
+    "tags": [
+      "eyewear",
+      "read",
+      "vision"
+    ]
+  },
+  {
+    "name": "bag-hand",
+    "component": "BagHandIcon",
+    "category": "home-life",
+    "tags": [
+      "handbag",
+      "purse",
+      "shopping"
+    ]
+  },
+  {
+    "name": "keys-home",
+    "component": "KeysHomeIcon",
+    "category": "home-life",
+    "tags": [
+      "house key",
+      "home",
+      "access"
+    ]
+  },
+  {
+    "name": "map",
+    "component": "MapIcon",
+    "category": "maps",
+    "tags": [
+      "map",
+      "folded",
+      "atlas",
+      "guide"
+    ]
+  },
+  {
+    "name": "map-pin",
+    "component": "MapPinIcon",
+    "category": "maps",
+    "tags": [
+      "pin",
+      "marker",
+      "place",
+      "location"
+    ]
+  },
+  {
+    "name": "map-pin-plus",
+    "component": "MapPinPlusIcon",
+    "category": "maps",
+    "tags": [
+      "add place",
+      "new pin",
+      "marker"
+    ]
+  },
+  {
+    "name": "map-pin-check",
+    "component": "MapPinCheckIcon",
+    "category": "maps",
+    "tags": [
+      "place confirmed",
+      "checked in",
+      "marker"
+    ]
+  },
+  {
+    "name": "map-pin-x",
+    "component": "MapPinXIcon",
+    "category": "maps",
+    "tags": [
+      "remove place",
+      "delete pin",
+      "marker"
+    ]
+  },
+  {
+    "name": "map-pins",
+    "component": "MapPinsIcon",
+    "category": "maps",
+    "tags": [
+      "places",
+      "markers",
+      "locations",
+      "stops"
+    ]
+  },
+  {
+    "name": "location",
+    "component": "LocationIcon",
+    "category": "maps",
+    "tags": [
+      "place",
+      "position",
+      "pin",
+      "spot"
+    ]
+  },
+  {
+    "name": "location-off",
+    "component": "LocationOffIcon",
+    "category": "maps",
+    "tags": [
+      "no location",
+      "gps off",
+      "hidden place"
+    ]
+  },
+  {
+    "name": "navigation-arrow",
+    "component": "NavigationArrowIcon",
+    "category": "maps",
+    "tags": [
+      "navigate",
+      "heading",
+      "direction",
+      "send"
+    ]
+  },
+  {
+    "name": "gps",
+    "component": "GpsIcon",
+    "category": "maps",
+    "tags": [
+      "my location",
+      "locate",
+      "position"
+    ]
+  },
+  {
+    "name": "crosshair",
+    "component": "CrosshairIcon",
+    "category": "maps",
+    "tags": [
+      "target",
+      "aim",
+      "pinpoint"
+    ]
+  },
+  {
+    "name": "globe",
+    "component": "GlobeIcon",
+    "category": "maps",
+    "tags": [
+      "world",
+      "web",
+      "international"
+    ]
+  },
+  {
+    "name": "globe-asia",
+    "component": "GlobeAsiaIcon",
+    "category": "maps",
+    "tags": [
+      "world",
+      "asia",
+      "region",
+      "continent"
+    ]
+  },
+  {
+    "name": "earth",
+    "component": "EarthIcon",
+    "category": "maps",
+    "tags": [
+      "planet",
+      "world",
+      "land",
+      "globe"
+    ]
+  },
+  {
+    "name": "compass-rose",
+    "component": "CompassRoseIcon",
+    "category": "maps",
+    "tags": [
+      "compass",
+      "bearing",
+      "orientation",
+      "cardinal"
+    ]
+  },
+  {
+    "name": "direction",
+    "component": "DirectionIcon",
+    "category": "maps",
+    "tags": [
+      "signpost",
+      "way",
+      "guide",
+      "sign"
+    ]
+  },
+  {
+    "name": "directions",
+    "component": "DirectionsIcon",
+    "category": "maps",
+    "tags": [
+      "route",
+      "turn",
+      "road sign",
+      "detour"
+    ]
+  },
+  {
+    "name": "distance",
+    "component": "DistanceIcon",
+    "category": "maps",
+    "tags": [
+      "measure",
+      "length",
+      "span",
+      "width"
+    ]
+  },
+  {
+    "name": "area",
+    "component": "AreaIcon",
+    "category": "maps",
+    "tags": [
+      "polygon",
+      "plot",
+      "boundary",
+      "measure"
+    ]
+  },
+  {
+    "name": "radius",
+    "component": "RadiusIcon",
+    "category": "maps",
+    "tags": [
+      "range",
+      "circle",
+      "measure",
+      "reach"
+    ]
+  },
+  {
+    "name": "geofence",
+    "component": "GeofenceIcon",
+    "category": "maps",
+    "tags": [
+      "fence",
+      "boundary",
+      "zone",
+      "perimeter"
+    ]
+  },
+  {
+    "name": "route-pin",
+    "component": "RoutePinIcon",
+    "category": "maps",
+    "tags": [
+      "route",
+      "trip",
+      "journey",
+      "path"
+    ]
+  },
+  {
+    "name": "waypoint",
+    "component": "WaypointIcon",
+    "category": "maps",
+    "tags": [
+      "stop",
+      "checkpoint",
+      "node",
+      "via"
+    ]
+  },
+  {
+    "name": "flag-map",
+    "component": "FlagMapIcon",
+    "category": "maps",
+    "tags": [
+      "flag",
+      "goal",
+      "destination",
+      "finish"
+    ]
+  },
+  {
+    "name": "landmark",
+    "component": "LandmarkIcon",
+    "category": "maps",
+    "tags": [
+      "museum",
+      "monument",
+      "government",
+      "bank"
+    ]
+  },
+  {
+    "name": "mountain",
+    "component": "MountainIcon",
+    "category": "maps",
+    "tags": [
+      "peak",
+      "summit",
+      "hike",
+      "outdoors"
+    ]
+  },
+  {
+    "name": "hills",
+    "component": "HillsIcon",
+    "category": "maps",
+    "tags": [
+      "landscape",
+      "countryside",
+      "terrain"
+    ]
+  },
+  {
+    "name": "island",
+    "component": "IslandIcon",
+    "category": "maps",
+    "tags": [
+      "palm",
+      "tropical",
+      "vacation",
+      "resort"
+    ]
+  },
+  {
+    "name": "beach",
+    "component": "BeachIcon",
+    "category": "maps",
+    "tags": [
+      "umbrella",
+      "shore",
+      "vacation",
+      "summer"
+    ]
+  },
+  {
+    "name": "forest",
+    "component": "ForestIcon",
+    "category": "maps",
+    "tags": [
+      "woods",
+      "trees",
+      "pines",
+      "nature"
+    ]
+  },
+  {
+    "name": "tree",
+    "component": "TreeIcon",
+    "category": "maps",
+    "tags": [
+      "nature",
+      "plant",
+      "green",
+      "outdoors"
+    ]
+  },
+  {
+    "name": "park",
+    "component": "ParkIcon",
+    "category": "maps",
+    "tags": [
+      "garden",
+      "bench",
+      "green space",
+      "outdoors"
+    ]
+  },
+  {
+    "name": "camp",
+    "component": "CampIcon",
+    "category": "maps",
+    "tags": [
+      "tent",
+      "camping",
+      "outdoors",
+      "site"
+    ]
+  },
+  {
+    "name": "city",
+    "component": "CityIcon",
+    "category": "maps",
+    "tags": [
+      "skyline",
+      "downtown",
+      "urban",
+      "town"
+    ]
+  },
+  {
+    "name": "village",
+    "component": "VillageIcon",
+    "category": "maps",
+    "tags": [
+      "houses",
+      "neighbourhood",
+      "town",
+      "homes"
+    ]
+  },
+  {
+    "name": "street",
+    "component": "StreetIcon",
+    "category": "maps",
+    "tags": [
+      "road",
+      "lane",
+      "drive",
+      "highway"
+    ]
+  },
+  {
+    "name": "intersection",
+    "component": "IntersectionIcon",
+    "category": "maps",
+    "tags": [
+      "crossroads",
+      "junction",
+      "cross street"
+    ]
+  },
+  {
+    "name": "roundabout",
+    "component": "RoundaboutIcon",
+    "category": "maps",
+    "tags": [
+      "traffic circle",
+      "rotary",
+      "junction"
+    ]
+  },
+  {
+    "name": "north",
+    "component": "NorthIcon",
+    "category": "maps",
+    "tags": [
+      "compass",
+      "heading",
+      "up",
+      "orientation"
+    ]
+  },
+  {
+    "name": "elevation",
+    "component": "ElevationIcon",
+    "category": "maps",
+    "tags": [
+      "altitude",
+      "height",
+      "climb",
+      "ascent"
+    ]
+  },
+  {
+    "name": "layers-map",
+    "component": "LayersMapIcon",
+    "category": "maps",
+    "tags": [
+      "layers",
+      "map type",
+      "overlay",
+      "stack"
+    ]
+  },
+  {
+    "name": "satellite",
+    "component": "SatelliteIcon",
+    "category": "maps",
+    "tags": [
+      "orbit",
+      "space",
+      "signal",
+      "aerial"
+    ]
+  },
+  {
+    "name": "terrain",
+    "component": "TerrainIcon",
+    "category": "maps",
+    "tags": [
+      "topography",
+      "contour",
+      "relief",
+      "land"
+    ]
+  },
+  {
+    "name": "zone",
+    "component": "ZoneIcon",
+    "category": "maps",
+    "tags": [
+      "area",
+      "sector",
+      "restricted",
+      "section"
+    ]
+  },
+  {
+    "name": "region",
+    "component": "RegionIcon",
+    "category": "maps",
+    "tags": [
+      "province",
+      "state",
+      "territory",
+      "district"
+    ]
+  },
+  {
+    "name": "border",
+    "component": "BorderIcon",
+    "category": "maps",
+    "tags": [
+      "checkpoint",
+      "barrier",
+      "crossing",
+      "customs"
+    ]
+  },
+  {
+    "name": "pin-drop",
+    "component": "PinDropIcon",
+    "category": "maps",
+    "tags": [
+      "drop pin",
+      "mark place",
+      "set location"
+    ]
+  },
+  {
+    "name": "here",
+    "component": "HereIcon",
+    "category": "maps",
+    "tags": [
+      "you are here",
+      "current location",
+      "me"
+    ]
+  },
+  {
+    "name": "nearby",
+    "component": "NearbyIcon",
+    "category": "maps",
+    "tags": [
+      "around me",
+      "close",
+      "local",
+      "proximity"
+    ]
+  },
+  {
+    "name": "track",
+    "component": "TrackIcon",
+    "category": "maps",
+    "tags": [
+      "footprints",
+      "trail",
+      "steps",
+      "path"
+    ]
+  },
+  {
+    "name": "image",
+    "component": "ImageIcon",
+    "category": "media",
+    "tags": [
+      "picture",
+      "photo",
+      "media"
+    ]
+  },
+  {
+    "name": "images",
+    "component": "ImagesIcon",
+    "category": "media",
+    "tags": [
+      "pictures",
+      "photos",
+      "album"
+    ]
+  },
+  {
+    "name": "image-plus",
+    "component": "ImagePlusIcon",
+    "category": "media",
+    "tags": [
+      "add image",
+      "upload",
+      "new photo"
+    ]
+  },
+  {
+    "name": "gallery",
+    "component": "GalleryIcon",
+    "category": "media",
+    "tags": [
+      "grid",
+      "photos",
+      "collection"
+    ]
+  },
+  {
+    "name": "photo",
+    "component": "PhotoIcon",
+    "category": "media",
+    "tags": [
+      "polaroid",
+      "snapshot",
+      "print"
+    ]
+  },
+  {
+    "name": "video",
+    "component": "VideoIcon",
+    "category": "media",
+    "tags": [
+      "camera",
+      "record",
+      "film"
+    ]
+  },
+  {
+    "name": "film",
+    "component": "FilmIcon",
+    "category": "media",
+    "tags": [
+      "movie",
+      "cinema",
+      "strip"
+    ]
+  },
+  {
+    "name": "clapper",
+    "component": "ClapperIcon",
+    "category": "media",
+    "tags": [
+      "clapperboard",
+      "movie",
+      "scene"
+    ]
+  },
+  {
+    "name": "play",
+    "component": "PlayIcon",
+    "category": "media",
+    "tags": [
+      "start",
+      "resume",
+      "run"
+    ]
+  },
+  {
+    "name": "pause",
+    "component": "PauseIcon",
+    "category": "media",
+    "tags": [
+      "hold",
+      "wait",
+      "break"
+    ]
+  },
+  {
+    "name": "stop",
+    "component": "StopIcon",
+    "category": "media",
+    "tags": [
+      "end",
+      "halt",
+      "square"
+    ]
+  },
+  {
+    "name": "record",
+    "component": "RecordIcon",
+    "category": "media",
+    "tags": [
+      "rec",
+      "capture",
+      "dot"
+    ]
+  },
+  {
+    "name": "skip-forward",
+    "component": "SkipForwardIcon",
+    "category": "media",
+    "tags": [
+      "next",
+      "track",
+      "forward"
+    ]
+  },
+  {
+    "name": "skip-back",
+    "component": "SkipBackIcon",
+    "category": "media",
+    "tags": [
+      "previous",
+      "track",
+      "back"
+    ]
+  },
+  {
+    "name": "fast-forward",
+    "component": "FastForwardIcon",
+    "category": "media",
+    "tags": [
+      "speed",
+      "skip ahead",
+      "forward"
+    ]
+  },
+  {
+    "name": "rewind",
+    "component": "RewindIcon",
+    "category": "media",
+    "tags": [
+      "back",
+      "reverse",
+      "skip back"
+    ]
+  },
+  {
+    "name": "volume",
+    "component": "VolumeIcon",
+    "category": "media",
+    "tags": [
+      "sound",
+      "audio",
+      "speaker"
+    ]
+  },
+  {
+    "name": "volume-low",
+    "component": "VolumeLowIcon",
+    "category": "media",
+    "tags": [
+      "quiet",
+      "sound",
+      "speaker"
+    ]
+  },
+  {
+    "name": "volume-off",
+    "component": "VolumeOffIcon",
+    "category": "media",
+    "tags": [
+      "mute",
+      "silent",
+      "no sound"
+    ]
+  },
+  {
+    "name": "music",
+    "component": "MusicIcon",
+    "category": "media",
+    "tags": [
+      "song",
+      "audio",
+      "notes"
+    ]
+  },
+  {
+    "name": "music-note",
+    "component": "MusicNoteIcon",
+    "category": "media",
+    "tags": [
+      "note",
+      "song",
+      "tune"
+    ]
+  },
+  {
+    "name": "playlist",
+    "component": "PlaylistIcon",
+    "category": "media",
+    "tags": [
+      "queue",
+      "list",
+      "songs"
+    ]
+  },
+  {
+    "name": "album",
+    "component": "AlbumIcon",
+    "category": "media",
+    "tags": [
+      "record",
+      "cover",
+      "music"
+    ]
+  },
+  {
+    "name": "podcast",
+    "component": "PodcastIcon",
+    "category": "media",
+    "tags": [
+      "broadcast",
+      "show",
+      "audio"
+    ]
+  },
+  {
+    "name": "mic",
+    "component": "MicIcon",
+    "category": "media",
+    "tags": [
+      "microphone",
+      "record",
+      "voice"
+    ]
+  },
+  {
+    "name": "mic-off",
+    "component": "MicOffIcon",
+    "category": "media",
+    "tags": [
+      "mute",
+      "microphone",
+      "silent"
+    ]
+  },
+  {
+    "name": "camera-off",
+    "component": "CameraOffIcon",
+    "category": "media",
+    "tags": [
+      "no camera",
+      "disabled",
+      "photo off"
+    ]
+  },
+  {
+    "name": "video-off",
+    "component": "VideoOffIcon",
+    "category": "media",
+    "tags": [
+      "camera off",
+      "no video",
+      "disabled"
+    ]
+  },
+  {
+    "name": "aperture",
+    "component": "ApertureIcon",
+    "category": "media",
+    "tags": [
+      "lens",
+      "shutter",
+      "camera"
+    ]
+  },
+  {
+    "name": "focus",
+    "component": "FocusIcon",
+    "category": "media",
+    "tags": [
+      "target",
+      "autofocus",
+      "center"
+    ]
+  },
+  {
+    "name": "flash",
+    "component": "FlashIcon",
+    "category": "media",
+    "tags": [
+      "lightning",
+      "bolt",
+      "flash on"
+    ]
+  },
+  {
+    "name": "flash-off",
+    "component": "FlashOffIcon",
+    "category": "media",
+    "tags": [
+      "no flash",
+      "lightning off",
+      "disabled"
+    ]
+  },
+  {
+    "name": "brightness",
+    "component": "BrightnessIcon",
+    "category": "media",
+    "tags": [
+      "sun",
+      "light",
+      "exposure"
+    ]
+  },
+  {
+    "name": "contrast",
+    "component": "ContrastIcon",
+    "category": "media",
+    "tags": [
+      "half",
+      "tone",
+      "levels"
+    ]
+  },
+  {
+    "name": "palette",
+    "component": "PaletteIcon",
+    "category": "media",
+    "tags": [
+      "colors",
+      "paint",
+      "theme"
+    ]
+  },
+  {
+    "name": "color-picker",
+    "component": "ColorPickerIcon",
+    "category": "media",
+    "tags": [
+      "eyedropper",
+      "pick color",
+      "sample"
+    ]
+  },
+  {
+    "name": "pen-tool",
+    "component": "PenToolIcon",
+    "category": "media",
+    "tags": [
+      "vector",
+      "bezier",
+      "draw"
+    ]
+  },
+  {
+    "name": "shapes",
+    "component": "ShapesIcon",
+    "category": "media",
+    "tags": [
+      "circle",
+      "square",
+      "triangle"
+    ]
+  },
+  {
+    "name": "frame",
+    "component": "FrameIcon",
+    "category": "media",
+    "tags": [
+      "picture frame",
+      "border",
+      "canvas"
+    ]
+  },
+  {
+    "name": "sticker",
+    "component": "StickerIcon",
+    "category": "media",
+    "tags": [
+      "emoji",
+      "decal",
+      "label"
+    ]
+  },
+  {
+    "name": "gif",
+    "component": "GifIcon",
+    "category": "media",
+    "tags": [
+      "animation",
+      "meme",
+      "image"
+    ]
+  },
+  {
+    "name": "slideshow",
+    "component": "SlideshowIcon",
+    "category": "media",
+    "tags": [
+      "slides",
+      "presentation",
+      "carousel"
+    ]
+  },
+  {
+    "name": "live",
+    "component": "LiveIcon",
+    "category": "media",
+    "tags": [
+      "broadcast",
+      "on air",
+      "stream"
+    ]
+  },
+  {
+    "name": "screen-share",
+    "component": "ScreenShareIcon",
+    "category": "media",
+    "tags": [
+      "present",
+      "share screen",
+      "monitor"
+    ]
+  },
+  {
+    "name": "cast",
+    "component": "CastIcon",
+    "category": "media",
+    "tags": [
+      "chromecast",
+      "stream",
+      "tv"
+    ]
+  },
+  {
+    "name": "subtitles",
+    "component": "SubtitlesIcon",
+    "category": "media",
+    "tags": [
+      "captions",
+      "cc",
+      "text"
+    ]
+  },
+  {
+    "name": "equalizer",
+    "component": "EqualizerIcon",
+    "category": "media",
+    "tags": [
+      "levels",
+      "bars",
+      "mixer"
+    ]
+  },
+  {
+    "name": "waveform",
+    "component": "WaveformIcon",
+    "category": "media",
+    "tags": [
+      "audio",
+      "sound wave",
+      "voice"
+    ]
+  },
+  {
+    "name": "headset",
+    "component": "HeadsetIcon",
+    "category": "media",
+    "tags": [
+      "headphones",
+      "support",
+      "call"
+    ]
+  },
+  {
+    "name": "disc",
+    "component": "DiscIcon",
+    "category": "media",
+    "tags": [
+      "cd",
+      "dvd",
+      "record"
+    ]
+  },
+  {
+    "name": "wallet",
+    "component": "WalletIcon",
+    "category": "money",
+    "tags": [
+      "purse",
+      "money",
+      "balance"
+    ]
+  },
+  {
+    "name": "money",
+    "component": "MoneyIcon",
+    "category": "money",
+    "tags": [
+      "banknote",
+      "bill",
+      "cash"
+    ]
+  },
+  {
+    "name": "cash",
+    "component": "CashIcon",
+    "category": "money",
+    "tags": [
+      "banknotes",
+      "notes",
+      "money"
+    ]
+  },
+  {
+    "name": "coins",
+    "component": "CoinsIcon",
+    "category": "money",
+    "tags": [
+      "change",
+      "money",
+      "savings"
+    ]
+  },
+  {
+    "name": "coin",
+    "component": "CoinIcon",
+    "category": "money",
+    "tags": [
+      "token",
+      "money",
+      "cent"
+    ]
+  },
+  {
+    "name": "credit-card",
+    "component": "CreditCardIcon",
+    "category": "money",
+    "tags": [
+      "card",
+      "debit",
+      "payment"
+    ]
+  },
+  {
+    "name": "bank",
+    "component": "BankIcon",
+    "category": "money",
+    "tags": [
+      "building",
+      "finance",
+      "institution"
+    ]
+  },
+  {
+    "name": "piggy-bank",
+    "component": "PiggyBankIcon",
+    "category": "money",
+    "tags": [
+      "savings",
+      "save",
+      "pig"
+    ]
+  },
+  {
+    "name": "safe",
+    "component": "SafeIcon",
+    "category": "money",
+    "tags": [
+      "vault",
+      "secure",
+      "lockbox"
+    ]
+  },
+  {
+    "name": "currency-peso",
+    "component": "CurrencyPesoIcon",
+    "category": "money",
+    "tags": [
+      "peso",
+      "php",
+      "currency"
+    ]
+  },
+  {
+    "name": "currency-dollar",
+    "component": "CurrencyDollarIcon",
+    "category": "money",
+    "tags": [
+      "dollar",
+      "usd",
+      "currency"
+    ]
+  },
+  {
+    "name": "currency-euro",
+    "component": "CurrencyEuroIcon",
+    "category": "money",
+    "tags": [
+      "euro",
+      "eur",
+      "currency"
+    ]
+  },
+  {
+    "name": "currency-yen",
+    "component": "CurrencyYenIcon",
+    "category": "money",
+    "tags": [
+      "yen",
+      "jpy",
+      "currency"
+    ]
+  },
+  {
+    "name": "currency-pound",
+    "component": "CurrencyPoundIcon",
+    "category": "money",
+    "tags": [
+      "pound",
+      "gbp",
+      "currency"
+    ]
+  },
+  {
+    "name": "payment",
+    "component": "PaymentIcon",
+    "category": "money",
+    "tags": [
+      "pay",
+      "card",
+      "checkout"
+    ]
+  },
+  {
+    "name": "pay",
+    "component": "PayIcon",
+    "category": "money",
+    "tags": [
+      "give",
+      "hand",
+      "send money"
+    ]
+  },
+  {
+    "name": "payroll",
+    "component": "PayrollIcon",
+    "category": "money",
+    "tags": [
+      "wages",
+      "pay run",
+      "staff pay"
+    ]
+  },
+  {
+    "name": "salary",
+    "component": "SalaryIcon",
+    "category": "money",
+    "tags": [
+      "pay envelope",
+      "income",
+      "wage"
+    ]
+  },
+  {
+    "name": "bill",
+    "component": "BillIcon",
+    "category": "money",
+    "tags": [
+      "receipt",
+      "invoice",
+      "statement"
+    ]
+  },
+  {
+    "name": "bills",
+    "component": "BillsIcon",
+    "category": "money",
+    "tags": [
+      "receipts",
+      "invoices",
+      "payables"
+    ]
+  },
+  {
+    "name": "budget",
+    "component": "BudgetIcon",
+    "category": "money",
+    "tags": [
+      "allocation",
+      "plan",
+      "share"
+    ]
+  },
+  {
+    "name": "calculator",
+    "component": "CalculatorIcon",
+    "category": "money",
+    "tags": [
+      "compute",
+      "math",
+      "total"
+    ]
+  },
+  {
+    "name": "percent",
+    "component": "PercentIcon",
+    "category": "money",
+    "tags": [
+      "rate",
+      "ratio",
+      "interest"
+    ]
+  },
+  {
+    "name": "discount",
+    "component": "DiscountIcon",
+    "category": "money",
+    "tags": [
+      "sale",
+      "promo",
+      "markdown"
+    ]
+  },
+  {
+    "name": "price-tag",
+    "component": "PriceTagIcon",
+    "category": "money",
+    "tags": [
+      "price",
+      "label",
+      "cost"
+    ]
+  },
+  {
+    "name": "cash-register",
+    "component": "CashRegisterIcon",
+    "category": "money",
+    "tags": [
+      "till",
+      "checkout",
+      "store"
+    ]
+  },
+  {
+    "name": "atm",
+    "component": "AtmIcon",
+    "category": "money",
+    "tags": [
+      "cash machine",
+      "withdraw",
+      "bank"
+    ]
+  },
+  {
+    "name": "transfer",
+    "component": "TransferIcon",
+    "category": "money",
+    "tags": [
+      "send",
+      "move",
+      "wire"
+    ]
+  },
+  {
+    "name": "deposit",
+    "component": "DepositIcon",
+    "category": "money",
+    "tags": [
+      "put in",
+      "save",
+      "cash in"
+    ]
+  },
+  {
+    "name": "withdraw",
+    "component": "WithdrawIcon",
+    "category": "money",
+    "tags": [
+      "take out",
+      "cash out",
+      "payout"
+    ]
+  },
+  {
+    "name": "invest",
+    "component": "InvestIcon",
+    "category": "money",
+    "tags": [
+      "grow",
+      "returns",
+      "savings growth"
+    ]
+  },
+  {
+    "name": "chart-money",
+    "component": "ChartMoneyIcon",
+    "category": "money",
+    "tags": [
+      "revenue",
+      "earnings",
+      "finance chart"
+    ]
+  },
+  {
+    "name": "loan",
+    "component": "LoanIcon",
+    "category": "money",
+    "tags": [
+      "borrow",
+      "credit",
+      "debt"
+    ]
+  },
+  {
+    "name": "cash-advance",
+    "component": "CashAdvanceIcon",
+    "category": "money",
+    "tags": [
+      "advance",
+      "early pay",
+      "ca"
+    ]
+  },
+  {
+    "name": "tax",
+    "component": "TaxIcon",
+    "category": "money",
+    "tags": [
+      "vat",
+      "duty",
+      "levy"
+    ]
+  },
+  {
+    "name": "fee",
+    "component": "FeeIcon",
+    "category": "money",
+    "tags": [
+      "charge",
+      "cost",
+      "service fee"
+    ]
+  },
+  {
+    "name": "refund",
+    "component": "RefundIcon",
+    "category": "money",
+    "tags": [
+      "return",
+      "money back",
+      "reimburse"
+    ]
+  },
+  {
+    "name": "exchange",
+    "component": "ExchangeIcon",
+    "category": "money",
+    "tags": [
+      "convert",
+      "swap",
+      "forex"
+    ]
+  },
+  {
+    "name": "pos",
+    "component": "PosIcon",
+    "category": "money",
+    "tags": [
+      "card terminal",
+      "point of sale",
+      "swipe"
+    ]
+  },
+  {
+    "name": "qr-pay",
+    "component": "QrPayIcon",
+    "category": "money",
+    "tags": [
+      "qr code",
+      "scan to pay",
+      "e-wallet",
+      "pay"
+    ]
+  },
+  {
+    "name": "check-book",
+    "component": "CheckBookIcon",
+    "category": "money",
+    "tags": [
+      "cheque",
+      "check",
+      "checkbook"
+    ]
+  },
+  {
+    "name": "ledger",
+    "component": "LedgerIcon",
+    "category": "money",
+    "tags": [
+      "book",
+      "accounts",
+      "journal"
+    ]
+  },
+  {
+    "name": "audit",
+    "component": "AuditIcon",
+    "category": "money",
+    "tags": [
+      "review",
+      "inspect",
+      "check books"
+    ]
+  },
+  {
+    "name": "profit",
+    "component": "ProfitIcon",
+    "category": "money",
+    "tags": [
+      "gain",
+      "up",
+      "earnings"
+    ]
+  },
+  {
+    "name": "loss",
+    "component": "LossIcon",
+    "category": "money",
+    "tags": [
+      "down",
+      "deficit",
+      "decline"
+    ]
+  },
+  {
+    "name": "balance",
+    "component": "BalanceIcon",
+    "category": "money",
+    "tags": [
+      "scales",
+      "equity",
+      "reconcile"
+    ]
+  },
+  {
+    "name": "treasure",
+    "component": "TreasureIcon",
+    "category": "money",
+    "tags": [
+      "chest",
+      "reserve",
+      "riches"
+    ]
+  },
+  {
+    "name": "gift-card",
+    "component": "GiftCardIcon",
+    "category": "money",
+    "tags": [
+      "gift",
+      "present",
+      "store credit"
+    ]
+  },
+  {
+    "name": "voucher",
+    "component": "VoucherIcon",
+    "category": "money",
+    "tags": [
+      "coupon",
+      "ticket",
+      "promo code"
+    ]
+  },
+  {
+    "name": "petty-cash",
+    "component": "PettyCashIcon",
+    "category": "money",
+    "tags": [
+      "cash box",
+      "float",
+      "small cash"
+    ]
+  },
+  {
+    "name": "home",
+    "component": "HomeIcon",
+    "category": "navigation",
+    "tags": [
+      "house",
+      "dashboard",
+      "start"
+    ]
+  },
+  {
+    "name": "time-card",
+    "component": "TimeCardIcon",
+    "category": "navigation",
+    "tags": [
+      "dtr",
+      "attendance",
+      "timesheet"
+    ]
+  },
+  {
+    "name": "scan-qr",
+    "component": "ScanQrIcon",
+    "category": "navigation",
+    "tags": [
+      "scan",
+      "qr",
+      "code"
+    ]
+  },
+  {
+    "name": "clipboard",
+    "component": "ClipboardIcon",
+    "category": "navigation",
+    "tags": [
+      "report",
+      "notes",
+      "checklist"
+    ]
+  },
+  {
+    "name": "check-square",
+    "component": "CheckSquareIcon",
+    "category": "navigation",
+    "tags": [
+      "approve",
+      "done",
+      "confirm"
+    ]
+  },
+  {
+    "name": "buildings",
+    "component": "BuildingsIcon",
+    "category": "navigation",
+    "tags": [
+      "projects",
+      "city",
+      "office"
+    ]
+  },
+  {
+    "name": "hard-hat",
+    "component": "HardHatIcon",
+    "category": "navigation",
+    "tags": [
+      "worker",
+      "crew",
+      "safety"
+    ]
+  },
+  {
+    "name": "wrench",
+    "component": "WrenchIcon",
+    "category": "navigation",
+    "tags": [
+      "tools",
+      "repair",
+      "fix"
+    ]
+  },
+  {
+    "name": "gear",
+    "component": "GearIcon",
+    "category": "navigation",
+    "tags": [
+      "settings",
+      "cog",
+      "preferences"
+    ]
+  },
+  {
+    "name": "log-out",
+    "component": "LogOutIcon",
+    "category": "navigation",
+    "tags": [
+      "sign out",
+      "exit",
+      "leave"
+    ]
+  },
+  {
+    "name": "menu",
+    "component": "MenuIcon",
+    "category": "navigation",
+    "tags": [
+      "hamburger",
+      "navigation",
+      "open"
+    ]
+  },
+  {
+    "name": "menu-dots",
+    "component": "MenuDotsIcon",
+    "category": "navigation",
+    "tags": [
+      "more",
+      "options",
+      "ellipsis"
+    ]
+  },
+  {
+    "name": "menu-dots-vertical",
+    "component": "MenuDotsVerticalIcon",
+    "category": "navigation",
+    "tags": [
+      "more",
+      "options",
+      "kebab"
+    ]
+  },
+  {
+    "name": "grid",
+    "component": "GridIcon",
+    "category": "navigation",
+    "tags": [
+      "tiles",
+      "view",
+      "gallery"
+    ]
+  },
+  {
+    "name": "list",
+    "component": "ListIcon",
+    "category": "navigation",
+    "tags": [
+      "rows",
+      "view",
+      "bullets"
+    ]
+  },
+  {
+    "name": "search",
+    "component": "SearchIcon",
+    "category": "navigation",
+    "tags": [
+      "find",
+      "magnifier",
+      "look up"
+    ]
+  },
+  {
+    "name": "bell",
+    "component": "BellIcon",
+    "category": "navigation",
+    "tags": [
+      "notifications",
+      "alerts",
+      "reminder"
+    ]
+  },
+  {
+    "name": "bell-off",
+    "component": "BellOffIcon",
+    "category": "navigation",
+    "tags": [
+      "mute",
+      "silent",
+      "notifications off"
+    ]
+  },
+  {
+    "name": "user",
+    "component": "UserIcon",
+    "category": "navigation",
+    "tags": [
+      "person",
+      "profile",
+      "account"
+    ]
+  },
+  {
+    "name": "users",
+    "component": "UsersIcon",
+    "category": "navigation",
+    "tags": [
+      "people",
+      "team",
+      "group"
+    ]
+  },
+  {
+    "name": "log-in",
+    "component": "LogInIcon",
+    "category": "navigation",
+    "tags": [
+      "sign in",
+      "enter",
+      "login"
+    ]
+  },
+  {
+    "name": "sidebar",
+    "component": "SidebarIcon",
+    "category": "navigation",
+    "tags": [
+      "panel",
+      "drawer",
+      "layout"
+    ]
+  },
+  {
+    "name": "layout",
+    "component": "LayoutIcon",
+    "category": "navigation",
+    "tags": [
+      "template",
+      "columns",
+      "wireframe"
+    ]
+  },
+  {
+    "name": "dashboard",
+    "component": "DashboardIcon",
+    "category": "navigation",
+    "tags": [
+      "overview",
+      "widgets",
+      "panels"
+    ]
+  },
+  {
+    "name": "compass",
+    "component": "CompassIcon",
+    "category": "navigation",
+    "tags": [
+      "direction",
+      "navigate",
+      "north"
+    ]
+  },
+  {
+    "name": "bookmark",
+    "component": "BookmarkIcon",
+    "category": "navigation",
+    "tags": [
+      "save",
+      "saved",
+      "favorite"
+    ]
+  },
+  {
+    "name": "bookmarks",
+    "component": "BookmarksIcon",
+    "category": "navigation",
+    "tags": [
+      "saved",
+      "collection",
+      "library"
+    ]
+  },
+  {
+    "name": "heart",
+    "component": "HeartIcon",
+    "category": "navigation",
+    "tags": [
+      "like",
+      "love",
+      "favorite"
+    ]
+  },
+  {
+    "name": "star",
+    "component": "StarIcon",
+    "category": "navigation",
+    "tags": [
+      "favorite",
+      "rating",
+      "featured"
+    ]
+  },
+  {
+    "name": "flag",
+    "component": "FlagIcon",
+    "category": "navigation",
+    "tags": [
+      "report",
+      "mark",
+      "milestone"
+    ]
+  },
+  {
+    "name": "pin",
+    "component": "PinIcon",
+    "category": "navigation",
+    "tags": [
+      "location",
+      "place",
+      "marker"
+    ]
+  },
+  {
+    "name": "inbox",
+    "component": "InboxIcon",
+    "category": "navigation",
+    "tags": [
+      "messages",
+      "tray",
+      "received"
+    ]
+  },
+  {
+    "name": "filter",
+    "component": "FilterIcon",
+    "category": "navigation",
+    "tags": [
+      "funnel",
+      "refine",
+      "narrow"
+    ]
+  },
+  {
+    "name": "sliders",
+    "component": "SlidersIcon",
+    "category": "navigation",
+    "tags": [
+      "adjust",
+      "settings",
+      "controls"
+    ]
+  },
+  {
+    "name": "sort",
+    "component": "SortIcon",
+    "category": "navigation",
+    "tags": [
+      "order",
+      "arrange",
+      "up down"
+    ]
+  },
+  {
+    "name": "sort-up",
+    "component": "SortUpIcon",
+    "category": "navigation",
+    "tags": [
+      "ascending",
+      "order",
+      "a to z"
+    ]
+  },
+  {
+    "name": "sort-down",
+    "component": "SortDownIcon",
+    "category": "navigation",
+    "tags": [
+      "descending",
+      "order",
+      "z to a"
+    ]
+  },
+  {
+    "name": "apps",
+    "component": "AppsIcon",
+    "category": "navigation",
+    "tags": [
+      "launcher",
+      "modules",
+      "menu"
+    ]
+  },
+  {
+    "name": "layers",
+    "component": "LayersIcon",
+    "category": "navigation",
+    "tags": [
+      "stack",
+      "levels",
+      "overlay"
+    ]
+  },
+  {
+    "name": "explore",
+    "component": "ExploreIcon",
+    "category": "navigation",
+    "tags": [
+      "discover",
+      "binoculars",
+      "browse"
+    ]
+  },
+  {
+    "name": "history",
+    "component": "HistoryIcon",
+    "category": "navigation",
+    "tags": [
+      "recent",
+      "past",
+      "activity"
+    ]
+  },
+  {
+    "name": "help",
+    "component": "HelpIcon",
+    "category": "navigation",
+    "tags": [
+      "question",
+      "support",
+      "faq"
+    ]
+  },
+  {
+    "name": "info",
+    "component": "InfoIcon",
+    "category": "navigation",
+    "tags": [
+      "about",
+      "details",
+      "information"
+    ]
+  },
+  {
+    "name": "external-link",
+    "component": "ExternalLinkIcon",
+    "category": "navigation",
+    "tags": [
+      "open",
+      "new tab",
+      "link out"
+    ]
+  },
+  {
+    "name": "fullscreen",
+    "component": "FullscreenIcon",
+    "category": "navigation",
+    "tags": [
+      "expand",
+      "maximize",
+      "full screen"
+    ]
+  },
+  {
+    "name": "fullscreen-exit",
+    "component": "FullscreenExitIcon",
+    "category": "navigation",
+    "tags": [
+      "collapse",
+      "minimize",
+      "exit full screen"
+    ]
+  },
+  {
+    "name": "zoom-in",
+    "component": "ZoomInIcon",
+    "category": "navigation",
+    "tags": [
+      "magnify",
+      "enlarge",
+      "plus"
+    ]
+  },
+  {
+    "name": "zoom-out",
+    "component": "ZoomOutIcon",
+    "category": "navigation",
+    "tags": [
+      "shrink",
+      "reduce",
+      "minus"
+    ]
+  },
+  {
+    "name": "toggle-on",
+    "component": "ToggleOnIcon",
+    "category": "navigation",
+    "tags": [
+      "switch",
+      "enabled",
+      "on"
+    ]
+  },
+  {
+    "name": "toggle-off",
+    "component": "ToggleOffIcon",
+    "category": "navigation",
+    "tags": [
+      "switch",
+      "disabled",
+      "off"
+    ]
+  },
+  {
+    "name": "user-circle",
+    "component": "UserCircleIcon",
+    "category": "people",
+    "tags": [
+      "profile",
+      "account",
+      "avatar"
+    ]
+  },
+  {
+    "name": "user-square",
+    "component": "UserSquareIcon",
+    "category": "people",
+    "tags": [
+      "profile",
+      "account",
+      "avatar"
+    ]
+  },
+  {
+    "name": "user-check",
+    "component": "UserCheckIcon",
+    "category": "people",
+    "tags": [
+      "verified",
+      "approved",
+      "member"
+    ]
+  },
+  {
+    "name": "user-x",
+    "component": "UserXIcon",
+    "category": "people",
+    "tags": [
+      "remove",
+      "blocked",
+      "reject"
+    ]
+  },
+  {
+    "name": "user-plus",
+    "component": "UserPlusIcon",
+    "category": "people",
+    "tags": [
+      "add",
+      "invite",
+      "new member"
+    ]
+  },
+  {
+    "name": "user-minus",
+    "component": "UserMinusIcon",
+    "category": "people",
+    "tags": [
+      "remove",
+      "unfollow",
+      "delete"
+    ]
+  },
+  {
+    "name": "user-gear",
+    "component": "UserGearIcon",
+    "category": "people",
+    "tags": [
+      "account settings",
+      "profile",
+      "preferences"
+    ]
+  },
+  {
+    "name": "user-lock",
+    "component": "UserLockIcon",
+    "category": "people",
+    "tags": [
+      "private",
+      "secure",
+      "locked account"
+    ]
+  },
+  {
+    "name": "user-search",
+    "component": "UserSearchIcon",
+    "category": "people",
+    "tags": [
+      "find people",
+      "lookup",
+      "directory"
+    ]
+  },
+  {
+    "name": "user-clock",
+    "component": "UserClockIcon",
+    "category": "people",
+    "tags": [
+      "shift",
+      "attendance",
+      "pending"
+    ]
+  },
+  {
+    "name": "users-three",
+    "component": "UsersThreeIcon",
+    "category": "people",
+    "tags": [
+      "group",
+      "team",
+      "members"
+    ]
+  },
+  {
+    "name": "users-group",
+    "component": "UsersGroupIcon",
+    "category": "people",
+    "tags": [
+      "people",
+      "users",
+      "contacts"
+    ]
+  },
+  {
+    "name": "team",
+    "component": "TeamIcon",
+    "category": "people",
+    "tags": [
+      "crew",
+      "squad",
+      "department"
+    ]
+  },
+  {
+    "name": "crowd",
+    "component": "CrowdIcon",
+    "category": "people",
+    "tags": [
+      "audience",
+      "people",
+      "public"
+    ]
+  },
+  {
+    "name": "person-standing",
+    "component": "PersonStandingIcon",
+    "category": "people",
+    "tags": [
+      "person",
+      "human",
+      "figure"
+    ]
+  },
+  {
+    "name": "person-walking",
+    "component": "PersonWalkingIcon",
+    "category": "people",
+    "tags": [
+      "walk",
+      "pedestrian",
+      "commute"
+    ]
+  },
+  {
+    "name": "person-running",
+    "component": "PersonRunningIcon",
+    "category": "people",
+    "tags": [
+      "run",
+      "sport",
+      "exercise"
+    ]
+  },
+  {
+    "name": "person-waving",
+    "component": "PersonWavingIcon",
+    "category": "people",
+    "tags": [
+      "hello",
+      "greet",
+      "hi"
+    ]
+  },
+  {
+    "name": "person-sitting",
+    "component": "PersonSittingIcon",
+    "category": "people",
+    "tags": [
+      "seated",
+      "chair",
+      "desk"
+    ]
+  },
+  {
+    "name": "child",
+    "component": "ChildIcon",
+    "category": "people",
+    "tags": [
+      "kid",
+      "young",
+      "minor"
+    ]
+  },
+  {
+    "name": "baby",
+    "component": "BabyIcon",
+    "category": "people",
+    "tags": [
+      "infant",
+      "newborn",
+      "toddler"
+    ]
+  },
+  {
+    "name": "family",
+    "component": "FamilyIcon",
+    "category": "people",
+    "tags": [
+      "parents",
+      "household",
+      "kids"
+    ]
+  },
+  {
+    "name": "handshake",
+    "component": "HandshakeIcon",
+    "category": "people",
+    "tags": [
+      "deal",
+      "agreement",
+      "partner"
+    ]
+  },
+  {
+    "name": "hand-raised",
+    "component": "HandRaisedIcon",
+    "category": "people",
+    "tags": [
+      "stop",
+      "raise hand",
+      "question"
+    ]
+  },
+  {
+    "name": "hand-wave",
+    "component": "HandWaveIcon",
+    "category": "people",
+    "tags": [
+      "hello",
+      "hi",
+      "greet"
+    ]
+  },
+  {
+    "name": "hand-heart",
+    "component": "HandHeartIcon",
+    "category": "people",
+    "tags": [
+      "care",
+      "charity",
+      "donate"
+    ]
+  },
+  {
+    "name": "fist",
+    "component": "FistIcon",
+    "category": "people",
+    "tags": [
+      "power",
+      "strength",
+      "solidarity"
+    ]
+  },
+  {
+    "name": "face-happy",
+    "component": "FaceHappyIcon",
+    "category": "people",
+    "tags": [
+      "smile",
+      "glad",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-sad",
+    "component": "FaceSadIcon",
+    "category": "people",
+    "tags": [
+      "unhappy",
+      "frown",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-neutral",
+    "component": "FaceNeutralIcon",
+    "category": "people",
+    "tags": [
+      "meh",
+      "blank",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-wink",
+    "component": "FaceWinkIcon",
+    "category": "people",
+    "tags": [
+      "joke",
+      "playful",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-surprised",
+    "component": "FaceSurprisedIcon",
+    "category": "people",
+    "tags": [
+      "shock",
+      "wow",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-angry",
+    "component": "FaceAngryIcon",
+    "category": "people",
+    "tags": [
+      "mad",
+      "upset",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-love",
+    "component": "FaceLoveIcon",
+    "category": "people",
+    "tags": [
+      "heart eyes",
+      "adore",
+      "emoji"
+    ]
+  },
+  {
+    "name": "face-sleep",
+    "component": "FaceSleepIcon",
+    "category": "people",
+    "tags": [
+      "tired",
+      "sleepy",
+      "rest"
+    ]
+  },
+  {
+    "name": "worker",
+    "component": "WorkerIcon",
+    "category": "people",
+    "tags": [
+      "labourer",
+      "crew",
+      "construction"
+    ]
+  },
+  {
+    "name": "engineer",
+    "component": "EngineerIcon",
+    "category": "people",
+    "tags": [
+      "engineering",
+      "technical",
+      "site"
+    ]
+  },
+  {
+    "name": "architect",
+    "component": "ArchitectIcon",
+    "category": "people",
+    "tags": [
+      "design",
+      "drafting",
+      "plans"
+    ]
+  },
+  {
+    "name": "driver",
+    "component": "DriverIcon",
+    "category": "people",
+    "tags": [
+      "chauffeur",
+      "transport",
+      "vehicle"
+    ]
+  },
+  {
+    "name": "accountant",
+    "component": "AccountantIcon",
+    "category": "people",
+    "tags": [
+      "finance",
+      "bookkeeping",
+      "payroll"
+    ]
+  },
+  {
+    "name": "manager",
+    "component": "ManagerIcon",
+    "category": "people",
+    "tags": [
+      "boss",
+      "supervisor",
+      "lead"
+    ]
+  },
+  {
+    "name": "guard",
+    "component": "GuardIcon",
+    "category": "people",
+    "tags": [
+      "security",
+      "watchman",
+      "protection"
+    ]
+  },
+  {
+    "name": "doctor",
+    "component": "DoctorIcon",
+    "category": "people",
+    "tags": [
+      "medic",
+      "nurse",
+      "health"
+    ]
+  },
+  {
+    "name": "student",
+    "component": "StudentIcon",
+    "category": "people",
+    "tags": [
+      "graduate",
+      "school",
+      "learner"
+    ]
+  },
+  {
+    "name": "teacher",
+    "component": "TeacherIcon",
+    "category": "people",
+    "tags": [
+      "class",
+      "lesson",
+      "trainer"
+    ]
+  },
+  {
+    "name": "chef",
+    "component": "ChefIcon",
+    "category": "people",
+    "tags": [
+      "cook",
+      "kitchen",
+      "food"
+    ]
+  },
+  {
+    "name": "farmer",
+    "component": "FarmerIcon",
+    "category": "people",
+    "tags": [
+      "agriculture",
+      "grower",
+      "field"
+    ]
+  },
+  {
+    "name": "pilot",
+    "component": "PilotIcon",
+    "category": "people",
+    "tags": [
+      "aviation",
+      "captain",
+      "flight"
+    ]
+  },
+  {
+    "name": "user-id",
+    "component": "UserIdIcon",
+    "category": "people",
+    "tags": [
+      "id card",
+      "badge",
+      "identity"
+    ]
+  },
+  {
+    "name": "org-chart",
+    "component": "OrgChartIcon",
+    "category": "people",
+    "tags": [
+      "hierarchy",
+      "structure",
+      "reporting"
+    ]
+  },
+  {
+    "name": "shield",
+    "component": "ShieldIcon",
+    "category": "safety",
+    "tags": [
+      "protection",
+      "secure",
+      "guard"
+    ]
+  },
+  {
+    "name": "shield-check",
+    "component": "ShieldCheckIcon",
+    "category": "safety",
+    "tags": [
+      "safe",
+      "verified",
+      "protected"
+    ]
+  },
+  {
+    "name": "shield-x",
+    "component": "ShieldXIcon",
+    "category": "safety",
+    "tags": [
+      "unsafe",
+      "unprotected",
+      "blocked"
+    ]
+  },
+  {
+    "name": "shield-alert",
+    "component": "ShieldAlertIcon",
+    "category": "safety",
+    "tags": [
+      "risk",
+      "warning",
+      "protection"
+    ]
+  },
+  {
+    "name": "shield-lock",
+    "component": "ShieldLockIcon",
+    "category": "safety",
+    "tags": [
+      "secure",
+      "locked",
+      "private"
+    ]
+  },
+  {
+    "name": "warning",
+    "component": "WarningIcon",
+    "category": "safety",
+    "tags": [
+      "caution",
+      "triangle",
+      "attention"
+    ]
+  },
+  {
+    "name": "alert",
+    "component": "AlertIcon",
+    "category": "safety",
+    "tags": [
+      "notice",
+      "attention",
+      "important"
+    ]
+  },
+  {
+    "name": "alert-circle",
+    "component": "AlertCircleIcon",
+    "category": "safety",
+    "tags": [
+      "error",
+      "attention",
+      "info"
+    ]
+  },
+  {
+    "name": "alert-octagon",
+    "component": "AlertOctagonIcon",
+    "category": "safety",
+    "tags": [
+      "error",
+      "stop",
+      "critical"
+    ]
+  },
+  {
+    "name": "danger",
+    "component": "DangerIcon",
+    "category": "safety",
+    "tags": [
+      "skull",
+      "deadly",
+      "fatal"
+    ]
+  },
+  {
+    "name": "first-aid",
+    "component": "FirstAidIcon",
+    "category": "safety",
+    "tags": [
+      "medical",
+      "cross",
+      "health"
+    ]
+  },
+  {
+    "name": "medical-kit",
+    "component": "MedicalKitIcon",
+    "category": "safety",
+    "tags": [
+      "first aid",
+      "bag",
+      "emergency"
+    ]
+  },
+  {
+    "name": "pill",
+    "component": "PillIcon",
+    "category": "safety",
+    "tags": [
+      "medicine",
+      "capsule",
+      "drug"
+    ]
+  },
+  {
+    "name": "syringe",
+    "component": "SyringeIcon",
+    "category": "safety",
+    "tags": [
+      "injection",
+      "vaccine",
+      "needle"
+    ]
+  },
+  {
+    "name": "stethoscope",
+    "component": "StethoscopeIcon",
+    "category": "safety",
+    "tags": [
+      "doctor",
+      "checkup",
+      "medical"
+    ]
+  },
+  {
+    "name": "heart-pulse",
+    "component": "HeartPulseIcon",
+    "category": "safety",
+    "tags": [
+      "health",
+      "heartbeat",
+      "vital"
+    ]
+  },
+  {
+    "name": "thermometer-body",
+    "component": "ThermometerBodyIcon",
+    "category": "safety",
+    "tags": [
+      "fever",
+      "temperature",
+      "health"
+    ]
+  },
+  {
+    "name": "bandage",
+    "component": "BandageIcon",
+    "category": "safety",
+    "tags": [
+      "plaster",
+      "wound",
+      "first aid"
+    ]
+  },
+  {
+    "name": "hospital-cross",
+    "component": "HospitalCrossIcon",
+    "category": "safety",
+    "tags": [
+      "hospital",
+      "medical",
+      "clinic"
+    ]
+  },
+  {
+    "name": "wheelchair",
+    "component": "WheelchairIcon",
+    "category": "safety",
+    "tags": [
+      "accessible",
+      "disabled",
+      "mobility"
+    ]
+  },
+  {
+    "name": "fire-extinguisher",
+    "component": "FireExtinguisherIcon",
+    "category": "safety",
+    "tags": [
+      "fire",
+      "extinguish",
+      "emergency"
+    ]
+  },
+  {
+    "name": "fire-alarm",
+    "component": "FireAlarmIcon",
+    "category": "safety",
+    "tags": [
+      "fire",
+      "alarm",
+      "pull station"
+    ]
+  },
+  {
+    "name": "smoke-detector",
+    "component": "SmokeDetectorIcon",
+    "category": "safety",
+    "tags": [
+      "smoke",
+      "sensor",
+      "alarm"
+    ]
+  },
+  {
+    "name": "emergency-exit",
+    "component": "EmergencyExitIcon",
+    "category": "safety",
+    "tags": [
+      "exit",
+      "door",
+      "escape"
+    ]
+  },
+  {
+    "name": "evacuation",
+    "component": "EvacuationIcon",
+    "category": "safety",
+    "tags": [
+      "run",
+      "escape",
+      "evacuate"
+    ]
+  },
+  {
+    "name": "siren",
+    "component": "SirenIcon",
+    "category": "safety",
+    "tags": [
+      "emergency",
+      "beacon",
+      "alarm light"
+    ]
+  },
+  {
+    "name": "helmet",
+    "component": "HelmetIcon",
+    "category": "safety",
+    "tags": [
+      "head protection",
+      "safety",
+      "gear"
+    ]
+  },
+  {
+    "name": "harness",
+    "component": "HarnessIcon",
+    "category": "safety",
+    "tags": [
+      "fall protection",
+      "straps",
+      "body harness"
+    ]
+  },
+  {
+    "name": "hazard",
+    "component": "HazardIcon",
+    "category": "safety",
+    "tags": [
+      "stripes",
+      "danger zone",
+      "caution"
+    ]
+  },
+  {
+    "name": "biohazard",
+    "component": "BiohazardIcon",
+    "category": "safety",
+    "tags": [
+      "biological",
+      "infection",
+      "virus"
+    ]
+  },
+  {
+    "name": "radiation",
+    "component": "RadiationIcon",
+    "category": "safety",
+    "tags": [
+      "nuclear",
+      "radioactive",
+      "trefoil"
+    ]
+  },
+  {
+    "name": "toxic",
+    "component": "ToxicIcon",
+    "category": "safety",
+    "tags": [
+      "poison",
+      "chemical",
+      "bottle"
+    ]
+  },
+  {
+    "name": "flammable",
+    "component": "FlammableIcon",
+    "category": "safety",
+    "tags": [
+      "fire",
+      "combustible",
+      "ghs"
+    ]
+  },
+  {
+    "name": "electric-hazard",
+    "component": "ElectricHazardIcon",
+    "category": "safety",
+    "tags": [
+      "electricity",
+      "high voltage",
+      "shock"
+    ]
+  },
+  {
+    "name": "no-entry",
+    "component": "NoEntryIcon",
+    "category": "safety",
+    "tags": [
+      "prohibited",
+      "forbidden",
+      "blocked"
+    ]
+  },
+  {
+    "name": "stop-sign",
+    "component": "StopSignIcon",
+    "category": "safety",
+    "tags": [
+      "stop",
+      "halt",
+      "traffic"
+    ]
+  },
+  {
+    "name": "caution-tape",
+    "component": "CautionTapeIcon",
+    "category": "safety",
+    "tags": [
+      "barrier",
+      "cordon",
+      "restricted"
+    ]
+  },
+  {
+    "name": "inspection",
+    "component": "InspectionIcon",
+    "category": "safety",
+    "tags": [
+      "audit",
+      "check",
+      "review"
+    ]
+  },
+  {
+    "name": "incident",
+    "component": "IncidentIcon",
+    "category": "safety",
+    "tags": [
+      "report",
+      "accident",
+      "issue"
+    ]
+  },
+  {
+    "name": "injury",
+    "component": "InjuryIcon",
+    "category": "safety",
+    "tags": [
+      "broken bone",
+      "fracture",
+      "hurt"
+    ]
+  },
+  {
+    "name": "eye-wash",
+    "component": "EyeWashIcon",
+    "category": "safety",
+    "tags": [
+      "eye",
+      "rinse",
+      "station"
+    ]
+  },
+  {
+    "name": "fall-arrest",
+    "component": "FallArrestIcon",
+    "category": "safety",
+    "tags": [
+      "anchor",
+      "carabiner",
+      "lanyard"
+    ]
+  },
+  {
+    "name": "lockout",
+    "component": "LockoutIcon",
+    "category": "safety",
+    "tags": [
+      "loto",
+      "padlock",
+      "isolate"
+    ]
+  },
+  {
+    "name": "permit",
+    "component": "PermitIcon",
+    "category": "safety",
+    "tags": [
+      "licence",
+      "approval",
+      "certificate"
+    ]
+  },
+  {
+    "name": "checklist-safety",
+    "component": "ChecklistSafetyIcon",
+    "category": "safety",
+    "tags": [
+      "checklist",
+      "audit",
+      "compliance"
+    ]
+  },
+  {
+    "name": "toolbox-talk",
+    "component": "ToolboxTalkIcon",
+    "category": "safety",
+    "tags": [
+      "meeting",
+      "briefing",
+      "huddle"
+    ]
+  },
+  {
+    "name": "ppe",
+    "component": "PpeIcon",
+    "category": "safety",
+    "tags": [
+      "vest",
+      "hi-vis",
+      "protective gear"
+    ]
+  },
+  {
+    "name": "lifebuoy",
+    "component": "LifebuoyIcon",
+    "category": "safety",
+    "tags": [
+      "life ring",
+      "rescue",
+      "help"
+    ]
+  },
+  {
+    "name": "dust-mask",
+    "component": "DustMaskIcon",
+    "category": "safety",
+    "tags": [
+      "respirator",
+      "face mask",
+      "n95"
+    ]
+  },
+  {
+    "name": "safety-sign",
+    "component": "SafetySignIcon",
+    "category": "safety",
+    "tags": [
+      "signboard",
+      "notice",
+      "site sign"
+    ]
+  },
+  {
+    "name": "key",
+    "component": "KeyIcon",
+    "category": "security",
+    "tags": [
+      "key",
+      "unlock",
+      "access"
+    ]
+  },
+  {
+    "name": "keys",
+    "component": "KeysIcon",
+    "category": "security",
+    "tags": [
+      "keys",
+      "keyring",
+      "spare"
+    ]
+  },
+  {
+    "name": "key-round",
+    "component": "KeyRoundIcon",
+    "category": "security",
+    "tags": [
+      "key",
+      "round",
+      "door key"
+    ]
+  },
+  {
+    "name": "padlock",
+    "component": "PadlockIcon",
+    "category": "security",
+    "tags": [
+      "lock",
+      "locked",
+      "secure"
+    ]
+  },
+  {
+    "name": "padlock-open",
+    "component": "PadlockOpenIcon",
+    "category": "security",
+    "tags": [
+      "unlock",
+      "unlocked",
+      "open"
+    ]
+  },
+  {
+    "name": "password",
+    "component": "PasswordIcon",
+    "category": "security",
+    "tags": [
+      "password",
+      "hidden",
+      "field"
+    ]
+  },
+  {
+    "name": "pin-code",
+    "component": "PinCodeIcon",
+    "category": "security",
+    "tags": [
+      "pin",
+      "keypad",
+      "code"
+    ]
+  },
+  {
+    "name": "otp",
+    "component": "OtpIcon",
+    "category": "security",
+    "tags": [
+      "one-time code",
+      "sms code",
+      "verify"
+    ]
+  },
+  {
+    "name": "two-factor",
+    "component": "TwoFactorIcon",
+    "category": "security",
+    "tags": [
+      "2fa",
+      "mfa",
+      "phone check"
+    ]
+  },
+  {
+    "name": "passkey",
+    "component": "PasskeyIcon",
+    "category": "security",
+    "tags": [
+      "passkey",
+      "user key",
+      "sign in"
+    ]
+  },
+  {
+    "name": "login-secure",
+    "component": "LoginSecureIcon",
+    "category": "security",
+    "tags": [
+      "secure login",
+      "sign in",
+      "enter"
+    ]
+  },
+  {
+    "name": "user-shield",
+    "component": "UserShieldIcon",
+    "category": "security",
+    "tags": [
+      "protected user",
+      "account security",
+      "guard"
+    ]
+  },
+  {
+    "name": "vault",
+    "component": "VaultIcon",
+    "category": "security",
+    "tags": [
+      "vault",
+      "bank",
+      "strongroom"
+    ]
+  },
+  {
+    "name": "safe-box",
+    "component": "SafeBoxIcon",
+    "category": "security",
+    "tags": [
+      "safe",
+      "strongbox",
+      "deposit"
+    ]
+  },
+  {
+    "name": "badge-check",
+    "component": "BadgeCheckIcon",
+    "category": "security",
+    "tags": [
+      "badge",
+      "approved",
+      "quality"
+    ]
+  },
+  {
+    "name": "verified",
+    "component": "VerifiedIcon",
+    "category": "security",
+    "tags": [
+      "verified",
+      "trusted",
+      "shield check"
+    ]
+  },
+  {
+    "name": "certificate-check",
+    "component": "CertificateCheckIcon",
+    "category": "security",
+    "tags": [
+      "certificate",
+      "diploma",
+      "accredited"
+    ]
+  },
+  {
+    "name": "id-badge",
+    "component": "IdBadgeIcon",
+    "category": "security",
+    "tags": [
+      "id",
+      "staff badge",
+      "lanyard"
+    ]
+  },
+  {
+    "name": "access-card",
+    "component": "AccessCardIcon",
+    "category": "security",
+    "tags": [
+      "access card",
+      "employee card",
+      "pass"
+    ]
+  },
+  {
+    "name": "keycard",
+    "component": "KeycardIcon",
+    "category": "security",
+    "tags": [
+      "keycard",
+      "contactless",
+      "hotel key"
+    ]
+  },
+  {
+    "name": "door-lock",
+    "component": "DoorLockIcon",
+    "category": "security",
+    "tags": [
+      "door",
+      "lock",
+      "entry"
+    ]
+  },
+  {
+    "name": "camera-security",
+    "component": "CameraSecurityIcon",
+    "category": "security",
+    "tags": [
+      "cctv",
+      "surveillance",
+      "camera"
+    ]
+  },
+  {
+    "name": "alarm-security",
+    "component": "AlarmSecurityIcon",
+    "category": "security",
+    "tags": [
+      "alarm",
+      "siren",
+      "intruder"
+    ]
+  },
+  {
+    "name": "spy",
+    "component": "SpyIcon",
+    "category": "security",
+    "tags": [
+      "spy",
+      "agent",
+      "undercover"
+    ]
+  },
+  {
+    "name": "incognito",
+    "component": "IncognitoIcon",
+    "category": "security",
+    "tags": [
+      "incognito",
+      "anonymous",
+      "mask"
+    ]
+  },
+  {
+    "name": "privacy",
+    "component": "PrivacyIcon",
+    "category": "security",
+    "tags": [
+      "privacy",
+      "hidden",
+      "eye off"
+    ]
+  },
+  {
+    "name": "eye-scan",
+    "component": "EyeScanIcon",
+    "category": "security",
+    "tags": [
+      "iris scan",
+      "biometric",
+      "eye"
+    ]
+  },
+  {
+    "name": "face-scan",
+    "component": "FaceScanIcon",
+    "category": "security",
+    "tags": [
+      "face id",
+      "biometric",
+      "face"
+    ]
+  },
+  {
+    "name": "fingerprint-scan",
+    "component": "FingerprintScanIcon",
+    "category": "security",
+    "tags": [
+      "fingerprint",
+      "touch id",
+      "biometric"
+    ]
+  },
+  {
+    "name": "retina",
+    "component": "RetinaIcon",
+    "category": "security",
+    "tags": [
+      "retina",
+      "iris",
+      "eye scan"
+    ]
+  },
+  {
+    "name": "bug",
+    "component": "BugIcon",
+    "category": "security",
+    "tags": [
+      "bug",
+      "defect",
+      "vulnerability"
+    ]
+  },
+  {
+    "name": "virus",
+    "component": "VirusIcon",
+    "category": "security",
+    "tags": [
+      "virus",
+      "malware",
+      "infection"
+    ]
+  },
+  {
+    "name": "firewall",
+    "component": "FirewallIcon",
+    "category": "security",
+    "tags": [
+      "firewall",
+      "wall",
+      "network block"
+    ]
+  },
+  {
+    "name": "encrypted",
+    "component": "EncryptedIcon",
+    "category": "security",
+    "tags": [
+      "encrypted",
+      "cipher",
+      "locked data"
+    ]
+  },
+  {
+    "name": "decrypted",
+    "component": "DecryptedIcon",
+    "category": "security",
+    "tags": [
+      "decrypted",
+      "plain text",
+      "unlocked data"
+    ]
+  },
+  {
+    "name": "shield-key",
+    "component": "ShieldKeyIcon",
+    "category": "security",
+    "tags": [
+      "shield key",
+      "protected key",
+      "credentials"
+    ]
+  },
+  {
+    "name": "lock-clock",
+    "component": "LockClockIcon",
+    "category": "security",
+    "tags": [
+      "auto lock",
+      "timeout",
+      "locked until"
+    ]
+  },
+  {
+    "name": "lock-reset",
+    "component": "LockResetIcon",
+    "category": "security",
+    "tags": [
+      "reset password",
+      "unlock again",
+      "recover"
+    ]
+  },
+  {
+    "name": "session",
+    "component": "SessionIcon",
+    "category": "security",
+    "tags": [
+      "session",
+      "timer",
+      "time limit"
+    ]
+  },
+  {
+    "name": "token",
+    "component": "TokenIcon",
+    "category": "security",
+    "tags": [
+      "token",
+      "access token",
+      "jwt"
+    ]
+  },
+  {
+    "name": "api-key",
+    "component": "ApiKeyIcon",
+    "category": "security",
+    "tags": [
+      "api key",
+      "developer",
+      "secret"
+    ]
+  },
+  {
+    "name": "audit-log",
+    "component": "AuditLogIcon",
+    "category": "security",
+    "tags": [
+      "audit",
+      "log",
+      "review"
+    ]
+  },
+  {
+    "name": "permission",
+    "component": "PermissionIcon",
+    "category": "security",
+    "tags": [
+      "permissions",
+      "allow",
+      "deny"
+    ]
+  },
+  {
+    "name": "role",
+    "component": "RoleIcon",
+    "category": "security",
+    "tags": [
+      "role",
+      "profile",
+      "position"
+    ]
+  },
+  {
+    "name": "admin",
+    "component": "AdminIcon",
+    "category": "security",
+    "tags": [
+      "admin",
+      "administrator",
+      "manager"
+    ]
+  },
+  {
+    "name": "superadmin",
+    "component": "SuperadminIcon",
+    "category": "security",
+    "tags": [
+      "super admin",
+      "owner",
+      "crown"
+    ]
+  },
+  {
+    "name": "guest",
+    "component": "GuestIcon",
+    "category": "security",
+    "tags": [
+      "guest",
+      "visitor",
+      "unknown user"
+    ]
+  },
+  {
+    "name": "banned",
+    "component": "BannedIcon",
+    "category": "security",
+    "tags": [
+      "banned",
+      "blocked",
+      "forbidden"
+    ]
+  },
+  {
+    "name": "report-abuse",
+    "component": "ReportAbuseIcon",
+    "category": "security",
+    "tags": [
+      "report",
+      "flag abuse",
+      "complaint"
+    ]
+  },
+  {
+    "name": "secure-file",
+    "component": "SecureFileIcon",
+    "category": "security",
+    "tags": [
+      "secure file",
+      "protected document",
+      "confidential"
+    ]
+  },
+  {
+    "name": "clock",
+    "component": "ClockIcon",
+    "category": "time",
+    "tags": [
+      "time",
+      "hour",
+      "watch"
+    ]
+  },
+  {
+    "name": "alarm",
+    "component": "AlarmIcon",
+    "category": "time",
+    "tags": [
+      "alarm clock",
+      "wake",
+      "ring"
+    ]
+  },
+  {
+    "name": "stopwatch",
+    "component": "StopwatchIcon",
+    "category": "time",
+    "tags": [
+      "lap",
+      "race",
+      "measure"
+    ]
+  },
+  {
+    "name": "timer",
+    "component": "TimerIcon",
+    "category": "time",
+    "tags": [
+      "countdown",
+      "minutes",
+      "kitchen"
+    ]
+  },
+  {
+    "name": "hourglass",
+    "component": "HourglassIcon",
+    "category": "time",
+    "tags": [
+      "sand",
+      "wait",
+      "loading"
+    ]
+  },
+  {
+    "name": "calendar",
+    "component": "CalendarIcon",
+    "category": "time",
+    "tags": [
+      "date",
+      "month",
+      "plan"
+    ]
+  },
+  {
+    "name": "calendar-plus",
+    "component": "CalendarPlusIcon",
+    "category": "time",
+    "tags": [
+      "add event",
+      "new date"
+    ]
+  },
+  {
+    "name": "calendar-minus",
+    "component": "CalendarMinusIcon",
+    "category": "time",
+    "tags": [
+      "remove event",
+      "date"
+    ]
+  },
+  {
+    "name": "calendar-check",
+    "component": "CalendarCheckIcon",
+    "category": "time",
+    "tags": [
+      "confirmed",
+      "booked",
+      "date"
+    ]
+  },
+  {
+    "name": "calendar-x",
+    "component": "CalendarXIcon",
+    "category": "time",
+    "tags": [
+      "cancelled",
+      "absent",
+      "date"
+    ]
+  },
+  {
+    "name": "calendar-days",
+    "component": "CalendarDaysIcon",
+    "category": "time",
+    "tags": [
+      "month",
+      "days",
+      "grid"
+    ]
+  },
+  {
+    "name": "calendar-week",
+    "component": "CalendarWeekIcon",
+    "category": "time",
+    "tags": [
+      "week",
+      "row",
+      "range"
+    ]
+  },
+  {
+    "name": "calendar-clock",
+    "component": "CalendarClockIcon",
+    "category": "time",
+    "tags": [
+      "schedule",
+      "appointment",
+      "time"
+    ]
+  },
+  {
+    "name": "calendar-heart",
+    "component": "CalendarHeartIcon",
+    "category": "time",
+    "tags": [
+      "date",
+      "favourite",
+      "love"
+    ]
+  },
+  {
+    "name": "calendar-star",
+    "component": "CalendarStarIcon",
+    "category": "time",
+    "tags": [
+      "special",
+      "important",
+      "date"
+    ]
+  },
+  {
+    "name": "calendar-search",
+    "component": "CalendarSearchIcon",
+    "category": "time",
+    "tags": [
+      "find date",
+      "lookup"
+    ]
+  },
+  {
+    "name": "calendar-edit",
+    "component": "CalendarEditIcon",
+    "category": "time",
+    "tags": [
+      "reschedule",
+      "change date"
+    ]
+  },
+  {
+    "name": "calendar-range",
+    "component": "CalendarRangeIcon",
+    "category": "time",
+    "tags": [
+      "from to",
+      "period",
+      "dates"
+    ]
+  },
+  {
+    "name": "schedule",
+    "component": "ScheduleIcon",
+    "category": "time",
+    "tags": [
+      "roster",
+      "timetable",
+      "plan"
+    ]
+  },
+  {
+    "name": "clock-in",
+    "component": "ClockInIcon",
+    "category": "time",
+    "tags": [
+      "time in",
+      "start",
+      "punch in"
+    ]
+  },
+  {
+    "name": "clock-out",
+    "component": "ClockOutIcon",
+    "category": "time",
+    "tags": [
+      "time out",
+      "end",
+      "punch out"
+    ]
+  },
+  {
+    "name": "clock-history",
+    "component": "ClockHistoryIcon",
+    "category": "time",
+    "tags": [
+      "recent",
+      "past",
+      "log"
+    ]
+  },
+  {
+    "name": "clock-plus",
+    "component": "ClockPlusIcon",
+    "category": "time",
+    "tags": [
+      "add time",
+      "extend"
+    ]
+  },
+  {
+    "name": "clock-check",
+    "component": "ClockCheckIcon",
+    "category": "time",
+    "tags": [
+      "on time",
+      "approved",
+      "done"
+    ]
+  },
+  {
+    "name": "clock-pause",
+    "component": "ClockPauseIcon",
+    "category": "time",
+    "tags": [
+      "break",
+      "paused",
+      "hold"
+    ]
+  },
+  {
+    "name": "overtime",
+    "component": "OvertimeIcon",
+    "category": "time",
+    "tags": [
+      "extra hours",
+      "ot",
+      "late"
+    ]
+  },
+  {
+    "name": "shift",
+    "component": "ShiftIcon",
+    "category": "time",
+    "tags": [
+      "day night",
+      "rotation",
+      "roster"
+    ]
+  },
+  {
+    "name": "day",
+    "component": "DayIcon",
+    "category": "time",
+    "tags": [
+      "sun",
+      "daytime",
+      "light"
+    ]
+  },
+  {
+    "name": "night",
+    "component": "NightIcon",
+    "category": "time",
+    "tags": [
+      "moon",
+      "evening",
+      "dark"
+    ]
+  },
+  {
+    "name": "sunrise",
+    "component": "SunriseIcon",
+    "category": "time",
+    "tags": [
+      "morning",
+      "dawn",
+      "early"
+    ]
+  },
+  {
+    "name": "sunset",
+    "component": "SunsetIcon",
+    "category": "time",
+    "tags": [
+      "evening",
+      "dusk",
+      "late"
+    ]
+  },
+  {
+    "name": "watch",
+    "component": "WatchIcon",
+    "category": "time",
+    "tags": [
+      "wristwatch",
+      "time"
+    ]
+  },
+  {
+    "name": "smartwatch",
+    "component": "SmartwatchIcon",
+    "category": "time",
+    "tags": [
+      "wearable",
+      "fitness",
+      "device"
+    ]
+  },
+  {
+    "name": "metronome",
+    "component": "MetronomeIcon",
+    "category": "time",
+    "tags": [
+      "tempo",
+      "beat",
+      "rhythm"
+    ]
+  },
+  {
+    "name": "event",
+    "component": "EventIcon",
+    "category": "time",
+    "tags": [
+      "occasion",
+      "meeting",
+      "date"
+    ]
+  },
+  {
+    "name": "deadline",
+    "component": "DeadlineIcon",
+    "category": "time",
+    "tags": [
+      "due",
+      "late",
+      "urgent"
+    ]
+  },
+  {
+    "name": "anniversary",
+    "component": "AnniversaryIcon",
+    "category": "time",
+    "tags": [
+      "ring",
+      "wedding",
+      "years"
+    ]
+  },
+  {
+    "name": "birthday",
+    "component": "BirthdayIcon",
+    "category": "time",
+    "tags": [
+      "cake",
+      "party",
+      "celebrate"
+    ]
+  },
+  {
+    "name": "holiday",
+    "component": "HolidayIcon",
+    "category": "time",
+    "tags": [
+      "vacation",
+      "beach",
+      "leave"
+    ]
+  },
+  {
+    "name": "weekend",
+    "component": "WeekendIcon",
+    "category": "time",
+    "tags": [
+      "saturday",
+      "sunday",
+      "rest"
+    ]
+  },
+  {
+    "name": "today",
+    "component": "TodayIcon",
+    "category": "time",
+    "tags": [
+      "now",
+      "current day",
+      "date"
+    ]
+  },
+  {
+    "name": "tomorrow",
+    "component": "TomorrowIcon",
+    "category": "time",
+    "tags": [
+      "next day",
+      "forward",
+      "date"
+    ]
+  },
+  {
+    "name": "yesterday",
+    "component": "YesterdayIcon",
+    "category": "time",
+    "tags": [
+      "previous day",
+      "back",
+      "date"
+    ]
+  },
+  {
+    "name": "agenda",
+    "component": "AgendaIcon",
+    "category": "time",
+    "tags": [
+      "list",
+      "items",
+      "meeting"
+    ]
+  },
+  {
+    "name": "planner",
+    "component": "PlannerIcon",
+    "category": "time",
+    "tags": [
+      "notebook",
+      "diary",
+      "organizer"
+    ]
+  },
+  {
+    "name": "countdown",
+    "component": "CountdownIcon",
+    "category": "time",
+    "tags": [
+      "remaining",
+      "progress",
+      "time left"
+    ]
+  },
+  {
+    "name": "snooze",
+    "component": "SnoozeIcon",
+    "category": "time",
+    "tags": [
+      "sleep",
+      "later",
+      "alarm"
+    ]
+  },
+  {
+    "name": "time-zone",
+    "component": "TimeZoneIcon",
+    "category": "time",
+    "tags": [
+      "world clock",
+      "global",
+      "region"
+    ]
+  },
+  {
+    "name": "timeline",
+    "component": "TimelineIcon",
+    "category": "time",
+    "tags": [
+      "history",
+      "steps",
+      "milestones"
+    ]
+  },
+  {
+    "name": "pace",
+    "component": "PaceIcon",
+    "category": "time",
+    "tags": [
+      "speed",
+      "tempo",
+      "gauge"
+    ]
+  },
+  {
+    "name": "car",
+    "component": "CarIcon",
+    "category": "transport",
+    "tags": [
+      "auto",
+      "vehicle",
+      "drive"
+    ]
+  },
+  {
+    "name": "car-front",
+    "component": "CarFrontIcon",
+    "category": "transport",
+    "tags": [
+      "auto",
+      "vehicle",
+      "front"
+    ]
+  },
+  {
+    "name": "truck",
+    "component": "TruckIcon",
+    "category": "transport",
+    "tags": [
+      "lorry",
+      "freight",
+      "shipping"
+    ]
+  },
+  {
+    "name": "pickup",
+    "component": "PickupIcon",
+    "category": "transport",
+    "tags": [
+      "pickup truck",
+      "utility",
+      "vehicle"
+    ]
+  },
+  {
+    "name": "van",
+    "component": "VanIcon",
+    "category": "transport",
+    "tags": [
+      "minivan",
+      "delivery",
+      "vehicle"
+    ]
+  },
+  {
+    "name": "bus",
+    "component": "BusIcon",
+    "category": "transport",
+    "tags": [
+      "coach",
+      "public transport",
+      "transit"
+    ]
+  },
+  {
+    "name": "taxi",
+    "component": "TaxiIcon",
+    "category": "transport",
+    "tags": [
+      "cab",
+      "ride",
+      "hire"
+    ]
+  },
+  {
+    "name": "motorcycle",
+    "component": "MotorcycleIcon",
+    "category": "transport",
+    "tags": [
+      "motorbike",
+      "bike",
+      "rider"
+    ]
+  },
+  {
+    "name": "scooter",
+    "component": "ScooterIcon",
+    "category": "transport",
+    "tags": [
+      "kick scooter",
+      "ride",
+      "commute"
+    ]
+  },
+  {
+    "name": "bicycle",
+    "component": "BicycleIcon",
+    "category": "transport",
+    "tags": [
+      "bike",
+      "cycle",
+      "ride"
+    ]
+  },
+  {
+    "name": "train",
+    "component": "TrainIcon",
+    "category": "transport",
+    "tags": [
+      "rail",
+      "railway",
+      "locomotive"
+    ]
+  },
+  {
+    "name": "tram",
+    "component": "TramIcon",
+    "category": "transport",
+    "tags": [
+      "streetcar",
+      "trolley",
+      "light rail"
+    ]
+  },
+  {
+    "name": "subway",
+    "component": "SubwayIcon",
+    "category": "transport",
+    "tags": [
+      "metro",
+      "underground",
+      "rail"
+    ]
+  },
+  {
+    "name": "plane",
+    "component": "PlaneIcon",
+    "category": "transport",
+    "tags": [
+      "flight",
+      "airplane",
+      "travel"
+    ]
+  },
+  {
+    "name": "plane-takeoff",
+    "component": "PlaneTakeoffIcon",
+    "category": "transport",
+    "tags": [
+      "departure",
+      "flight",
+      "airport"
+    ]
+  },
+  {
+    "name": "plane-landing",
+    "component": "PlaneLandingIcon",
+    "category": "transport",
+    "tags": [
+      "arrival",
+      "flight",
+      "airport"
+    ]
+  },
+  {
+    "name": "helicopter",
+    "component": "HelicopterIcon",
+    "category": "transport",
+    "tags": [
+      "chopper",
+      "heli",
+      "air"
+    ]
+  },
+  {
+    "name": "ship",
+    "component": "ShipIcon",
+    "category": "transport",
+    "tags": [
+      "vessel",
+      "cargo ship",
+      "sea"
+    ]
+  },
+  {
+    "name": "boat",
+    "component": "BoatIcon",
+    "category": "transport",
+    "tags": [
+      "motorboat",
+      "speedboat",
+      "water"
+    ]
+  },
+  {
+    "name": "sailboat",
+    "component": "SailboatIcon",
+    "category": "transport",
+    "tags": [
+      "sail",
+      "yacht",
+      "sea"
+    ]
+  },
+  {
+    "name": "ferry",
+    "component": "FerryIcon",
+    "category": "transport",
+    "tags": [
+      "boat",
+      "passenger",
+      "crossing"
+    ]
+  },
+  {
+    "name": "rocket",
+    "component": "RocketIcon",
+    "category": "transport",
+    "tags": [
+      "launch",
+      "space",
+      "startup"
+    ]
+  },
+  {
+    "name": "fuel",
+    "component": "FuelIcon",
+    "category": "transport",
+    "tags": [
+      "jerry can",
+      "petrol",
+      "diesel"
+    ]
+  },
+  {
+    "name": "gas-station",
+    "component": "GasStationIcon",
+    "category": "transport",
+    "tags": [
+      "petrol pump",
+      "fuel",
+      "refuel"
+    ]
+  },
+  {
+    "name": "ev-charger",
+    "component": "EvChargerIcon",
+    "category": "transport",
+    "tags": [
+      "electric",
+      "charging",
+      "ev"
+    ]
+  },
+  {
+    "name": "tire",
+    "component": "TireIcon",
+    "category": "transport",
+    "tags": [
+      "tyre",
+      "wheel",
+      "rubber"
+    ]
+  },
+  {
+    "name": "steering-wheel",
+    "component": "SteeringWheelIcon",
+    "category": "transport",
+    "tags": [
+      "drive",
+      "wheel",
+      "control"
+    ]
+  },
+  {
+    "name": "engine",
+    "component": "EngineIcon",
+    "category": "transport",
+    "tags": [
+      "motor",
+      "mechanic",
+      "service"
+    ]
+  },
+  {
+    "name": "battery-car",
+    "component": "BatteryCarIcon",
+    "category": "transport",
+    "tags": [
+      "car battery",
+      "12v",
+      "jump start"
+    ]
+  },
+  {
+    "name": "car-key",
+    "component": "CarKeyIcon",
+    "category": "transport",
+    "tags": [
+      "key fob",
+      "remote",
+      "unlock"
+    ]
+  },
+  {
+    "name": "traffic-light",
+    "component": "TrafficLightIcon",
+    "category": "transport",
+    "tags": [
+      "signal",
+      "stop",
+      "intersection"
+    ]
+  },
+  {
+    "name": "road",
+    "component": "RoadIcon",
+    "category": "transport",
+    "tags": [
+      "street",
+      "highway",
+      "lane"
+    ]
+  },
+  {
+    "name": "route",
+    "component": "RouteIcon",
+    "category": "transport",
+    "tags": [
+      "path",
+      "directions",
+      "journey"
+    ]
+  },
+  {
+    "name": "signpost",
+    "component": "SignpostIcon",
+    "category": "transport",
+    "tags": [
+      "direction",
+      "sign",
+      "wayfinding"
+    ]
+  },
+  {
+    "name": "parking-sign",
+    "component": "ParkingSignIcon",
+    "category": "transport",
+    "tags": [
+      "parking",
+      "park",
+      "car park"
+    ]
+  },
+  {
+    "name": "speedometer",
+    "component": "SpeedometerIcon",
+    "category": "transport",
+    "tags": [
+      "speed",
+      "gauge",
+      "dashboard"
+    ]
+  },
+  {
+    "name": "odometer",
+    "component": "OdometerIcon",
+    "category": "transport",
+    "tags": [
+      "mileage",
+      "distance",
+      "gauge"
+    ]
+  },
+  {
+    "name": "trailer",
+    "component": "TrailerIcon",
+    "category": "transport",
+    "tags": [
+      "cargo trailer",
+      "haul",
+      "tow"
+    ]
+  },
+  {
+    "name": "tow-truck",
+    "component": "TowTruckIcon",
+    "category": "transport",
+    "tags": [
+      "recovery",
+      "breakdown",
+      "wrecker"
+    ]
+  },
+  {
+    "name": "ambulance",
+    "component": "AmbulanceIcon",
+    "category": "transport",
+    "tags": [
+      "emergency",
+      "medical",
+      "hospital"
+    ]
+  },
+  {
+    "name": "fire-truck",
+    "component": "FireTruckIcon",
+    "category": "transport",
+    "tags": [
+      "fire engine",
+      "emergency",
+      "rescue"
+    ]
+  },
+  {
+    "name": "police-car",
+    "component": "PoliceCarIcon",
+    "category": "transport",
+    "tags": [
+      "patrol",
+      "police",
+      "law"
+    ]
+  },
+  {
+    "name": "delivery",
+    "component": "DeliveryIcon",
+    "category": "transport",
+    "tags": [
+      "shipping",
+      "fast",
+      "dispatch"
+    ]
+  },
+  {
+    "name": "package",
+    "component": "PackageIcon",
+    "category": "transport",
+    "tags": [
+      "parcel",
+      "shipment",
+      "order"
+    ]
+  },
+  {
+    "name": "box",
+    "component": "BoxIcon",
+    "category": "transport",
+    "tags": [
+      "carton",
+      "storage",
+      "archive"
+    ]
+  },
+  {
+    "name": "boxes",
+    "component": "BoxesIcon",
+    "category": "transport",
+    "tags": [
+      "stock",
+      "inventory",
+      "stacked"
+    ]
+  },
+  {
+    "name": "pallet",
+    "component": "PalletIcon",
+    "category": "transport",
+    "tags": [
+      "skid",
+      "forklift",
+      "warehouse"
+    ]
+  },
+  {
+    "name": "container",
+    "component": "ContainerIcon",
+    "category": "transport",
+    "tags": [
+      "shipping container",
+      "cargo",
+      "freight"
+    ]
+  },
+  {
+    "name": "cart-transport",
+    "component": "CartTransportIcon",
+    "category": "transport",
+    "tags": [
+      "hand truck",
+      "dolly",
+      "moving"
+    ]
+  },
+  {
+    "name": "trip",
+    "component": "TripIcon",
+    "category": "transport",
+    "tags": [
+      "travel",
+      "suitcase",
+      "luggage"
+    ]
+  },
+  {
+    "name": "sun",
+    "component": "SunIcon",
+    "category": "weather",
+    "tags": [
+      "sunny",
+      "day",
+      "bright"
+    ]
+  },
+  {
+    "name": "moon",
+    "component": "MoonIcon",
+    "category": "weather",
+    "tags": [
+      "night",
+      "dark mode",
+      "sleep"
+    ]
+  },
+  {
+    "name": "cloud-sun",
+    "component": "CloudSunIcon",
+    "category": "weather",
+    "tags": [
+      "partly cloudy",
+      "weather",
+      "day"
+    ]
+  },
+  {
+    "name": "cloud-moon",
+    "component": "CloudMoonIcon",
+    "category": "weather",
+    "tags": [
+      "night",
+      "partly cloudy",
+      "weather"
+    ]
+  },
+  {
+    "name": "cloudy",
+    "component": "CloudyIcon",
+    "category": "weather",
+    "tags": [
+      "clouds",
+      "overcast",
+      "weather"
+    ]
+  },
+  {
+    "name": "rain",
+    "component": "RainIcon",
+    "category": "weather",
+    "tags": [
+      "rainy",
+      "shower",
+      "weather"
+    ]
+  },
+  {
+    "name": "drizzle",
+    "component": "DrizzleIcon",
+    "category": "weather",
+    "tags": [
+      "light rain",
+      "sprinkle",
+      "weather"
+    ]
+  },
+  {
+    "name": "storm",
+    "component": "StormIcon",
+    "category": "weather",
+    "tags": [
+      "thunderstorm",
+      "lightning",
+      "weather"
+    ]
+  },
+  {
+    "name": "lightning",
+    "component": "LightningIcon",
+    "category": "weather",
+    "tags": [
+      "bolt",
+      "flash",
+      "power"
+    ]
+  },
+  {
+    "name": "snow",
+    "component": "SnowIcon",
+    "category": "weather",
+    "tags": [
+      "snowy",
+      "winter",
+      "weather"
+    ]
+  },
+  {
+    "name": "snowflake",
+    "component": "SnowflakeIcon",
+    "category": "weather",
+    "tags": [
+      "snow",
+      "winter",
+      "cold",
+      "freeze"
+    ]
+  },
+  {
+    "name": "wind",
+    "component": "WindIcon",
+    "category": "weather",
+    "tags": [
+      "breeze",
+      "air",
+      "gust"
+    ]
+  },
+  {
+    "name": "tornado",
+    "component": "TornadoIcon",
+    "category": "weather",
+    "tags": [
+      "twister",
+      "storm",
+      "cyclone"
+    ]
+  },
+  {
+    "name": "fog",
+    "component": "FogIcon",
+    "category": "weather",
+    "tags": [
+      "mist",
+      "haze",
+      "weather"
+    ]
+  },
+  {
+    "name": "rainbow",
+    "component": "RainbowIcon",
+    "category": "weather",
+    "tags": [
+      "arc",
+      "after rain",
+      "colors"
+    ]
+  },
+  {
+    "name": "umbrella",
+    "component": "UmbrellaIcon",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "protection",
+      "cover"
+    ]
+  },
+  {
+    "name": "thermometer",
+    "component": "ThermometerIcon",
+    "category": "weather",
+    "tags": [
+      "temperature",
+      "heat",
+      "degrees"
+    ]
+  },
+  {
+    "name": "thermometer-hot",
+    "component": "ThermometerHotIcon",
+    "category": "weather",
+    "tags": [
+      "hot",
+      "heat",
+      "summer"
+    ]
+  },
+  {
+    "name": "thermometer-cold",
+    "component": "ThermometerColdIcon",
+    "category": "weather",
+    "tags": [
+      "cold",
+      "freezing",
+      "winter"
+    ]
+  },
+  {
+    "name": "droplet",
+    "component": "DropletIcon",
+    "category": "weather",
+    "tags": [
+      "water",
+      "drop",
+      "liquid"
+    ]
+  },
+  {
+    "name": "drops",
+    "component": "DropsIcon",
+    "category": "weather",
+    "tags": [
+      "water",
+      "liquid",
+      "rain drops"
+    ]
+  },
+  {
+    "name": "humidity",
+    "component": "HumidityIcon",
+    "category": "weather",
+    "tags": [
+      "moisture",
+      "percent",
+      "dew"
+    ]
+  },
+  {
+    "name": "sunrise-sky",
+    "component": "SunriseSkyIcon",
+    "category": "weather",
+    "tags": [
+      "sunrise",
+      "morning",
+      "dawn"
+    ]
+  },
+  {
+    "name": "sunset-sky",
+    "component": "SunsetSkyIcon",
+    "category": "weather",
+    "tags": [
+      "sunset",
+      "evening",
+      "dusk"
+    ]
+  },
+  {
+    "name": "star-night",
+    "component": "StarNightIcon",
+    "category": "weather",
+    "tags": [
+      "night",
+      "moon",
+      "starry"
+    ]
+  },
+  {
+    "name": "stars",
+    "component": "StarsIcon",
+    "category": "weather",
+    "tags": [
+      "rating",
+      "favorite",
+      "starry"
+    ]
+  },
+  {
+    "name": "leaf",
+    "component": "LeafIcon",
+    "category": "weather",
+    "tags": [
+      "nature",
+      "eco",
+      "green"
+    ]
+  },
+  {
+    "name": "leaves",
+    "component": "LeavesIcon",
+    "category": "weather",
+    "tags": [
+      "foliage",
+      "nature",
+      "garden"
+    ]
+  },
+  {
+    "name": "flower",
+    "component": "FlowerIcon",
+    "category": "weather",
+    "tags": [
+      "bloom",
+      "garden",
+      "spring"
+    ]
+  },
+  {
+    "name": "plant",
+    "component": "PlantIcon",
+    "category": "weather",
+    "tags": [
+      "potted plant",
+      "houseplant",
+      "grow"
+    ]
+  },
+  {
+    "name": "sprout",
+    "component": "SproutIcon",
+    "category": "weather",
+    "tags": [
+      "seedling",
+      "grow",
+      "new"
+    ]
+  },
+  {
+    "name": "cactus",
+    "component": "CactusIcon",
+    "category": "weather",
+    "tags": [
+      "desert",
+      "succulent",
+      "plant"
+    ]
+  },
+  {
+    "name": "palm",
+    "component": "PalmIcon",
+    "category": "weather",
+    "tags": [
+      "palm tree",
+      "beach",
+      "tropical"
+    ]
+  },
+  {
+    "name": "pine",
+    "component": "PineIcon",
+    "category": "weather",
+    "tags": [
+      "tree",
+      "forest",
+      "christmas"
+    ]
+  },
+  {
+    "name": "mushroom",
+    "component": "MushroomIcon",
+    "category": "weather",
+    "tags": [
+      "fungus",
+      "forest",
+      "toadstool"
+    ]
+  },
+  {
+    "name": "seed",
+    "component": "SeedIcon",
+    "category": "weather",
+    "tags": [
+      "grain",
+      "bean",
+      "plant"
+    ]
+  },
+  {
+    "name": "fire",
+    "component": "FireIcon",
+    "category": "weather",
+    "tags": [
+      "campfire",
+      "burn",
+      "hot"
+    ]
+  },
+  {
+    "name": "flame",
+    "component": "FlameIcon",
+    "category": "weather",
+    "tags": [
+      "fire",
+      "hot",
+      "trending"
+    ]
+  },
+  {
+    "name": "water",
+    "component": "WaterIcon",
+    "category": "weather",
+    "tags": [
+      "liquid",
+      "sea",
+      "aqua"
+    ]
+  },
+  {
+    "name": "wave",
+    "component": "WaveIcon",
+    "category": "weather",
+    "tags": [
+      "ocean",
+      "sea",
+      "surf"
+    ]
+  },
+  {
+    "name": "volcano",
+    "component": "VolcanoIcon",
+    "category": "weather",
+    "tags": [
+      "eruption",
+      "mountain",
+      "lava"
+    ]
+  },
+  {
+    "name": "earthquake",
+    "component": "EarthquakeIcon",
+    "category": "weather",
+    "tags": [
+      "quake",
+      "tremor",
+      "disaster"
+    ]
+  },
+  {
+    "name": "flood",
+    "component": "FloodIcon",
+    "category": "weather",
+    "tags": [
+      "flooding",
+      "water",
+      "disaster"
+    ]
+  },
+  {
+    "name": "typhoon",
+    "component": "TyphoonIcon",
+    "category": "weather",
+    "tags": [
+      "hurricane",
+      "cyclone",
+      "storm"
+    ]
+  },
+  {
+    "name": "air",
+    "component": "AirIcon",
+    "category": "weather",
+    "tags": [
+      "wind sock",
+      "airflow",
+      "wind direction"
+    ]
+  },
+  {
+    "name": "recycle",
+    "component": "RecycleIcon",
+    "category": "weather",
+    "tags": [
+      "reuse",
+      "eco",
+      "loop"
+    ]
+  },
+  {
+    "name": "eco",
+    "component": "EcoIcon",
+    "category": "weather",
+    "tags": [
+      "green",
+      "sustainable",
+      "environment"
+    ]
+  },
+  {
+    "name": "globe-leaf",
+    "component": "GlobeLeafIcon",
+    "category": "weather",
+    "tags": [
+      "earth",
+      "planet",
+      "eco"
+    ]
+  },
+  {
+    "name": "solar-panel",
+    "component": "SolarPanelIcon",
+    "category": "weather",
+    "tags": [
+      "solar",
+      "energy",
+      "renewable"
+    ]
+  },
+  {
+    "name": "wind-turbine",
+    "component": "WindTurbineIcon",
+    "category": "weather",
+    "tags": [
+      "wind power",
+      "energy",
+      "renewable"
+    ]
+  }
+]

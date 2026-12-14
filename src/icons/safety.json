@@ -1,0 +1,1028 @@
+{
+  "category": "safety",
+  "icons": [
+    {
+      "name": "shield",
+      "tags": [
+        "protection",
+        "secure",
+        "guard"
+      ],
+      "body": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>"
+      ],
+      "lines": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>"
+      ]
+    },
+    {
+      "name": "shield-check",
+      "tags": [
+        "safe",
+        "verified",
+        "protected"
+      ],
+      "body": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>"
+      ],
+      "lines": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>",
+        "<path d='M8.75 12.25l2.25 2.25 4.25-4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8.75 12.25l2.25 2.25 4.25-4.5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "shield-x",
+      "tags": [
+        "unsafe",
+        "unprotected",
+        "blocked"
+      ],
+      "body": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>"
+      ],
+      "lines": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>",
+        "<path d='M9.75 9.75l4.5 4.5M14.25 9.75l-4.5 4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.75 9.75l4.5 4.5M14.25 9.75l-4.5 4.5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "shield-alert",
+      "tags": [
+        "risk",
+        "warning",
+        "protection"
+      ],
+      "body": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>"
+      ],
+      "lines": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>",
+        "<path d='M12 8v4.25'/>",
+        "<path d='M12 15.5h.01'/>"
+      ],
+      "cuts": [
+        "<path d='M12 8v4.25' stroke-width='2.2'/>",
+        "<path d='M12 15.5h.01' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "shield-lock",
+      "tags": [
+        "secure",
+        "locked",
+        "private"
+      ],
+      "body": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>"
+      ],
+      "lines": [
+        "<path d='M10.6 3.25a4 4 0 0 1 2.8 0l4.7 1.75A3 3 0 0 1 20 7.8v3.7c0 4.6-3.2 8.25-8 9.75-4.8-1.5-8-5.15-8-9.75V7.8a3 3 0 0 1 1.9-2.8z'/>",
+        "<rect x='8.75' y='11' width='6.5' height='5' rx='1.5'/>",
+        "<path d='M10.25 11V9.75a1.75 1.75 0 0 1 3.5 0V11'/>"
+      ],
+      "cuts": [
+        "<rect x='8.75' y='11' width='6.5' height='5' rx='1.5' fill='black' stroke-width='1.5'/>",
+        "<path d='M10.25 11V9.75a1.75 1.75 0 0 1 3.5 0V11' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "warning",
+      "tags": [
+        "caution",
+        "triangle",
+        "attention"
+      ],
+      "body": [
+        "<path d='M10.27 4.75a2 2 0 0 1 3.46 0l7 12.25a2 2 0 0 1-1.73 3H5a2 2 0 0 1-1.73-3z'/>"
+      ],
+      "lines": [
+        "<path d='M10.27 4.75a2 2 0 0 1 3.46 0l7 12.25a2 2 0 0 1-1.73 3H5a2 2 0 0 1-1.73-3z'/>",
+        "<path d='M12 10v3.5'/>",
+        "<path d='M12 16.75h.01'/>"
+      ],
+      "cuts": [
+        "<path d='M12 10v3.5' stroke-width='2.2'/>",
+        "<path d='M12 16.75h.01' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "alert",
+      "tags": [
+        "notice",
+        "attention",
+        "important"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M12 7.75v4.75'/>",
+        "<path d='M12 16.25h.01'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7.75v4.75' stroke-width='2.2'/>",
+        "<path d='M12 16.25h.01' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "alert-circle",
+      "tags": [
+        "error",
+        "attention",
+        "info"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.75'/>",
+        "<path d='M12 7.75v4.75'/>",
+        "<path d='M12 16.25h.01'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7.75v4.75' stroke-width='2.2'/>",
+        "<path d='M12 16.25h.01' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "alert-octagon",
+      "tags": [
+        "error",
+        "stop",
+        "critical"
+      ],
+      "body": [
+        "<path d='M20.1 16.18L16.18 20.1A2 2 0 0 1 14.77 20.68L9.23 20.68A2 2 0 0 1 7.82 20.1L3.9 16.18A2 2 0 0 1 3.32 14.77L3.32 9.23A2 2 0 0 1 3.9 7.82L7.82 3.9A2 2 0 0 1 9.23 3.32L14.77 3.32A2 2 0 0 1 16.18 3.9L20.1 7.82A2 2 0 0 1 20.68 9.23L20.68 14.77A2 2 0 0 1 20.1 16.18z'/>"
+      ],
+      "lines": [
+        "<path d='M20.1 16.18L16.18 20.1A2 2 0 0 1 14.77 20.68L9.23 20.68A2 2 0 0 1 7.82 20.1L3.9 16.18A2 2 0 0 1 3.32 14.77L3.32 9.23A2 2 0 0 1 3.9 7.82L7.82 3.9A2 2 0 0 1 9.23 3.32L14.77 3.32A2 2 0 0 1 16.18 3.9L20.1 7.82A2 2 0 0 1 20.68 9.23L20.68 14.77A2 2 0 0 1 20.1 16.18z'/>",
+        "<path d='M12 7.75v4.75'/>",
+        "<path d='M12 16.25h.01'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7.75v4.75' stroke-width='2.2'/>",
+        "<path d='M12 16.25h.01' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "danger",
+      "tags": [
+        "skull",
+        "deadly",
+        "fatal"
+      ],
+      "body": [
+        "<path d='M12 3.25a7.75 7.75 0 0 0-7.75 7.75c0 2.45 1.1 4.35 2.75 5.5v1.75a2.5 2.5 0 0 0 2.5 2.5h5a2.5 2.5 0 0 0 2.5-2.5V16.5c1.65-1.15 2.75-3.05 2.75-5.5A7.75 7.75 0 0 0 12 3.25z'/>"
+      ],
+      "lines": [
+        "<path d='M12 3.25a7.75 7.75 0 0 0-7.75 7.75c0 2.45 1.1 4.35 2.75 5.5v1.75a2.5 2.5 0 0 0 2.5 2.5h5a2.5 2.5 0 0 0 2.5-2.5V16.5c1.65-1.15 2.75-3.05 2.75-5.5A7.75 7.75 0 0 0 12 3.25z'/>",
+        "<circle cx='9' cy='11.5' r='1.25' fill='currentColor'/>",
+        "<circle cx='15' cy='11.5' r='1.25' fill='currentColor'/>",
+        "<path d='M10.5 20.5v-2.25M13.5 20.5v-2.25'/>"
+      ],
+      "cuts": [
+        "<circle cx='9' cy='11.5' r='2.25' fill='black' stroke='none'/>",
+        "<circle cx='15' cy='11.5' r='2.25' fill='black' stroke='none'/>",
+        "<path d='M10.5 20.5v-2.25M13.5 20.5v-2.25' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "first-aid",
+      "tags": [
+        "medical",
+        "cross",
+        "health"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M12 8v8M8 12h8'/>"
+      ],
+      "cuts": [
+        "<path d='M12 8v8M8 12h8' stroke-width='2.4'/>"
+      ]
+    },
+    {
+      "name": "medical-kit",
+      "tags": [
+        "first aid",
+        "bag",
+        "emergency"
+      ],
+      "body": [
+        "<rect x='3' y='7' width='18' height='13.5' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='7' width='18' height='13.5' rx='4'/>",
+        "<path d='M9 7V5.5A1.75 1.75 0 0 1 10.75 3.75h2.5A1.75 1.75 0 0 1 15 5.5V7'/>",
+        "<path d='M12 11v5.5M9.25 13.75h5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 11v5.5M9.25 13.75h5.5' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M9 7V5.5A1.75 1.75 0 0 1 10.75 3.75h2.5A1.75 1.75 0 0 1 15 5.5V7'/>"
+      ]
+    },
+    {
+      "name": "pill",
+      "tags": [
+        "medicine",
+        "capsule",
+        "drug"
+      ],
+      "body": [
+        "<rect x='7.5' y='2.75' width='9' height='18.5' rx='4.5' transform='rotate(45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='7.5' y='2.75' width='9' height='18.5' rx='4.5' transform='rotate(45 12 12)'/>",
+        "<path d='M7.5 12h9' transform='rotate(45 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 12h9' transform='rotate(45 12 12)' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "syringe",
+      "tags": [
+        "injection",
+        "vaccine",
+        "needle"
+      ],
+      "body": [
+        "<rect x='9' y='6' width='6' height='10.5' rx='2' transform='rotate(45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='9' y='6' width='6' height='10.5' rx='2' transform='rotate(45 12 12)'/>",
+        "<path d='M9 9.75h2.5M9 12.75h2.5' transform='rotate(45 12 12)'/>",
+        "<path d='M12 6V2.75M9.5 2.75h5M12 16.5v4.75' transform='rotate(45 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M9 9.75h2.5M9 12.75h2.5' transform='rotate(45 12 12)' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M12 6V2.75M9.5 2.75h5M12 16.5v4.75' transform='rotate(45 12 12)'/>"
+      ]
+    },
+    {
+      "name": "stethoscope",
+      "tags": [
+        "doctor",
+        "checkup",
+        "medical"
+      ],
+      "body": [
+        "<circle cx='18.5' cy='10.75' r='2.5'/>"
+      ],
+      "lines": [
+        "<path d='M5.75 3.5H5v5.25a5 5 0 0 0 10 0V3.5h-.75M10 13.75v1a4.25 4.25 0 0 0 8.5 0v-1.5'/>",
+        "<circle cx='18.5' cy='10.75' r='2.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='18.5' cy='10.75' r='.6' fill='black' stroke='none'/>"
+      ],
+      "over": [
+        "<path d='M5.75 3.5H5v5.25a5 5 0 0 0 10 0V3.5h-.75M10 13.75v1a4.25 4.25 0 0 0 8.5 0v-1.5'/>"
+      ]
+    },
+    {
+      "name": "heart-pulse",
+      "tags": [
+        "health",
+        "heartbeat",
+        "vital"
+      ],
+      "body": [
+        "<path d='M12 20.25C9 18.6 3.5 14.9 3.5 9.5A4.75 4.75 0 0 1 12 6.6a4.75 4.75 0 0 1 8.5 2.9c0 5.4-5.5 9.1-8.5 10.75z'/>"
+      ],
+      "lines": [
+        "<path d='M12 20.25C9 18.6 3.5 14.9 3.5 9.5A4.75 4.75 0 0 1 12 6.6a4.75 4.75 0 0 1 8.5 2.9c0 5.4-5.5 9.1-8.5 10.75z'/>",
+        "<path d='M6.75 12.25h2l1.5-2.5 2.5 5 1.75-2.5h2.75'/>"
+      ],
+      "cuts": [
+        "<path d='M6.75 12.25h2l1.5-2.5 2.5 5 1.75-2.5h2.75' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "thermometer-body",
+      "tags": [
+        "fever",
+        "temperature",
+        "health"
+      ],
+      "body": [
+        "<path d='M7.25 5.25a2.75 2.75 0 0 1 5.5 0v7.9a4.5 4.5 0 1 1-5.5 0z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 5.25a2.75 2.75 0 0 1 5.5 0v7.9a4.5 4.5 0 1 1-5.5 0z'/>",
+        "<path d='M10 9v7.5'/>",
+        "<path d='M16.25 5.5h3.25M16.25 9h3.25M16.25 12.5h3.25'/>"
+      ],
+      "cuts": [
+        "<path d='M10 9v7.5' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M16.25 5.5h3.25M16.25 9h3.25M16.25 12.5h3.25'/>"
+      ]
+    },
+    {
+      "name": "bandage",
+      "tags": [
+        "plaster",
+        "wound",
+        "first aid"
+      ],
+      "body": [
+        "<rect x='2' y='7.75' width='20' height='8.5' rx='4.25' transform='rotate(-45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='2' y='7.75' width='20' height='8.5' rx='4.25' transform='rotate(-45 12 12)'/>",
+        "<path d='M8.75 7.75v8.5M15.25 7.75v8.5' transform='rotate(-45 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M8.75 7.75v8.5M15.25 7.75v8.5' transform='rotate(-45 12 12)' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "hospital-cross",
+      "tags": [
+        "hospital",
+        "medical",
+        "clinic"
+      ],
+      "body": [
+        "<path d='M9 5.5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2V9h3.5a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H15v3.5a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V15H5.5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2H9z'/>"
+      ],
+      "lines": [
+        "<path d='M9 5.5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2V9h3.5a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H15v3.5a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V15H5.5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2H9z'/>"
+      ]
+    },
+    {
+      "name": "wheelchair",
+      "tags": [
+        "accessible",
+        "disabled",
+        "mobility"
+      ],
+      "body": [
+        "<circle cx='9.5' cy='4.75' r='2'/>"
+      ],
+      "lines": [
+        "<circle cx='9.5' cy='4.75' r='2'/>",
+        "<path d='M9.5 9v5h5.5l2.5 5.5h2'/>",
+        "<path d='M6.75 11.5a5.5 5.5 0 1 0 7.75 7'/>"
+      ],
+      "over": [
+        "<path d='M9.5 9v5h5.5l2.5 5.5h2'/>",
+        "<path d='M6.75 11.5a5.5 5.5 0 1 0 7.75 7'/>"
+      ]
+    },
+    {
+      "name": "fire-extinguisher",
+      "tags": [
+        "fire",
+        "extinguish",
+        "emergency"
+      ],
+      "body": [
+        "<rect x='5.5' y='8.75' width='10' height='12.25' rx='3.5'/>",
+        "<rect x='8.5' y='4.75' width='4' height='4' rx='1'/>"
+      ],
+      "lines": [
+        "<rect x='5.5' y='8.75' width='10' height='12.25' rx='3.5'/>",
+        "<rect x='8.5' y='4.75' width='4' height='4' rx='1'/>",
+        "<path d='M7 3h6.5'/>",
+        "<path d='M12.5 6.25h3a3.25 3.25 0 0 1 3.25 3.25v3.5'/>",
+        "<path d='M8.5 13.75h4'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 13.75h4'/>"
+      ],
+      "over": [
+        "<path d='M7 3h6.5'/>",
+        "<path d='M12.5 6.25h3a3.25 3.25 0 0 1 3.25 3.25v3.5'/>"
+      ]
+    },
+    {
+      "name": "fire-alarm",
+      "tags": [
+        "fire",
+        "alarm",
+        "pull station"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M12 6.75c.5 2.25 4 3.75 4 7a4 4 0 0 1-8 0c0-1.75.9-2.9 1.9-3.6.1 1.1.6 1.85 1.35 2.1.05-2.2-.1-3.9.75-5.5z'/>"
+      ],
+      "cuts": [
+        "<path d='M12 6.75c.5 2.25 4 3.75 4 7a4 4 0 0 1-8 0c0-1.75.9-2.9 1.9-3.6.1 1.1.6 1.85 1.35 2.1.05-2.2-.1-3.9.75-5.5z' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "smoke-detector",
+      "tags": [
+        "smoke",
+        "sensor",
+        "alarm"
+      ],
+      "body": [
+        "<path d='M4.5 4h15v2.75a3.75 3.75 0 0 1-3.75 3.75h-7.5A3.75 3.75 0 0 1 4.5 6.75z'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 4h15v2.75a3.75 3.75 0 0 1-3.75 3.75h-7.5A3.75 3.75 0 0 1 4.5 6.75z'/>",
+        "<path d='M3 4h18'/>",
+        "<path d='M8 13.5c-1 1-1 2 0 3s1 2 0 3M12 13.5c-1 1-1 2 0 3s1 2 0 3M16 13.5c-1 1-1 2 0 3s1 2 0 3'/>"
+      ],
+      "cuts": [
+        "<path d='M10 7.25h4' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M3 4h18'/>",
+        "<path d='M8 13.5c-1 1-1 2 0 3s1 2 0 3M12 13.5c-1 1-1 2 0 3s1 2 0 3M16 13.5c-1 1-1 2 0 3s1 2 0 3'/>"
+      ]
+    },
+    {
+      "name": "emergency-exit",
+      "tags": [
+        "exit",
+        "door",
+        "escape"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='10.5' height='17' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='10.5' height='17' rx='3'/>",
+        "<path d='M17.75 8.75 21 12l-3.25 3.25M20.75 12H11'/>",
+        "<path d='M7 12h.01'/>"
+      ],
+      "cuts": [
+        "<path d='M11 12h4' stroke-width='4'/>",
+        "<path d='M7 12h.01' stroke-width='2.4'/>"
+      ],
+      "over": [
+        "<path d='M17.75 8.75 21 12l-3.25 3.25M20.75 12H11'/>"
+      ]
+    },
+    {
+      "name": "evacuation",
+      "tags": [
+        "run",
+        "escape",
+        "evacuate"
+      ],
+      "body": [
+        "<circle cx='14.75' cy='4.5' r='2'/>"
+      ],
+      "lines": [
+        "<circle cx='14.75' cy='4.5' r='2'/>",
+        "<path d='M6.5 10.25 9.5 8h4l-2.5 5.25 3.25 2.25v4.75M10.75 13.5l-1.75 3.75H5.5M13.5 8l2 3.25h3'/>"
+      ],
+      "over": [
+        "<path d='M6.5 10.25 9.5 8h4l-2.5 5.25 3.25 2.25v4.75M10.75 13.5l-1.75 3.75H5.5M13.5 8l2 3.25h3'/>"
+      ]
+    },
+    {
+      "name": "siren",
+      "tags": [
+        "emergency",
+        "beacon",
+        "alarm light"
+      ],
+      "body": [
+        "<path d='M6.5 16.5V12.5a5.5 5.5 0 0 1 11 0v4z'/>",
+        "<rect x='4' y='16.5' width='16' height='4' rx='2'/>"
+      ],
+      "lines": [
+        "<path d='M6.5 16.5V12.5a5.5 5.5 0 0 1 11 0v4z'/>",
+        "<rect x='4' y='16.5' width='16' height='4' rx='2'/>",
+        "<path d='M12 2.5v1.75M4.25 5.5l1.25 1.25M19.75 5.5 18.5 6.75'/>",
+        "<path d='M9.5 13a2.5 2.5 0 0 1 2.5-2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.5 13a2.5 2.5 0 0 1 2.5-2.5' stroke-width='1.6'/>",
+        "<path d='M5.5 16.5h13' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M12 2.5v1.75M4.25 5.5l1.25 1.25M19.75 5.5 18.5 6.75'/>"
+      ]
+    },
+    {
+      "name": "helmet",
+      "tags": [
+        "head protection",
+        "safety",
+        "gear"
+      ],
+      "body": [
+        "<path d='M3.5 15V13a7.5 7.5 0 0 1 15 0v.25h1.75a1.75 1.75 0 0 1 0 3.5H5.25A1.75 1.75 0 0 1 3.5 15z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 15V13a7.5 7.5 0 0 1 15 0v.25h1.75a1.75 1.75 0 0 1 0 3.5H5.25A1.75 1.75 0 0 1 3.5 15z'/>",
+        "<path d='M6.5 16.75v1.5a2.25 2.25 0 0 0 2.25 2.25H12'/>",
+        "<path d='M11 5.5v4'/>"
+      ],
+      "cuts": [
+        "<path d='M11 5.5v4' stroke-width='1.8'/>",
+        "<path d='M4.5 13.25h14' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M6.5 16.75v1.5a2.25 2.25 0 0 0 2.25 2.25H12'/>"
+      ]
+    },
+    {
+      "name": "harness",
+      "tags": [
+        "fall protection",
+        "straps",
+        "body harness"
+      ],
+      "body": [
+        "<circle cx='12' cy='6' r='3'/>",
+        "<path d='M4.5 21v-2.25a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5V21z'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='6' r='3'/>",
+        "<path d='M4.5 21v-2.25a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5V21z'/>",
+        "<path d='M9.25 13.5V21M14.75 13.5V21M9.25 17.25h5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.25 13.5V21M14.75 13.5V21M9.25 17.25h5.5' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "hazard",
+      "tags": [
+        "stripes",
+        "danger zone",
+        "caution"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M8 16 16 8'/>",
+        "<path d='M13 19 19 13'/>",
+        "<path d='M5 11l6-6'/>"
+      ],
+      "cuts": [
+        "<path d='M8 16 16 8M13 19 19 13M5 11l6-6' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "biohazard",
+      "tags": [
+        "biological",
+        "infection",
+        "virus"
+      ],
+      "body": [
+        "<circle cx='12' cy='8.5' r='4.5'/>",
+        "<circle cx='15.68' cy='14.88' r='4.5'/>",
+        "<circle cx='8.32' cy='14.88' r='4.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='8.5' r='4.5'/>",
+        "<circle cx='15.68' cy='14.88' r='4.5'/>",
+        "<circle cx='8.32' cy='14.88' r='4.5'/>",
+        "<circle cx='12' cy='12.75' r='2'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12.75' r='2' fill='black' stroke-width='1.6'/>",
+        "<circle cx='12' cy='8.5' r='1.25' fill='black' stroke='none'/>",
+        "<circle cx='15.68' cy='14.88' r='1.25' fill='black' stroke='none'/>",
+        "<circle cx='8.32' cy='14.88' r='1.25' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "radiation",
+      "tags": [
+        "nuclear",
+        "radioactive",
+        "trefoil"
+      ],
+      "body": [
+        "<path d='M7.89 4.27A8.75 8.75 0 0 1 16.11 4.27L13.53 9.13A3.25 3.25 0 0 0 10.47 9.13z'/>",
+        "<path d='M20.74 12.31A8.75 8.75 0 0 1 16.64 19.42L13.72 14.76A3.25 3.25 0 0 0 15.25 12.11z'/>",
+        "<path d='M7.36 19.42A8.75 8.75 0 0 1 3.26 12.31L8.75 12.11A3.25 3.25 0 0 0 10.28 14.76z'/>",
+        "<circle cx='12' cy='12' r='.75'/>"
+      ],
+      "lines": [
+        "<path d='M7.89 4.27A8.75 8.75 0 0 1 16.11 4.27L13.53 9.13A3.25 3.25 0 0 0 10.47 9.13z'/>",
+        "<path d='M20.74 12.31A8.75 8.75 0 0 1 16.64 19.42L13.72 14.76A3.25 3.25 0 0 0 15.25 12.11z'/>",
+        "<path d='M7.36 19.42A8.75 8.75 0 0 1 3.26 12.31L8.75 12.11A3.25 3.25 0 0 0 10.28 14.76z'/>",
+        "<circle cx='12' cy='12' r='.75' fill='currentColor'/>"
+      ]
+    },
+    {
+      "name": "toxic",
+      "tags": [
+        "poison",
+        "chemical",
+        "bottle"
+      ],
+      "body": [
+        "<path d='M9.75 6h4.5v1.25l2.6 2.35c.55.5.9 1.2.9 1.95v7.2a2.5 2.5 0 0 1-2.5 2.5h-6.5a2.5 2.5 0 0 1-2.5-2.5v-7.2c0-.75.35-1.45.9-1.95l2.6-2.35z'/>",
+        "<rect x='9' y='2.75' width='6' height='3.25' rx='1.25'/>"
+      ],
+      "lines": [
+        "<path d='M9.75 6h4.5v1.25l2.6 2.35c.55.5.9 1.2.9 1.95v7.2a2.5 2.5 0 0 1-2.5 2.5h-6.5a2.5 2.5 0 0 1-2.5-2.5v-7.2c0-.75.35-1.45.9-1.95l2.6-2.35z'/>",
+        "<rect x='9' y='2.75' width='6' height='3.25' rx='1.25'/>",
+        "<path d='M10 12.75l4 4M14 12.75l-4 4'/>"
+      ],
+      "cuts": [
+        "<path d='M10 12.75l4 4M14 12.75l-4 4' stroke-width='2'/>",
+        "<path d='M8.5 6h7' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "flammable",
+      "tags": [
+        "fire",
+        "combustible",
+        "ghs"
+      ],
+      "body": [
+        "<rect x='5.25' y='5.25' width='13.5' height='13.5' rx='3' transform='rotate(45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='5.25' y='5.25' width='13.5' height='13.5' rx='3' transform='rotate(45 12 12)'/>",
+        "<path d='M12 7c.5 2.25 4 3.75 4 7a4 4 0 0 1-8 0c0-1.75.9-2.9 1.9-3.6.1 1.1.6 1.85 1.35 2.1.05-2.2-.1-3.9.75-5.5z'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7c.5 2.25 4 3.75 4 7a4 4 0 0 1-8 0c0-1.75.9-2.9 1.9-3.6.1 1.1.6 1.85 1.35 2.1.05-2.2-.1-3.9.75-5.5z' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "electric-hazard",
+      "tags": [
+        "electricity",
+        "high voltage",
+        "shock"
+      ],
+      "body": [
+        "<path d='M10.27 4.75a2 2 0 0 1 3.46 0l7 12.25a2 2 0 0 1-1.73 3H5a2 2 0 0 1-1.73-3z'/>"
+      ],
+      "lines": [
+        "<path d='M10.27 4.75a2 2 0 0 1 3.46 0l7 12.25a2 2 0 0 1-1.73 3H5a2 2 0 0 1-1.73-3z'/>",
+        "<path d='M13 9.25l-2.5 4.25h3L11 17.75'/>"
+      ],
+      "cuts": [
+        "<path d='M13 9.25l-2.5 4.25h3L11 17.75' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "no-entry",
+      "tags": [
+        "prohibited",
+        "forbidden",
+        "blocked"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.75'/>",
+        "<path d='M7.75 12h8.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.75 12h8.5' stroke-width='2.6'/>"
+      ]
+    },
+    {
+      "name": "stop-sign",
+      "tags": [
+        "stop",
+        "halt",
+        "traffic"
+      ],
+      "body": [
+        "<path d='M18.19 12.54L15.29 15.44A1.75 1.75 0 0 1 14.05 15.95L9.95 15.95A1.75 1.75 0 0 1 8.71 15.44L5.81 12.54A1.75 1.75 0 0 1 5.3 11.3L5.3 7.2A1.75 1.75 0 0 1 5.81 5.96L8.71 3.06A1.75 1.75 0 0 1 9.95 2.55L14.05 2.55A1.75 1.75 0 0 1 15.29 3.06L18.19 5.96A1.75 1.75 0 0 1 18.7 7.2L18.7 11.3A1.75 1.75 0 0 1 18.19 12.54z'/>"
+      ],
+      "lines": [
+        "<path d='M18.19 12.54L15.29 15.44A1.75 1.75 0 0 1 14.05 15.95L9.95 15.95A1.75 1.75 0 0 1 8.71 15.44L5.81 12.54A1.75 1.75 0 0 1 5.3 11.3L5.3 7.2A1.75 1.75 0 0 1 5.81 5.96L8.71 3.06A1.75 1.75 0 0 1 9.95 2.55L14.05 2.55A1.75 1.75 0 0 1 15.29 3.06L18.19 5.96A1.75 1.75 0 0 1 18.7 7.2L18.7 11.3A1.75 1.75 0 0 1 18.19 12.54z'/>",
+        "<path d='M12 16.5v5'/>",
+        "<path d='M8.75 9.25h6.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8.75 9.25h6.5' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M12 16.5v5'/>"
+      ]
+    },
+    {
+      "name": "caution-tape",
+      "tags": [
+        "barrier",
+        "cordon",
+        "restricted"
+      ],
+      "body": [
+        "<rect x='2.25' y='8.25' width='19.5' height='7.5' rx='2.5' transform='rotate(-15 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='2.25' y='8.25' width='19.5' height='7.5' rx='2.5' transform='rotate(-15 12 12)'/>",
+        "<path d='M7.5 8.25 5 15.75M12.5 8.25 10 15.75M17.5 8.25 15 15.75' transform='rotate(-15 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 8.25 5 15.75M12.5 8.25 10 15.75M17.5 8.25 15 15.75' transform='rotate(-15 12 12)' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "inspection",
+      "tags": [
+        "audit",
+        "check",
+        "review"
+      ],
+      "body": [
+        "<circle cx='10.5' cy='10.5' r='7'/>",
+        "<path d='M15.5 15.5 20 20'/>"
+      ],
+      "lines": [
+        "<circle cx='10.5' cy='10.5' r='7'/>",
+        "<path d='M15.5 15.5 20 20'/>",
+        "<path d='M7.75 10.75l1.75 1.75 3.5-3.75'/>"
+      ],
+      "cuts": [
+        "<path d='M7.75 10.75l1.75 1.75 3.5-3.75' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M15.5 15.5 20 20' stroke-width='2.5'/>"
+      ]
+    },
+    {
+      "name": "incident",
+      "tags": [
+        "report",
+        "accident",
+        "issue"
+      ],
+      "body": [
+        "<rect x='4.5' y='4.5' width='15' height='17' rx='4'/>"
+      ],
+      "lines": [
+        "<path d='M8.75 4.5H8.5a4 4 0 0 0-4 4v9a4 4 0 0 0 4 4h7a4 4 0 0 0 4-4v-9a4 4 0 0 0-4-4h-.25'/>",
+        "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875'/>",
+        "<path d='M12 10.25v3.75'/>",
+        "<path d='M12 17.5h.01'/>"
+      ],
+      "cuts": [
+        "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875' stroke-width='4.5' fill='black'/>",
+        "<path d='M12 10.25v3.75' stroke-width='2.2'/>",
+        "<path d='M12 17.5h.01' stroke-width='2.4'/>"
+      ],
+      "overFill": [
+        "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875'/>"
+      ]
+    },
+    {
+      "name": "injury",
+      "tags": [
+        "broken bone",
+        "fracture",
+        "hurt"
+      ],
+      "body": [
+        "<path d='M8.08 10H15.92A2.6 2.6 0 1 1 19.71 12A2.6 2.6 0 1 1 15.92 14H8.08A2.6 2.6 0 1 1 4.29 12A2.6 2.6 0 1 1 8.08 10z' transform='rotate(-45 12 12)'/>"
+      ],
+      "lines": [
+        "<path d='M8.08 10H15.92A2.6 2.6 0 1 1 19.71 12A2.6 2.6 0 1 1 15.92 14H8.08A2.6 2.6 0 1 1 4.29 12A2.6 2.6 0 1 1 8.08 10z' transform='rotate(-45 12 12)'/>",
+        "<path d='M12.6 10 11.4 12l1.2 2' transform='rotate(-45 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M12.6 10 11.4 12l1.2 2' transform='rotate(-45 12 12)' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "eye-wash",
+      "tags": [
+        "eye",
+        "rinse",
+        "station"
+      ],
+      "body": [
+        "<path d='M2.75 14.5c2.25-3.4 5.45-5.25 9.25-5.25s7 1.85 9.25 5.25c-2.25 3.4-5.45 5.25-9.25 5.25s-7-1.85-9.25-5.25z'/>",
+        "<path d='M12 2.5c1.35 1.55 2.1 2.75 2.1 3.75a2.1 2.1 0 0 1-4.2 0c0-1 .75-2.2 2.1-3.75z'/>"
+      ],
+      "lines": [
+        "<path d='M2.75 14.5c2.25-3.4 5.45-5.25 9.25-5.25s7 1.85 9.25 5.25c-2.25 3.4-5.45 5.25-9.25 5.25s-7-1.85-9.25-5.25z'/>",
+        "<path d='M12 2.5c1.35 1.55 2.1 2.75 2.1 3.75a2.1 2.1 0 0 1-4.2 0c0-1 .75-2.2 2.1-3.75z'/>",
+        "<circle cx='12' cy='14.5' r='2.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='14.5' r='2.5' fill='black' stroke-width='1.5'/>"
+      ],
+      "overFill": [
+        "<circle cx='12' cy='14.5' r='.75'/>"
+      ]
+    },
+    {
+      "name": "fall-arrest",
+      "tags": [
+        "anchor",
+        "carabiner",
+        "lanyard"
+      ],
+      "body": [
+        "<rect x='7' y='9' width='10' height='12.5' rx='5'/>"
+      ],
+      "lines": [
+        "<rect x='7' y='9' width='10' height='12.5' rx='5'/>",
+        "<path d='M5.5 3h13M12 3v6'/>",
+        "<rect x='10.5' y='12.25' width='3' height='6' rx='1.5'/>"
+      ],
+      "cuts": [
+        "<rect x='10.5' y='12.25' width='3' height='6' rx='1.5' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M5.5 3h13M12 3v6'/>"
+      ]
+    },
+    {
+      "name": "lockout",
+      "tags": [
+        "loto",
+        "padlock",
+        "isolate"
+      ],
+      "body": [
+        "<rect x='3.5' y='10' width='12.5' height='11' rx='3.5'/>",
+        "<path d='M16.5 13.75 19.5 12.5a1 1 0 0 1 1.5.9v5.85a1.5 1.5 0 0 1-1.5 1.5h-1.5a1.5 1.5 0 0 1-1.5-1.5z'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='10' width='12.5' height='11' rx='3.5'/>",
+        "<path d='M6.5 10V7.25a3.25 3.25 0 0 1 6.5 0V10'/>",
+        "<path d='M16.5 13.75 19.5 12.5a1 1 0 0 1 1.5.9v5.85a1.5 1.5 0 0 1-1.5 1.5h-1.5a1.5 1.5 0 0 1-1.5-1.5z'/>",
+        "<path d='M9.75 14.5v2'/>"
+      ],
+      "cuts": [
+        "<path d='M9.75 14.5v2' stroke-width='2.2'/>",
+        "<path d='M16 13v7.5' stroke-width='1.5'/>",
+        "<path d='M18.75 15.25h.01' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M6.5 10V7.25a3.25 3.25 0 0 1 6.5 0V10'/>"
+      ]
+    },
+    {
+      "name": "permit",
+      "tags": [
+        "licence",
+        "approval",
+        "certificate"
+      ],
+      "body": [
+        "<rect x='4' y='2.75' width='13.5' height='18.5' rx='3.5'/>"
+      ],
+      "lines": [
+        "<path d='M12.25 21.25H7.5A3.5 3.5 0 0 1 4 17.75V6.25A3.5 3.5 0 0 1 7.5 2.75H14a3.5 3.5 0 0 1 3.5 3.5V12.25'/>",
+        "<circle cx='17' cy='17.25' r='3.25'/>",
+        "<path d='M7.75 7.25h6M7.75 10.75h4'/>"
+      ],
+      "cuts": [
+        "<circle cx='17' cy='17.25' r='3.25' stroke-width='4.5' fill='black'/>",
+        "<path d='M7.75 7.25h6M7.75 10.75h4'/>"
+      ],
+      "overFill": [
+        "<circle cx='17' cy='17.25' r='3.25'/>"
+      ]
+    },
+    {
+      "name": "checklist-safety",
+      "tags": [
+        "checklist",
+        "audit",
+        "compliance"
+      ],
+      "body": [
+        "<rect x='4' y='3' width='16' height='18' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='4' y='3' width='16' height='18' rx='4.5'/>",
+        "<path d='M7.5 8.75l1.25 1.25 2.25-2.5M13.25 9h3.25M7.5 15l1.25 1.25 2.25-2.5M13.25 15.25h3.25'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 8.75l1.25 1.25 2.25-2.5M13.25 9h3.25M7.5 15l1.25 1.25 2.25-2.5M13.25 15.25h3.25'/>"
+      ]
+    },
+    {
+      "name": "toolbox-talk",
+      "tags": [
+        "meeting",
+        "briefing",
+        "huddle"
+      ],
+      "body": [
+        "<path d='M7 3.75h10a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4h-5.5l-4 3.25V17.75H7a4 4 0 0 1-4-4v-6a4 4 0 0 1 4-4z'/>"
+      ],
+      "lines": [
+        "<path d='M7 3.75h10a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4h-5.5l-4 3.25V17.75H7a4 4 0 0 1-4-4v-6a4 4 0 0 1 4-4z'/>",
+        "<path d='M8.75 13.25v-1a3.25 3.25 0 0 1 6.5 0v1'/>",
+        "<path d='M7.5 13.5h9'/>"
+      ],
+      "cuts": [
+        "<path d='M8.75 13.25v-1a3.25 3.25 0 0 1 6.5 0v1z' fill='black' stroke-width='1.6'/>",
+        "<path d='M7.5 13.5h9' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "ppe",
+      "tags": [
+        "vest",
+        "hi-vis",
+        "protective gear"
+      ],
+      "body": [
+        "<path d='M7.25 3.25h2L12 9.75l2.75-6.5h2c.25 3 1.35 5 3.25 6.25v9a2.25 2.25 0 0 1-2.25 2.25H6.25A2.25 2.25 0 0 1 4 18.5v-9c1.9-1.25 3-3.25 3.25-6.25z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 3.25h2L12 9.75l2.75-6.5h2c.25 3 1.35 5 3.25 6.25v9a2.25 2.25 0 0 1-2.25 2.25H6.25A2.25 2.25 0 0 1 4 18.5v-9c1.9-1.25 3-3.25 3.25-6.25z'/>",
+        "<path d='M12 9.75v11'/>",
+        "<path d='M4 15h16'/>"
+      ],
+      "cuts": [
+        "<path d='M12 9.75v11' stroke-width='1.5'/>",
+        "<path d='M4 15h16' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "lifebuoy",
+      "tags": [
+        "life ring",
+        "rescue",
+        "help"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.75'/>",
+        "<circle cx='12' cy='12' r='4'/>",
+        "<path d='M5.75 5.75 9.2 9.2M18.25 5.75 14.8 9.2M5.75 18.25 9.2 14.8M18.25 18.25 14.8 14.8'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='4' fill='black'/>",
+        "<path d='M5.75 5.75 9.2 9.2M18.25 5.75 14.8 9.2M5.75 18.25 9.2 14.8M18.25 18.25 14.8 14.8' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "dust-mask",
+      "tags": [
+        "respirator",
+        "face mask",
+        "n95"
+      ],
+      "body": [
+        "<path d='M5 8.25C7.25 7 9.5 6.5 12 6.5s4.75.5 7 1.75V12c0 4.4-3.1 7.5-7 7.5s-7-3.1-7-7.5z'/>"
+      ],
+      "lines": [
+        "<path d='M5 8.25C7.25 7 9.5 6.5 12 6.5s4.75.5 7 1.75V12c0 4.4-3.1 7.5-7 7.5s-7-3.1-7-7.5z'/>",
+        "<path d='M5 9.5H3.75a1.25 1.25 0 0 0-1.25 1.25v1.5c0 .9.6 1.6 1.5 1.85L5.5 14.5M19 9.5h1.25a1.25 1.25 0 0 1 1.25 1.25v1.5c0 .9-.6 1.6-1.5 1.85l-1.5.4'/>",
+        "<path d='M8.5 11h7M9 14.5h6'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 11h7M9 14.5h6' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M5 9.5H3.75a1.25 1.25 0 0 0-1.25 1.25v1.5c0 .9.6 1.6 1.5 1.85L5.5 14.5M19 9.5h1.25a1.25 1.25 0 0 1 1.25 1.25v1.5c0 .9-.6 1.6-1.5 1.85l-1.5.4'/>"
+      ]
+    },
+    {
+      "name": "safety-sign",
+      "tags": [
+        "signboard",
+        "notice",
+        "site sign"
+      ],
+      "body": [
+        "<rect x='3' y='3' width='18' height='11' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='3' width='18' height='11' rx='3.5'/>",
+        "<path d='M12 6v5M9.5 8.5h5'/>",
+        "<path d='M12 14v7M8.5 21h7'/>"
+      ],
+      "cuts": [
+        "<path d='M12 6v5M9.5 8.5h5' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M12 14v7M8.5 21h7'/>"
+      ]
+    }
+  ]
+}

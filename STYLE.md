@@ -1,0 +1,63 @@
+# Dafyn style rules
+
+Every Dafyn icon is drawn by hand to these rules. They are what make 1,000 icons read as one set.
+
+## The grid
+
+- Canvas: `viewBox="0 0 24 24"`. Keep all drawing inside **2–22** on both axes (the 2px margin is the padding).
+- Line: **2px**, round ends, round joins (`stroke-linecap="round" stroke-linejoin="round"`). Never thinner, never thicker, except cut-outs in the solid style, which may be 1.4–2.4.
+- Shapes are **chunky and friendly**: they fill the frame. A square-ish subject spans about 16–17 units (e.g. `x 3.5 → 20.5`); a tall one about 18 units high. Do not draw small shapes floating in the middle.
+- Corners are **soft**: rectangles get `rx` 2.5–5.5 (the bigger the shape, the rounder), never sharp corners. Prefer squircles (a rounded square with `rx` ≈ 5) over circles where a container is needed.
+- Coordinates on a 0.25 grid where possible (`3.5`, `12.25`), and at most 2 decimals.
+- Details are few and bold: at most 3–4 inner details per icon. If it needs more to read, simplify the subject.
+
+## The three styles
+
+Every icon has three styles, built from one drawing:
+
+| Style | What you see | Built from |
+| --- | --- | --- |
+| **line** | the outline drawing, 2px | `lines` |
+| **solid** | the silhouette filled, with inner details cut out of it | `body` filled, minus `cuts`, plus `over` and `overFill` |
+| **duo** (two-tone) | a soft fill (18% of the colour) under the line drawing | `body` at 18%, then `lines` |
+
+## How an icon is written
+
+One JSON object per icon, in `src/icons/<category>.json`:
+
+```json
+{
+  "name": "home",
+  "tags": ["house", "dashboard", "start"],
+  "body": ["<path d='M4.5 11.3c0-.8.35-1.55.95-2.05l5.1-4.2a2.3 2.3 0 0 1 2.9 0l5.1 4.2c.6.5.95 1.25.95 2.05V18a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4.5 18z'/>"],
+  "lines": [
+    "<path d='M4.5 11.3c0-.8.35-1.55.95-2.05l5.1-4.2a2.3 2.3 0 0 1 2.9 0l5.1 4.2c.6.5.95 1.25.95 2.05V18a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4.5 18z'/>",
+    "<path d='M9.75 20.5v-3.25a2.25 2.25 0 0 1 4.5 0v3.25'/>"
+  ],
+  "cuts": ["<path d='M9.75 20.5v-3.25a2.25 2.25 0 0 1 4.5 0v3.25z' fill='black'/>"]
+}
+```
+
+- `name`: kebab-case, unique across the whole set (`hard-hat`, `arrow-up-right`).
+- `tags`: 2–5 search words.
+- Attribute values use **single quotes** (`d='…'`), so the JSON needs no escaping.
+- Elements: `path`, `rect`, `circle`, `ellipse`, `line`, `polyline`, `polygon`. No `fill`/`stroke` colours other than `black` inside `cuts` and `currentColor` where an element must be filled in `lines`/`over`. No `style`, `class`, `id`, `transform` other than `rotate(…)`/`translate(…)`.
+
+### The four layers
+
+- **`body`** (required): the closed silhouette(s): the shape you would paint to make the solid icon. Painted filled *and* with the 2px stroke, so its outer edge matches the line drawing exactly. Must be closed paths (`…z`) or closed shapes.
+- **`lines`** (required): the complete line drawing, stroked 2px. Includes the outline and every detail.
+- **`cuts`** (optional): details that sit *inside* the body, knocked out of the solid so the background shows through (a door, windows, a check mark, clock face). Drawn into a mask: stroked 2px black by default; add `fill='black'` to cut a whole area, or `stroke-width='1.5'` for a finer gap.
+- **`over`** (optional): stroked lines drawn on top of the solid, for parts that lie *outside* the body (an arrow leaving a door, scan corners, a handle).
+- **`overFill`** (optional): shapes painted filled on top of the solid after the cuts (a clip sitting inside a gap you cut around it).
+
+**Rule of thumb:** every detail in `lines` must also appear in the solid, either as part of `body`, as a `cut`, or as `over`. Check the three rows of the preview sheet: they must show the same subject.
+
+## Checking your work
+
+```sh
+python3 tools/sheet.py src/icons/<category>.json   # writes previews/<category>.png
+python3 tools/build.py                             # checks every icon, builds svg/ and react/
+```
+
+Open the PNG and look at every icon at both sizes. Fix any icon where the solid or duo row does not match the line row, where details merge into a blob at 24px, or where the shape looks small in its frame.
