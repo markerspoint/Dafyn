@@ -24,7 +24,8 @@ the copyright holder. This license lets you use them; it does not give them to y
 
 ## Sharing
 
-Share Dafyn by pointing people to its official source (https://github.com/markerspoint/Dafyn).
+Share Dafyn by pointing people to its official source (https://dafyn.markiandelacruz.com or
+https://github.com/markerspoint/Dafyn).
 Don't put copies of the files up for download elsewhere.
 
 ## No warranty

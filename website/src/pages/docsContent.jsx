@@ -364,22 +364,59 @@ export const PAGES = [
     title: 'License',
     body: () => (
       <>
-        <p className="lead">Dafyn is free to use, but it is not open source.</p>
-        <H2 id="you-may">You may</H2>
-        <ul>
-          <li>Use the icons in your own websites, apps, documents and printouts, personal or commercial.</li>
-          <li>Change their size and colour.</li>
-          <li>Ship them inside the products you build, client work included.</li>
-        </ul>
-        <H2 id="you-may-not">You may not</H2>
-        <ul>
-          <li>Sell or share Dafyn as an icon pack, font or design kit.</li>
-          <li>Publish the icons, or edited versions, as your own.</li>
-          <li>Use them to make or train another icon set.</li>
-          <li>Use them in a logo or trademark.</li>
-        </ul>
-        <H2 id="full-text">The full text</H2>
-        <p>The legal text is in <code>LICENSE.md</code>, shipped inside the package and on <Link to="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md">GitHub</Link>. If anything here and the full text disagree, the full text wins.</p>
+        <p className="lead">Dafyn is free to use, but it is not open source. Here it is in plain words, then the full text.</p>
+        <H2 id="in-short">In short</H2>
+        <div className="license-cols">
+          <div>
+            <h3>You may</h3>
+            <ul className="license-list is-yes">
+              <li>Use the icons in websites, apps, documents and print, personal or commercial.</li>
+              <li>Change their size and colour.</li>
+              <li>Ship them inside the products you build, client work included.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>You may not</h3>
+            <ul className="license-list is-no">
+              <li>Sell or share Dafyn as an icon pack, font or design kit.</li>
+              <li>Publish the icons, or edited versions, as your own.</li>
+              <li>Use them to make or train another icon set.</li>
+              <li>Use them in a logo or trademark.</li>
+            </ul>
+          </div>
+        </div>
+
+        <H2 id="full-license">Full license</H2>
+        <p className="muted">The same text ships with the package as <code>LICENSE.md</code>. If the summary above and this text ever disagree, this text wins.</p>
+        <article className="license-text" aria-label="Dafyn Free Use License">
+          <h3>Dafyn Free Use License</h3>
+          <p>Copyright © 2026 markerspoint. All rights reserved.</p>
+          <p>
+            Dafyn (“the Icons”) is free to use, but it is <strong>not open source</strong>. The Icons stay the property of
+            the copyright holder. This license lets you use them; it does not give them to you.
+          </p>
+          <h4>You may, free of charge</h4>
+          <ul>
+            <li>Use the Icons in your own websites, apps, software, documents, presentations and printed material, for personal or commercial work.</li>
+            <li>Change an icon’s size and colour to fit your design.</li>
+            <li>Include the Icons in a product you build (for example, bundled inside your app), as long as people can’t pull them back out of your product and use them as an icon set of their own.</li>
+          </ul>
+          <h4>You may not</h4>
+          <ul>
+            <li>Sell, sublicense or redistribute the Icons on their own, or as part of an icon pack, font, template kit, design asset bundle or similar product, whether paid or free.</li>
+            <li>Publish the Icons, or edited versions of them, as your own icon set or claim you drew them.</li>
+            <li>Use the Icons, or edited versions of them, to make or train another icon set.</li>
+            <li>Use the Icons in a logo or trademark.</li>
+            <li>Remove this license, or the copyright notice, from copies of the files.</li>
+          </ul>
+          <h4>Sharing</h4>
+          <p>Share Dafyn by pointing people to its official source (dafyn.markiandelacruz.com or its GitHub page). Don’t put copies of the files up for download elsewhere.</p>
+          <h4>No warranty</h4>
+          <p>The Icons are provided “as is”, without any warranty. The copyright holder is not liable for any claim or damage arising from their use.</p>
+          <h4>Anything else</h4>
+          <p>Any use not allowed above needs written permission from the copyright holder. Ask through the Dafyn GitHub page.</p>
+          <p>If you break these terms, your right to use the Icons ends.</p>
+        </article>
       </>
     ),
   },

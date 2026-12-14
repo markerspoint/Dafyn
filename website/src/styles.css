@@ -320,3 +320,14 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 .mini-empty { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--card); border-radius: 16px; padding: 12px 12px 12px 16px; }
 .mini-empty p { margin: 0; min-width: 0; overflow-wrap: anywhere; }
 .empty-title { overflow-wrap: anywhere; }
+
+/* The full license on the docs page: a calm reading card */
+.article .license-cols { margin: 10px 0 8px; }
+.article .license-cols > div { background: var(--card); }
+.license-text { background: var(--card); border-radius: 20px; padding: 22px 24px; margin-top: 10px; }
+.license-text h3 { margin: 0 0 6px; font-size: 17px; }
+.license-text h4 { margin: 20px 0 6px; font-size: 14px; font-weight: 600; }
+.license-text p, .license-text li { font-size: 14px; }
+.license-text p { margin: 0 0 10px; }
+.license-text ul { margin: 0 0 10px; }
+@media (max-width: 640px) { .license-text { padding: 18px 16px; } }

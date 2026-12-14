@@ -62,7 +62,7 @@ export function Footer() {
       <span className="links">
         <Link to="/icons">Icons</Link>
         <Link to="/docs">Docs</Link>
-        <Link to="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md">License</Link>
+        <Link to="/docs/license">License</Link>
       </span>
     </footer>
   );
