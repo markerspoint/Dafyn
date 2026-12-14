@@ -1,0 +1,14 @@
+<script>
+    import { escape, nextId } from './id.js';
+
+    export let variant = 'line';
+    export let size = 24;
+    export let title = undefined;
+
+    const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.09 8.19L6.41 5.06Q7 4.25 8 4.25L16 4.25Q17 4.25 17.59 5.06L19.91 8.19Q20.5 9 19.5 9L4.5 9Q3.5 9 4.09 8.19z'/><path d='M7.5 9v2.25M16.5 9v2.25'/><path d='M3.12 14.22L4.88 12.03Q5.5 11.25 6.5 11.25L17.5 11.25Q18.5 11.25 19.12 12.03L20.88 14.22Q21.5 15 20.5 15L3.5 15Q2.5 15 3.12 14.22z'/><path d='M6.5 15v5.5h11V15'/><path d='M10.5 20.5v-3h3v3'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7.5 9h9' stroke-width='1.5'/><path d='M6.5 15h11' stroke-width='1.5'/><path d='M10.5 20.5v-3h3v3z' fill='black'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.09 8.19L6.41 5.06Q7 4.25 8 4.25L16 4.25Q17 4.25 17.59 5.06L19.91 8.19Q20.5 9 19.5 9L4.5 9Q3.5 9 4.09 8.19z'/><rect x='7' y='8' width='10' height='4' rx='0.5'/><path d='M3.12 14.22L4.88 12.03Q5.5 11.25 6.5 11.25L17.5 11.25Q18.5 11.25 19.12 12.03L20.88 14.22Q21.5 15 20.5 15L3.5 15Q2.5 15 3.12 14.22z'/><rect x='6' y='14' width='12' height='6.5' rx='1.5'/></g></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path d='M4.09 8.19L6.41 5.06Q7 4.25 8 4.25L16 4.25Q17 4.25 17.59 5.06L19.91 8.19Q20.5 9 19.5 9L4.5 9Q3.5 9 4.09 8.19z'/><rect x='7' y='8' width='10' height='4' rx='0.5'/><path d='M3.12 14.22L4.88 12.03Q5.5 11.25 6.5 11.25L17.5 11.25Q18.5 11.25 19.12 12.03L20.88 14.22Q21.5 15 20.5 15L3.5 15Q2.5 15 3.12 14.22z'/><rect x='6' y='14' width='12' height='6.5' rx='1.5'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.09 8.19L6.41 5.06Q7 4.25 8 4.25L16 4.25Q17 4.25 17.59 5.06L19.91 8.19Q20.5 9 19.5 9L4.5 9Q3.5 9 4.09 8.19z'/><path d='M7.5 9v2.25M16.5 9v2.25'/><path d='M3.12 14.22L4.88 12.03Q5.5 11.25 6.5 11.25L17.5 11.25Q18.5 11.25 19.12 12.03L20.88 14.22Q21.5 15 20.5 15L3.5 15Q2.5 15 3.12 14.22z'/><path d='M6.5 15v5.5h11V15'/><path d='M10.5 20.5v-3h3v3'/></g>"};
+    const id = nextId();
+
+    $: markup = (title ? '<title>' + escape(title) + '</title>' : '') + (drawings[variant] ?? drawings.line).split('MASK').join(id);
+</script>
+
+<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" role={title ? 'img' : undefined} aria-hidden={title ? undefined : 'true'} focusable="false" {...$$restProps}>{@html markup}</svg>

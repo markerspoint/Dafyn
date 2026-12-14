@@ -51,24 +51,65 @@
 
   <section class="section wrap" id="install" aria-labelledby="install-title">
     <h2 id="install-title">Install</h2>
-    <p class="section-lede">One package, two ways to use it: plain SVG files for any website, or React components.</p>
+    <p class="section-lede">One package for every framework. Install it with your package manager, then pick your framework below.</p>
+
+    <div class="pm pm-wide" data-pkg="dafyn"></div>
 
     <div class="install-grid">
       <article class="card">
-        <h3>Web</h3>
-        <p>Plain SVG files for any web page or framework. Every icon is in <code>svg/line</code>, <code>svg/solid</code> and <code>svg/duo</code>.</p>
-        <div class="pm" data-pkg="dafyn"></div>
-        <pre class="code"><code>&lt;img src="node_modules/dafyn/svg/line/hard-hat.svg" alt="" width="24" height="24"&gt;</code></pre>
-      </article>
-      <article class="card">
         <h3>React</h3>
-        <p>One component per icon, so a page only downloads the icons it uses. They take your text colour.</p>
-        <div class="pm" data-pkg="dafyn"></div>
+        <p>One component per icon, so a page only downloads the icons it uses. Works in Preact through <code>preact/compat</code>.</p>
         <pre class="code"><code>import { HardHatIcon } from 'dafyn';
 
 &lt;HardHatIcon /&gt;
 &lt;HardHatIcon variant="solid" /&gt;
 &lt;HardHatIcon variant="duo" size={32} /&gt;</code></pre>
+      </article>
+      <article class="card">
+        <h3>Vue</h3>
+        <p>Vue 3 components, with the same props: <code>variant</code>, <code>size</code> and <code>title</code>.</p>
+        <pre class="code"><code>&lt;script setup&gt;
+import { HardHatIcon } from 'dafyn/vue';
+&lt;/script&gt;
+
+&lt;HardHatIcon variant="solid" /&gt;</code></pre>
+      </article>
+      <article class="card">
+        <h3>Svelte</h3>
+        <p>Components for Svelte 4 and Svelte 5.</p>
+        <pre class="code"><code>&lt;script&gt;
+  import { HardHatIcon } from 'dafyn/svelte';
+&lt;/script&gt;
+
+&lt;HardHatIcon variant="duo" /&gt;</code></pre>
+      </article>
+      <article class="card">
+        <h3>Angular</h3>
+        <p>Use the <code>&lt;dafyn-icon&gt;</code> element. Import the icons you use once, and allow custom elements.</p>
+        <pre class="code"><code>// main.ts
+import 'dafyn/web/hard-hat';
+
+// component: schemas: [CUSTOM_ELEMENTS_SCHEMA]
+&lt;dafyn-icon name="hard-hat" variant="solid"&gt;&lt;/dafyn-icon&gt;</code></pre>
+      </article>
+      <article class="card">
+        <h3>Solid, Lit, Astro</h3>
+        <p>The same <code>&lt;dafyn-icon&gt;</code> element works in any framework. Or turn an icon into SVG markup with <code>toSvg</code>.</p>
+        <pre class="code"><code>import 'dafyn/web/hard-hat';
+&lt;dafyn-icon name="hard-hat" size="32" /&gt;
+
+import { toSvg } from 'dafyn/web';
+import hardHat from 'dafyn/web/hard-hat';
+toSvg(hardHat, { variant: 'solid' });</code></pre>
+      </article>
+      <article class="card">
+        <h3>Plain HTML</h3>
+        <p>No build step: load the element from a CDN, or use the SVG files in <code>svg/line</code>, <code>svg/solid</code> and <code>svg/duo</code>.</p>
+        <pre class="code"><code>&lt;script type="module"
+  src="https://esm.sh/dafyn/web/hard-hat"&gt;&lt;/script&gt;
+&lt;dafyn-icon name="hard-hat"&gt;&lt;/dafyn-icon&gt;
+
+&lt;img src="dafyn/svg/line/hard-hat.svg" alt=""&gt;</code></pre>
       </article>
     </div>
   </section>

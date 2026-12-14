@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='5' cy='6' r='1'/><circle cx='5' cy='12' r='1'/><circle cx='5' cy='18' r='1'/><path d='M9.5 6H20M9.5 12H20M9.5 18H20'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='5' cy='6' r='1.25'/><circle cx='5' cy='12' r='1.25'/><circle cx='5' cy='18' r='1.25'/><rect x='9.5' y='5.25' width='10.5' height='1.5' rx='0.75'/><rect x='9.5' y='11.25' width='10.5' height='1.5' rx='0.75'/><rect x='9.5' y='17.25' width='10.5' height='1.5' rx='0.75'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><circle cx='5' cy='6' r='1.25'/><circle cx='5' cy='12' r='1.25'/><circle cx='5' cy='18' r='1.25'/><rect x='9.5' y='5.25' width='10.5' height='1.5' rx='0.75'/><rect x='9.5' y='11.25' width='10.5' height='1.5' rx='0.75'/><rect x='9.5' y='17.25' width='10.5' height='1.5' rx='0.75'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='5' cy='6' r='1'/><circle cx='5' cy='12' r='1'/><circle cx='5' cy='18' r='1'/><path d='M9.5 6H20M9.5 12H20M9.5 18H20'/></g>"};
+
+register('list', drawings);
+
+export default drawings;

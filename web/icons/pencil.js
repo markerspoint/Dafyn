@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform='rotate(45 12 12)' d='M9.5 5a2.5 2.5 0 0 1 5 0v11.5L12 21l-2.5-4.5z'/><path transform='rotate(45 12 12)' d='M9.5 7.75h5M9.5 16.5h5'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform='rotate(45 12 12)' d='M9.5 7.75h5M9.5 16.5h5' stroke-width='1.8'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform='rotate(45 12 12)' d='M9.5 5a2.5 2.5 0 0 1 5 0v11.5L12 21l-2.5-4.5z'/></g></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path transform='rotate(45 12 12)' d='M9.5 5a2.5 2.5 0 0 1 5 0v11.5L12 21l-2.5-4.5z'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform='rotate(45 12 12)' d='M9.5 5a2.5 2.5 0 0 1 5 0v11.5L12 21l-2.5-4.5z'/><path transform='rotate(45 12 12)' d='M9.5 7.75h5M9.5 16.5h5'/></g>"};
+
+register('pencil', drawings);
+
+export default drawings;

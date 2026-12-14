@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='8.5' cy='17' r='3.5'/><path d='M12 17V4'/><path d='M12 3.5l4.4 1.7a2.5 2.5 0 0 1 1.6 2.3v2.25L12 7.5z'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='8.5' cy='17' r='3.5'/><path d='M12 3.5l4.4 1.7a2.5 2.5 0 0 1 1.6 2.3v2.25L12 7.5z'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M12 17V7'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><circle cx='8.5' cy='17' r='3.5'/><path d='M12 3.5l4.4 1.7a2.5 2.5 0 0 1 1.6 2.3v2.25L12 7.5z'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='8.5' cy='17' r='3.5'/><path d='M12 17V4'/><path d='M12 3.5l4.4 1.7a2.5 2.5 0 0 1 1.6 2.3v2.25L12 7.5z'/></g>"};
+
+register('music-note', drawings);
+
+export default drawings;

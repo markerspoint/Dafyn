@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7.5 20V4M3.75 7.75 7.5 4l3.75 3.75'/><path d='M16.5 4v16M12.75 16.25 16.5 20l3.75-3.75'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3.75 7.75 7.5 4l3.75 3.75z'/><path d='M12.75 16.25 16.5 20l3.75-3.75z'/><path d='M7.5 20V6M16.5 4v14'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path d='M3.75 7.75 7.5 4l3.75 3.75z'/><path d='M12.75 16.25 16.5 20l3.75-3.75z'/><path d='M7.5 20V6M16.5 4v14'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7.5 20V4M3.75 7.75 7.5 4l3.75 3.75'/><path d='M16.5 4v16M12.75 16.25 16.5 20l3.75-3.75'/></g>"};
+
+register('sort', drawings);
+
+export default drawings;

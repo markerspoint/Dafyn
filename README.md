@@ -13,27 +13,71 @@ Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): chunky rounded s
 
 Icons take the text colour (`currentColor`), so they follow your theme, light or dark.
 
-## Use it in React
+## Install
 
 ```sh
-bun add dafyn        # or: pnpm add dafyn · npm install dafyn · yarn add dafyn
+npm install dafyn    # or: pnpm add dafyn · yarn add dafyn · bun add dafyn · deno add npm:dafyn
 ```
+
+One package works in every framework. Every icon takes the text colour (`currentColor`), and
+takes `variant` (`line`, `solid` or `duo`), `size` (24 by default) and `title` (a name for screen
+readers; without it the icon is hidden from them).
+
+### React (and Preact through `preact/compat`)
 
 ```tsx
-import { HomeIcon, HardHatIcon } from 'dafyn';
+import { HardHatIcon } from 'dafyn';
 
-<HomeIcon />                        // line
-<HomeIcon variant="solid" />        // the page you are on
-<HardHatIcon variant="duo" size={32} className="text-emerald-700" />
-<HomeIcon title="Home" />           // named for screen readers; hidden from them otherwise
+<HardHatIcon />
+<HardHatIcon variant="solid" size={32} className="text-emerald-700" />
 ```
 
-Each icon is its own module, so a page only downloads the icons it uses.
+### Vue 3
 
-## Plain SVG
+```vue
+<script setup>
+import { HardHatIcon } from 'dafyn/vue';
+</script>
+
+<HardHatIcon variant="solid" />
+```
+
+### Svelte 4 and 5
+
+```svelte
+<script>
+  import { HardHatIcon } from 'dafyn/svelte';
+</script>
+
+<HardHatIcon variant="duo" />
+```
+
+### Angular, Solid, Lit, Astro and plain HTML
+
+A `<dafyn-icon>` web component. Import the icons you use (or `dafyn/web/all` for every one):
+
+```ts
+import 'dafyn/web/hard-hat';
+```
+
+```html
+<dafyn-icon name="hard-hat" variant="solid" size="32" label="Hard hat"></dafyn-icon>
+```
+
+In Angular, add `CUSTOM_ELEMENTS_SCHEMA` to the component's `schemas`. Without a build step:
+
+```html
+<script type="module" src="https://esm.sh/dafyn/web/hard-hat"></script>
+```
+
+Need the markup itself? `toSvg(drawings, { variant, size, title })` from `dafyn/web`.
+
+### Plain SVG
 
 Every icon is also a file: `svg/line/<name>.svg`, `svg/solid/<name>.svg`, `svg/duo/<name>.svg`.
 `icons.json` lists every name with its category and search tags.
+
+Each icon is its own module in every framework, so a page only downloads the icons it uses.
 
 ## Adding or changing an icon
 

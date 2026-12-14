@@ -1,7 +1,7 @@
 {
   "name": "dafyn",
-  "version": "0.1.0",
-  "description": "1,000 hand-drawn icons in three styles: line, solid and two-tone.",
+  "version": "0.2.0",
+  "description": "1,000 hand-drawn icons in line, solid and two-tone, for React, Vue, Svelte, Angular, Solid and plain HTML.",
   "license": "SEE LICENSE IN LICENSE.md",
   "homepage": "https://dafyn.markiandelacruz.com",
   "type": "module",
@@ -13,17 +13,47 @@
       "types": "./react/index.d.ts",
       "default": "./react/index.js"
     },
+    "./react": {
+      "types": "./react/index.d.ts",
+      "default": "./react/index.js"
+    },
+    "./vue": {
+      "types": "./vue/index.d.ts",
+      "default": "./vue/index.js"
+    },
+    "./svelte": {
+      "types": "./svelte/index.d.ts",
+      "svelte": "./svelte/index.js",
+      "default": "./svelte/index.js"
+    },
+    "./web": {
+      "types": "./web/element.d.ts",
+      "default": "./web/element.js"
+    },
+    "./web/all": {
+      "types": "./web/all.d.ts",
+      "default": "./web/all.js"
+    },
+    "./web/*": {
+      "types": "./web/icons/*.d.ts",
+      "default": "./web/icons/*.js"
+    },
     "./icons.json": "./icons.json",
     "./svg/*": "./svg/*"
   },
   "files": [
     "react",
+    "vue",
+    "svelte",
+    "web",
     "svg",
     "icons.json",
     "LICENSE.md"
   ],
   "peerDependencies": {
-    "react": ">=18"
+    "react": ">=18",
+    "vue": ">=3.3",
+    "svelte": ">=4"
   },
   "scripts": {
     "build": "python3 -I tools/build.py"
@@ -35,5 +65,27 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/markerspoint/Dafyn.git"
-  }
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "vue",
+    "svelte",
+    "angular",
+    "solid",
+    "web-components",
+    "icon-set"
+  ]
 }

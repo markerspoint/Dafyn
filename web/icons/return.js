@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='7.75' y='9' width='13' height='11.5' rx='3'/><path d='M11.5 14h5.5'/><path d='M14.25 9V7.5a2.75 2.75 0 0 0-2.75-2.75H4.25M7 2 4.25 4.75 7 7.5'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M11.5 14h5.5'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='7.75' y='9' width='13' height='11.5' rx='3'/></g></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M14.25 9V7.5a2.75 2.75 0 0 0-2.75-2.75H4.25M7 2 4.25 4.75 7 7.5'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><rect x='7.75' y='9' width='13' height='11.5' rx='3'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='7.75' y='9' width='13' height='11.5' rx='3'/><path d='M11.5 14h5.5'/><path d='M14.25 9V7.5a2.75 2.75 0 0 0-2.75-2.75H4.25M7 2 4.25 4.75 7 7.5'/></g>"};
+
+register('return', drawings);
+
+export default drawings;
