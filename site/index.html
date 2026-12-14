@@ -3,182 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dafyn · 1,000 hand-drawn icons in three styles</title>
-<meta name="description" content="Dafyn is 1,000 hand-drawn icons, each in line, solid and two-tone. Chunky, rounded and free to use in your websites and apps.">
-<meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<title>Dafyn · 1,000 hand-drawn icons for every framework</title>
+<meta name="description" content="1,000 chunky, rounded SVG icons in line, solid and two-tone. For React, Vue, Svelte, Angular and plain HTML. Free to use.">
 <link rel="canonical" href="https://dafyn.markiandelacruz.com/">
 <meta property="og:title" content="Dafyn · 1,000 hand-drawn icons">
 <meta property="og:description" content="Line, solid and two-tone. Chunky, rounded and free to use.">
 <meta property="og:url" content="https://dafyn.markiandelacruz.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="style.css">
-<script defer src="data.js"></script>
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/landing.css">
+<script defer src="/data.js"></script>
+<script defer src="/shared.js"></script>
+<script defer src="/landing.js"></script>
 </head>
 <body>
-<a class="skip" href="#icons">Skip to the icons</a>
+<a class="skip" href="#main">Skip to the content</a>
 
-<header class="bar">
-  <div class="wrap bar-inner">
-    <a class="brand" href="#top" aria-label="Dafyn home">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-name">Dafyn</span>
-    </a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#icons">Icons</a>
-      <a href="#install">Install</a>
-      <a href="#license">License</a>
-      <a class="nav-github" href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a>
+<div class="col">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Dafyn home"><span class="brand-mark" aria-hidden="true"></span>Dafyn</a>
+    <nav class="links" aria-label="Site">
+      <a href="/icons/">Icons</a>
+      <a href="/docs/">Docs</a>
+      <a href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a>
     </nav>
-  </div>
-</header>
+  </header>
+</div>
 
-<main id="top">
-  <section class="hero wrap">
-    <p class="eyebrow">1,000 icons · 3 styles · free to use</p>
-    <h1>Icons drawn by hand,<br><span>soft at every corner.</span></h1>
-    <p class="lede">Dafyn is a set of 1,000 chunky, rounded icons. Every one comes in line, solid and two-tone, drawn to one grid so they sit together anywhere.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#icons">Browse the icons</a>
-      <a class="btn btn-soft" href="#install">Install</a>
+<main id="main">
+  <section class="col hero">
+    <div class="tiles" id="tiles" role="group" aria-label="Sample icons. Click one to see its other styles."></div>
+    <p class="tiles-hint" aria-hidden="true">Click any icon to see its three styles</p>
+
+    <p class="lead"><strong>Icons that feel drawn by hand.</strong> 1,000 chunky, rounded SVG icons, each in line, solid and two-tone, all on one 24px grid.</p>
+    <p>They work in React, Vue, Svelte, Angular and plain HTML, and install with any package manager. <a href="/docs/">Read the docs</a>.</p>
+    <p class="muted">Free to use in your apps, sites and client work. Every icon added later comes with it.</p>
+
+    <div class="actions">
+      <a class="pill pill-ink" href="/docs/#/installation">Get started <span class="tag">Free</span></a>
+      <a class="pill pill-soft" href="/icons/">Browse all 1,000 icons <span aria-hidden="true">→</span></a>
     </div>
-    <div class="showcase" id="showcase" aria-hidden="true"></div>
+
+    <details class="more">
+      <summary>What's included?</summary>
+      <ul>
+        <li>1,000 icons in 20 categories, from arrows and files to construction and weather.</li>
+        <li>Three styles of every icon: line, solid and two-tone. 3,000 in all.</li>
+        <li>Components for React, Vue and Svelte, a <code>&lt;dafyn-icon&gt;</code> element for Angular, Solid and plain HTML, and the SVG files.</li>
+      </ul>
+    </details>
+    <a class="more-link" href="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md" rel="noopener">License</a>
+
+    <div data-pm="dafyn" class="hero-pm"></div>
   </section>
 
-  <section class="section wrap" id="install" aria-labelledby="install-title">
-    <h2 id="install-title">Install</h2>
-    <p class="section-lede">One package for every framework. Install it with your package manager, then pick your framework below.</p>
+  <section class="sampler" aria-labelledby="sampler-title">
+    <div class="sampler-head col-wide">
+      <h2 id="sampler-title">Sampler</h2>
+      <a href="/icons/">60 of 1,000</a>
+    </div>
+    <div class="sampler-grid col-wide" id="sampler"></div>
+  </section>
 
-    <div class="pm pm-wide" data-pkg="dafyn"></div>
-
-    <div class="install-grid">
-      <article class="card">
-        <h3>React</h3>
-        <p>One component per icon, so a page only downloads the icons it uses. Works in Preact through <code>preact/compat</code>.</p>
-        <pre class="code"><code>import { HardHatIcon } from 'dafyn';
-
-&lt;HardHatIcon /&gt;
-&lt;HardHatIcon variant="solid" /&gt;
-&lt;HardHatIcon variant="duo" size={32} /&gt;</code></pre>
+  <section class="col block" aria-labelledby="get-title">
+    <h2 id="get-title">What you get</h2>
+    <div class="bento">
+      <article class="tile-card wide">
+        <div class="tile-art art-grid" id="art-grid" aria-hidden="true"></div>
+        <h3>1,000 icons</h3>
+        <p>Everyday objects, arrows, people, money, transport, construction and more, all on one 24px grid.</p>
       </article>
-      <article class="card">
-        <h3>Vue</h3>
-        <p>Vue 3 components, with the same props: <code>variant</code>, <code>size</code> and <code>title</code>.</p>
-        <pre class="code"><code>&lt;script setup&gt;
-import { HardHatIcon } from 'dafyn/vue';
-&lt;/script&gt;
-
-&lt;HardHatIcon variant="solid" /&gt;</code></pre>
+      <article class="tile-card">
+        <div class="tile-art art-styles" id="art-styles" aria-hidden="true"></div>
+        <h3>Three styles</h3>
+        <p>Line, solid and two-tone of every icon, from one drawing, so they always match.</p>
       </article>
-      <article class="card">
-        <h3>Svelte</h3>
-        <p>Components for Svelte 4 and Svelte 5.</p>
-        <pre class="code"><code>&lt;script&gt;
-  import { HardHatIcon } from 'dafyn/svelte';
-&lt;/script&gt;
-
-&lt;HardHatIcon variant="duo" /&gt;</code></pre>
+      <article class="tile-card">
+        <div class="tile-art art-frameworks" aria-hidden="true">
+          <span>React</span><span>Vue</span><span>Svelte</span><span>Angular</span><span>Solid</span><span>HTML</span>
+        </div>
+        <h3>Every framework</h3>
+        <p>One package. Components where there are components, a web element everywhere else.</p>
       </article>
-      <article class="card">
-        <h3>Angular</h3>
-        <p>Use the <code>&lt;dafyn-icon&gt;</code> element. Import the icons you use once, and allow custom elements.</p>
-        <pre class="code"><code>// main.ts
-import 'dafyn/web/hard-hat';
-
-// component: schemas: [CUSTOM_ELEMENTS_SCHEMA]
-&lt;dafyn-icon name="hard-hat" variant="solid"&gt;&lt;/dafyn-icon&gt;</code></pre>
+      <article class="tile-card">
+        <div class="tile-art art-size" aria-hidden="true"><b>1 kB</b><span>per icon</span></div>
+        <h3>Only what you use</h3>
+        <p>Each icon is its own module, so a page downloads only the icons it shows.</p>
       </article>
-      <article class="card">
-        <h3>Solid, Lit, Astro</h3>
-        <p>The same <code>&lt;dafyn-icon&gt;</code> element works in any framework. Or turn an icon into SVG markup with <code>toSvg</code>.</p>
-        <pre class="code"><code>import 'dafyn/web/hard-hat';
-&lt;dafyn-icon name="hard-hat" size="32" /&gt;
-
-import { toSvg } from 'dafyn/web';
-import hardHat from 'dafyn/web/hard-hat';
-toSvg(hardHat, { variant: 'solid' });</code></pre>
+      <article class="tile-card">
+        <div class="tile-art art-a11y" aria-hidden="true"><span class="art-dot"></span><span>title="Home"</span></div>
+        <h3>Kind to everyone</h3>
+        <p>Hidden from screen readers by default, named when you give them a title. Colour follows your text.</p>
       </article>
-      <article class="card">
-        <h3>Plain HTML</h3>
-        <p>No build step: load the element from a CDN, or use the SVG files in <code>svg/line</code>, <code>svg/solid</code> and <code>svg/duo</code>.</p>
-        <pre class="code"><code>&lt;script type="module"
-  src="https://esm.sh/dafyn/web/hard-hat"&gt;&lt;/script&gt;
-&lt;dafyn-icon name="hard-hat"&gt;&lt;/dafyn-icon&gt;
-
-&lt;img src="dafyn/svg/line/hard-hat.svg" alt=""&gt;</code></pre>
+      <article class="tile-card wide code-card">
+        <dl class="rows">
+          <div><dt>Install</dt><dd><code>pnpm add dafyn</code></dd></div>
+          <div><dt>React</dt><dd><code>&lt;HardHatIcon variant="solid" /&gt;</code></dd></div>
+          <div><dt>Anywhere</dt><dd><code>&lt;dafyn-icon name="hard-hat"&gt;</code></dd></div>
+        </dl>
+        <h3>Made for code</h3>
+        <p>Typed components for React, Vue and Svelte, a web component for Angular, Solid, Lit and Astro, a <code>toSvg()</code> helper, and every icon as a plain SVG file. <a href="/docs/">See the docs</a>.</p>
       </article>
     </div>
   </section>
 
-  <section class="section wrap" id="icons" aria-labelledby="icons-title">
-    <div class="icons-head">
-      <div>
-        <h2 id="icons-title">Icons</h2>
-        <p class="section-lede" id="icons-count">1,000 icons</p>
+  <section class="col block" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <div class="faq">
+      <details><summary>Is it free?</summary><p>Yes. Use Dafyn in your own websites, apps and documents, personal or commercial, at no cost.</p></details>
+      <details><summary>Is it open source?</summary><p>No. You may use the icons freely, but not resell them, share them as an icon pack, publish them as your own, or use them to make another icon set. See the <a href="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md" rel="noopener">license</a>.</p></details>
+      <details><summary>What format are the icons?</summary><p>Clean SVG on a 24px grid with a 2px round line. Every icon takes the text colour, so it follows your theme and dark mode.</p></details>
+      <details><summary>Which frameworks does it work with?</summary><p>React and Preact, Vue 3, Svelte 4 and 5, and through the <code>&lt;dafyn-icon&gt;</code> element Angular, Solid, Lit, Astro and plain HTML. Install with pnpm, yarn, npm, bun or deno.</p></details>
+      <details><summary>Can I use it in client work?</summary><p>Yes. You can ship the icons inside the sites and apps you build for clients.</p></details>
+      <details><summary>Where do the icons come from?</summary><p>Every icon is drawn by hand to one set of rules: chunky rounded shapes, soft corners and one line weight, with three styles built from each drawing.</p></details>
+      <details><summary>Can I request an icon?</summary><p>Yes. Open an issue on <a href="https://github.com/markerspoint/Dafyn/issues" rel="noopener">GitHub</a> with what you need.</p></details>
+    </div>
+  </section>
+
+  <section class="col block">
+    <div class="cta">
+      <h2>Start with one command</h2>
+      <p>Add Dafyn to your project, then import the icons you need.</p>
+      <div data-pm="dafyn"></div>
+      <div class="actions">
+        <a class="pill pill-ink" href="/docs/#/installation">Read the docs <span class="tag">→</span></a>
+        <a class="pill pill-soft" href="/icons/">Browse icons</a>
       </div>
-      <div class="segmented" role="radiogroup" aria-label="Style">
-        <button type="button" role="radio" aria-checked="true" data-style="0">Line</button>
-        <button type="button" role="radio" aria-checked="false" data-style="1">Solid</button>
-        <button type="button" role="radio" aria-checked="false" data-style="2">Two-tone</button>
-      </div>
-    </div>
-
-    <div class="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></g></svg>
-      <input id="query" type="search" placeholder="Search 1,000 icons" autocomplete="off" aria-label="Search icons">
-      <kbd>/</kbd>
-    </div>
-
-    <div class="chips" id="chips" role="tablist" aria-label="Categories"></div>
-
-    <div class="grid" id="grid" aria-live="polite"></div>
-    <div class="empty" id="empty" hidden>
-      <span class="empty-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></g></svg></span>
-      <p class="empty-title">No icons match “<span id="empty-query"></span>”</p>
-      <p class="empty-hint">Try a simpler word, like “clock” or “truck”.</p>
-      <button class="btn btn-soft" type="button" id="clear">Clear search</button>
-    </div>
-  </section>
-
-  <section class="section wrap" id="license" aria-labelledby="license-title">
-    <div class="card license">
-      <h2 id="license-title">Free to use. Not open source.</h2>
-      <p>Use Dafyn in your own websites, apps and documents, personal or commercial, for free. Please don't resell it, share it as an icon pack, publish it as your own, or use it to make another icon set.</p>
-      <a class="btn btn-soft" href="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md" rel="noopener">Read the license</a>
     </div>
   </section>
 </main>
 
-<footer class="foot wrap">
-  <span>© 2026 markerspoint · Dafyn</span>
-  <a href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a>
-</footer>
-
-<dialog class="sheet" id="detail" aria-labelledby="detail-name">
-  <div class="sheet-inner">
-    <div class="sheet-head">
-      <div>
-        <p class="eyebrow" id="detail-category"></p>
-        <h3 id="detail-name"></h3>
-      </div>
-      <button class="icon-btn" type="button" id="detail-close" aria-label="Close">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
-    </div>
-    <div class="previews" id="detail-previews"></div>
-    <div class="sheet-actions">
-      <button class="btn btn-primary" type="button" data-copy="svg">Copy SVG</button>
-      <button class="btn btn-soft" type="button" data-copy="jsx">Copy React</button>
-      <a class="btn btn-soft" id="detail-download" download>Download SVG</a>
-    </div>
-    <pre class="code"><code id="detail-jsx"></code></pre>
-  </div>
-</dialog>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="col">
+  <footer class="foot">
+    <span>© 2026 markerspoint · Dafyn</span>
+    <span class="links"><a href="/icons/">Icons</a><a href="/docs/">Docs</a><a href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a></span>
+  </footer>
+</div>
 </body>
 </html>

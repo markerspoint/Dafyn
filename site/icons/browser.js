@@ -9,75 +9,15 @@
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"${size ? ` width="${size}" height="${size}"` : ''} aria-hidden="true">` +
     icon.s[style].split('MASK').join(id) +
     '</svg>';
+  const label = (id) => id.replace('-', ' & ').replace(/^./, (c) => c.toUpperCase());
 
-  /* Toast */
-  let toastTimer;
-  const toast = (text) => {
-    const el = $('#toast');
-    el.textContent = text;
-    el.classList.add('is-on');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => el.classList.remove('is-on'), 1600);
-  };
-  const copy = async (text, done) => {
-    try {
-      await navigator.clipboard.writeText(text);
-      toast(done);
-    } catch {
-      toast('Copy failed: select the text instead');
-    }
-  };
-
-  /* Hero showcase: a calm mix of the three styles */
-  const picks = ['home', 'hard-hat', 'crane', 'calendar-check', 'wallet', 'chat-dots', 'camera', 'truck', 'heart', 'clipboard-check', 'map-pin', 'coffee', 'bell', 'gear', 'cloud-sun', 'shield-check', 'rocket', 'music', 'gift', 'lightbulb', 'bicycle', 'leaf', 'key', 'star'];
-  const byName = new Map(icons.map((icon) => [icon.n, icon]));
-  $('#showcase').innerHTML = picks
-    .filter((name) => byName.has(name))
-    .map((name, i) => {
-      const style = i % 7 === 3 ? 1 : i % 5 === 1 ? 2 : 0;
-      const tone = i === 3 || i === 16 ? ' is-accent' : i === 9 ? ' is-ink' : '';
-      return `<div class="tile${tone}" style="animation-delay:${i * 30}ms">${svg(byName.get(name), tone ? 1 : style, `sc${i}`)}</div>`;
-    })
-    .join('');
-
-  /* Package manager tabs, like other icon libraries: the choice is remembered */
-  const MANAGERS = [
-    ['pnpm', 'pnpm add'],
-    ['yarn', 'yarn add'],
-    ['npm', 'npm install'],
-    ['bun', 'bun add'],
-    ['deno', 'deno add npm:'],
-  ];
-  let manager = localStorage.getItem('dafyn-pm') || 'pnpm';
-  const renderManagers = () => {
-    document.querySelectorAll('.pm').forEach((box) => {
-      const pkg = box.dataset.pkg;
-      const [, command] = MANAGERS.find(([name]) => name === manager);
-      const line = command.endsWith(':') ? `${command}${pkg}` : `${command} ${pkg}`;
-      box.innerHTML =
-        `<div class="pm-tabs" role="tablist" aria-label="Package manager">` +
-        MANAGERS.map(([name]) => `<button class="pm-tab" type="button" role="tab" aria-selected="${name === manager}" data-pm="${name}">${name}</button>`).join('') +
-        `</div><div class="pm-line"><code>${line.replace(pkg, `<b>${pkg}</b>`)}</code>` +
-        `<button class="icon-btn" type="button" data-copy-line="${line}" aria-label="Copy the install command">` +
-        `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h1"/></g></svg></button></div>`;
-    });
-  };
-  renderManagers();
-  document.addEventListener('click', (event) => {
-    const tab = event.target.closest('.pm-tab');
-    if (tab) {
-      manager = tab.dataset.pm;
-      localStorage.setItem('dafyn-pm', manager);
-      renderManagers();
-    }
-    const line = event.target.closest('[data-copy-line]');
-    if (line) {
-      copy(line.dataset.copyLine, 'Install command copied');
-    }
-  });
+  /* Deep links: /icons/?q=hat&style=solid */
+  const params = new URLSearchParams(location.search);
+  state.query = params.get('q') ?? '';
+  state.style = Math.max(0, STYLES.indexOf(params.get('style') ?? 'line'));
+  $('#query').value = state.query;
 
   /* Category chips */
-  const label = (id) => id.replace('-', ' & ').replace(/^./, (c) => c.toUpperCase());
   $('#chips').innerHTML =
     `<button class="chip" type="button" role="tab" aria-selected="true" data-cat="all">All<span>${icons.length}</span></button>` +
     categories.map((c) => `<button class="chip" type="button" role="tab" aria-selected="false" data-cat="${c.id}">${label(c.id)}<span>${c.count}</span></button>`).join('');
@@ -90,13 +30,16 @@
   });
 
   /* Style switch */
+  const syncStyle = () =>
+    document.querySelectorAll('.segmented button').forEach((b) => b.setAttribute('aria-checked', String(Number(b.dataset.style) === state.style)));
   document.querySelectorAll('.segmented button').forEach((button) =>
     button.addEventListener('click', () => {
       state.style = Number(button.dataset.style);
-      document.querySelectorAll('.segmented button').forEach((b) => b.setAttribute('aria-checked', String(b === button)));
+      syncStyle();
       render();
     }),
   );
+  syncStyle();
 
   /* Search: name first, then tags and category */
   const score = (icon, words) => {
@@ -142,7 +85,6 @@
     if (event.key === '/' && document.activeElement !== query && !$('#detail').open) {
       event.preventDefault();
       query.focus();
-      query.scrollIntoView({ block: 'center' });
     }
   });
 
@@ -179,11 +121,11 @@
     fillDetail();
   });
   dialog.addEventListener('click', (event) => {
-    const copyButton = event.target.closest('[data-copy]');
-    if (copyButton) {
-      copyButton.dataset.copy === 'svg'
-        ? copy(standalone(current, detailStyle), 'SVG copied')
-        : copy(jsx(current, detailStyle), 'React code copied');
+    const button = event.target.closest('[data-copy-kind]');
+    if (button) {
+      button.dataset.copyKind === 'svg'
+        ? window.Dafyn.copy(standalone(current, detailStyle), 'SVG copied')
+        : window.Dafyn.copy(jsx(current, detailStyle), 'React code copied');
     }
     // A click on the backdrop closes it.
     if (event.target === dialog) dialog.close();

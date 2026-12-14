@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs · Dafyn</title>
+<meta name="description" content="How to install and use Dafyn icons in React, Vue, Svelte, Angular, Solid and plain HTML.">
+<link rel="canonical" href="https://dafyn.markiandelacruz.com/docs/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/docs/docs.css">
+<script defer src="/data.js"></script>
+<script defer src="/shared.js"></script>
+<script defer src="/docs/docs.js"></script>
+</head>
+<body>
+<a class="skip" href="#article">Skip to the page</a>
+
+<div class="docs">
+  <header class="docs-top">
+    <button class="copy menu-btn" type="button" id="menu-btn" aria-label="Open the docs menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="brand" href="/" aria-label="Dafyn home"><span class="brand-mark" aria-hidden="true"></span>Dafyn</a>
+    <nav class="links" aria-label="Site">
+      <a href="/icons/">Icons</a>
+      <a href="/docs/" aria-current="page">Docs</a>
+      <a href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <aside class="sidebar" id="sidebar" aria-label="Docs">
+    <label class="side-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></g></svg>
+      <input type="search" id="side-search" placeholder="Search" aria-label="Search the docs" autocomplete="off">
+      <kbd>Ctrl K</kbd>
+    </label>
+    <nav id="side-nav"></nav>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main class="article" id="article" tabindex="-1"></main>
+
+  <aside class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <nav id="toc"></nav>
+  </aside>
+</div>
+</body>
+</html>

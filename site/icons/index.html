@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Icons · Dafyn</title>
+<meta name="description" content="Search and copy all 1,000 Dafyn icons in line, solid and two-tone.">
+<link rel="canonical" href="https://dafyn.markiandelacruz.com/icons/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/icons/browser.css">
+<script defer src="/data.js"></script>
+<script defer src="/shared.js"></script>
+<script defer src="/icons/browser.js"></script>
+</head>
+<body>
+<a class="skip" href="#grid">Skip to the icons</a>
+<div class="wide">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Dafyn home"><span class="brand-mark" aria-hidden="true"></span>Dafyn</a>
+    <nav class="links" aria-label="Site">
+      <a href="/icons/" aria-current="page">Icons</a>
+      <a href="/docs/">Docs</a>
+      <a href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="head">
+      <div>
+        <h1>Icons</h1>
+        <p class="count" id="icons-count">1,000 icons</p>
+      </div>
+      <div class="segmented" role="radiogroup" aria-label="Style">
+        <button type="button" role="radio" aria-checked="true" data-style="0">Line</button>
+        <button type="button" role="radio" aria-checked="false" data-style="1">Solid</button>
+        <button type="button" role="radio" aria-checked="false" data-style="2">Two-tone</button>
+      </div>
+    </div>
+
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></g></svg>
+      <input id="query" type="search" placeholder="Search 1,000 icons" autocomplete="off" aria-label="Search icons">
+      <kbd>/</kbd>
+    </div>
+
+    <div class="chips" id="chips" role="tablist" aria-label="Categories"></div>
+
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div class="empty" id="empty" hidden>
+      <span class="empty-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></g></svg></span>
+      <p class="empty-title">No icons match “<span id="empty-query"></span>”</p>
+      <p class="empty-hint">Try a simpler word, like “clock” or “truck”.</p>
+      <button class="pill pill-soft" type="button" id="clear">Clear search</button>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 markerspoint · Dafyn</span>
+    <span class="links"><a href="/">Home</a><a href="/docs/">Docs</a><a href="https://github.com/markerspoint/Dafyn" rel="noopener">GitHub</a></span>
+  </footer>
+</div>
+
+<dialog class="sheet" id="detail" aria-labelledby="detail-name">
+  <div class="sheet-inner">
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" id="detail-category"></p>
+        <h2 id="detail-name"></h2>
+      </div>
+      <button class="copy" type="button" id="detail-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="previews" id="detail-previews"></div>
+    <div class="sheet-actions">
+      <button class="pill pill-ink" type="button" data-copy-kind="svg">Copy SVG</button>
+      <button class="pill pill-soft" type="button" data-copy-kind="jsx">Copy React</button>
+      <a class="pill pill-soft" id="detail-download" download>Download</a>
+    </div>
+    <pre class="code"><code id="detail-jsx"></code></pre>
+  </div>
+</dialog>
+</body>
+</html>
