@@ -33,6 +33,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/markerspoint/Dafyn.git"
+    "url": "git+https://github.com/markerspoint/Dafyn.git"
   }
 }
