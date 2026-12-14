@@ -378,7 +378,8 @@ export const PAGES = [
           <li>Use them to make or train another icon set.</li>
           <li>Use them in a logo or trademark.</li>
         </ul>
-        <p>Read the full <Link to="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md">license</Link>.</p>
+        <H2 id="full-text">The full text</H2>
+        <p>The legal text is in <code>LICENSE.md</code>, shipped inside the package and on <Link to="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md">GitHub</Link>. If anything here and the full text disagree, the full text wins.</p>
       </>
     ),
   },

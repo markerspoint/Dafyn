@@ -21,8 +21,37 @@ export function Header({ current }) {
         <Link to="/icons" aria-current={current === 'icons' ? 'page' : undefined}>Icons</Link>
         <Link to="/docs" aria-current={current === 'docs' ? 'page' : undefined}>Docs</Link>
         <Link to="https://github.com/markerspoint/Dafyn">GitHub</Link>
+        <ThemeButton />
       </nav>
     </header>
+  );
+}
+
+/** Light by default; dark only when the visitor picks it, remembered in localStorage. */
+function ThemeButton() {
+  const [dark, setDark] = useState(() => document.documentElement.dataset.theme === 'dark');
+  const toggle = () => {
+    const next = !dark;
+    setDark(next);
+    if (next) document.documentElement.dataset.theme = 'dark';
+    else delete document.documentElement.dataset.theme;
+    localStorage.setItem('dafyn-theme', next ? 'dark' : 'light');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next ? '#0e0e0e' : '#ffffff');
+  };
+  const label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  return (
+    <button type="button" className="theme-btn" aria-label={label} title={label} onClick={toggle}>
+      {dark ? (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5" fill="currentColor" />
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        </svg>
+      ) : (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="currentColor" />
+        </svg>
+      )}
+    </button>
   );
 }
 
@@ -59,6 +88,32 @@ export function Install({ className = '' }) {
           <CopyIcon />
         </button>
       </div>
+    </div>
+  );
+}
+
+/** The hero's install line: one pill with the package manager, the command and a copy button. */
+export function InstallPill() {
+  const [manager, setManager] = useManager();
+  const copy = useCopy();
+  const line = MANAGERS.find(([name]) => name === manager)[1];
+  return (
+    <div className="install-pill">
+      <label className="install-pm">
+        <span className="sr-only">Package manager</span>
+        <select value={manager} onChange={(e) => setManager(e.target.value)}>
+          {MANAGERS.map(([name]) => (
+            <option key={name} value={name}>{name}</option>
+          ))}
+        </select>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m8 10 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </label>
+      <code>{line.slice(manager.length + 1)}</code>
+      <button className="copy" type="button" aria-label="Copy the install command" onClick={() => copy(line, 'Install command copied')}>
+        <CopyIcon />
+      </button>
     </div>
   );
 }

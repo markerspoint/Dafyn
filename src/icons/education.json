@@ -206,18 +206,21 @@
     "marker"
    ],
    "body": [
-    "<rect x='2.75' y='3.25' width='18.5' height='14' rx='3.5'/>"
+    "<rect x='2.5' y='6' width='19' height='12' rx='3'/>",
+    "<path d='M6.5 18v.75a1.5 1.5 0 0 0 1.5 1.5h8a1.5 1.5 0 0 0 1.5-1.5V18z'/>"
    ],
    "lines": [
-    "<rect x='2.75' y='3.25' width='18.5' height='14' rx='3.5'/>",
-    "<path d='M6 20.75h12'/>",
-    "<path d='M6.75 8.25h7M6.75 12.25h4.5M14.5 13.75l3-3'/>"
+    "<rect x='2.5' y='6' width='19' height='12' rx='3'/>",
+    "<path d='M7.75 6 12 2.75 16.25 6'/>",
+    "<path d='M6.5 18v.75a1.5 1.5 0 0 0 1.5 1.5h8a1.5 1.5 0 0 0 1.5-1.5V18'/>",
+    "<path d='M6.5 14.25 9.5 11l2.5 2 5.5-4.5'/>"
    ],
    "cuts": [
-    "<path d='M6.75 8.25h7M6.75 12.25h4.5M14.5 13.75l3-3'/>"
+    "<path d='M6.5 14.25 9.5 11l2.5 2 5.5-4.5'/>",
+    "<path d='M7 18h10' stroke-width='1.5'/>"
    ],
    "over": [
-    "<path d='M6 20.75h12'/>"
+    "<path d='M7.75 6 12 2.75 16.25 6'/>"
    ]
   },
   {
@@ -534,18 +537,18 @@
     "chemistry"
    ],
    "body": [
-    "<circle cx='12' cy='12' r='1.75'/>"
+    "<circle cx='12' cy='12' r='1.5'/>"
    ],
    "lines": [
-    "<circle cx='12' cy='12' r='1.75'/>",
-    "<ellipse cx='12' cy='12' rx='9' ry='3.75'/>",
-    "<ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(60 12 12)'/>",
-    "<ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(120 12 12)'/>"
+    "<circle cx='12' cy='12' r='1.5'/>",
+    "<ellipse cx='12' cy='12' rx='9' ry='4.25'/>",
+    "<ellipse cx='12' cy='12' rx='9' ry='4.25' transform='rotate(60 12 12)'/>",
+    "<ellipse cx='12' cy='12' rx='9' ry='4.25' transform='rotate(120 12 12)'/>"
    ],
    "over": [
-    "<ellipse cx='12' cy='12' rx='9' ry='3.75'/>",
-    "<ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(60 12 12)'/>",
-    "<ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(120 12 12)'/>"
+    "<ellipse cx='12' cy='12' rx='9' ry='4.25' stroke-width='2.5'/>",
+    "<ellipse cx='12' cy='12' rx='9' ry='4.25' transform='rotate(60 12 12)' stroke-width='2.5'/>",
+    "<ellipse cx='12' cy='12' rx='9' ry='4.25' transform='rotate(120 12 12)' stroke-width='2.5'/>"
    ]
   },
   {
@@ -556,22 +559,17 @@
     "letters"
    ],
    "body": [
-    "<rect x='7.75' y='3' width='8.5' height='8.5' rx='2.25'/>",
-    "<rect x='3' y='12.5' width='8.5' height='8.5' rx='2.25'/>",
-    "<rect x='12.5' y='12.5' width='8.5' height='8.5' rx='2.25'/>"
+    "<rect x='3' y='9.5' width='11.5' height='11.5' rx='3'/>",
+    "<rect x='9.5' y='3' width='11.5' height='11.5' rx='3'/>"
    ],
    "lines": [
-    "<rect x='7.75' y='3' width='8.5' height='8.5' rx='2.25'/>",
-    "<rect x='3' y='12.5' width='8.5' height='8.5' rx='2.25'/>",
-    "<rect x='12.5' y='12.5' width='8.5' height='8.5' rx='2.25'/>",
-    "<path d='M10.6 9.25 12 5.75l1.4 3.5'/>",
-    "<path d='M5.5 18.75l1.75-3.5 1.75 3.5'/>",
-    "<path d='M14.75 18.75h3.5M16.5 15.25v3.5'/>"
+    "<rect x='3' y='9.5' width='11.5' height='11.5' rx='3'/>",
+    "<path d='M9.5 9.5V6a3 3 0 0 1 3-3H18a3 3 0 0 1 3 3v5.5a3 3 0 0 1-3 3h-3.5'/>",
+    "<path d='M6.25 18.25 8.75 12.25l2.5 6M7.1 16.25h3.3'/>"
    ],
    "cuts": [
-    "<path d='M10.6 9.25 12 5.75l1.4 3.5'/>",
-    "<path d='M5.5 18.75l1.75-3.5 1.75 3.5'/>",
-    "<path d='M14.75 18.75h3.5M16.5 15.25v3.5'/>"
+    "<path d='M6.25 18.25 8.75 12.25l2.5 6M7.1 16.25h3.3'/>",
+    "<path d='M8.75 8.25h3a4.25 4.25 0 0 1 4.25 4.25v3' stroke-width='1.5'/>"
    ]
   },
   {
@@ -727,44 +725,41 @@
   {
    "name": "learn",
    "tags": [
-    "growth",
+    "study",
     "knowledge",
-    "study"
+    "education"
    ],
    "body": [
-    "<path d='M3 14.25c3.25-.75 6.5-.25 9 1.75 2.5-2 5.75-2.5 9-1.75v5.5c-3.25-.75-6.5-.25-9 1.75-2.5-2-5.75-2.5-9-1.75z'/>"
+    "<path d='M12 3 4.5 6.75 12 10.5l7.5-3.75z'/>",
+    "<path d='M3 13c3.25-.75 6.5-.25 9 1.75 2.5-2 5.75-2.5 9-1.75v6.75c-3.25-.75-6.5-.25-9 1.75-2.5-2-5.75-2.5-9-1.75z'/>"
    ],
    "lines": [
-    "<path d='M3 14.25c3.25-.75 6.5-.25 9 1.75 2.5-2 5.75-2.5 9-1.75v5.5c-3.25-.75-6.5-.25-9 1.75-2.5-2-5.75-2.5-9-1.75z'/>",
-    "<path d='M12 16v5.25'/>",
-    "<path d='M12 12.25V3.5M8.75 6.75 12 3.5l3.25 3.25'/>"
+    "<path d='M12 3 4.5 6.75 12 10.5l7.5-3.75z'/>",
+    "<path d='M3 13c3.25-.75 6.5-.25 9 1.75 2.5-2 5.75-2.5 9-1.75v6.75c-3.25-.75-6.5-.25-9 1.75-2.5-2-5.75-2.5-9-1.75z'/>",
+    "<path d='M12 14.75v6.25'/>"
    ],
    "cuts": [
-    "<path d='M12 16.25v4.75' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M12 12.25V3.5M8.75 6.75 12 3.5l3.25 3.25'/>"
+    "<path d='M12 15v5.75' stroke-width='1.5'/>"
    ]
   },
   {
    "name": "course",
    "tags": [
-    "books",
-    "curriculum",
-    "subjects"
+    "online course",
+    "lessons",
+    "curriculum"
    ],
    "body": [
-    "<rect x='3' y='15.25' width='18' height='5.5' rx='2'/>",
-    "<rect x='5' y='9.75' width='14' height='5.5' rx='2'/>",
-    "<rect x='4' y='4.25' width='15' height='5.5' rx='2'/>"
+    "<path d='M19.5 2.75H8.25a3.75 3.75 0 0 0-3.75 3.75v11a3.75 3.75 0 0 0 3.75 3.75H19.5z'/>"
    ],
    "lines": [
-    "<rect x='3' y='15.25' width='18' height='5.5' rx='2'/>",
-    "<rect x='5' y='9.75' width='14' height='5.5' rx='2'/>",
-    "<rect x='4' y='4.25' width='15' height='5.5' rx='2'/>"
+    "<path d='M19.5 2.75H8.25a3.75 3.75 0 0 0-3.75 3.75v11a3.75 3.75 0 0 0 3.75 3.75H19.5z'/>",
+    "<path d='M19.5 17H8.25a2.125 2.125 0 0 0 0 4.25'/>",
+    "<path d='M10.5 6.75v6l4.75-3z'/>"
    ],
    "cuts": [
-    "<path d='M4 15.25h16M5 9.75h14' stroke-width='1.5'/>"
+    "<path d='M20 17H8.25a2.125 2.125 0 0 0 0 4.25' stroke-width='1.6'/>",
+    "<path d='M10.5 6.75v6l4.75-3z' fill='black'/>"
    ]
   },
   {
@@ -845,27 +840,27 @@
     "workshop"
    ],
    "body": [
-    "<circle cx='5.75' cy='8' r='2'/>",
-    "<circle cx='12' cy='6' r='2.25'/>",
-    "<circle cx='18.25' cy='8' r='2'/>",
-    "<path d='M2.75 14a3 3 0 0 1 6 0z'/>",
-    "<path d='M8.25 13a3.75 3.75 0 0 1 7.5 0z'/>",
-    "<path d='M15.25 14a3 3 0 0 1 6 0z'/>",
-    "<rect x='2.5' y='14' width='19' height='3' rx='1.5'/>"
+    "<circle cx='5' cy='7.75' r='2.25'/>",
+    "<circle cx='19' cy='7.75' r='2.25'/>",
+    "<path d='M2.5 16.75v-.5a3.5 3.5 0 0 1 5.6-2.8L7 16.75z'/>",
+    "<path d='M21.5 16.75v-.5a3.5 3.5 0 0 0-5.6-2.8L17 16.75z'/>",
+    "<circle cx='12' cy='8.75' r='2.75'/>",
+    "<path d='M6.5 20.5v-.75a5.5 5.5 0 0 1 11 0v.75z'/>"
    ],
    "lines": [
-    "<circle cx='5.75' cy='8' r='2'/>",
-    "<circle cx='12' cy='6' r='2.25'/>",
-    "<circle cx='18.25' cy='8' r='2'/>",
-    "<path d='M2.75 14a3 3 0 0 1 6 0M8.25 13a3.75 3.75 0 0 1 7.5 0M15.25 14a3 3 0 0 1 6 0'/>",
-    "<rect x='2.5' y='14' width='19' height='3' rx='1.5'/>",
-    "<path d='M6.5 17v3.5M17.5 17v3.5'/>"
+    "<circle cx='5' cy='7.75' r='2.25'/>",
+    "<circle cx='19' cy='7.75' r='2.25'/>",
+    "<path d='M2.5 16.75v-.5a3.5 3.5 0 0 1 5.6-2.8M21.5 16.75v-.5a3.5 3.5 0 0 0-5.6-2.8'/>",
+    "<circle cx='12' cy='8.75' r='2.75'/>",
+    "<path d='M6.5 20.5v-.75a5.5 5.5 0 0 1 11 0v.75z'/>"
    ],
    "cuts": [
-    "<path d='M3 14h18' stroke-width='1.5'/>"
+    "<circle cx='12' cy='8.75' r='2.75' stroke-width='4.5' fill='black'/>",
+    "<path d='M6.5 20.5v-.75a5.5 5.5 0 0 1 11 0v.75z' stroke-width='4.5' fill='black'/>"
    ],
-   "over": [
-    "<path d='M6.5 17v3.5M17.5 17v3.5'/>"
+   "overFill": [
+    "<circle cx='12' cy='8.75' r='2.75'/>",
+    "<path d='M6.5 20.5v-.75a5.5 5.5 0 0 1 11 0v.75z'/>"
    ]
   },
   {

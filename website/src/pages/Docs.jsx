@@ -33,6 +33,7 @@ export default function Docs({ path }) {
 
   const pickFramework = (next) => {
     setFw(next);
+    setMenuOpen(false); // on phones the drawer would hide the change
     if (page.framework) navigate(`/docs/${next}/${page.id}`);
   };
 

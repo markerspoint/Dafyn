@@ -2931,9 +2931,9 @@
     "component": "PhotoBoothIcon",
     "category": "celebration",
     "tags": [
-      "photo strip",
-      "selfie",
-      "pictures"
+      "photo booth",
+      "camera",
+      "selfie"
     ]
   },
   {
@@ -4631,9 +4631,9 @@
     "component": "GraphIcon",
     "category": "data",
     "tags": [
-      "curve",
-      "distribution",
-      "plot"
+      "vertices",
+      "edges",
+      "graph theory"
     ]
   },
   {
@@ -4662,8 +4662,8 @@
     "category": "data",
     "tags": [
       "metric",
-      "performance",
-      "indicator"
+      "goal",
+      "performance"
     ]
   },
   {
@@ -5161,9 +5161,9 @@
     "component": "DebugIcon",
     "category": "development",
     "tags": [
-      "step over",
       "debugger",
-      "run"
+      "fix bug",
+      "no bugs"
     ]
   },
   {
@@ -6351,7 +6351,7 @@
     "tags": [
       "search",
       "replace",
-      "swap"
+      "substitute"
     ]
   },
   {
@@ -6849,9 +6849,9 @@
     "component": "LearnIcon",
     "category": "education",
     "tags": [
-      "growth",
+      "study",
       "knowledge",
-      "study"
+      "education"
     ]
   },
   {
@@ -6859,9 +6859,9 @@
     "component": "CourseIcon",
     "category": "education",
     "tags": [
-      "books",
-      "curriculum",
-      "subjects"
+      "online course",
+      "lessons",
+      "curriculum"
     ]
   },
   {
@@ -7209,7 +7209,7 @@
     "component": "CoalIcon",
     "category": "energy",
     "tags": [
-      "mine cart",
+      "lumps",
       "fossil fuel",
       "mining"
     ]
@@ -8289,9 +8289,9 @@
     "component": "BraceletIcon",
     "category": "fashion",
     "tags": [
-      "beads",
-      "jewellery",
-      "wrist"
+      "charm bracelet",
+      "bangle",
+      "jewellery"
     ]
   },
   {
@@ -8421,7 +8421,7 @@
     "tags": [
       "sewing",
       "stitch",
-      "tailor"
+      "thread"
     ]
   },
   {
@@ -9409,9 +9409,9 @@
     "component": "PepperIcon",
     "category": "food-drink",
     "tags": [
-      "pepper mill",
-      "grinder",
-      "seasoning"
+      "bell pepper",
+      "capsicum",
+      "vegetable"
     ]
   },
   {
@@ -9550,8 +9550,8 @@
     "category": "gaming",
     "tags": [
       "games console",
-      "box",
-      "system"
+      "system",
+      "home console"
     ]
   },
   {
@@ -11329,8 +11329,8 @@
     "component": "BadgeUiIcon",
     "category": "layout",
     "tags": [
-      "label",
-      "tag",
+      "notification badge",
+      "count",
       "status"
     ]
   },
@@ -11921,7 +11921,7 @@
     "tags": [
       "driver",
       "steering wheel",
-      "drive"
+      "route"
     ]
   },
   {
@@ -13219,7 +13219,7 @@
     "tags": [
       "wages",
       "pay run",
-      "staff pay"
+      "pay slip"
     ]
   },
   {
@@ -13439,7 +13439,7 @@
     "tags": [
       "card terminal",
       "point of sale",
-      "swipe"
+      "receipt"
     ]
   },
   {
@@ -13548,7 +13548,7 @@
     "component": "PettyCashIcon",
     "category": "money",
     "tags": [
-      "cash box",
+      "cash jar",
       "float",
       "small cash"
     ]
@@ -14487,7 +14487,7 @@
     "category": "nature",
     "tags": [
       "lunar",
-      "half moon",
+      "gibbous",
       "night",
       "cycle"
     ]
@@ -15120,8 +15120,8 @@
     "tags": [
       "photocopier",
       "copy",
-      "scanner",
-      "duplicate"
+      "duplicate",
+      "print"
     ]
   },
   {
@@ -16990,7 +16990,7 @@
       "black hole",
       "space",
       "gravity",
-      "galaxy"
+      "event horizon"
     ]
   },
   {
@@ -17088,8 +17088,8 @@
     "tags": [
       "weather station",
       "meteorology",
-      "anemometer",
-      "forecast"
+      "forecast",
+      "instrument"
     ]
   },
   {
@@ -17599,7 +17599,7 @@
     "tags": [
       "token",
       "access token",
-      "jwt"
+      "secret"
     ]
   },
   {
@@ -17827,7 +17827,7 @@
     "component": "KarateIcon",
     "category": "sports",
     "tags": [
-      "belt",
+      "gi",
       "martial arts",
       "dojo"
     ]
@@ -17837,8 +17837,8 @@
     "component": "WrestlingIcon",
     "category": "sports",
     "tags": [
-      "ring",
-      "mat",
+      "championship belt",
+      "title",
       "match"
     ]
   },
@@ -18652,7 +18652,7 @@
     "category": "time",
     "tags": [
       "remaining",
-      "progress",
+      "launch",
       "time left"
     ]
   },

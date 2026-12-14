@@ -67,9 +67,10 @@ def inner(icon: dict, style: str, mask_id: str) -> str:
     if style == "line":
         return f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
     if style == "duo":
+        # The soft fill is painted without an outline: an outline would poke out past the line
+        # drawing and read as a blurry halo, worst on thin glyphs like arrows and checks.
         soft = (
-            f'<g fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" '
-            f'fill-opacity="{DUO_OPACITY}" stroke-opacity="{DUO_OPACITY}">' + "".join(icon["body"]) + "</g>"
+            f'<g fill="currentColor" stroke="none" fill-opacity="{DUO_OPACITY}">' + "".join(icon["body"]) + "</g>"
         )
         return soft + f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
     out = ""

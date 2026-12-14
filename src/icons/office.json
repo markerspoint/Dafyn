@@ -31,21 +31,24 @@
       "tags": [
         "photocopier",
         "copy",
-        "scanner",
-        "duplicate"
+        "duplicate",
+        "print"
       ],
       "body": [
-        "<rect x='4.5' y='3' width='15' height='3.5' rx='1.75'/>",
-        "<rect x='3' y='9.5' width='18' height='11' rx='3'/>"
+        "<path d='M9 5.5V4.5A1.5 1.5 0 0 1 10.5 3h7A1.5 1.5 0 0 1 19 4.5V10H9z'/>",
+        "<path d='M5 10V7a1.5 1.5 0 0 1 1.5-1.5h7A1.5 1.5 0 0 1 15 7v3z'/>",
+        "<rect x='2.75' y='10' width='18.5' height='11' rx='3'/>"
       ],
       "lines": [
-        "<rect x='4.5' y='3' width='15' height='3.5' rx='1.75'/>",
-        "<rect x='3' y='9.5' width='18' height='11' rx='3'/>",
-        "<path d='M6.5 12.75h4M3 15.25h18M10 18h4'/>"
+        "<path d='M9 5.5V4.5A1.5 1.5 0 0 1 10.5 3h7A1.5 1.5 0 0 1 19 4.5V10'/>",
+        "<path d='M5 10V7a1.5 1.5 0 0 1 1.5-1.5h7A1.5 1.5 0 0 1 15 7v3'/>",
+        "<rect x='2.75' y='10' width='18.5' height='11' rx='3'/>",
+        "<path d='M6.75 15.5h4.5'/>"
       ],
       "cuts": [
-        "<path d='M6.5 12.75h4M10 18h4'/>",
-        "<path d='M3 15.25h18' stroke-width='1.5'/>"
+        "<path d='M15 10V7a1.5 1.5 0 0 0-1.5-1.5H9' stroke-width='1.5'/>",
+        "<path d='M5.5 10h13' stroke-width='1.5'/>",
+        "<path d='M6.75 15.5h4.5'/>"
       ]
     },
     {
@@ -125,14 +128,10 @@
         "paper"
       ],
       "body": [
-        "<path d='M16.5 8v8.5a4.5 4.5 0 0 1-9 0V6a3 3 0 0 1 6 0v2a1.5 1.5 0 0 1 3 0z'/>"
+        "<path d='M10 9v6a2 2 0 0 0 4 0V7a4 4 0 0 0-8 0v8a6 6 0 0 0 12 0V8' fill='none' stroke-width='3'/>"
       ],
       "lines": [
-        "<path d='M10.5 9v7a1.5 1.5 0 0 0 3 0V6a3 3 0 0 0-6 0v10.5a4.5 4.5 0 0 0 9 0V8'/>"
-      ],
-      "cuts": [
-        "<path d='M9 6.5v10.25M15 9v7.5' stroke-width='1.4'/>",
-        "<path d='M12 6v10' stroke-width='1.2'/>"
+        "<path d='M10 9v6a2 2 0 0 0 4 0V7a4 4 0 0 0-8 0v8a6 6 0 0 0 12 0V8'/>"
       ]
     },
     {
@@ -348,18 +347,18 @@
         "desk"
       ],
       "body": [
-        "<path d='M13 9.5a4 4 0 0 1 8 0z' transform='rotate(-30 17 9.5)'/>",
-        "<rect x='3.5' y='18.25' width='10' height='2.75' rx='1.375'/>",
-        "<circle cx='5.5' cy='12.5' r='1.5'/>"
+        "<path d='M11.5 10a5 5 0 0 1 10 0z' transform='rotate(-30 16.5 10)'/>",
+        "<rect x='3' y='18.5' width='12' height='3' rx='1.5'/>",
+        "<circle cx='5' cy='11.5' r='1.75'/>"
       ],
       "lines": [
-        "<path d='M13 9.5a4 4 0 0 1 8 0z' transform='rotate(-30 17 9.5)'/>",
-        "<rect x='3.5' y='18.25' width='10' height='2.75' rx='1.375'/>",
-        "<circle cx='5.5' cy='12.5' r='1.5'/>",
-        "<path d='M8.5 18.25 6.2 13.9M6.75 11.6l7.9-5.3'/>"
+        "<path d='M11.5 10a5 5 0 0 1 10 0z' transform='rotate(-30 16.5 10)'/>",
+        "<rect x='3' y='18.5' width='12' height='3' rx='1.5'/>",
+        "<circle cx='5' cy='11.5' r='1.75'/>",
+        "<path d='M9 18.5 5.9 13.1M6.5 10.5l7.5-4.75'/>"
       ],
       "over": [
-        "<path d='M8.5 18.25 6.2 13.9M6.75 11.6l7.9-5.3'/>"
+        "<path d='M9 18.5 5.9 13.1M6.5 10.5l7.5-4.75'/>"
       ]
     },
     {
@@ -719,23 +718,23 @@
         "pantry"
       ],
       "body": [
-        "<rect x='7' y='2.5' width='10' height='6.75' rx='3'/>",
-        "<rect x='10.5' y='9' width='3' height='2.25' rx='0.5'/>",
-        "<rect x='6' y='11' width='12' height='10.5' rx='2.5'/>"
+        "<path d='M6.5 5.5a3 3 0 0 1 3-3h5a3 3 0 0 1 3 3v1.25L14 10.25h-4L6.5 6.75z'/>",
+        "<rect x='10.5' y='9.5' width='3' height='2' rx='0.5'/>",
+        "<rect x='5.25' y='11.25' width='13.5' height='10.25' rx='2.75'/>"
       ],
       "lines": [
-        "<rect x='7' y='2.5' width='10' height='6.75' rx='3'/>",
-        "<path d='M10.5 9.25V11M13.5 9.25V11'/>",
-        "<rect x='6' y='11' width='12' height='10.5' rx='2.5'/>",
-        "<rect x='8.75' y='13.75' width='6.5' height='4.5' rx='1.25'/>",
-        "<path d='M12 13.75v1.5'/>"
+        "<path d='M6.5 5.5a3 3 0 0 1 3-3h5a3 3 0 0 1 3 3v1.25L14 10.25h-4L6.5 6.75z'/>",
+        "<path d='M10.5 10.25v1M13.5 10.25v1'/>",
+        "<path d='M9.5 6h5'/>",
+        "<rect x='5.25' y='11.25' width='13.5' height='10.25' rx='2.75'/>",
+        "<path d='M12 14.25v1.5'/>",
+        "<path d='M9 18.5h6'/>"
       ],
       "cuts": [
-        "<rect x='8.75' y='13.75' width='6.5' height='4.5' rx='1.25' fill='black'/>",
-        "<path d='M7.5 11h9' stroke-width='1.5'/>"
-      ],
-      "over": [
-        "<path d='M12 13.75v1.5'/>"
+        "<path d='M12 14.25v1.5' stroke-width='2.2'/>",
+        "<path d='M9 18.5h6' stroke-width='1.6'/>",
+        "<path d='M6 11.25h12' stroke-width='1.5'/>",
+        "<path d='M9.5 6h5' stroke-width='1.6'/>"
       ]
     },
     {
@@ -1038,23 +1037,23 @@
         "presentation"
       ],
       "body": [
-        "<path d='M17 8.5H5.5a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3H17z'/>",
-        "<circle cx='17' cy='12.5' r='4'/>"
+        "<path d='M16.5 7.5h-11a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h11z'/>",
+        "<circle cx='16.5' cy='12.5' r='4.5'/>"
       ],
       "lines": [
-        "<path d='M14.5 8.5h-9a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h9'/>",
-        "<circle cx='17' cy='12.5' r='4'/>",
-        "<circle cx='17' cy='12.5' r='1.25'/>",
-        "<path d='M6 12.5h4'/>",
-        "<path d='M6.5 16.5V19M13 16.5V19'/>"
+        "<path d='M13 7.5H5.5a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3H13'/>",
+        "<circle cx='16.5' cy='12.5' r='4.5'/>",
+        "<circle cx='16.5' cy='12.5' r='1.75'/>",
+        "<path d='M6 12.5h3.5'/>",
+        "<path d='M6.5 17.5V20M13 17.5V20'/>"
       ],
       "cuts": [
-        "<circle cx='17' cy='12.5' r='4' stroke-width='1.5'/>",
-        "<circle cx='17' cy='12.5' r='1.25' fill='black'/>",
-        "<path d='M6 12.5h4'/>"
+        "<path d='M13 9.67a4.5 4.5 0 0 0 0 5.66' stroke-width='1.5'/>",
+        "<circle cx='16.5' cy='12.5' r='1.75' stroke-width='1.6'/>",
+        "<path d='M6 12.5h3.5'/>"
       ],
       "over": [
-        "<path d='M6.5 16.5V19M13 16.5V19'/>"
+        "<path d='M6.5 17.5V20M13 17.5V20'/>"
       ]
     },
     {

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Code, Footer, FrameworkLogo, Header, Install } from '../components/ui.jsx';
+import { Code, Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
 import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, useFramework, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
@@ -22,6 +22,17 @@ const STYLE_USES = [
   'A softer body for menus, tiles and empty states.',
 ];
 
+const LICENSE_YES = [
+  'Use the icons in websites, apps, documents and print, personal or commercial.',
+  'Change their size and colour.',
+  'Ship them inside the products you build, client work included.',
+];
+const LICENSE_NO = [
+  'Sell or share Dafyn as an icon pack, font or design kit.',
+  'Publish the icons, or edited versions, as your own.',
+  'Use them to make or train another icon set, or in a logo.',
+];
+
 export default function Landing() {
   const data = useIcons();
   const total = data ? data.icons.length.toLocaleString() : '…';
@@ -42,17 +53,24 @@ export default function Landing() {
         {/* Hero: the pitch on the left, an icon you can play with on the right */}
         <section className="wrap hero2">
           <div className="hero2-text">
-            <p className="eyebrow">{total} icons · 3 styles · free to use</p>
-            <h1>Icons that feel drawn by hand.</h1>
-            <p className="muted">
-              Chunky, rounded SVG icons on one 24px grid, each in line, solid and two-tone. For React, Vue, Svelte,
-              Angular and plain HTML.
+            <p className="badge">
+              <span className="badge-new">New</span>
+              {total} icons, each in 3 styles
             </p>
-            <Install />
+            <h1>
+              Icons that feel <em>drawn by hand.</em>
+            </h1>
+            <p className="hero-sub">
+              Chunky, rounded SVG icons on one 24px grid, in line, solid and two-tone. Free to use in React, Vue,
+              Svelte, Angular and plain HTML.
+            </p>
             <div className="actions">
-              <Link className="pill pill-ink" to="/docs">Read the docs</Link>
-              <Link className="pill pill-soft" to="/icons">Browse icons <span aria-hidden="true">→</span></Link>
+              <Link className="pill pill-ink pill-lg" to="/icons">
+                Browse icons <span aria-hidden="true">→</span>
+              </Link>
+              <Link className="pill pill-soft pill-lg" to="/docs">Read the docs</Link>
             </div>
+            <InstallPill />
           </div>
 
           <div className="specimen" aria-label="Try an icon">
@@ -182,15 +200,28 @@ export default function Landing() {
         </section>
 
         <section className="wrap band">
-          <div className="closing">
-            <div>
-              <h2>Free to use. Not open source.</h2>
-              <p className="muted">
-                Use Dafyn in your sites, apps and client work at no cost. Please don't resell it, share it as an icon
-                pack, or use it to make another icon set.
-              </p>
+          <div className="closing" aria-labelledby="license-title">
+            <div className="closing-head">
+              <div>
+                <h2 id="license-title">Free to use. Not open source.</h2>
+                <p className="muted">The Dafyn Free Use License, in short.</p>
+              </div>
+              <Link className="pill pill-ink" to="/docs/license">Read the license</Link>
             </div>
-            <Link className="pill pill-soft" to="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md">Read the license</Link>
+            <div className="license-cols">
+              <div>
+                <h3>You may</h3>
+                <ul className="license-list is-yes">
+                  {LICENSE_YES.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              </div>
+              <div>
+                <h3>You may not</h3>
+                <ul className="license-list is-no">
+                  {LICENSE_NO.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
       </main>

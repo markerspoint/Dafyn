@@ -15,8 +15,7 @@
   --ease: cubic-bezier(0.23, 1, 0.32, 1);
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+:root[data-theme="dark"] {
     --bg: #0e0e0e;
     --ink: #f2f2ef;
     --muted: #9c9c97;
@@ -29,7 +28,6 @@
     --shadow: 0 1px 2px rgb(0 0 0 / 0.5), 0 12px 32px -18px rgb(0 0 0 / 0.9);
     --pop: 0 2px 4px rgb(0 0 0 / 0.5), 0 18px 44px -14px rgb(0 0 0 / 0.9);
     color-scheme: dark;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -98,9 +96,20 @@ pre.code:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 /* ---------- Landing ---------- */
 .eyebrow { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
 .hero2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding: 40px 0 24px; }
-.hero2 h1 { margin: 0 0 14px; font-size: clamp(34px, 4.4vw, 48px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 600; max-width: 13ch; }
-.hero2-text > p.muted { margin: 0 0 22px; max-width: 46ch; }
-.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.badge { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 4px 12px 4px 4px; border-radius: 999px; background: var(--card); font-size: 13px; color: var(--muted); }
+.badge-new { background: var(--brand); color: #fff; font-weight: 600; font-size: 12px; padding: 3px 9px; border-radius: 999px; }
+.hero2 h1 { margin: 0 0 16px; font-size: clamp(40px, 5.6vw, 68px); line-height: 1; letter-spacing: -0.045em; font-weight: 650; max-width: 11ch; text-wrap: balance; }
+.hero2 h1 em { font-style: normal; color: var(--muted); }
+.hero-sub { margin: 0 0 26px; max-width: 44ch; font-size: 17px; line-height: 1.55; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill-lg { height: 48px; padding: 0 22px; font-size: 15px; }
+.install-pill { display: inline-flex; align-items: center; gap: 4px; margin-top: 14px; height: 44px; padding: 0 5px 0 6px; border-radius: 999px; background: var(--card); max-width: 100%; }
+.install-pm { position: relative; display: inline-flex; align-items: center; }
+.install-pm select { appearance: none; border: 0; height: 34px; padding: 0 26px 0 12px; border-radius: 999px; background: var(--bg); color: var(--ink); font: 500 13px/1 "JetBrains Mono", ui-monospace, monospace; cursor: pointer; box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
+.install-pm svg { position: absolute; right: 8px; width: 14px; height: 14px; color: var(--muted); pointer-events: none; }
+.install-pill code { padding: 0 6px 0 6px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.install-pill .copy { background: none; }
+.install-pill .copy:hover { background: var(--card-2); }
 .specimen { background: var(--card); border-radius: 28px; padding: 14px; }
 .specimen-stage { position: relative; height: 300px; background: var(--bg); border-radius: 20px; display: grid; place-items: center; overflow: hidden; }
 .specimen-icon { transition: width .25s var(--ease), height .25s var(--ease); max-width: 82%; max-height: 82%; }
@@ -144,9 +153,19 @@ pre.code:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 .cat-name { font-weight: 500; text-transform: capitalize; }
 .cat-count { color: var(--muted); font-size: 13px; }
 
-.closing { display: flex; align-items: center; justify-content: space-between; gap: 20px; background: var(--card); border-radius: 24px; padding: 24px 26px; flex-wrap: wrap; }
-.closing h2 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
-.closing p { margin: 0; max-width: 62ch; }
+.closing { background: var(--card); border-radius: 28px; padding: 28px; }
+.closing-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.closing h2 { margin: 0 0 2px; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+.closing p { margin: 0; }
+.license-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.license-cols > div { background: var(--bg); border-radius: 20px; padding: 18px 20px; }
+.license-cols h3 { margin: 0 0 10px; font-size: 14px; font-weight: 600; }
+.license-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.license-list li { position: relative; padding-left: 28px; font-size: 14px; line-height: 1.5; color: color-mix(in srgb, var(--ink) 82%, var(--bg)); }
+.license-list li::before { content: ""; position: absolute; left: 0; top: 1px; width: 19px; height: 19px; border-radius: 999px; background: no-repeat center / 11px; }
+.license-list.is-yes li::before { background-color: #dff3e4; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5' fill='none' stroke='%231f7a3a' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.license-list.is-no li::before { background-color: #fbe3dd; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7 7 17' fill='none' stroke='%23c2412d' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E"); }
+@media (max-width: 720px) { .license-cols { grid-template-columns: minmax(0, 1fr); } .closing { padding: 20px 16px; } }
 
 .foot { display: flex; justify-content: space-between; gap: 16px; padding: 48px 0 48px; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
 
@@ -267,3 +286,12 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 
 .toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); background: var(--pill); color: var(--pill-ink); padding: 10px 16px; border-radius: 999px; font-weight: 500; font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .3s var(--ease); z-index: 60; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+/* Theme switch */
+.theme-btn { width: 36px; height: 36px; margin-left: 4px; border: 0; border-radius: 999px; background: var(--card); color: var(--ink); display: grid; place-items: center; cursor: pointer; transition: background .2s, transform .15s var(--ease); }
+.theme-btn:hover { background: var(--card-2); }
+.theme-btn:active { transform: scale(.92); }
+.theme-btn svg { width: 18px; height: 18px; }
+@media (prefers-reduced-motion: reduce) { .theme-btn:active { transform: none; } }
+:root[data-theme="dark"] .license-list.is-yes li::before { background-color: #17361f; }
+:root[data-theme="dark"] .license-list.is-no li::before { background-color: #3d1d17; }
