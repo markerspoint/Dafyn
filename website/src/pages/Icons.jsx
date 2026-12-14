@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Code, Footer, Header } from '../components/ui.jsx';
-import { Glyph, useCopy, useIcons } from '../lib.jsx';
+import { Glyph, shorten, useCopy, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
 const STYLES = ['line', 'solid', 'duo'];
@@ -95,6 +95,7 @@ export default function Icons() {
             </g>
           </svg>
           <input ref={input} type="search" value={query} onChange={(e) => setQuery(e.target.value)}
+            maxLength={80}
             onKeyDown={(e) => {
               if (e.key === 'Enter' && shown[0]) {
                 e.preventDefault();
@@ -135,7 +136,7 @@ export default function Icons() {
                 </g>
               </svg>
             </span>
-            <p className="empty-title">No icons match “{query}”</p>
+            <p className="empty-title">No icons match “{shorten(query)}”</p>
             <p className="muted">Try a simpler word, like “clock” or “truck”.</p>
             <button className="pill pill-soft" type="button" onClick={() => { setQuery(''); setCategory('all'); }}>
               Clear search

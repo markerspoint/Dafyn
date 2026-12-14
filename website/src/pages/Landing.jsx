@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Code, Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
-import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, useFramework, useIcons } from '../lib.jsx';
+import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, shorten, useFramework, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
 const STYLE_NAMES = ['Line', 'Solid', 'Two-tone'];
@@ -124,7 +124,7 @@ export default function Landing() {
                 <path d="m15.5 15.5 4.5 4.5" />
               </g>
             </svg>
-            <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
+            <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={80} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
           </form>
           <div className="mini-grid" aria-live="polite">
             {results.map((icon) => (
@@ -132,7 +132,14 @@ export default function Landing() {
                 <Glyph icon={icon} size={24} />
               </Link>
             ))}
-            {data && results.length === 0 && <p className="muted">No icons match “{query}”. Try a simpler word.</p>}
+            {data && results.length === 0 && (
+              <div className="mini-empty">
+                <p>
+                  <strong>No icons match “{shorten(query)}”.</strong> <span className="muted">Try a simpler word, like “clock” or “truck”.</span>
+                </p>
+                <button className="pill pill-soft" type="button" onClick={() => setQuery('')}>Clear search</button>
+              </div>
+            )}
           </div>
         </section>
 

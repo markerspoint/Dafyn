@@ -45,6 +45,9 @@ const load = () => (pending ??= fetch('/data.json').then((r) => r.json()).then((
   cache = data;
   return data;
 }));
+/** Shortens text a person typed or pasted before echoing it back, e.g. in "No icons match …". */
+export const shorten = (text, max = 32) => (text.length > max ? `${text.slice(0, max - 1).trimEnd()}…` : text);
+
 export function useIcons() {
   const [data, setData] = useState(cache);
   useEffect(() => {
