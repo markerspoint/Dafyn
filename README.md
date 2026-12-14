@@ -1,6 +1,6 @@
 # Dafyn
 
-1,000 hand-drawn icons, each in three styles: **3,000 icons** in all.
+2,000 hand-drawn icons, each in three styles: **6,000 icons** in all.
 
 Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): chunky rounded shapes that fill a
 24px frame, soft squircle corners, a 2px round line, and three styles built from one drawing.
@@ -104,6 +104,10 @@ to make another icon set. See [LICENSE.md](LICENSE.md).
 
 ![actions](previews/actions.png)
 
+### Animals (50)
+
+![animals](previews/animals.png)
+
 ### Arrows (50)
 
 ![arrows](previews/arrows.png)
@@ -111,6 +115,14 @@ to make another icon set. See [LICENSE.md](LICENSE.md).
 ### Buildings (50)
 
 ![buildings](previews/buildings.png)
+
+### Business (50)
+
+![business](previews/business.png)
+
+### Celebration (50)
+
+![celebration](previews/celebration.png)
 
 ### Commerce (50)
 
@@ -128,17 +140,61 @@ to make another icon set. See [LICENSE.md](LICENSE.md).
 
 ![data](previews/data.png)
 
+### Development (50)
+
+![development](previews/development.png)
+
 ### Devices (50)
 
 ![devices](previews/devices.png)
+
+### Editor (50)
+
+![editor](previews/editor.png)
+
+### Education (50)
+
+![education](previews/education.png)
+
+### Energy (50)
+
+![energy](previews/energy.png)
+
+### Farming (50)
+
+![farming](previews/farming.png)
+
+### Fashion (50)
+
+![fashion](previews/fashion.png)
 
 ### Files (50)
 
 ![files](previews/files.png)
 
+### Food drink (50)
+
+![food-drink](previews/food-drink.png)
+
+### Gaming (50)
+
+![gaming](previews/gaming.png)
+
+### Health (50)
+
+![health](previews/health.png)
+
 ### Home life (50)
 
 ![home-life](previews/home-life.png)
+
+### Layout (50)
+
+![layout](previews/layout.png)
+
+### Logistics (50)
+
+![logistics](previews/logistics.png)
 
 ### Maps (50)
 
@@ -152,9 +208,21 @@ to make another icon set. See [LICENSE.md](LICENSE.md).
 
 ![money](previews/money.png)
 
+### Music (50)
+
+![music](previews/music.png)
+
+### Nature (50)
+
+![nature](previews/nature.png)
+
 ### Navigation (50)
 
 ![navigation](previews/navigation.png)
+
+### Office (50)
+
+![office](previews/office.png)
 
 ### People (50)
 
@@ -164,9 +232,17 @@ to make another icon set. See [LICENSE.md](LICENSE.md).
 
 ![safety](previews/safety.png)
 
+### Science (50)
+
+![science](previews/science.png)
+
 ### Security (50)
 
 ![security](previews/security.png)
+
+### Sports (50)
+
+![sports](previews/sports.png)
 
 ### Time (50)
 
@@ -175,6 +251,10 @@ to make another icon set. See [LICENSE.md](LICENSE.md).
 ### Transport (50)
 
 ![transport](previews/transport.png)
+
+### Travel (50)
+
+![travel](previews/travel.png)
 
 ### Weather (50)
 

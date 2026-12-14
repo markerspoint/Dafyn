@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='6.5' y='6' width='11' height='12' rx='3.5'/><path d='M9 6V3.25h6V6M9 18v2.75h6V18'/><path d='M8.75 12.5h1.75l1-2 1.5 4 1-2h1.25'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M8.75 12.5h1.75l1-2 1.5 4 1-2h1.25' stroke-width='1.6'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='6.5' y='6' width='11' height='12' rx='3.5'/><rect x='9' y='3.25' width='6' height='17.5' rx='1'/></g></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><rect x='6.5' y='6' width='11' height='12' rx='3.5'/><rect x='9' y='3.25' width='6' height='17.5' rx='1'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='6.5' y='6' width='11' height='12' rx='3.5'/><path d='M9 6V3.25h6V6M9 18v2.75h6V18'/><path d='M8.75 12.5h1.75l1-2 1.5 4 1-2h1.25'/></g>"};
+
+register('fitness-tracker', drawings);
+
+export default drawings;

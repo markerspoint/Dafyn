@@ -1,0 +1,987 @@
+{
+  "category": "layout",
+  "icons": [
+    {
+      "name": "layout-grid",
+      "tags": [
+        "grid",
+        "tiles",
+        "blocks"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='7.25' height='7.25' rx='2.5'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='7.25' rx='2.5'/>",
+        "<rect x='3.5' y='13.25' width='7.25' height='7.25' rx='2.5'/>",
+        "<rect x='13.25' y='13.25' width='7.25' height='7.25' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='7.25' height='7.25' rx='2.5'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='7.25' rx='2.5'/>",
+        "<rect x='3.5' y='13.25' width='7.25' height='7.25' rx='2.5'/>",
+        "<rect x='13.25' y='13.25' width='7.25' height='7.25' rx='2.5'/>"
+      ]
+    },
+    {
+      "name": "layout-columns",
+      "tags": [
+        "columns",
+        "grid",
+        "layout"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M9.25 3.5v17M14.75 3.5v17'/>"
+      ],
+      "cuts": [
+        "<path d='M9.25 3.5v17M14.75 3.5v17'/>"
+      ]
+    },
+    {
+      "name": "layout-rows",
+      "tags": [
+        "rows",
+        "stack",
+        "layout"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 9.25h17M3.5 14.75h17'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 9.25h17M3.5 14.75h17'/>"
+      ]
+    },
+    {
+      "name": "layout-sidebar-left",
+      "tags": [
+        "sidebar",
+        "panel",
+        "navigation"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M9.5 3.5v17'/>"
+      ],
+      "cuts": [
+        "<path d='M9.5 3.5v17'/>"
+      ]
+    },
+    {
+      "name": "layout-sidebar-right",
+      "tags": [
+        "sidebar",
+        "panel",
+        "aside"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M14.5 3.5v17'/>"
+      ],
+      "cuts": [
+        "<path d='M14.5 3.5v17'/>"
+      ]
+    },
+    {
+      "name": "layout-header",
+      "tags": [
+        "header",
+        "top bar",
+        "layout"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 9.25h17'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 9.25h17'/>"
+      ]
+    },
+    {
+      "name": "layout-footer",
+      "tags": [
+        "footer",
+        "bottom bar",
+        "layout"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 14.75h17'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 14.75h17'/>"
+      ]
+    },
+    {
+      "name": "layout-split",
+      "tags": [
+        "split",
+        "two panes",
+        "compare"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3.5'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3.5'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3.5'/>"
+      ]
+    },
+    {
+      "name": "layout-masonry",
+      "tags": [
+        "masonry",
+        "pinboard",
+        "gallery"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='7.25' height='10' rx='2.75'/>",
+        "<rect x='3.5' y='15.5' width='7.25' height='5' rx='2'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='5' rx='2'/>",
+        "<rect x='13.25' y='10.5' width='7.25' height='10' rx='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='7.25' height='10' rx='2.75'/>",
+        "<rect x='3.5' y='15.5' width='7.25' height='5' rx='2'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='5' rx='2'/>",
+        "<rect x='13.25' y='10.5' width='7.25' height='10' rx='2.75'/>"
+      ]
+    },
+    {
+      "name": "layout-cards",
+      "tags": [
+        "cards",
+        "feed",
+        "grid"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3'/>",
+        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3'/>",
+        "<path d='M3.5 12h7.25M13.25 12h7.25'/>",
+        "<path d='M6.25 16.25h1.75M16 16.25h1.75'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 12h7.25M13.25 12h7.25'/>",
+        "<path d='M6.25 16.25h1.75M16 16.25h1.75'/>"
+      ]
+    },
+    {
+      "name": "app-window",
+      "tags": [
+        "window",
+        "app",
+        "desktop"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 8.75h17'/>",
+        "<circle cx='6.75' cy='6.1' r='0.55' fill='currentColor'/>",
+        "<circle cx='9.25' cy='6.1' r='0.55' fill='currentColor'/>",
+        "<circle cx='11.75' cy='6.1' r='0.55' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 8.75h17'/>",
+        "<circle cx='6.75' cy='6.1' r='1' fill='black' stroke='none'/>",
+        "<circle cx='9.25' cy='6.1' r='1' fill='black' stroke='none'/>",
+        "<circle cx='11.75' cy='6.1' r='1' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "window-plus",
+      "tags": [
+        "new window",
+        "add",
+        "open"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M12 11.75v5.5M9.25 14.5h5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M12 11.75v5.5M9.25 14.5h5.5'/>"
+      ]
+    },
+    {
+      "name": "window-close",
+      "tags": [
+        "close window",
+        "exit",
+        "dismiss"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M10 12.5l4 4M14 12.5l-4 4'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M10 12.5l4 4M14 12.5l-4 4'/>"
+      ]
+    },
+    {
+      "name": "window-maximize",
+      "tags": [
+        "maximize",
+        "full screen",
+        "expand"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 8.75h17'/>",
+        "<rect x='8.25' y='11.75' width='7.5' height='5.25' rx='1.5'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 8.75h17'/>",
+        "<rect x='8.25' y='11.75' width='7.5' height='5.25' rx='1.5'/>"
+      ]
+    },
+    {
+      "name": "window-minimize",
+      "tags": [
+        "minimize",
+        "hide",
+        "collapse"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M9 16.25h6'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M9 16.25h6'/>"
+      ]
+    },
+    {
+      "name": "browser",
+      "tags": [
+        "web",
+        "internet",
+        "site"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M9.5 6.1h7.5'/>",
+        "<circle cx='6.5' cy='6.1' r='0.55' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 8.75h17'/>",
+        "<path d='M9.5 6.1h7.5'/>",
+        "<circle cx='6.5' cy='6.1' r='1' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "tab",
+      "tags": [
+        "tab",
+        "page",
+        "section"
+      ],
+      "body": [
+        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>",
+        "<path d='M7.5 15h9'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 15h9'/>"
+      ]
+    },
+    {
+      "name": "tabs",
+      "tags": [
+        "tabs",
+        "pages",
+        "switch view"
+      ],
+      "body": [
+        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>",
+        "<rect x='14.5' y='4.5' width='6' height='2.75' rx='1.375'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>",
+        "<rect x='14.5' y='4.5' width='6' height='2.75' rx='1.375'/>",
+        "<path d='M7.5 15h9'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 15h9'/>"
+      ]
+    },
+    {
+      "name": "modal",
+      "tags": [
+        "dialog",
+        "popup",
+        "window"
+      ],
+      "body": [
+        "<rect x='3.5' y='4.5' width='17' height='15' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='4.5' width='17' height='15' rx='4.5'/>",
+        "<path d='M7.5 9h4.5'/>",
+        "<path d='M15 7.75l2.25 2.25M17.25 7.75L15 10'/>",
+        "<path d='M12.5 15.5h4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 9h4.5'/>",
+        "<path d='M15 7.75l2.25 2.25M17.25 7.75L15 10'/>",
+        "<path d='M12.5 15.5h4.5'/>"
+      ]
+    },
+    {
+      "name": "drawer",
+      "tags": [
+        "bottom sheet",
+        "panel",
+        "slide up"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M3.5 10.5h17'/>",
+        "<path d='M10.25 13.5h3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 10.5h17'/>",
+        "<path d='M10.25 13.5h3.5'/>"
+      ]
+    },
+    {
+      "name": "toast",
+      "tags": [
+        "notification",
+        "snackbar",
+        "message"
+      ],
+      "body": [
+        "<rect x='2.75' y='7' width='18.5' height='10' rx='5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='7' width='18.5' height='10' rx='5'/>",
+        "<circle cx='8' cy='12' r='1.75'/>",
+        "<path d='M12 12h5.25'/>"
+      ],
+      "cuts": [
+        "<circle cx='8' cy='12' r='1.75' fill='black'/>",
+        "<path d='M12 12h5.25'/>"
+      ]
+    },
+    {
+      "name": "tooltip",
+      "tags": [
+        "hint",
+        "help",
+        "popover"
+      ],
+      "body": [
+        "<path d='M7.5 4h9a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-2L12 19.25 9.5 16h-2a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z'/>"
+      ],
+      "lines": [
+        "<path d='M7.5 4h9a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-2L12 19.25 9.5 16h-2a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z'/>",
+        "<path d='M8.5 10h7'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 10h7'/>"
+      ]
+    },
+    {
+      "name": "dropdown",
+      "tags": [
+        "menu",
+        "options",
+        "list"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='7' rx='3.5'/>",
+        "<rect x='3.5' y='12.75' width='17' height='7.75' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='7' rx='3.5'/>",
+        "<rect x='3.5' y='12.75' width='17' height='7.75' rx='3'/>",
+        "<path d='M13.75 6.1l2.25 1.75 2.25-1.75'/>",
+        "<path d='M7 16.6h7'/>"
+      ],
+      "cuts": [
+        "<path d='M13.75 6.1l2.25 1.75 2.25-1.75'/>",
+        "<path d='M7 16.6h7'/>"
+      ]
+    },
+    {
+      "name": "accordion",
+      "tags": [
+        "collapse",
+        "expand",
+        "sections"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='6.5' rx='3.25'/>",
+        "<rect x='3.5' y='12' width='17' height='8.5' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='6.5' rx='3.25'/>",
+        "<rect x='3.5' y='12' width='17' height='8.5' rx='3.25'/>",
+        "<path d='M13.75 5.9l2.25 1.75 2.25-1.75'/>",
+        "<path d='M13.75 16.1l2.25-1.75 2.25 1.75'/>",
+        "<path d='M7 16.25h4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M13.75 5.9l2.25 1.75 2.25-1.75'/>",
+        "<path d='M13.75 16.1l2.25-1.75 2.25 1.75'/>",
+        "<path d='M7 16.25h4.5'/>"
+      ]
+    },
+    {
+      "name": "carousel",
+      "tags": [
+        "slider",
+        "gallery",
+        "slides"
+      ],
+      "body": [
+        "<rect x='7.25' y='4' width='9.5' height='16' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='7.25' y='4' width='9.5' height='16' rx='3'/>",
+        "<path d='M3.5 7v10M20.5 7v10'/>"
+      ],
+      "over": [
+        "<path d='M3.5 7v10M20.5 7v10'/>"
+      ]
+    },
+    {
+      "name": "pagination",
+      "tags": [
+        "pages",
+        "next page",
+        "paging"
+      ],
+      "body": [
+        "<rect x='8.25' y='8.25' width='7.5' height='7.5' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='8.25' y='8.25' width='7.5' height='7.5' rx='2.5'/>",
+        "<path d='M5.5 8.75 3.5 12l2 3.25M18.5 8.75l2 3.25-2 3.25'/>"
+      ],
+      "over": [
+        "<path d='M5.5 8.75 3.5 12l2 3.25M18.5 8.75l2 3.25-2 3.25'/>"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "tags": [
+        "path",
+        "trail",
+        "navigation"
+      ],
+      "body": [
+        "<path d='M4 8.5h6.25l3.25 3.5-3.25 3.5H4z'/>",
+        "<path d='M13 8.5h4.5l3 3.5-3 3.5H13l3-3.5z'/>"
+      ],
+      "lines": [
+        "<path d='M4 8.5h6.25l3.25 3.5-3.25 3.5H4z'/>",
+        "<path d='M13 8.5h4.5l3 3.5-3 3.5H13l3-3.5z'/>"
+      ]
+    },
+    {
+      "name": "stepper",
+      "tags": [
+        "steps",
+        "wizard",
+        "progress"
+      ],
+      "body": [
+        "<circle cx='5.75' cy='12' r='2.75'/>"
+      ],
+      "lines": [
+        "<circle cx='5.75' cy='12' r='2.75'/>",
+        "<circle cx='18.25' cy='12' r='2.75'/>",
+        "<path d='M10.75 12h2.5'/>"
+      ],
+      "over": [
+        "<circle cx='18.25' cy='12' r='2.75'/>",
+        "<path d='M10.75 12h2.5'/>"
+      ]
+    },
+    {
+      "name": "progress",
+      "tags": [
+        "progress bar",
+        "loading",
+        "percent"
+      ],
+      "body": [
+        "<rect x='2.75' y='8.75' width='18.5' height='6.5' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='8.75' width='18.5' height='6.5' rx='3.25'/>",
+        "<path d='M6 12h7'/>"
+      ],
+      "cuts": [
+        "<path d='M16 12h2'/>"
+      ]
+    },
+    {
+      "name": "loader",
+      "tags": [
+        "spinner",
+        "loading",
+        "wait"
+      ],
+      "body": [
+        "<circle cx='12.0' cy='4.5' r='1.5'/>",
+        "<circle cx='17.3' cy='6.7' r='1.37'/>",
+        "<circle cx='19.5' cy='12.0' r='1.24'/>",
+        "<circle cx='17.3' cy='17.3' r='1.11'/>",
+        "<circle cx='12.0' cy='19.5' r='0.98'/>",
+        "<circle cx='6.7' cy='17.3' r='0.85'/>",
+        "<circle cx='4.5' cy='12.0' r='0.72'/>",
+        "<circle cx='6.7' cy='6.7' r='0.59'/>"
+      ],
+      "lines": [
+        "<circle cx='12.0' cy='4.5' r='1.5' fill='currentColor'/>",
+        "<circle cx='17.3' cy='6.7' r='1.37' fill='currentColor'/>",
+        "<circle cx='19.5' cy='12.0' r='1.24' fill='currentColor'/>",
+        "<circle cx='17.3' cy='17.3' r='1.11' fill='currentColor'/>",
+        "<circle cx='12.0' cy='19.5' r='0.98' fill='currentColor'/>",
+        "<circle cx='6.7' cy='17.3' r='0.85' fill='currentColor'/>",
+        "<circle cx='4.5' cy='12.0' r='0.72' fill='currentColor'/>",
+        "<circle cx='6.7' cy='6.7' r='0.59' fill='currentColor'/>"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "tags": [
+        "placeholder",
+        "loading",
+        "shimmer"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='8' rx='3'/>",
+        "<circle cx='6.75' cy='17' r='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='8' rx='3'/>",
+        "<circle cx='6.75' cy='17' r='2.75'/>",
+        "<path d='M12.25 15.25h7.25M12.25 18.75h4.5'/>"
+      ],
+      "over": [
+        "<path d='M12.25 15.25h7.25M12.25 18.75h4.5'/>"
+      ]
+    },
+    {
+      "name": "badge-ui",
+      "tags": [
+        "label",
+        "tag",
+        "status"
+      ],
+      "body": [
+        "<rect x='3.5' y='8' width='17' height='8' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='8' width='17' height='8' rx='4'/>",
+        "<circle cx='7.75' cy='12' r='0.6' fill='currentColor'/>",
+        "<path d='M11 12h5.5'/>"
+      ],
+      "cuts": [
+        "<circle cx='7.75' cy='12' r='1.25' fill='black' stroke='none'/>",
+        "<path d='M11 12h5.5'/>"
+      ]
+    },
+    {
+      "name": "filter-chip",
+      "tags": [
+        "chip",
+        "filter",
+        "tag"
+      ],
+      "body": [
+        "<rect x='2.75' y='7' width='18.5' height='10' rx='5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='7' width='18.5' height='10' rx='5'/>",
+        "<path d='M6.75 12h4.75'/>",
+        "<path d='M15 10.75l2.5 2.5M17.5 10.75l-2.5 2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M6.75 12h4.75'/>",
+        "<path d='M15 10.75l2.5 2.5M17.5 10.75l-2.5 2.5'/>"
+      ]
+    },
+    {
+      "name": "avatar",
+      "tags": [
+        "profile",
+        "user",
+        "picture"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.5'/>",
+        "<circle cx='12' cy='10' r='2.75'/>",
+        "<path d='M7.25 18a5.5 5.5 0 0 1 9.5 0'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='10' r='2.75' fill='black'/>",
+        "<path d='M7.25 18a5.5 5.5 0 0 1 9.5 0'/>"
+      ]
+    },
+    {
+      "name": "slider",
+      "tags": [
+        "range",
+        "volume",
+        "adjust"
+      ],
+      "body": [
+        "<circle cx='9.5' cy='12' r='3.75'/>"
+      ],
+      "lines": [
+        "<circle cx='9.5' cy='12' r='3.75'/>",
+        "<path d='M3 12h1.75M14.25 12h6.75'/>"
+      ],
+      "over": [
+        "<path d='M3 12h1.75M14.25 12h6.75'/>"
+      ]
+    },
+    {
+      "name": "checkbox",
+      "tags": [
+        "check",
+        "tick",
+        "option"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M8 12.25l2.75 2.75 5.25-5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8 12.25l2.75 2.75 5.25-5.5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "radio-button",
+      "tags": [
+        "radio",
+        "option",
+        "choice"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.5'/>",
+        "<circle cx='12' cy='12' r='3.25' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='5.25' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "switch",
+      "tags": [
+        "toggle",
+        "on off",
+        "setting"
+      ],
+      "body": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>",
+        "<circle cx='15.75' cy='12' r='2.75'/>"
+      ],
+      "cuts": [
+        "<circle cx='15.75' cy='12' r='2.75' fill='black'/>"
+      ]
+    },
+    {
+      "name": "input",
+      "tags": [
+        "text field",
+        "form",
+        "type"
+      ],
+      "body": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>",
+        "<path d='M7.25 9.5v5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.25 9.5v5'/>"
+      ]
+    },
+    {
+      "name": "textarea",
+      "tags": [
+        "text box",
+        "notes",
+        "multiline"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
+        "<path d='M7.5 8.5h9M7.5 12h5.5'/>",
+        "<path d='M17 15l-2 2'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 8.5h9M7.5 12h5.5'/>",
+        "<path d='M17 15l-2 2'/>"
+      ]
+    },
+    {
+      "name": "select-box",
+      "tags": [
+        "select",
+        "choose",
+        "combo box"
+      ],
+      "body": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>",
+        "<path d='M6.5 12h5'/>",
+        "<path d='M13.5 11.1l2.25 1.75 2.25-1.75'/>"
+      ],
+      "cuts": [
+        "<path d='M6.5 12h5'/>",
+        "<path d='M13.5 11.1l2.25 1.75 2.25-1.75'/>"
+      ]
+    },
+    {
+      "name": "date-input",
+      "tags": [
+        "date picker",
+        "calendar",
+        "field"
+      ],
+      "body": [
+        "<rect x='2.75' y='4.5' width='18.5' height='15' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='4.5' width='18.5' height='15' rx='4.5'/>",
+        "<path d='M6.25 12h3.5'/>",
+        "<rect x='12.25' y='8.25' width='6' height='7.5' rx='1.75'/>",
+        "<path d='M12.25 11h6'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 12h3.5'/>",
+        "<rect x='12.25' y='8.25' width='6' height='7.5' rx='1.75' stroke-width='1.6'/>",
+        "<path d='M12.25 11h6' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "button",
+      "tags": [
+        "action",
+        "click",
+        "cta"
+      ],
+      "body": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>",
+        "<path d='M8.5 12h7'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 12h7'/>"
+      ]
+    },
+    {
+      "name": "button-group",
+      "tags": [
+        "segmented",
+        "toggle group",
+        "options"
+      ],
+      "body": [
+        "<rect x='2.75' y='7' width='18.5' height='10' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='7' width='18.5' height='10' rx='4'/>",
+        "<path d='M8.75 7v10M15.25 7v10'/>"
+      ],
+      "cuts": [
+        "<path d='M8.75 7v10M15.25 7v10' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "component",
+      "tags": [
+        "symbol",
+        "design system",
+        "instance"
+      ],
+      "body": [
+        "<rect x='9.9' y='4.15' width='4.2' height='4.2' rx='1.1' transform='rotate(45 12 6.25)'/>",
+        "<rect x='15.65' y='9.9' width='4.2' height='4.2' rx='1.1' transform='rotate(45 17.75 12)'/>",
+        "<rect x='9.9' y='15.65' width='4.2' height='4.2' rx='1.1' transform='rotate(45 12 17.75)'/>",
+        "<rect x='4.15' y='9.9' width='4.2' height='4.2' rx='1.1' transform='rotate(45 6.25 12)'/>"
+      ],
+      "lines": [
+        "<rect x='9.9' y='4.15' width='4.2' height='4.2' rx='1.1' transform='rotate(45 12 6.25)'/>",
+        "<rect x='15.65' y='9.9' width='4.2' height='4.2' rx='1.1' transform='rotate(45 17.75 12)'/>",
+        "<rect x='9.9' y='15.65' width='4.2' height='4.2' rx='1.1' transform='rotate(45 12 17.75)'/>",
+        "<rect x='4.15' y='9.9' width='4.2' height='4.2' rx='1.1' transform='rotate(45 6.25 12)'/>"
+      ]
+    },
+    {
+      "name": "frame-select",
+      "tags": [
+        "selection",
+        "bounding box",
+        "resize"
+      ],
+      "body": [
+        "<rect x='3.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='17.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='3.25' y='17.25' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='17.25' y='17.25' width='3.5' height='3.5' rx='1'/>"
+      ],
+      "lines": [
+        "<rect x='3.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='17.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='3.25' y='17.25' width='3.5' height='3.5' rx='1'/>",
+        "<rect x='17.25' y='17.25' width='3.5' height='3.5' rx='1'/>",
+        "<path d='M8.75 5h6.5M8.75 19h6.5M5 8.75v6.5M19 8.75v6.5'/>"
+      ],
+      "over": [
+        "<path d='M8.75 5h6.5M8.75 19h6.5M5 8.75v6.5M19 8.75v6.5'/>"
+      ]
+    },
+    {
+      "name": "align-top",
+      "tags": [
+        "align",
+        "top edge",
+        "arrange"
+      ],
+      "body": [
+        "<rect x='5.75' y='7.25' width='4.75' height='13.25' rx='2'/>",
+        "<rect x='13.5' y='7.25' width='4.75' height='8.25' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='5.75' y='7.25' width='4.75' height='13.25' rx='2'/>",
+        "<rect x='13.5' y='7.25' width='4.75' height='8.25' rx='2'/>",
+        "<path d='M3.5 3.5h17'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3.5h17'/>"
+      ]
+    },
+    {
+      "name": "align-bottom",
+      "tags": [
+        "align",
+        "bottom edge",
+        "arrange"
+      ],
+      "body": [
+        "<rect x='5.75' y='3.5' width='4.75' height='13.25' rx='2'/>",
+        "<rect x='13.5' y='8.5' width='4.75' height='8.25' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='5.75' y='3.5' width='4.75' height='13.25' rx='2'/>",
+        "<rect x='13.5' y='8.5' width='4.75' height='8.25' rx='2'/>",
+        "<path d='M3.5 20.5h17'/>"
+      ],
+      "over": [
+        "<path d='M3.5 20.5h17'/>"
+      ]
+    },
+    {
+      "name": "distribute-horizontal",
+      "tags": [
+        "distribute",
+        "spacing",
+        "arrange"
+      ],
+      "body": [
+        "<rect x='8.75' y='6.5' width='6.5' height='11' rx='2.25'/>"
+      ],
+      "lines": [
+        "<rect x='8.75' y='6.5' width='6.5' height='11' rx='2.25'/>",
+        "<path d='M3.5 3.5v17M20.5 3.5v17'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3.5v17M20.5 3.5v17'/>"
+      ]
+    },
+    {
+      "name": "distribute-vertical",
+      "tags": [
+        "distribute",
+        "spacing",
+        "arrange"
+      ],
+      "body": [
+        "<rect x='6.5' y='8.75' width='11' height='6.5' rx='2.25'/>"
+      ],
+      "lines": [
+        "<rect x='6.5' y='8.75' width='11' height='6.5' rx='2.25'/>",
+        "<path d='M3.5 3.5h17M3.5 20.5h17'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3.5h17M3.5 20.5h17'/>"
+      ]
+    }
+  ]
+}

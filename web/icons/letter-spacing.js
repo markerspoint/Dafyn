@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7.5 14 12 3.5 16.5 14M9.1 10.5h5.8'/><path d='M4 19h16M6.75 16.5 4 19l2.75 2.5M17.25 16.5 20 19l-2.75 2.5'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7.5 14 12 3.5 16.5 14M9.1 10.5h5.8' fill='none' stroke-width='3'/><path d='M7 16.5 3.75 19 7 21.5z'/><path d='M17 16.5l3.25 2.5L17 21.5z'/><path d='M6 19h12' fill='none' stroke-width='3'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path d='M7.5 14 12 3.5 16.5 14M9.1 10.5h5.8' fill='none' stroke-width='3'/><path d='M7 16.5 3.75 19 7 21.5z'/><path d='M17 16.5l3.25 2.5L17 21.5z'/><path d='M6 19h12' fill='none' stroke-width='3'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7.5 14 12 3.5 16.5 14M9.1 10.5h5.8'/><path d='M4 19h16M6.75 16.5 4 19l2.75 2.5M17.25 16.5 20 19l-2.75 2.5'/></g>"};
+
+register('letter-spacing', drawings);
+
+export default drawings;

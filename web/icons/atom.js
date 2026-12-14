@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='12' cy='12' r='1.75'/><ellipse cx='12' cy='12' rx='9' ry='3.75'/><ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(120 12 12)'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='12' cy='12' r='1.75'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx='12' cy='12' rx='9' ry='3.75'/><ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(120 12 12)'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><circle cx='12' cy='12' r='1.75'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='12' cy='12' r='1.75'/><ellipse cx='12' cy='12' rx='9' ry='3.75'/><ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='9' ry='3.75' transform='rotate(120 12 12)'/></g>"};
+
+register('atom', drawings);
+
+export default drawings;

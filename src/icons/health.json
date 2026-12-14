@@ -1,0 +1,1066 @@
+{
+  "category": "health",
+  "icons": [
+    {
+      "name": "heart-health",
+      "tags": [
+        "health",
+        "medical",
+        "care"
+      ],
+      "body": [
+        "<path d='M12 20.25c-.35 0-.7-.12-1-.36C6.9 16.7 3.25 13.4 3.25 9.1A4.6 4.6 0 0 1 7.85 4.5c1.7 0 3.1.85 4.15 2.25C13.05 5.35 14.45 4.5 16.15 4.5a4.6 4.6 0 0 1 4.6 4.6c0 4.3-3.65 7.6-7.75 10.79-.3.24-.65.36-1 .36z'/>"
+      ],
+      "lines": [
+        "<path d='M12 20.25c-.35 0-.7-.12-1-.36C6.9 16.7 3.25 13.4 3.25 9.1A4.6 4.6 0 0 1 7.85 4.5c1.7 0 3.1.85 4.15 2.25C13.05 5.35 14.45 4.5 16.15 4.5a4.6 4.6 0 0 1 4.6 4.6c0 4.3-3.65 7.6-7.75 10.79-.3.24-.65.36-1 .36z'/>",
+        "<path d='M12 9.25v5M9.5 11.75h5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 9.25v5M9.5 11.75h5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "heartbeat",
+      "tags": [
+        "pulse",
+        "ecg",
+        "heart rate"
+      ],
+      "body": [
+        "<path d='M12 20.25c-.35 0-.7-.12-1-.36C6.9 16.7 3.25 13.4 3.25 9.1A4.6 4.6 0 0 1 7.85 4.5c1.7 0 3.1.85 4.15 2.25C13.05 5.35 14.45 4.5 16.15 4.5a4.6 4.6 0 0 1 4.6 4.6c0 4.3-3.65 7.6-7.75 10.79-.3.24-.65.36-1 .36z'/>"
+      ],
+      "lines": [
+        "<path d='M12 20.25c-.35 0-.7-.12-1-.36C6.9 16.7 3.25 13.4 3.25 9.1A4.6 4.6 0 0 1 7.85 4.5c1.7 0 3.1.85 4.15 2.25C13.05 5.35 14.45 4.5 16.15 4.5a4.6 4.6 0 0 1 4.6 4.6c0 4.3-3.65 7.6-7.75 10.79-.3.24-.65.36-1 .36z'/>",
+        "<path d='M6.75 12h2.25l1.5-2.5 2.5 4.75 1.5-2.25h2.75'/>"
+      ],
+      "cuts": [
+        "<path d='M6.75 12h2.25l1.5-2.5 2.5 4.75 1.5-2.25h2.75' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "lungs",
+      "tags": [
+        "breathing",
+        "respiratory",
+        "chest"
+      ],
+      "body": [
+        "<path d='M9.5 8.5C9.5 7 8.75 6 7.5 6.25 4.75 6.75 3.25 11 3.25 16.5c0 2 1 3.25 2.75 3.25 2 0 3.5-1.25 3.5-3.5z'/>",
+        "<path d='M14.5 8.5c0-1.5.75-2.5 2-2.25 2.75.5 4.25 4.75 4.25 10.25 0 2-1 3.25-2.75 3.25-2 0-3.5-1.25-3.5-3.5z'/>"
+      ],
+      "lines": [
+        "<path d='M9.5 8.5C9.5 7 8.75 6 7.5 6.25 4.75 6.75 3.25 11 3.25 16.5c0 2 1 3.25 2.75 3.25 2 0 3.5-1.25 3.5-3.5z'/>",
+        "<path d='M14.5 8.5c0-1.5.75-2.5 2-2.25 2.75.5 4.25 4.75 4.25 10.25 0 2-1 3.25-2.75 3.25-2 0-3.5-1.25-3.5-3.5z'/>",
+        "<path d='M12 3v7.5M12 10.5l-3 2.5M12 10.5l3 2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 10.5l-3 2.5M12 10.5l3 2.5' stroke-width='4'/>"
+      ],
+      "over": [
+        "<path d='M12 3v7.5M12 10.5l-3 2.5M12 10.5l3 2.5'/>"
+      ]
+    },
+    {
+      "name": "brain",
+      "tags": [
+        "mind",
+        "mental health",
+        "neurology"
+      ],
+      "body": [
+        "<path d='M12 5A3.25 3.25 0 0 0 6.25 6.25 3.5 3.5 0 0 0 3.75 11.75 3.5 3.5 0 0 0 5.75 17.5 3.25 3.25 0 0 0 12 19z'/>",
+        "<path d='M12 5A3.25 3.25 0 0 1 17.75 6.25 3.5 3.5 0 0 1 20.25 11.75 3.5 3.5 0 0 1 18.25 17.5 3.25 3.25 0 0 1 12 19z'/>"
+      ],
+      "lines": [
+        "<path d='M12 5A3.25 3.25 0 0 0 6.25 6.25 3.5 3.5 0 0 0 3.75 11.75 3.5 3.5 0 0 0 5.75 17.5 3.25 3.25 0 0 0 12 19z'/>",
+        "<path d='M12 5A3.25 3.25 0 0 1 17.75 6.25 3.5 3.5 0 0 1 20.25 11.75 3.5 3.5 0 0 1 18.25 17.5 3.25 3.25 0 0 1 12 19z'/>",
+        "<path d='M7.75 10.25a2 2 0 0 1 2 2M16.25 10.25a2 2 0 0 0-2 2'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.5v13' stroke-width='1.6'/>",
+        "<path d='M7.75 10.25a2 2 0 0 1 2 2M16.25 10.25a2 2 0 0 0-2 2' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "tooth",
+      "tags": [
+        "dental",
+        "dentist",
+        "teeth"
+      ],
+      "body": [
+        "<path d='M7.5 3.5c1.5 0 2.75.75 4.5.75s3-.75 4.5-.75c2.5 0 4 2 4 4.75 0 2.5-1 4-1.75 5.75-.75 1.75-1 6.75-3.25 6.75-1.75 0-1.5-4.5-3.5-4.5s-1.75 4.5-3.5 4.5c-2.25 0-2.5-5-3.25-6.75C4.5 12.25 3.5 10.75 3.5 8.25c0-2.75 1.5-4.75 4-4.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.5 3.5c1.5 0 2.75.75 4.5.75s3-.75 4.5-.75c2.5 0 4 2 4 4.75 0 2.5-1 4-1.75 5.75-.75 1.75-1 6.75-3.25 6.75-1.75 0-1.5-4.5-3.5-4.5s-1.75 4.5-3.5 4.5c-2.25 0-2.5-5-3.25-6.75C4.5 12.25 3.5 10.75 3.5 8.25c0-2.75 1.5-4.75 4-4.75z'/>",
+        "<path d='M7 8.5a2.25 2.25 0 0 1 2-2'/>"
+      ],
+      "cuts": [
+        "<path d='M7 8.5a2.25 2.25 0 0 1 2-2' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "bone",
+      "tags": [
+        "orthopedic",
+        "skeleton",
+        "fracture"
+      ],
+      "body": [
+        "<path d='M7.7 10H16.3A2.75 2.75 0 1 1 20.15 12 2.75 2.75 0 1 1 16.3 14H7.7A2.75 2.75 0 1 1 3.85 12 2.75 2.75 0 1 1 7.7 10z' transform='rotate(-45 12 12)'/>"
+      ],
+      "lines": [
+        "<path d='M7.7 10H16.3A2.75 2.75 0 1 1 20.15 12 2.75 2.75 0 1 1 16.3 14H7.7A2.75 2.75 0 1 1 3.85 12 2.75 2.75 0 1 1 7.7 10z' transform='rotate(-45 12 12)'/>"
+      ]
+    },
+    {
+      "name": "kidney",
+      "tags": [
+        "renal",
+        "organ",
+        "urology"
+      ],
+      "body": [
+        "<path d='M10.5 3c-4 0-6.5 4-6.5 9s2.5 9 6.5 9c3 0 4.5-2 4.5-4.5 0-1.5-1.25-2.5-1.25-4.5s1.25-3 1.25-4.5C15 5 13.5 3 10.5 3z'/>"
+      ],
+      "lines": [
+        "<path d='M10.5 3c-4 0-6.5 4-6.5 9s2.5 9 6.5 9c3 0 4.5-2 4.5-4.5 0-1.5-1.25-2.5-1.25-4.5s1.25-3 1.25-4.5C15 5 13.5 3 10.5 3z'/>",
+        "<path d='M14.25 12h2a2.5 2.5 0 0 1 2.5 2.5v6'/>",
+        "<path d='M8.5 9c-1 1.75-1 4.25 0 6'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 9c-1 1.75-1 4.25 0 6' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M14.25 12h2a2.5 2.5 0 0 1 2.5 2.5v6'/>"
+      ]
+    },
+    {
+      "name": "stomach",
+      "tags": [
+        "digestion",
+        "gut",
+        "abdomen"
+      ],
+      "body": [
+        "<path d='M7 2.75h3v4.25c0 1.5.75 2.25 1.75 2.25 1.25 0 1.5-1.5 2.5-2.75.75-1 1.75-1.5 3-1.5 2 0 3.25 2 3.25 4.75 0 5.75-4.5 10.75-10.75 10.75-3.25 0-6-2-6-5 0-2.5 1.5-4.5 3.25-5.5z'/>"
+      ],
+      "lines": [
+        "<path d='M7 2.75h3v4.25c0 1.5.75 2.25 1.75 2.25 1.25 0 1.5-1.5 2.5-2.75.75-1 1.75-1.5 3-1.5 2 0 3.25 2 3.25 4.75 0 5.75-4.5 10.75-10.75 10.75-3.25 0-6-2-6-5 0-2.5 1.5-4.5 3.25-5.5z'/>",
+        "<path d='M7.5 15.5c1.25 1.5 3.25 2 5.25 1.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 15.5c1.25 1.5 3.25 2 5.25 1.5' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "eye-health",
+      "tags": [
+        "vision",
+        "optometry",
+        "eye care"
+      ],
+      "body": [
+        "<path d='M2.75 12C5 7.5 8.25 5.25 12 5.25S19 7.5 21.25 12c-2.25 4.5-5.5 6.75-9.25 6.75S5 16.5 2.75 12z'/>"
+      ],
+      "lines": [
+        "<path d='M2.75 12C5 7.5 8.25 5.25 12 5.25S19 7.5 21.25 12c-2.25 4.5-5.5 6.75-9.25 6.75S5 16.5 2.75 12z'/>",
+        "<circle cx='12' cy='12' r='3.5'/>",
+        "<path d='M12 10.5v3M10.5 12h3'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='3.5' stroke-width='1.8'/>",
+        "<path d='M12 10.5v3M10.5 12h3' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "ear",
+      "tags": [
+        "hearing",
+        "audiology",
+        "listen"
+      ],
+      "body": [
+        "<path d='M5.5 9.25a6.5 6.5 0 0 1 13 0c0 2.75-1.25 4.25-2.75 5.25-1.25.85-1.75 1.75-1.75 3.25a3.25 3.25 0 0 1-6.5 0c0-2.25-2-3.75-2-8.5z'/>"
+      ],
+      "lines": [
+        "<path d='M5.5 9.25a6.5 6.5 0 0 1 13 0c0 2.75-1.25 4.25-2.75 5.25-1.25.85-1.75 1.75-1.75 3.25a3.25 3.25 0 0 1-6.5 0c0-2.25-2-3.75-2-8.5z'/>",
+        "<path d='M9 9.25a3 3 0 0 1 6 0c0 1.5-1.25 2-2 2.75'/>"
+      ],
+      "cuts": [
+        "<path d='M9 9.25a3 3 0 0 1 6 0c0 1.5-1.25 2-2 2.75' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "nose",
+      "tags": [
+        "smell",
+        "face",
+        "sinus"
+      ],
+      "body": [
+        "<path d='M10 3.5h4c.5 3.5 1.5 6 3.5 8.5 1.5 1.75 2.75 3.25 2.75 5 0 2-1.5 3.5-3.5 3.5-1.25 0-2-.75-2.75-.75s-1 .75-2 .75-1.25-.75-2-.75-1.5.75-2.75.75c-2 0-3.5-1.5-3.5-3.5 0-1.75 1.25-3.25 2.75-5C8.5 9.5 9.5 7 10 3.5z'/>"
+      ],
+      "lines": [
+        "<path d='M10 3.5h4c.5 3.5 1.5 6 3.5 8.5 1.5 1.75 2.75 3.25 2.75 5 0 2-1.5 3.5-3.5 3.5-1.25 0-2-.75-2.75-.75s-1 .75-2 .75-1.25-.75-2-.75-1.5.75-2.75.75c-2 0-3.5-1.5-3.5-3.5 0-1.75 1.25-3.25 2.75-5C8.5 9.5 9.5 7 10 3.5z'/>",
+        "<path d='M8.5 17.25c.5-.6 1.15-.9 2-.9M15.5 17.25c-.5-.6-1.15-.9-2-.9'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 17.25c.5-.6 1.15-.9 2-.9M15.5 17.25c-.5-.6-1.15-.9-2-.9' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "hand",
+      "tags": [
+        "palm",
+        "touch",
+        "hygiene"
+      ],
+      "body": [
+        "<path d='M7.25 13V6.5a1.5 1.5 0 0 1 3 0V11V4.25a1.5 1.5 0 0 1 3 0V11V5.25a1.5 1.5 0 0 1 3 0V11V7.5a1.5 1.5 0 0 1 3 0v6.75a7 7 0 0 1-7 7h-.75c-2.25 0-3.75-1-5-2.5L3.6 14.6c-.7-.9-.5-2.1.4-2.7.9-.55 2-.4 2.7.45z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 13V6.5a1.5 1.5 0 0 1 3 0V11V4.25a1.5 1.5 0 0 1 3 0V11V5.25a1.5 1.5 0 0 1 3 0V11V7.5a1.5 1.5 0 0 1 3 0v6.75a7 7 0 0 1-7 7h-.75c-2.25 0-3.75-1-5-2.5L3.6 14.6c-.7-.9-.5-2.1.4-2.7.9-.55 2-.4 2.7.45z'/>"
+      ],
+      "cuts": [
+        "<path d='M10.25 6.5v4.5M13.25 5.25v5.75M16.25 7.25v3.75' stroke-width='1.4'/>"
+      ]
+    },
+    {
+      "name": "foot",
+      "tags": [
+        "podiatry",
+        "footprint",
+        "step"
+      ],
+      "body": [
+        "<path d='M7 14c0-2.75 2-4.5 5-4.5s5 1.75 5 4.5c0 2.25-2 3-2 4.75a3 3 0 0 1-6 0c0-1.75-2-2.5-2-4.75z'/>",
+        "<circle cx='7.25' cy='5.75' r='1.75' fill='currentColor' stroke='none'/>",
+        "<circle cx='10.9' cy='4.1' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='14.25' cy='4.1' r='1.35' fill='currentColor' stroke='none'/>",
+        "<circle cx='17.1' cy='5.6' r='1.2' fill='currentColor' stroke='none'/>"
+      ],
+      "lines": [
+        "<path d='M7 14c0-2.75 2-4.5 5-4.5s5 1.75 5 4.5c0 2.25-2 3-2 4.75a3 3 0 0 1-6 0c0-1.75-2-2.5-2-4.75z'/>",
+        "<circle cx='7.25' cy='5.75' r='1.75' fill='currentColor' stroke='none'/>",
+        "<circle cx='10.9' cy='4.1' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='14.25' cy='4.1' r='1.35' fill='currentColor' stroke='none'/>",
+        "<circle cx='17.1' cy='5.6' r='1.2' fill='currentColor' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "dna",
+      "tags": [
+        "genetics",
+        "helix",
+        "gene"
+      ],
+      "body": [
+        "<path d='M12 7.5C14.5 9 16.75 10 16.75 12 16.75 14 14.5 15 12 16.5 9.5 15 7.25 14 7.25 12 7.25 10 9.5 9 12 7.5z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 2.75C7.25 5 9.5 6 12 7.5 14.5 9 16.75 10 16.75 12 16.75 14 14.5 15 12 16.5 9.5 18 7.25 19 7.25 21.25'/>",
+        "<path d='M16.75 2.75C16.75 5 14.5 6 12 7.5 9.5 9 7.25 10 7.25 12 7.25 14 9.5 15 12 16.5 14.5 18 16.75 19 16.75 21.25'/>",
+        "<path d='M9.75 4.75h4.5M9.5 10.25h5M9.5 13.75h5M9.75 19.25h4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.5 10.25h5M9.5 13.75h5' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M7.25 2.75C7.25 5 9.5 6 12 7.5 14.5 9 16.75 10 16.75 12 16.75 14 14.5 15 12 16.5 9.5 18 7.25 19 7.25 21.25'/>",
+        "<path d='M16.75 2.75C16.75 5 14.5 6 12 7.5 9.5 9 7.25 10 7.25 12 7.25 14 9.5 15 12 16.5 14.5 18 16.75 19 16.75 21.25'/>",
+        "<path d='M9.75 4.75h4.5M9.75 19.25h4.5'/>"
+      ]
+    },
+    {
+      "name": "virus-health",
+      "tags": [
+        "germ",
+        "infection",
+        "covid"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='6'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='6'/>",
+        "<path d='M12 6V3.5M12 18v2.5M6 12H3.5M18 12h2.5M7.76 7.76 6 6M16.24 16.24 18 18M16.24 7.76 18 6M7.76 16.24 6 18'/>",
+        "<circle cx='12' cy='3.5' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='12' cy='20.5' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='3.5' cy='12' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='20.5' cy='12' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='6' cy='6' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='18' cy='18' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='18' cy='6' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='6' cy='18' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='10.5' cy='11' r='.75' fill='currentColor'/>",
+        "<circle cx='13.5' cy='13.25' r='.75' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<circle cx='10.5' cy='11' r='1.1' fill='black' stroke='none'/>",
+        "<circle cx='13.5' cy='13.25' r='1.1' fill='black' stroke='none'/>"
+      ],
+      "over": [
+        "<path d='M12 6V3.5M12 18v2.5M6 12H3.5M18 12h2.5M7.76 7.76 6 6M16.24 16.24 18 18M16.24 7.76 18 6M7.76 16.24 6 18'/>",
+        "<circle cx='12' cy='3.5' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='12' cy='20.5' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='3.5' cy='12' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='20.5' cy='12' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='6' cy='6' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='18' cy='18' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='18' cy='6' r='1.5' fill='currentColor' stroke='none'/>",
+        "<circle cx='6' cy='18' r='1.5' fill='currentColor' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "bacteria",
+      "tags": [
+        "germ",
+        "microbe",
+        "bacillus"
+      ],
+      "body": [
+        "<rect x='7.25' y='2.75' width='9.5' height='14.5' rx='4.75' transform='rotate(-45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='7.25' y='2.75' width='9.5' height='14.5' rx='4.75' transform='rotate(-45 12 12)'/>",
+        "<path d='M12 17.25c0 1 1.25 1.5 1.25 2.5S12 21.25 12 22.25' transform='rotate(-45 12 12)'/>",
+        "<circle cx='12' cy='8' r='.75' fill='currentColor' transform='rotate(-45 12 12)'/>",
+        "<circle cx='12' cy='12' r='.75' fill='currentColor' transform='rotate(-45 12 12)'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='8' r='1.15' fill='black' stroke='none' transform='rotate(-45 12 12)'/>",
+        "<circle cx='12' cy='12' r='1.15' fill='black' stroke='none' transform='rotate(-45 12 12)'/>"
+      ],
+      "over": [
+        "<path d='M12 17.25c0 1 1.25 1.5 1.25 2.5S12 21.25 12 22.25' transform='rotate(-45 12 12)'/>"
+      ]
+    },
+    {
+      "name": "microscope",
+      "tags": [
+        "lab",
+        "research",
+        "science"
+      ],
+      "body": [
+        "<rect x='8' y='2.75' width='5' height='10.5' rx='2'/>",
+        "<rect x='4.5' y='18.5' width='15' height='3' rx='1.5'/>"
+      ],
+      "lines": [
+        "<rect x='8' y='2.75' width='5' height='10.5' rx='2'/>",
+        "<rect x='4.5' y='18.5' width='15' height='3' rx='1.5'/>",
+        "<path d='M13 7.25a6 6 0 0 1 3.25 11.25'/>",
+        "<path d='M6 15.75h8.5'/>",
+        "<path d='M8 9h5'/>"
+      ],
+      "cuts": [
+        "<path d='M8 9h5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M13 7.25a6 6 0 0 1 3.25 11.25'/>",
+        "<path d='M6 15.75h8.5'/>"
+      ]
+    },
+    {
+      "name": "test-tube",
+      "tags": [
+        "lab",
+        "sample",
+        "chemistry"
+      ],
+      "body": [
+        "<path d='M9 3.5h6v12.5a3 3 0 0 1-6 0z' transform='rotate(40 12 12)'/>"
+      ],
+      "lines": [
+        "<path d='M9 3.5h6v12.5a3 3 0 0 1-6 0z' transform='rotate(40 12 12)'/>",
+        "<path d='M7.5 3.5h9' transform='rotate(40 12 12)'/>",
+        "<path d='M9 11h6' transform='rotate(40 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M9 11h6' transform='rotate(40 12 12)' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M7.5 3.5h9' transform='rotate(40 12 12)'/>"
+      ]
+    },
+    {
+      "name": "flask",
+      "tags": [
+        "lab",
+        "chemistry",
+        "beaker"
+      ],
+      "body": [
+        "<path d='M9.75 3.5v5.25L4.9 17.4a2.3 2.3 0 0 0 2 3.35h10.2a2.3 2.3 0 0 0 2-3.35L14.25 8.75V3.5z'/>"
+      ],
+      "lines": [
+        "<path d='M9.75 3.5v5.25L4.9 17.4a2.3 2.3 0 0 0 2 3.35h10.2a2.3 2.3 0 0 0 2-3.35L14.25 8.75V3.5z'/>",
+        "<path d='M8 3.5h8'/>",
+        "<path d='M7.25 14.5h9.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7 14.5h10' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M8 3.5h8'/>"
+      ]
+    },
+    {
+      "name": "pill-bottle",
+      "tags": [
+        "medication",
+        "pharmacy",
+        "pills"
+      ],
+      "body": [
+        "<rect x='5' y='2.75' width='14' height='4.25' rx='1.75'/>",
+        "<rect x='6' y='7' width='12' height='14.25' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='5' y='2.75' width='14' height='4.25' rx='1.75'/>",
+        "<rect x='6' y='7' width='12' height='14.25' rx='3.25'/>",
+        "<path d='M12 11.5v5M9.5 14h5'/>"
+      ],
+      "cuts": [
+        "<path d='M5.5 7.25h13' stroke-width='1.4'/>",
+        "<path d='M12 11.5v5M9.5 14h5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "capsule",
+      "tags": [
+        "pill",
+        "medicine",
+        "dose"
+      ],
+      "body": [
+        "<rect x='7.25' y='2.75' width='9.5' height='18.5' rx='4.75' transform='rotate(45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='7.25' y='2.75' width='9.5' height='18.5' rx='4.75' transform='rotate(45 12 12)'/>",
+        "<path d='M7.25 12h9.5' transform='rotate(45 12 12)'/>",
+        "<path d='M9.75 6.75v2.25' transform='rotate(45 12 12)'/>"
+      ],
+      "cuts": [
+        "<path d='M7.25 12h9.5' transform='rotate(45 12 12)' stroke-width='1.6'/>",
+        "<path d='M9.75 6.75v2.25' transform='rotate(45 12 12)' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "tablet-pill",
+      "tags": [
+        "pill",
+        "tablet",
+        "medicine"
+      ],
+      "body": [
+        "<path d='M3.5 10c0-2.75 3.75-5 8.5-5s8.5 2.25 8.5 5v3.75c0 2.75-3.75 5-8.5 5s-8.5-2.25-8.5-5z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 10c0-2.75 3.75-5 8.5-5s8.5 2.25 8.5 5v3.75c0 2.75-3.75 5-8.5 5s-8.5-2.25-8.5-5z'/>",
+        "<path d='M3.5 10c0 2.75 3.75 5 8.5 5s8.5-2.25 8.5-5'/>",
+        "<path d='M12 5.75v8.5'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 10c0 2.75 3.75 5 8.5 5s8.5-2.25 8.5-5' stroke-width='1.6'/>",
+        "<path d='M12 5.75v8.5' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "vaccine",
+      "tags": [
+        "vial",
+        "immunization",
+        "shot"
+      ],
+      "body": [
+        "<rect x='8.25' y='2.75' width='7.5' height='3.75' rx='1.5'/>",
+        "<path d='M9.5 6.5h5v1.25c2.25.5 3.5 2 3.5 4.25v6.25a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3V12c0-2.25 1.25-3.75 3.5-4.25z'/>"
+      ],
+      "lines": [
+        "<rect x='8.25' y='2.75' width='7.5' height='3.75' rx='1.5'/>",
+        "<path d='M9.5 6.5h5v1.25c2.25.5 3.5 2 3.5 4.25v6.25a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3V12c0-2.25 1.25-3.75 3.5-4.25z'/>",
+        "<path d='M6 13.25h12'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 6.75h7' stroke-width='1.4'/>",
+        "<path d='M6 13.25h12' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "drip",
+      "tags": [
+        "iv",
+        "infusion",
+        "saline"
+      ],
+      "body": [
+        "<rect x='6.25' y='2.75' width='11.5' height='12.25' rx='3.75'/>"
+      ],
+      "lines": [
+        "<rect x='6.25' y='2.75' width='11.5' height='12.25' rx='3.75'/>",
+        "<path d='M12 5.75c-1 1.25-2.25 2.4-2.25 3.75a2.25 2.25 0 0 0 4.5 0c0-1.35-1.25-2.5-2.25-3.75z'/>",
+        "<path d='M12 15v3c0 1.5 1 2.5 2.5 2.5H18'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.75c-1 1.25-2.25 2.4-2.25 3.75a2.25 2.25 0 0 0 4.5 0c0-1.35-1.25-2.5-2.25-3.75z' fill='black' stroke-width='1.2'/>"
+      ],
+      "over": [
+        "<path d='M12 15v3c0 1.5 1 2.5 2.5 2.5H18'/>"
+      ]
+    },
+    {
+      "name": "blood",
+      "tags": [
+        "donation",
+        "drop",
+        "type"
+      ],
+      "body": [
+        "<path d='M12 2.75C9.5 5.75 5 10.25 5 14.5a7 7 0 0 0 14 0C19 10.25 14.5 5.75 12 2.75z'/>"
+      ],
+      "lines": [
+        "<path d='M12 2.75C9.5 5.75 5 10.25 5 14.5a7 7 0 0 0 14 0C19 10.25 14.5 5.75 12 2.75z'/>",
+        "<path d='M12 11.75v5M9.5 14.25h5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 11.75v5M9.5 14.25h5' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "blood-pressure",
+      "tags": [
+        "bp",
+        "gauge",
+        "hypertension"
+      ],
+      "body": [
+        "<circle cx='10.25' cy='10.25' r='7'/>",
+        "<circle cx='18.75' cy='18.75' r='2.25'/>"
+      ],
+      "lines": [
+        "<circle cx='10.25' cy='10.25' r='7'/>",
+        "<circle cx='18.75' cy='18.75' r='2.25'/>",
+        "<path d='M10.25 10.25l2.75-2.75'/>",
+        "<path d='M15.25 15.25l1.75 1.75'/>",
+        "<path d='M6.5 10.25h.5'/>"
+      ],
+      "cuts": [
+        "<path d='M10.25 10.25l2.75-2.75' stroke-width='1.8'/>",
+        "<circle cx='10.25' cy='10.25' r='1.3' fill='black' stroke='none'/>",
+        "<path d='M6.5 10.25h.5' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M15.25 15.25l1.75 1.75'/>"
+      ]
+    },
+    {
+      "name": "thermometer-fever",
+      "tags": [
+        "fever",
+        "temperature",
+        "sick"
+      ],
+      "body": [
+        "<path d='M6.75 14V5.25a2.25 2.25 0 0 1 4.5 0V14a3.75 3.75 0 1 1-4.5 0z'/>"
+      ],
+      "lines": [
+        "<path d='M6.75 14V5.25a2.25 2.25 0 0 1 4.5 0V14a3.75 3.75 0 1 1-4.5 0z'/>",
+        "<path d='M9 17V8'/>",
+        "<path d='M17.25 14V4.5M14.5 7.25l2.75-2.75 2.75 2.75'/>"
+      ],
+      "cuts": [
+        "<path d='M9 17V8'/>",
+        "<circle cx='9' cy='17' r='1.5' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M17.25 14V4.5M14.5 7.25l2.75-2.75 2.75 2.75'/>"
+      ]
+    },
+    {
+      "name": "x-ray",
+      "tags": [
+        "radiology",
+        "scan",
+        "chest"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>",
+        "<path d='M12 6.5v11'/>",
+        "<path d='M7.75 9.25c1.75-1 3-1 4.25 0 1.25-1 2.5-1 4.25 0M8.25 13.25c1.5-1 2.5-1 3.75 0 1.25-1 2.25-1 3.75 0'/>"
+      ],
+      "cuts": [
+        "<path d='M12 6.5v11' stroke-width='1.8'/>",
+        "<path d='M7.75 9.25c1.75-1 3-1 4.25 0 1.25-1 2.5-1 4.25 0M8.25 13.25c1.5-1 2.5-1 3.75 0 1.25-1 2.25-1 3.75 0' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "scan-body",
+      "tags": [
+        "body scan",
+        "mri",
+        "checkup"
+      ],
+      "body": [
+        "<circle cx='12' cy='9' r='2.5'/>",
+        "<path d='M7.75 17.25v-.5A3.25 3.25 0 0 1 11 13.5h2a3.25 3.25 0 0 1 3.25 3.25v.5z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>",
+        "<circle cx='12' cy='9' r='2.5'/>",
+        "<path d='M7.75 17.25v-.5A3.25 3.25 0 0 1 11 13.5h2a3.25 3.25 0 0 1 3.25 3.25v.5z'/>"
+      ],
+      "over": [
+        "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
+      ]
+    },
+    {
+      "name": "hospital-bed",
+      "tags": [
+        "ward",
+        "patient",
+        "admission"
+      ],
+      "body": [
+        "<path d='M3.5 6a1.5 1.5 0 0 1 3 0v6.5h11.5a2.5 2.5 0 0 1 2.5 2.5V20h-3v-2.25H6.5V20h-3z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 6a1.5 1.5 0 0 1 3 0v6.5h11.5a2.5 2.5 0 0 1 2.5 2.5V20h-3v-2.25H6.5V20h-3z'/>",
+        "<path d='M14 3.75v5M11.5 6.25h5'/>",
+        "<path d='M6.5 15.25h14'/>"
+      ],
+      "cuts": [
+        "<path d='M6.5 15.25h14.5' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M14 3.75v5M11.5 6.25h5'/>"
+      ]
+    },
+    {
+      "name": "clinic",
+      "tags": [
+        "hospital",
+        "health center",
+        "medical"
+      ],
+      "body": [
+        "<rect x='4' y='3.5' width='16' height='17' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='4' y='3.5' width='16' height='17' rx='4'/>",
+        "<path d='M12 6.75v4.5M9.75 9h4.5'/>",
+        "<path d='M10 20.5v-3a2 2 0 0 1 4 0v3'/>"
+      ],
+      "cuts": [
+        "<path d='M12 6.75v4.5M9.75 9h4.5' stroke-width='2.2'/>",
+        "<path d='M10 20.5v-3a2 2 0 0 1 4 0v3z' fill='black'/>"
+      ]
+    },
+    {
+      "name": "nurse",
+      "tags": [
+        "caregiver",
+        "staff",
+        "medical"
+      ],
+      "body": [
+        "<path d='M7.75 7.25V4.6c0-.6.4-1.1 1-1.25L12 2.75l3.25.6c.6.15 1 .65 1 1.25v2.65z'/>",
+        "<path d='M8.75 7.25v1.5a3.25 3.25 0 0 0 6.5 0v-1.5z'/>",
+        "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>"
+      ],
+      "lines": [
+        "<path d='M7.75 7.25V4.6c0-.6.4-1.1 1-1.25L12 2.75l3.25.6c.6.15 1 .65 1 1.25v2.65z'/>",
+        "<path d='M8.75 7.25v1.5a3.25 3.25 0 0 0 6.5 0v-1.5'/>",
+        "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>"
+      ],
+      "cuts": [
+        "<path d='M12 3.9v2.3M10.85 5.05h2.3' stroke-width='1.3'/>",
+        "<path d='M8 7.25h8' stroke-width='1.3'/>"
+      ]
+    },
+    {
+      "name": "doctor-bag",
+      "tags": [
+        "medical bag",
+        "house call",
+        "kit"
+      ],
+      "body": [
+        "<path d='M5.5 8h13a2.5 2.5 0 0 1 2.5 2.75l-.7 7.25a3 3 0 0 1-3 2.75H6.7a3 3 0 0 1-3-2.75L3 10.75A2.5 2.5 0 0 1 5.5 8z'/>"
+      ],
+      "lines": [
+        "<path d='M5.5 8h13a2.5 2.5 0 0 1 2.5 2.75l-.7 7.25a3 3 0 0 1-3 2.75H6.7a3 3 0 0 1-3-2.75L3 10.75A2.5 2.5 0 0 1 5.5 8z'/>",
+        "<path d='M9 8V6a2.5 2.5 0 0 1 2.5-2.5h1A2.5 2.5 0 0 1 15 6v2'/>",
+        "<path d='M12 11.5v5M9.5 14h5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 11.5v5M9.5 14h5' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<path d='M9 8V6a2.5 2.5 0 0 1 2.5-2.5h1A2.5 2.5 0 0 1 15 6v2'/>"
+      ]
+    },
+    {
+      "name": "prescription",
+      "tags": [
+        "rx",
+        "medication",
+        "doctor"
+      ],
+      "body": [
+        "<rect x='4.5' y='2.75' width='15' height='18.5' rx='4'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='2.75' width='15' height='18.5' rx='4'/>",
+        "<path d='M8.5 16.5v-9h2.75a2.25 2.25 0 0 1 0 4.5H8.5M10.75 12l5 5M15.75 12.5l-4.25 4.25'/>"
+      ],
+      "cuts": [
+        "<path d='M8.5 16.5v-9h2.75a2.25 2.25 0 0 1 0 4.5H8.5M10.75 12l5 5M15.75 12.5l-4.25 4.25' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "medicine",
+      "tags": [
+        "blister",
+        "pills",
+        "pharmacy"
+      ],
+      "body": [
+        "<rect x='4.5' y='3' width='15' height='18' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='3' width='15' height='18' rx='4.5'/>",
+        "<rect x='7.75' y='6.5' width='3.5' height='4.5' rx='1.75' fill='currentColor' stroke='none'/>",
+        "<rect x='12.75' y='6.5' width='3.5' height='4.5' rx='1.75' fill='currentColor' stroke='none'/>",
+        "<rect x='7.75' y='13' width='3.5' height='4.5' rx='1.75' fill='currentColor' stroke='none'/>",
+        "<rect x='12.75' y='13' width='3.5' height='4.5' rx='1.75' fill='currentColor' stroke='none'/>"
+      ],
+      "cuts": [
+        "<rect x='7.75' y='6.5' width='3.5' height='4.5' rx='1.75' fill='black' stroke='none'/>",
+        "<rect x='12.75' y='6.5' width='3.5' height='4.5' rx='1.75' fill='black' stroke='none'/>",
+        "<rect x='7.75' y='13' width='3.5' height='4.5' rx='1.75' fill='black' stroke='none'/>",
+        "<rect x='12.75' y='13' width='3.5' height='4.5' rx='1.75' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "first-aid-box",
+      "tags": [
+        "first aid kit",
+        "emergency",
+        "supplies"
+      ],
+      "body": [
+        "<rect x='3' y='7' width='18' height='13.5' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='7' width='18' height='13.5' rx='3.5'/>",
+        "<rect x='9' y='3.5' width='6' height='3.5' rx='1.25'/>",
+        "<path d='M3 10.75h18'/>",
+        "<path d='M12 12.75v4.5M9.75 15h4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M3 10.75h18' stroke-width='1.5'/>",
+        "<path d='M12 12.75v4.5M9.75 15h4.5' stroke-width='2.2'/>"
+      ],
+      "over": [
+        "<rect x='9' y='3.5' width='6' height='3.5' rx='1.25'/>"
+      ]
+    },
+    {
+      "name": "crutch",
+      "tags": [
+        "injury",
+        "support",
+        "mobility"
+      ],
+      "body": [
+        "<rect x='5.75' y='2.75' width='12.5' height='3.25' rx='1.6'/>",
+        "<rect x='10.5' y='18' width='3' height='3.25' rx='1.25'/>"
+      ],
+      "lines": [
+        "<rect x='5.75' y='2.75' width='12.5' height='3.25' rx='1.6'/>",
+        "<rect x='10.5' y='18' width='3' height='3.25' rx='1.25'/>",
+        "<path d='M8.5 6 10.6 15.25h2.8L15.5 6'/>",
+        "<path d='M12 15.25V18M9.5 10.5h5'/>"
+      ],
+      "over": [
+        "<path d='M8.5 6 10.6 15.25h2.8L15.5 6'/>",
+        "<path d='M12 15.25V18M9.5 10.5h5'/>"
+      ]
+    },
+    {
+      "name": "cast-arm",
+      "tags": [
+        "fracture",
+        "sling",
+        "injury"
+      ],
+      "body": [
+        "<path d='M2.75 11.75a3 3 0 0 1 3-3h9.5v7.5h-9.5a3 3 0 0 1-3-3z' transform='rotate(-40 11.6 12.5)'/>",
+        "<path d='M15.25 9.25h2.25a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-2.25z' transform='rotate(-40 11.6 12.5)'/>"
+      ],
+      "lines": [
+        "<path d='M2.75 11.75a3 3 0 0 1 3-3h9.5v7.5h-9.5a3 3 0 0 1-3-3z' transform='rotate(-40 11.6 12.5)'/>",
+        "<path d='M15.25 9.25h2.25a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-2.25z' transform='rotate(-40 11.6 12.5)'/>",
+        "<path d='M7.25 8.75v7.5M11 8.75v7.5' transform='rotate(-40 11.6 12.5)'/>",
+        "<path d='M17.5 9.25v2' transform='rotate(-40 11.6 12.5)'/>"
+      ],
+      "cuts": [
+        "<path d='M7.25 8.75v7.5M11 8.75v7.5' transform='rotate(-40 11.6 12.5)' stroke-width='1.6'/>",
+        "<path d='M15.25 9v7' transform='rotate(-40 11.6 12.5)' stroke-width='1.3'/>",
+        "<path d='M17.5 9.25v2' transform='rotate(-40 11.6 12.5)' stroke-width='1.3'/>"
+      ]
+    },
+    {
+      "name": "wheelchair-access",
+      "tags": [
+        "accessibility",
+        "disabled",
+        "handicap"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<circle cx='11.25' cy='7.25' r='1.1' fill='currentColor'/>",
+        "<path d='M11.25 10.25v3.75h3.5l1.5 3.5h1.25M8.75 12.5a3.5 3.5 0 1 0 4.5 4.75'/>"
+      ],
+      "cuts": [
+        "<circle cx='11.25' cy='7.25' r='1.6' fill='black' stroke='none'/>",
+        "<path d='M11.25 10.25v3.75h3.5l1.5 3.5h1.25M8.75 12.5a3.5 3.5 0 1 0 4.5 4.75' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "walker",
+      "tags": [
+        "walking frame",
+        "mobility",
+        "elderly"
+      ],
+      "body": [
+        "<rect x='4.5' y='3.5' width='15' height='4.25' rx='2.125'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='3.5' width='15' height='4.25' rx='2.125'/>",
+        "<path d='M6.5 7.75V20.5M17.5 7.75V20.5M6.5 13.75h11M4.75 20.5h3.5M15.75 20.5h3.5'/>"
+      ],
+      "over": [
+        "<path d='M6.5 7.75V20.5M17.5 7.75V20.5M6.5 13.75h11M4.75 20.5h3.5M15.75 20.5h3.5'/>"
+      ]
+    },
+    {
+      "name": "pregnancy",
+      "tags": [
+        "maternity",
+        "expecting",
+        "prenatal"
+      ],
+      "body": [
+        "<circle cx='11' cy='5' r='2.25'/>",
+        "<path d='M9.5 8.75h2.25c1.4 0 2.4.9 2.7 2.15.2.9.85 1.45 1.65 1.95 1.6 1 2.4 2.3 2.4 3.85 0 2.05-1.5 3.3-3.5 3.55l-.4 1H9.5c-.75-3-1.5-5-1.5-8.1v-2.4a2 2 0 0 1 1.5-2z'/>"
+      ],
+      "lines": [
+        "<circle cx='11' cy='5' r='2.25'/>",
+        "<path d='M9.5 8.75h2.25c1.4 0 2.4.9 2.7 2.15.2.9.85 1.45 1.65 1.95 1.6 1 2.4 2.3 2.4 3.85 0 2.05-1.5 3.3-3.5 3.55l-.4 1H9.5c-.75-3-1.5-5-1.5-8.1v-2.4a2 2 0 0 1 1.5-2z'/>"
+      ]
+    },
+    {
+      "name": "baby-bottle",
+      "tags": [
+        "infant",
+        "feeding",
+        "milk"
+      ],
+      "body": [
+        "<path d='M10.25 5.75c0-1.75.6-3 1.75-3s1.75 1.25 1.75 3z'/>",
+        "<rect x='8.25' y='5.75' width='7.5' height='2.75' rx='1.25'/>",
+        "<rect x='7' y='8.5' width='10' height='12.75' rx='3'/>"
+      ],
+      "lines": [
+        "<path d='M10.25 5.75c0-1.75.6-3 1.75-3s1.75 1.25 1.75 3z'/>",
+        "<rect x='8.25' y='5.75' width='7.5' height='2.75' rx='1.25'/>",
+        "<rect x='7' y='8.5' width='10' height='12.75' rx='3'/>",
+        "<path d='M7 12.75h3M7 16.25h3'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 5.9h9M7.5 8.6h9' stroke-width='1.3'/>",
+        "<path d='M6 12.75h4M6 16.25h4' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "diet",
+      "tags": [
+        "nutrition",
+        "meal",
+        "food plan"
+      ],
+      "body": [
+        "<circle cx='12.25' cy='12' r='4.5'/>",
+        "<path d='M20.5 20.5V3.5c-1.5.5-2.25 2.5-2.25 5.5v3.5h2.25z'/>"
+      ],
+      "lines": [
+        "<circle cx='12.25' cy='12' r='4.5'/>",
+        "<circle cx='12.25' cy='12' r='2'/>",
+        "<path d='M3.5 3.5v4a1.25 1.25 0 0 0 2.5 0v-4M4.75 3.5v17'/>",
+        "<path d='M20.5 20.5V3.5c-1.5.5-2.25 2.5-2.25 5.5v3.5h2.25'/>"
+      ],
+      "cuts": [
+        "<circle cx='12.25' cy='12' r='2' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M3.5 3.5v4a1.25 1.25 0 0 0 2.5 0v-4M4.75 3.5v17'/>",
+        "<path d='M20.5 12.5v8'/>"
+      ]
+    },
+    {
+      "name": "fitness",
+      "tags": [
+        "gym",
+        "dumbbell",
+        "workout"
+      ],
+      "body": [
+        "<rect x='3.25' y='5.5' width='5' height='13' rx='2.25'/>",
+        "<rect x='15.75' y='5.5' width='5' height='13' rx='2.25'/>"
+      ],
+      "lines": [
+        "<rect x='3.25' y='5.5' width='5' height='13' rx='2.25'/>",
+        "<rect x='15.75' y='5.5' width='5' height='13' rx='2.25'/>",
+        "<path d='M8.25 12h7.5'/>"
+      ],
+      "over": [
+        "<path d='M8.25 12h7.5'/>"
+      ]
+    },
+    {
+      "name": "yoga",
+      "tags": [
+        "stretch",
+        "pose",
+        "wellness"
+      ],
+      "body": [
+        "<circle cx='12' cy='4.75' r='2.25'/>",
+        "<rect x='10' y='8.75' width='4' height='7' rx='2'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='4.75' r='2.25'/>",
+        "<rect x='10' y='8.75' width='4' height='7' rx='2'/>",
+        "<path d='M10.25 10 6 6M13.75 10 18 6'/>",
+        "<path d='M12 15.75v4.75M11.5 15.5 7.75 17.5l3.75 1.75'/>"
+      ],
+      "over": [
+        "<path d='M10.25 10 6 6M13.75 10 18 6'/>",
+        "<path d='M12 15.75v4.75M11.5 15.5 7.75 17.5l3.75 1.75'/>"
+      ]
+    },
+    {
+      "name": "meditation",
+      "tags": [
+        "mindfulness",
+        "calm",
+        "lotus"
+      ],
+      "body": [
+        "<circle cx='12' cy='4.75' r='2.25'/>",
+        "<path d='M9.75 8.75h4.5a1.75 1.75 0 0 1 1.75 1.75V15.5H8v-5a1.75 1.75 0 0 1 1.75-1.75z'/>",
+        "<rect x='3.5' y='16' width='17' height='4.5' rx='2.25'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='4.75' r='2.25'/>",
+        "<path d='M9.75 8.75h4.5a1.75 1.75 0 0 1 1.75 1.75V15.5H8v-5a1.75 1.75 0 0 1 1.75-1.75z'/>",
+        "<rect x='3.5' y='16' width='17' height='4.5' rx='2.25'/>",
+        "<path d='M8 11 5.25 15M16 11l2.75 4'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 15.9h17' stroke-width='1.4'/>"
+      ],
+      "over": [
+        "<path d='M8 11 5.25 15M16 11l2.75 4'/>"
+      ]
+    },
+    {
+      "name": "sleep",
+      "tags": [
+        "rest",
+        "night",
+        "insomnia"
+      ],
+      "body": [
+        "<path d='M9.75 5.75A7.5 7.5 0 1 0 18.25 14.25 6 6 0 0 1 9.75 5.75z'/>"
+      ],
+      "lines": [
+        "<path d='M9.75 5.75A7.5 7.5 0 1 0 18.25 14.25 6 6 0 0 1 9.75 5.75z'/>",
+        "<path d='M15 3.5h4l-4 4.5h4'/>"
+      ],
+      "over": [
+        "<path d='M15 3.5h4l-4 4.5h4'/>"
+      ]
+    },
+    {
+      "name": "water-intake",
+      "tags": [
+        "hydration",
+        "drink",
+        "glass"
+      ],
+      "body": [
+        "<path d='M5.5 3.5h13l-1.4 15a3 3 0 0 1-3 2.75H9.9a3 3 0 0 1-3-2.75z'/>"
+      ],
+      "lines": [
+        "<path d='M5.5 3.5h13l-1.4 15a3 3 0 0 1-3 2.75H9.9a3 3 0 0 1-3-2.75z'/>",
+        "<path d='M6.25 9.25c2-1 3.75 1 5.75 0s3.75-1 5.75 0'/>",
+        "<path d='M12 12.25c-.9 1.1-1.9 2.15-1.9 3.3a1.9 1.9 0 0 0 3.8 0c0-1.15-1-2.2-1.9-3.3z'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 9.25c2-1 3.75 1 5.75 0s3.75-1 5.75 0' stroke-width='1.8'/>",
+        "<path d='M12 12.25c-.9 1.1-1.9 2.15-1.9 3.3a1.9 1.9 0 0 0 3.8 0c0-1.15-1-2.2-1.9-3.3z' fill='black' stroke-width='1.2'/>"
+      ]
+    },
+    {
+      "name": "weight-scale",
+      "tags": [
+        "bathroom scale",
+        "weight",
+        "bmi"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M7.75 11a4.25 4.25 0 0 1 8.5 0z'/>",
+        "<path d='M12 11l1.5-2.25'/>"
+      ],
+      "cuts": [
+        "<path d='M7.75 11a4.25 4.25 0 0 1 8.5 0z' stroke-width='1.8'/>",
+        "<path d='M12 11l1.5-2.25' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "health-record",
+      "tags": [
+        "medical record",
+        "chart",
+        "history"
+      ],
+      "body": [
+        "<path d='M13.25 2.75H8.75a4 4 0 0 0-4 4v10.5a4 4 0 0 0 4 4h6.5a4 4 0 0 0 4-4V8.75z'/>"
+      ],
+      "lines": [
+        "<path d='M13.25 2.75H8.75a4 4 0 0 0-4 4v10.5a4 4 0 0 0 4 4h6.5a4 4 0 0 0 4-4V8.75z'/>",
+        "<path d='M13.25 3v3.25a2.5 2.5 0 0 0 2.5 2.5H19'/>",
+        "<path d='M7.75 14.5h2l1.25-2.25 2 4 1.25-1.75h2'/>"
+      ],
+      "cuts": [
+        "<path d='M13.25 3v3.25a2.5 2.5 0 0 0 2.5 2.5H19' stroke-width='1.75'/>",
+        "<path d='M7.75 14.5h2l1.25-2.25 2 4 1.25-1.75h2' stroke-width='1.8'/>"
+      ]
+    }
+  ]
+}

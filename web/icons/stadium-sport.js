@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3 9.5a9 4.5 0 0 1 18 0v6c0 2.5-4 4.5-9 4.5s-9-2-9-4.5z'/><path d='M3 9.5c0 2.5 4 4.5 9 4.5s9-2 9-4.5'/><ellipse cx='12' cy='9.5' rx='4.5' ry='1.75'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3 9.5c0 2.5 4 4.5 9 4.5s9-2 9-4.5' stroke-width='1.6'/><ellipse cx='12' cy='9.5' rx='4.5' ry='1.75' fill='black'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3 9.5a9 4.5 0 0 1 18 0v6c0 2.5-4 4.5-9 4.5s-9-2-9-4.5z'/></g></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path d='M3 9.5a9 4.5 0 0 1 18 0v6c0 2.5-4 4.5-9 4.5s-9-2-9-4.5z'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3 9.5a9 4.5 0 0 1 18 0v6c0 2.5-4 4.5-9 4.5s-9-2-9-4.5z'/><path d='M3 9.5c0 2.5 4 4.5 9 4.5s9-2 9-4.5'/><ellipse cx='12' cy='9.5' rx='4.5' ry='1.75'/></g>"};
+
+register('stadium-sport', drawings);
+
+export default drawings;

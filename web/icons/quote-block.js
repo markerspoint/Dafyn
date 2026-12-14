@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='3.75' y='11.25' width='6.5' height='6.5' rx='2.25'/><rect x='13.25' y='11.25' width='6.5' height='6.5' rx='2.25'/><path d='M4.25 13.25c-.2-3.6 1.55-6 4.75-7M13.75 13.25c-.2-3.6 1.55-6 4.75-7'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='3.75' y='11.25' width='6.5' height='6.5' rx='2.25'/><rect x='13.25' y='11.25' width='6.5' height='6.5' rx='2.25'/><path d='M4.25 13.25c-.2-3.6 1.55-6 4.75-7M13.75 13.25c-.2-3.6 1.55-6 4.75-7' fill='none'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><rect x='3.75' y='11.25' width='6.5' height='6.5' rx='2.25'/><rect x='13.25' y='11.25' width='6.5' height='6.5' rx='2.25'/><path d='M4.25 13.25c-.2-3.6 1.55-6 4.75-7M13.75 13.25c-.2-3.6 1.55-6 4.75-7' fill='none'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x='3.75' y='11.25' width='6.5' height='6.5' rx='2.25'/><rect x='13.25' y='11.25' width='6.5' height='6.5' rx='2.25'/><path d='M4.25 13.25c-.2-3.6 1.55-6 4.75-7M13.75 13.25c-.2-3.6 1.55-6 4.75-7'/></g>"};
+
+register('quote-block', drawings);
+
+export default drawings;

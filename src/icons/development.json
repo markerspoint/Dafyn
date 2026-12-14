@@ -1,0 +1,980 @@
+{
+  "category": "development",
+  "icons": [
+    {
+      "name": "code",
+      "tags": [
+        "source",
+        "developer",
+        "markup"
+      ],
+      "body": [
+        "<path d='M8 7.25 3.75 12 8 16.75M16 7.25 20.25 12 16 16.75M13.5 5.25l-3 13.5' fill='none' stroke-width='3'/>"
+      ],
+      "lines": [
+        "<path d='M8 7.25 3.75 12 8 16.75M16 7.25 20.25 12 16 16.75M13.5 5.25l-3 13.5'/>"
+      ]
+    },
+    {
+      "name": "terminal",
+      "tags": [
+        "console",
+        "shell",
+        "prompt"
+      ],
+      "body": [
+        "<rect x='3' y='4' width='18' height='16' rx='4.5'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='4' width='18' height='16' rx='4.5'/>",
+        "<path d='M7.5 9.25 10.25 11.75 7.5 14.25M12.75 15h3.75'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 9.25 10.25 11.75 7.5 14.25M12.75 15h3.75' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "command",
+      "tags": [
+        "cmd",
+        "shortcut",
+        "keyboard"
+      ],
+      "body": [
+        "<path d='M9.5 9.5V7a2.5 2.5 0 1 0-2.5 2.5h10A2.5 2.5 0 1 0 14.5 7v10a2.5 2.5 0 1 0 2.5-2.5H7a2.5 2.5 0 1 0 2.5 2.5z' fill='none' stroke-width='2.75'/>"
+      ],
+      "lines": [
+        "<path d='M9.5 9.5V7a2.5 2.5 0 1 0-2.5 2.5h10A2.5 2.5 0 1 0 14.5 7v10a2.5 2.5 0 1 0 2.5-2.5H7a2.5 2.5 0 1 0 2.5 2.5z'/>"
+      ]
+    },
+    {
+      "name": "brackets",
+      "tags": [
+        "array",
+        "square brackets",
+        "list"
+      ],
+      "body": [
+        "<path d='M8.5 3.75H7.25a2.25 2.25 0 0 0-2.25 2.25v12a2.25 2.25 0 0 0 2.25 2.25H8.5M15.5 3.75h1.25A2.25 2.25 0 0 1 19 6v12a2.25 2.25 0 0 1-2.25 2.25H15.5' fill='none' stroke-width='3'/>"
+      ],
+      "lines": [
+        "<path d='M8.5 3.75H7.25a2.25 2.25 0 0 0-2.25 2.25v12a2.25 2.25 0 0 0 2.25 2.25H8.5M15.5 3.75h1.25A2.25 2.25 0 0 1 19 6v12a2.25 2.25 0 0 1-2.25 2.25H15.5'/>"
+      ]
+    },
+    {
+      "name": "curly-braces",
+      "tags": [
+        "object",
+        "block",
+        "scope"
+      ],
+      "body": [
+        "<path d='M9 3.75h-.5A2.5 2.5 0 0 0 6 6.25v3A2.75 2.75 0 0 1 3.25 12 2.75 2.75 0 0 1 6 14.75v3a2.5 2.5 0 0 0 2.5 2.5H9M15 3.75h.5A2.5 2.5 0 0 1 18 6.25v3A2.75 2.75 0 0 0 20.75 12 2.75 2.75 0 0 0 18 14.75v3a2.5 2.5 0 0 1-2.5 2.5H15' fill='none' stroke-width='3'/>"
+      ],
+      "lines": [
+        "<path d='M9 3.75h-.5A2.5 2.5 0 0 0 6 6.25v3A2.75 2.75 0 0 1 3.25 12 2.75 2.75 0 0 1 6 14.75v3a2.5 2.5 0 0 0 2.5 2.5H9M15 3.75h.5A2.5 2.5 0 0 1 18 6.25v3A2.75 2.75 0 0 0 20.75 12 2.75 2.75 0 0 0 18 14.75v3a2.5 2.5 0 0 1-2.5 2.5H15'/>"
+      ]
+    },
+    {
+      "name": "function-code",
+      "tags": [
+        "function",
+        "method",
+        "formula"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M15 7.25h-.75a2.5 2.5 0 0 0-2.5 2.5v4.5a2.5 2.5 0 0 1-2.5 2.5H9M9.25 11.5h5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M15 7.25h-.75a2.5 2.5 0 0 0-2.5 2.5v4.5a2.5 2.5 0 0 1-2.5 2.5H9M9.25 11.5h5.5'/>"
+      ]
+    },
+    {
+      "name": "variable-code",
+      "tags": [
+        "variable",
+        "value",
+        "parameter"
+      ],
+      "body": [
+        "<path d='M7.25 4.5h-.5A2 2 0 0 0 4.75 6.5v3.25L3.25 12l1.5 2.25v3.25a2 2 0 0 0 2 2h.5M16.75 4.5h.5a2 2 0 0 1 2 2v3.25L20.75 12l-1.5 2.25v3.25a2 2 0 0 1-2 2h-.5' fill='none' stroke-width='3'/>",
+        "<path d='M9.75 9.25l4.5 5.5M14.25 9.25l-4.5 5.5' fill='none' stroke-width='3'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 4.5h-.5A2 2 0 0 0 4.75 6.5v3.25L3.25 12l1.5 2.25v3.25a2 2 0 0 0 2 2h.5M16.75 4.5h.5a2 2 0 0 1 2 2v3.25L20.75 12l-1.5 2.25v3.25a2 2 0 0 1-2 2h-.5'/>",
+        "<path d='M9.75 9.25l4.5 5.5M14.25 9.25l-4.5 5.5'/>"
+      ]
+    },
+    {
+      "name": "git-branch",
+      "tags": [
+        "branch",
+        "version control",
+        "fork"
+      ],
+      "body": [
+        "<circle cx='6.75' cy='5.75' r='2.5'/>",
+        "<circle cx='6.75' cy='18.25' r='2.5'/>",
+        "<circle cx='17.25' cy='7.5' r='2.5'/>",
+        "<path d='M6.75 8.25v7.5M17.25 10v.75a4.25 4.25 0 0 1-4.25 4.25H6.75' fill='none'/>"
+      ],
+      "lines": [
+        "<circle cx='6.75' cy='5.75' r='2.5'/>",
+        "<circle cx='6.75' cy='18.25' r='2.5'/>",
+        "<circle cx='17.25' cy='7.5' r='2.5'/>",
+        "<path d='M6.75 8.25v7.5M17.25 10v.75a4.25 4.25 0 0 1-4.25 4.25H6.75'/>"
+      ]
+    },
+    {
+      "name": "git-commit",
+      "tags": [
+        "commit",
+        "version",
+        "save point"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='4.5'/>",
+        "<path d='M3 12h4.5M16.5 12H21'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='4.5'/>",
+        "<path d='M3 12h4.5M16.5 12H21'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='1.5' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "git-merge",
+      "tags": [
+        "merge",
+        "combine",
+        "version control"
+      ],
+      "body": [
+        "<circle cx='6.75' cy='5.75' r='2.5'/>",
+        "<circle cx='6.75' cy='18.25' r='2.5'/>",
+        "<circle cx='17.25' cy='15' r='2.5'/>",
+        "<path d='M6.75 8.25v7.5M6.75 8.25c0 4 2.75 6.75 7.75 6.75' fill='none'/>"
+      ],
+      "lines": [
+        "<circle cx='6.75' cy='5.75' r='2.5'/>",
+        "<circle cx='6.75' cy='18.25' r='2.5'/>",
+        "<circle cx='17.25' cy='15' r='2.5'/>",
+        "<path d='M6.75 8.25v7.5M6.75 8.25c0 4 2.75 6.75 7.75 6.75'/>"
+      ]
+    },
+    {
+      "name": "git-pull-request",
+      "tags": [
+        "pull request",
+        "review",
+        "merge request"
+      ],
+      "body": [
+        "<circle cx='6.5' cy='5.75' r='2.5'/>",
+        "<circle cx='6.5' cy='18.25' r='2.5'/>",
+        "<circle cx='17.5' cy='18.25' r='2.5'/>",
+        "<path d='M6.5 8.25v7.5M17.5 15.75V9.5a3 3 0 0 0-3-3H11.25M13.75 4l-2.5 2.5 2.5 2.5' fill='none'/>"
+      ],
+      "lines": [
+        "<circle cx='6.5' cy='5.75' r='2.5'/>",
+        "<circle cx='6.5' cy='18.25' r='2.5'/>",
+        "<circle cx='17.5' cy='18.25' r='2.5'/>",
+        "<path d='M6.5 8.25v7.5M17.5 15.75V9.5a3 3 0 0 0-3-3H11.25M13.75 4l-2.5 2.5 2.5 2.5'/>"
+      ]
+    },
+    {
+      "name": "git-fork",
+      "tags": [
+        "fork",
+        "copy",
+        "branch"
+      ],
+      "body": [
+        "<circle cx='6.75' cy='5.75' r='2.5'/>",
+        "<circle cx='17.25' cy='5.75' r='2.5'/>",
+        "<circle cx='12' cy='18.25' r='2.5'/>",
+        "<path d='M6.75 8.25v.5a3 3 0 0 0 3 3h4.5a3 3 0 0 0 3-3v-.5M12 11.75v4' fill='none'/>"
+      ],
+      "lines": [
+        "<circle cx='6.75' cy='5.75' r='2.5'/>",
+        "<circle cx='17.25' cy='5.75' r='2.5'/>",
+        "<circle cx='12' cy='18.25' r='2.5'/>",
+        "<path d='M6.75 8.25v.5a3 3 0 0 0 3 3h4.5a3 3 0 0 0 3-3v-.5M12 11.75v4'/>"
+      ]
+    },
+    {
+      "name": "repository",
+      "tags": [
+        "repo",
+        "project",
+        "source"
+      ],
+      "body": [
+        "<rect x='4.5' y='3' width='15' height='18' rx='3.75'/>"
+      ],
+      "lines": [
+        "<rect x='4.5' y='3' width='15' height='18' rx='3.75'/>",
+        "<path d='M4.75 16.25h14.5M9.25 7.75h5.5M9.25 11.25h3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M4.75 16.25h14.5M9.25 7.75h5.5M9.25 11.25h3.5' stroke-width='1.75'/>"
+      ]
+    },
+    {
+      "name": "package-box",
+      "tags": [
+        "package",
+        "module",
+        "bundle"
+      ],
+      "body": [
+        "<path d='M12 2.75 20.25 7v10L12 21.25 3.75 17V7z'/>"
+      ],
+      "lines": [
+        "<path d='M12 2.75 20.25 7v10L12 21.25 3.75 17V7z'/>",
+        "<path d='M4.25 7.25 12 11.25l7.75-4M12 11.25v9.5M8 4.85l7.9 4.2'/>"
+      ],
+      "cuts": [
+        "<path d='M4.25 7.25 12 11.25l7.75-4M12 11.25v9.5M8 4.85l7.9 4.2' stroke-width='1.75'/>"
+      ]
+    },
+    {
+      "name": "npm-package",
+      "tags": [
+        "install",
+        "dependency",
+        "library"
+      ],
+      "body": [
+        "<rect x='3' y='3.5' width='18' height='5.25' rx='2.5'/>",
+        "<path d='M4.5 8.75v8.25A3.5 3.5 0 0 0 8 20.5h8a3.5 3.5 0 0 0 3.5-3.5V8.75z'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='3.5' width='18' height='5.25' rx='2.5'/>",
+        "<path d='M4.5 8.75v8.25A3.5 3.5 0 0 0 8 20.5h8a3.5 3.5 0 0 0 3.5-3.5V8.75'/>",
+        "<path d='M12 11.5v5.25M9.75 14.5 12 16.75l2.25-2.25'/>"
+      ],
+      "cuts": [
+        "<path d='M12 11.5v5.25M9.75 14.5 12 16.75l2.25-2.25'/>",
+        "<path d='M4 8.75h16' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "bug-report",
+      "tags": [
+        "bug",
+        "issue",
+        "error"
+      ],
+      "body": [
+        "<path d='M12 7.5c3.2 0 5.5 2.75 5.5 6.5s-2.3 6.5-5.5 6.5-5.5-2.75-5.5-6.5 2.3-6.5 5.5-6.5z'/>",
+        "<path d='M8.75 8.25a3.25 3.25 0 0 1 6.5 0z'/>"
+      ],
+      "lines": [
+        "<path d='M12 7.5c3.2 0 5.5 2.75 5.5 6.5s-2.3 6.5-5.5 6.5-5.5-2.75-5.5-6.5 2.3-6.5 5.5-6.5z'/>",
+        "<path d='M8.75 8.25a3.25 3.25 0 0 1 6.5 0z'/>",
+        "<path d='M6.5 13H3.5M17.5 13h3M6.75 17.25 4.25 19M17.25 17.25 19.75 19M7.5 9.5 5 7.5M16.5 9.5 19 7.5'/>",
+        "<path d='M12 11v8'/>"
+      ],
+      "cuts": [
+        "<path d='M12 11v8' stroke-width='1.75'/>",
+        "<path d='M7.5 8.5h9' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M6.5 13H3.5M17.5 13h3M6.75 17.25 4.25 19M17.25 17.25 19.75 19M7.5 9.5 5 7.5M16.5 9.5 19 7.5'/>"
+      ]
+    },
+    {
+      "name": "debug",
+      "tags": [
+        "step over",
+        "debugger",
+        "run"
+      ],
+      "body": [
+        "<circle cx='12' cy='17.25' r='3'/>",
+        "<path d='M20 4.5v4.25h-4.25z'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='17.25' r='3'/>",
+        "<path d='M4.25 12.25a8 8 0 0 1 15.25-3.75M20 4.5v4.25h-4.25'/>"
+      ],
+      "over": [
+        "<path d='M4.25 12.25a8 8 0 0 1 15.25-3.75M20 4.5v4.25h-4.25'/>"
+      ]
+    },
+    {
+      "name": "breakpoint",
+      "tags": [
+        "pause",
+        "stop point",
+        "debugger"
+      ],
+      "body": [
+        "<circle cx='6.75' cy='12' r='3.25'/>",
+        "<path d='M12.5 7.25h7.75M12.5 12h7.75M12.5 16.75h5' fill='none' stroke-width='2.75'/>"
+      ],
+      "lines": [
+        "<circle cx='6.75' cy='12' r='3.25'/>",
+        "<path d='M12.5 7.25h7.75M12.5 12h7.75M12.5 16.75h5'/>"
+      ]
+    },
+    {
+      "name": "deploy",
+      "tags": [
+        "release",
+        "launch",
+        "ship"
+      ],
+      "body": [
+        "<path d='M12 2.75c3 2 4.5 5.25 4.5 9.25v4.25h-9V12c0-4 1.5-7.25 4.5-9.25z'/>",
+        "<path d='M7.5 12.5 4.75 15.25v3.5l2.75-1.75zM16.5 12.5l2.75 2.75v3.5l-2.75-1.75z'/>"
+      ],
+      "lines": [
+        "<path d='M12 2.75c3 2 4.5 5.25 4.5 9.25v4.25h-9V12c0-4 1.5-7.25 4.5-9.25z'/>",
+        "<path d='M7.5 12.5 4.75 15.25v3.5l2.75-1.75zM16.5 12.5l2.75 2.75v3.5l-2.75-1.75z'/>",
+        "<circle cx='12' cy='9.25' r='1.75'/>",
+        "<path d='M10.5 19 12 21.25 13.5 19'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='9.25' r='1.75' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M10.5 19 12 21.25 13.5 19'/>"
+      ]
+    },
+    {
+      "name": "build",
+      "tags": [
+        "compile",
+        "blocks",
+        "assemble"
+      ],
+      "body": [
+        "<rect x='3' y='13' width='8.25' height='7.5' rx='2.5'/>",
+        "<rect x='12.75' y='13' width='8.25' height='7.5' rx='2.5'/>",
+        "<rect x='7.75' y='3.5' width='8.5' height='7.5' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='13' width='8.25' height='7.5' rx='2.5'/>",
+        "<rect x='12.75' y='13' width='8.25' height='7.5' rx='2.5'/>",
+        "<rect x='7.75' y='3.5' width='8.5' height='7.5' rx='2.5'/>"
+      ]
+    },
+    {
+      "name": "pipeline",
+      "tags": [
+        "ci",
+        "workflow",
+        "stages"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='6.5' height='6.5' rx='2.25'/>",
+        "<rect x='14' y='14' width='6.5' height='6.5' rx='2.25'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='6.5' height='6.5' rx='2.25'/>",
+        "<rect x='14' y='14' width='6.5' height='6.5' rx='2.25'/>",
+        "<path d='M10 6.75h4.5a2.75 2.75 0 0 1 2.75 2.75v1.25M14.75 9.25l2.5 2.5 2.5-2.5'/>"
+      ],
+      "over": [
+        "<path d='M10 6.75h4.5a2.75 2.75 0 0 1 2.75 2.75v1.25M14.75 9.25l2.5 2.5 2.5-2.5'/>"
+      ]
+    },
+    {
+      "name": "container-docker",
+      "tags": [
+        "container",
+        "image",
+        "docker"
+      ],
+      "body": [
+        "<rect x='2.75' y='5.5' width='18.5' height='13' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='5.5' width='18.5' height='13' rx='3'/>",
+        "<path d='M7.25 9.25v5.5M12 9.25v5.5M16.75 9.25v5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.25 9.25v5.5M12 9.25v5.5M16.75 9.25v5.5'/>"
+      ]
+    },
+    {
+      "name": "server-stack",
+      "tags": [
+        "servers",
+        "hosting",
+        "backend"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='7.5' rx='3'/>",
+        "<rect x='3.5' y='13' width='17' height='7.5' rx='3'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='7.5' rx='3'/>",
+        "<rect x='3.5' y='13' width='17' height='7.5' rx='3'/>",
+        "<path d='M7.5 7.25h0M7.5 16.75h0M12 7.25h4.5M12 16.75h4.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 7.25h0M7.5 16.75h0M12 7.25h4.5M12 16.75h4.5'/>"
+      ]
+    },
+    {
+      "name": "api",
+      "tags": [
+        "interface",
+        "integration",
+        "connect"
+      ],
+      "body": [
+        "<rect x='2.75' y='6.5' width='6' height='11' rx='2.75'/>",
+        "<rect x='15.25' y='6.5' width='6' height='11' rx='2.75'/>",
+        "<circle cx='12' cy='12' r='2.25'/>",
+        "<path d='M8.75 12h1M14.25 12h1'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='6.5' width='6' height='11' rx='2.75'/>",
+        "<rect x='15.25' y='6.5' width='6' height='11' rx='2.75'/>",
+        "<circle cx='12' cy='12' r='2.25'/>",
+        "<path d='M8.75 12h1M14.25 12h1'/>"
+      ]
+    },
+    {
+      "name": "webhook",
+      "tags": [
+        "hook",
+        "callback",
+        "event"
+      ],
+      "body": [
+        "<circle cx='15.25' cy='5.5' r='2.5'/>",
+        "<path d='M15.25 8v6.5a5.25 5.25 0 0 1-10.5 0V12l2.75 2.5' fill='none' stroke-width='2.75'/>"
+      ],
+      "lines": [
+        "<circle cx='15.25' cy='5.5' r='2.5'/>",
+        "<path d='M15.25 8v6.5a5.25 5.25 0 0 1-10.5 0V12l2.75 2.5'/>"
+      ]
+    },
+    {
+      "name": "endpoint",
+      "tags": [
+        "route",
+        "url",
+        "target"
+      ],
+      "body": [
+        "<circle cx='15.75' cy='12' r='5'/>",
+        "<path d='M3 12h7M7.25 8.75 10.5 12l-3.25 3.25' fill='none'/>"
+      ],
+      "lines": [
+        "<circle cx='15.75' cy='12' r='5'/>",
+        "<path d='M3 12h7M7.25 8.75 10.5 12l-3.25 3.25'/>"
+      ],
+      "cuts": [
+        "<circle cx='15.75' cy='12' r='1.75' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "json",
+      "tags": [
+        "data",
+        "object",
+        "format"
+      ],
+      "body": [
+        "<path d='M8.5 3.75h-.25A2.25 2.25 0 0 0 6 6v3.25A2.75 2.75 0 0 1 3.25 12 2.75 2.75 0 0 1 6 14.75V18a2.25 2.25 0 0 0 2.25 2.25h.25M15.5 3.75h.25A2.25 2.25 0 0 1 18 6v3.25A2.75 2.75 0 0 0 20.75 12 2.75 2.75 0 0 0 18 14.75V18a2.25 2.25 0 0 1-2.25 2.25h-.25' fill='none' stroke-width='3'/>",
+        "<circle cx='12' cy='9.25' r='1.25' fill='currentColor'/>",
+        "<circle cx='12' cy='14.75' r='1.25' fill='currentColor'/>"
+      ],
+      "lines": [
+        "<path d='M8.5 3.75h-.25A2.25 2.25 0 0 0 6 6v3.25A2.75 2.75 0 0 1 3.25 12 2.75 2.75 0 0 1 6 14.75V18a2.25 2.25 0 0 0 2.25 2.25h.25M15.5 3.75h.25A2.25 2.25 0 0 1 18 6v3.25A2.75 2.75 0 0 0 20.75 12 2.75 2.75 0 0 0 18 14.75V18a2.25 2.25 0 0 1-2.25 2.25h-.25'/>",
+        "<circle cx='12' cy='9.25' r='1.25' fill='currentColor'/>",
+        "<circle cx='12' cy='14.75' r='1.25' fill='currentColor'/>"
+      ]
+    },
+    {
+      "name": "regex",
+      "tags": [
+        "pattern",
+        "match",
+        "expression"
+      ],
+      "body": [
+        "<rect x='3.75' y='15' width='5.5' height='5.5' rx='1.75'/>",
+        "<path d='M15.5 3.75v8.5M11.75 5.9l7.5 4.2M19.25 5.9l-7.5 4.2' fill='none' stroke-width='2.75'/>"
+      ],
+      "lines": [
+        "<rect x='3.75' y='15' width='5.5' height='5.5' rx='1.75'/>",
+        "<path d='M15.5 3.75v8.5M11.75 5.9l7.5 4.2M19.25 5.9l-7.5 4.2'/>"
+      ]
+    },
+    {
+      "name": "database-query",
+      "tags": [
+        "query",
+        "sql",
+        "search data"
+      ],
+      "body": [
+        "<path d='M3.5 6c0-1.5 2.9-2.75 6.5-2.75s6.5 1.25 6.5 2.75v11.5c0 1.5-2.9 2.75-6.5 2.75s-6.5-1.25-6.5-2.75z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 6c0-1.5 2.9-2.75 6.5-2.75s6.5 1.25 6.5 2.75v3.75M3.5 6v11.5c0 1.5 2.9 2.75 6.5 2.75.75 0 1.5-.05 2.15-.15'/>",
+        "<path d='M3.5 6c0 1.5 2.9 2.75 6.5 2.75s6.5-1.25 6.5-2.75'/>",
+        "<circle cx='16.5' cy='15.75' r='3.25'/>",
+        "<path d='M18.9 18.15 21 20.25'/>"
+      ],
+      "cuts": [
+        "<path d='M3.5 6c0 1.5 2.9 2.75 6.5 2.75s6.5-1.25 6.5-2.75' stroke-width='1.5'/>",
+        "<circle cx='16.5' cy='15.75' r='3.25' fill='black' stroke-width='5'/>"
+      ],
+      "over": [
+        "<circle cx='16.5' cy='15.75' r='3.25'/>",
+        "<path d='M18.9 18.15 21 20.25'/>"
+      ],
+      "overFill": [
+        "<circle cx='16.5' cy='15.75' r='3.25'/>"
+      ]
+    },
+    {
+      "name": "schema",
+      "tags": [
+        "structure",
+        "diagram",
+        "model"
+      ],
+      "body": [
+        "<rect x='8.5' y='3' width='7' height='5.25' rx='2'/>",
+        "<rect x='3' y='15.75' width='7' height='5.25' rx='2'/>",
+        "<rect x='14' y='15.75' width='7' height='5.25' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='8.5' y='3' width='7' height='5.25' rx='2'/>",
+        "<rect x='3' y='15.75' width='7' height='5.25' rx='2'/>",
+        "<rect x='14' y='15.75' width='7' height='5.25' rx='2'/>",
+        "<path d='M12 8.25v3.5M6.5 15.75v-1.75a2.25 2.25 0 0 1 2.25-2.25h6.5A2.25 2.25 0 0 1 17.5 14v1.75'/>"
+      ],
+      "over": [
+        "<path d='M12 8.25v3.5M6.5 15.75v-1.75a2.25 2.25 0 0 1 2.25-2.25h6.5A2.25 2.25 0 0 1 17.5 14v1.75'/>"
+      ]
+    },
+    {
+      "name": "migration",
+      "tags": [
+        "migrate",
+        "schema change",
+        "move data"
+      ],
+      "body": [
+        "<path d='M3.25 6c0-1.4 2.4-2.5 5.25-2.5s5.25 1.1 5.25 2.5v12c0 1.4-2.4 2.5-5.25 2.5S3.25 19.4 3.25 18z'/>",
+        "<path d='M18.25 9.25 21 12l-2.75 2.75z'/>"
+      ],
+      "lines": [
+        "<path d='M3.25 6c0-1.4 2.4-2.5 5.25-2.5s5.25 1.1 5.25 2.5v12c0 1.4-2.4 2.5-5.25 2.5S3.25 19.4 3.25 18z'/>",
+        "<path d='M3.25 6c0 1.4 2.4 2.5 5.25 2.5s5.25-1.1 5.25-2.5'/>",
+        "<path d='M15.5 12h5M18.25 9.25 21 12l-2.75 2.75'/>"
+      ],
+      "cuts": [
+        "<path d='M3.25 6c0 1.4 2.4 2.5 5.25 2.5s5.25-1.1 5.25-2.5' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M15.5 12h5M18.25 9.25 21 12l-2.75 2.75'/>"
+      ]
+    },
+    {
+      "name": "test-tube-code",
+      "tags": [
+        "test",
+        "experiment",
+        "lab"
+      ],
+      "body": [
+        "<path d='M4.25 3.5v13a3.5 3.5 0 0 0 7 0V3.5z'/>",
+        "<path d='M2.75 3.5h10' fill='none'/>",
+        "<path d='M15.25 8.5 13 12l2.25 3.5M18.75 8.5 21 12l-2.25 3.5' fill='none' stroke-width='2.75'/>"
+      ],
+      "lines": [
+        "<path d='M4.25 3.5v13a3.5 3.5 0 0 0 7 0V3.5'/>",
+        "<path d='M2.75 3.5h10'/>",
+        "<path d='M4.25 10.5h7'/>",
+        "<path d='M15.25 8.5 13 12l2.25 3.5M18.75 8.5 21 12l-2.25 3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M4.25 10.5h7' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "unit-test",
+      "tags": [
+        "test",
+        "passed",
+        "check"
+      ],
+      "body": [
+        "<path d='M9.75 3.5v5.25l-5 8.4a2.25 2.25 0 0 0 1.95 3.35h10.6a2.25 2.25 0 0 0 1.95-3.35l-5-8.4V3.5z'/>"
+      ],
+      "lines": [
+        "<path d='M9.75 3.5v5.25l-5 8.4a2.25 2.25 0 0 0 1.95 3.35h10.6a2.25 2.25 0 0 0 1.95-3.35l-5-8.4V3.5z'/>",
+        "<path d='M8.5 3.5h7'/>",
+        "<path d='M9.25 15.25l1.75 1.75 3.5-3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M9.25 15.25l1.75 1.75 3.5-3.5'/>"
+      ],
+      "over": [
+        "<path d='M8.5 3.5h7'/>"
+      ]
+    },
+    {
+      "name": "coverage",
+      "tags": [
+        "percent",
+        "tests",
+        "report"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M15.5 8.5l-7 7'/>",
+        "<circle cx='9' cy='9' r='1.6'/>",
+        "<circle cx='15' cy='15' r='1.6'/>"
+      ],
+      "cuts": [
+        "<path d='M15.5 8.5l-7 7'/>",
+        "<circle cx='9' cy='9' r='1.6' fill='black'/>",
+        "<circle cx='15' cy='15' r='1.6' fill='black'/>"
+      ]
+    },
+    {
+      "name": "lint",
+      "tags": [
+        "warnings",
+        "style check",
+        "errors"
+      ],
+      "body": [
+        "<path d='M4 5.5h16M4 10.5h10' fill='none' stroke-width='3'/>",
+        "<path d='M4 17.5c1.25-2.25 2.75-2.25 4 0s2.75 2.25 4 0 2.75-2.25 4 0 2.75 2.25 4 0' fill='none' stroke-width='2.5'/>"
+      ],
+      "lines": [
+        "<path d='M4 5.5h16M4 10.5h10'/>",
+        "<path d='M4 17.5c1.25-2.25 2.75-2.25 4 0s2.75 2.25 4 0 2.75-2.25 4 0 2.75 2.25 4 0'/>"
+      ]
+    },
+    {
+      "name": "format-code",
+      "tags": [
+        "prettify",
+        "indent",
+        "tidy"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M7.75 8.25h6.5M10.75 12h5.5M10.75 15.75h3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.75 8.25h6.5M10.75 12h5.5M10.75 15.75h3.5'/>"
+      ]
+    },
+    {
+      "name": "plugin",
+      "tags": [
+        "plug",
+        "add-on",
+        "connect"
+      ],
+      "body": [
+        "<path d='M5.5 9a1.5 1.5 0 0 1 1.5-1.5h10A1.5 1.5 0 0 1 18.5 9v2a6.5 6.5 0 0 1-13 0z'/>"
+      ],
+      "lines": [
+        "<path d='M5.5 9a1.5 1.5 0 0 1 1.5-1.5h10A1.5 1.5 0 0 1 18.5 9v2a6.5 6.5 0 0 1-13 0z'/>",
+        "<path d='M9 3.5v4M15 3.5v4M12 17.5v3.5'/>"
+      ],
+      "over": [
+        "<path d='M9 3.5v4M15 3.5v4M12 17.5v3.5'/>"
+      ]
+    },
+    {
+      "name": "extension",
+      "tags": [
+        "puzzle",
+        "add-on",
+        "module"
+      ],
+      "body": [
+        "<path d='M3.5 8.25a2 2 0 0 1 2-2h3.25a2.25 2.25 0 1 1 4.5 0h3a2 2 0 0 1 2 2v3a2.25 2.25 0 1 1 0 4.5v3a2 2 0 0 1-2 2H5.5a2 2 0 0 1-2-2z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 8.25a2 2 0 0 1 2-2h3.25a2.25 2.25 0 1 1 4.5 0h3a2 2 0 0 1 2 2v3a2.25 2.25 0 1 1 0 4.5v3a2 2 0 0 1-2 2H5.5a2 2 0 0 1-2-2z'/>"
+      ]
+    },
+    {
+      "name": "sdk",
+      "tags": [
+        "toolkit",
+        "library",
+        "kit"
+      ],
+      "body": [
+        "<rect x='3' y='7' width='18' height='13.5' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='7' width='18' height='13.5' rx='3.5'/>",
+        "<path d='M9 7V5.5A1.75 1.75 0 0 1 10.75 3.75h2.5A1.75 1.75 0 0 1 15 5.5V7'/>",
+        "<path d='M10 11.25 7.75 13.75 10 16.25M14 11.25l2.25 2.5L14 16.25'/>"
+      ],
+      "cuts": [
+        "<path d='M10 11.25 7.75 13.75 10 16.25M14 11.25l2.25 2.5L14 16.25'/>"
+      ],
+      "over": [
+        "<path d='M9 7V5.5A1.75 1.75 0 0 1 10.75 3.75h2.5A1.75 1.75 0 0 1 15 5.5V7'/>"
+      ]
+    },
+    {
+      "name": "cli",
+      "tags": [
+        "command line",
+        "prompt",
+        "shell"
+      ],
+      "body": [
+        "<path d='M4.5 6.25 10.5 12l-6 5.75' fill='none' stroke-width='3'/>",
+        "<path d='M13.25 17.75h6.25' fill='none' stroke-width='3'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 6.25 10.5 12l-6 5.75'/>",
+        "<path d='M13.25 17.75h6.25'/>"
+      ]
+    },
+    {
+      "name": "cloud-function",
+      "tags": [
+        "serverless",
+        "function",
+        "cloud"
+      ],
+      "body": [
+        "<path d='M7.25 19.25A4.5 4.5 0 0 1 6.8 10.27A5.75 5.75 0 0 1 18.25 10.87A4.25 4.25 0 0 1 17.25 19.25z'/>"
+      ],
+      "lines": [
+        "<path d='M7.25 19.25A4.5 4.5 0 0 1 6.8 10.27A5.75 5.75 0 0 1 18.25 10.87A4.25 4.25 0 0 1 17.25 19.25z'/>",
+        "<path d='M14.5 11.25h-.5a1.75 1.75 0 0 0-1.75 1.75v2.75a1.75 1.75 0 0 1-1.75 1.75h-.5M10.25 14h3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M14.5 11.25h-.5a1.75 1.75 0 0 0-1.75 1.75v2.75a1.75 1.75 0 0 1-1.75 1.75h-.5M10.25 14h3.5' stroke-width='1.75'/>"
+      ]
+    },
+    {
+      "name": "cron",
+      "tags": [
+        "schedule",
+        "recurring",
+        "job"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<path d='M20.5 12A8.5 8.5 0 1 1 17.75 5.75M18 2.75v3.25h3.25'/>",
+        "<path d='M12 8v4l2.75 1.75'/>"
+      ],
+      "cuts": [
+        "<path d='M12 8v4l2.75 1.75'/>"
+      ],
+      "over": [
+        "<path d='M18 2.75v3.25h3.25'/>"
+      ]
+    },
+    {
+      "name": "log",
+      "tags": [
+        "logs",
+        "history",
+        "output"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='17' rx='5.5'/>",
+        "<path d='M10.75 8.5h5.5M10.75 12h5.5M10.75 15.5h3.5'/>",
+        "<circle cx='7.5' cy='8.5' r='0.8' fill='currentColor'/>",
+        "<circle cx='7.5' cy='12' r='0.8' fill='currentColor'/>",
+        "<circle cx='7.5' cy='15.5' r='0.8' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M10.75 8.5h5.5M10.75 12h5.5M10.75 15.5h3.5'/>",
+        "<circle cx='7.5' cy='8.5' r='1.1' fill='black' stroke='none'/>",
+        "<circle cx='7.5' cy='12' r='1.1' fill='black' stroke='none'/>",
+        "<circle cx='7.5' cy='15.5' r='1.1' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "monitor-code",
+      "tags": [
+        "screen",
+        "coding",
+        "development"
+      ],
+      "body": [
+        "<rect x='2.5' y='3.5' width='19' height='13' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.5' y='3.5' width='19' height='13' rx='3.5'/>",
+        "<path d='M12 16.5v4M8.5 20.5h7'/>",
+        "<path d='M9.75 7.75 7.5 10l2.25 2.25M14.25 7.75 16.5 10l-2.25 2.25'/>"
+      ],
+      "cuts": [
+        "<path d='M9.75 7.75 7.5 10l2.25 2.25M14.25 7.75 16.5 10l-2.25 2.25'/>"
+      ],
+      "over": [
+        "<path d='M12 16.5v4M8.5 20.5h7'/>"
+      ]
+    },
+    {
+      "name": "performance",
+      "tags": [
+        "speed",
+        "gauge",
+        "fast"
+      ],
+      "body": [
+        "<path d='M5.5 18.5a8.5 8.5 0 1 1 13 0z'/>"
+      ],
+      "lines": [
+        "<path d='M5.5 18.5a8.5 8.5 0 1 1 13 0z'/>",
+        "<path d='M12 13.5l3.25-3.75'/>",
+        "<circle cx='12' cy='13.75' r='1.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 13.5l3.25-3.75'/>",
+        "<circle cx='12' cy='13.75' r='1.5' fill='black'/>"
+      ]
+    },
+    {
+      "name": "memory",
+      "tags": [
+        "ram",
+        "chip",
+        "storage"
+      ],
+      "body": [
+        "<rect x='2.75' y='5.5' width='18.5' height='10' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='2.75' y='5.5' width='18.5' height='10' rx='2.5'/>",
+        "<path d='M6.5 15.5v3M10 15.5v3M14 15.5v3M17.5 15.5v3'/>",
+        "<rect x='6.25' y='8.75' width='4.25' height='3.5' rx='1'/>",
+        "<rect x='13.5' y='8.75' width='4.25' height='3.5' rx='1'/>"
+      ],
+      "cuts": [
+        "<rect x='6.25' y='8.75' width='4.25' height='3.5' rx='1' fill='black'/>",
+        "<rect x='13.5' y='8.75' width='4.25' height='3.5' rx='1' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M6.5 15.5v3M10 15.5v3M14 15.5v3M17.5 15.5v3'/>"
+      ]
+    },
+    {
+      "name": "cache",
+      "tags": [
+        "fast storage",
+        "memory",
+        "quick"
+      ],
+      "body": [
+        "<path d='M4.5 6c0-1.6 3.35-2.75 7.5-2.75S19.5 4.4 19.5 6v12c0 1.6-3.35 2.75-7.5 2.75S4.5 19.6 4.5 18z'/>"
+      ],
+      "lines": [
+        "<path d='M4.5 6c0-1.6 3.35-2.75 7.5-2.75S19.5 4.4 19.5 6v12c0 1.6-3.35 2.75-7.5 2.75S4.5 19.6 4.5 18z'/>",
+        "<path d='M4.5 6c0 1.6 3.35 2.75 7.5 2.75S19.5 7.6 19.5 6'/>",
+        "<path d='M13 10.75 10.25 14.5h3.5l-2.75 3.75'/>"
+      ],
+      "cuts": [
+        "<path d='M4.5 6c0 1.6 3.35 2.75 7.5 2.75S19.5 7.6 19.5 6' stroke-width='1.5'/>",
+        "<path d='M13 10.75 10.25 14.5h3.5l-2.75 3.75'/>"
+      ]
+    },
+    {
+      "name": "cdn",
+      "tags": [
+        "network",
+        "edge",
+        "distribution"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='3.25'/>",
+        "<circle cx='5.25' cy='5.25' r='2.25'/>",
+        "<circle cx='18.75' cy='5.25' r='2.25'/>",
+        "<circle cx='5.25' cy='18.75' r='2.25'/>",
+        "<circle cx='18.75' cy='18.75' r='2.25'/>",
+        "<path d='M6.9 6.9l2.75 2.75M17.1 6.9l-2.75 2.75M6.9 17.1l2.75-2.75M17.1 17.1l-2.75-2.75'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='3.25'/>",
+        "<circle cx='5.25' cy='5.25' r='2.25'/>",
+        "<circle cx='18.75' cy='5.25' r='2.25'/>",
+        "<circle cx='5.25' cy='18.75' r='2.25'/>",
+        "<circle cx='18.75' cy='18.75' r='2.25'/>",
+        "<path d='M6.9 6.9l2.75 2.75M17.1 6.9l-2.75 2.75M6.9 17.1l2.75-2.75M17.1 17.1l-2.75-2.75'/>"
+      ]
+    },
+    {
+      "name": "dns",
+      "tags": [
+        "domain",
+        "name server",
+        "lookup"
+      ],
+      "body": [
+        "<circle cx='12' cy='8.75' r='5.75'/>",
+        "<rect x='3.5' y='16.25' width='17' height='4.5' rx='2.25'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='8.75' r='5.75'/>",
+        "<path d='M6.25 8.75h11.5'/>",
+        "<ellipse cx='12' cy='8.75' rx='2.25' ry='5.75'/>",
+        "<rect x='3.5' y='16.25' width='17' height='4.5' rx='2.25'/>",
+        "<path d='M7 18.5h0'/>"
+      ],
+      "cuts": [
+        "<path d='M6.25 8.75h11.5' stroke-width='1.5'/>",
+        "<ellipse cx='12' cy='8.75' rx='2.25' ry='5.75' stroke-width='1.5'/>",
+        "<path d='M7 18.5h0'/>"
+      ]
+    },
+    {
+      "name": "environment",
+      "tags": [
+        "env",
+        "variables",
+        "config"
+      ],
+      "body": [
+        "<rect x='3' y='8.5' width='13.5' height='12' rx='3.5'/>"
+      ],
+      "lines": [
+        "<rect x='3' y='8.5' width='13.5' height='12' rx='3.5'/>",
+        "<path d='M7 8.5V6.75A3.25 3.25 0 0 1 10.25 3.5h7.5A3.25 3.25 0 0 1 21 6.75v6.5a3.25 3.25 0 0 1-3.25 3.25H16.5'/>",
+        "<path d='M7 13h5.5M7 16.5h5.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7 13h5.5M7 16.5h5.5'/>"
+      ],
+      "over": [
+        "<path d='M7 8.5V6.75A3.25 3.25 0 0 1 10.25 3.5h7.5A3.25 3.25 0 0 1 21 6.75v6.5a3.25 3.25 0 0 1-3.25 3.25H16.5'/>"
+      ]
+    }
+  ]
+}

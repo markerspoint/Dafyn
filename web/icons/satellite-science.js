@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='8.5' cy='8.5' r='5.25'/><path d='M12.6 11.4 21 13.75M11.4 12.6l6.5 7M10 13.25 12.75 21'/><path d='M5.75 9a3 3 0 0 1 2.75-3.25'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M5.75 9a3 3 0 0 1 2.75-3.25'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='8.5' cy='8.5' r='5.25'/></g></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M12.6 11.4 21 13.75M11.4 12.6l6.5 7M10 13.25 12.75 21'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><circle cx='8.5' cy='8.5' r='5.25'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx='8.5' cy='8.5' r='5.25'/><path d='M12.6 11.4 21 13.75M11.4 12.6l6.5 7M10 13.25 12.75 21'/><path d='M5.75 9a3 3 0 0 1 2.75-3.25'/></g>"};
+
+register('satellite-science', drawings);
+
+export default drawings;

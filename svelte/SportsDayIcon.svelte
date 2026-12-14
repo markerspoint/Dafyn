@@ -1,0 +1,14 @@
+<script>
+    import { escape, nextId } from './id.js';
+
+    export let variant = 'line';
+    export let size = 24;
+    export let title = undefined;
+
+    const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7 3.5h10v5.25a5 5 0 0 1-10 0z'/><rect x='7.75' y='17.25' width='8.5' height='3.5' rx='1.5'/><path d='M7 5.5H5.25a2 2 0 0 0 0 4H7.2M17 5.5h1.75a2 2 0 0 1 0 4H16.8M12 13.75v3.5'/></g>", "solid": "<mask id=\"MASK\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"24\" height=\"24\"><rect width=\"24\" height=\"24\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M9.75 6.5v2.25' stroke-width='1.75'/></g></mask><g mask=\"url(#MASK)\"><g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7 3.5h10v5.25a5 5 0 0 1-10 0z'/><rect x='7.75' y='17.25' width='8.5' height='3.5' rx='1.5'/></g></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7 5.5H5.25a2 2 0 0 0 0 4H7.2M17 5.5h1.75a2 2 0 0 1 0 4H16.8M12 13.75v3.5'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path d='M7 3.5h10v5.25a5 5 0 0 1-10 0z'/><rect x='7.75' y='17.25' width='8.5' height='3.5' rx='1.5'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M7 3.5h10v5.25a5 5 0 0 1-10 0z'/><rect x='7.75' y='17.25' width='8.5' height='3.5' rx='1.5'/><path d='M7 5.5H5.25a2 2 0 0 0 0 4H7.2M17 5.5h1.75a2 2 0 0 1 0 4H16.8M12 13.75v3.5'/></g>"};
+    const id = nextId();
+
+    $: markup = (title ? '<title>' + escape(title) + '</title>' : '') + (drawings[variant] ?? drawings.line).split('MASK').join(id);
+</script>
+
+<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" role={title ? 'img' : undefined} aria-hidden={title ? undefined : 'true'} focusable="false" {...$$restProps}>{@html markup}</svg>

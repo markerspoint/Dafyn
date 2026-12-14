@@ -1,0 +1,7 @@
+import { register } from '../element.js';
+
+const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3.5 6l1.75 1.75 3-3.25'/><path d='M3.5 12.25 5.25 14l3-3.25'/><path d='M3.5 18.5l1.75 1.75 3-3.25'/><path d='M11.5 6.25H20M11.5 12.5H20M11.5 18.75H20'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3.5 6l1.75 1.75 3-3.25' fill='none' stroke-width='3'/><path d='M3.5 12.25 5.25 14l3-3.25' fill='none' stroke-width='3'/><path d='M3.5 18.5l1.75 1.75 3-3.25' fill='none' stroke-width='3'/><path d='M11.5 6.25H20M11.5 12.5H20M11.5 18.75H20' fill='none' stroke-width='3'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\".18\" stroke-opacity=\".18\"><path d='M3.5 6l1.75 1.75 3-3.25' fill='none' stroke-width='3'/><path d='M3.5 12.25 5.25 14l3-3.25' fill='none' stroke-width='3'/><path d='M3.5 18.5l1.75 1.75 3-3.25' fill='none' stroke-width='3'/><path d='M11.5 6.25H20M11.5 12.5H20M11.5 18.75H20' fill='none' stroke-width='3'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3.5 6l1.75 1.75 3-3.25'/><path d='M3.5 12.25 5.25 14l3-3.25'/><path d='M3.5 18.5l1.75 1.75 3-3.25'/><path d='M11.5 6.25H20M11.5 12.5H20M11.5 18.75H20'/></g>"};
+
+register('list-check', drawings);
+
+export default drawings;
