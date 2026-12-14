@@ -1,4 +1,4 @@
-"""Writes site/data.js, the icon data the website reads: every icon's name, category, tags and
+"""Writes website/public/data.json, the icon data the website reads: every icon's name, category, tags and
 its three drawings (masks named MASK, renamed per icon on the page).
 
     python3 tools/build_site.py
@@ -30,8 +30,8 @@ def main() -> None:
                 }
             )
     payload = json.dumps({"categories": categories, "icons": icons}, separators=(",", ":"))
-    (ROOT / "site" / "data.js").write_text(f"window.DAFYN={payload};\n")
-    print(f"site/data.js: {len(icons)} icons, {len(payload) // 1024} KB")
+    (ROOT / "website" / "public" / "data.json").write_text(payload)
+    print(f"website/public/data.json: {len(icons)} icons, {len(payload) // 1024} KB")
 
 
 if __name__ == "__main__":

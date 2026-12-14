@@ -1,0 +1,202 @@
+import { useMemo, useState } from 'react';
+import { Code, Footer, FrameworkLogo, Header, Install } from '../components/ui.jsx';
+import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, useFramework, useIcons } from '../lib.jsx';
+import { searchIcons } from '../search.js';
+
+const STYLE_NAMES = ['Line', 'Solid', 'Two-tone'];
+const SPECIMENS = ['hard-hat', 'rocket', 'coffee', 'bell', 'camera', 'leaf', 'piggy-bank', 'gift'];
+
+const SNIPPETS = {
+  react: `import { RocketIcon } from 'dafyn';\n\n<RocketIcon variant="solid" size={32} />`,
+  vue: `<script setup>\nimport { RocketIcon } from 'dafyn/vue';\n</script>\n\n<RocketIcon variant="solid" :size="32" />`,
+  svelte: `<script>\n  import { RocketIcon } from 'dafyn/svelte';\n</script>\n\n<RocketIcon variant="solid" size={32} />`,
+  angular: `import 'dafyn/web/rocket';\n\n// schemas: [CUSTOM_ELEMENTS_SCHEMA]\n<dafyn-icon name="rocket" variant="solid" size="32"></dafyn-icon>`,
+  web: `<script type="module" src="https://esm.sh/dafyn/web/rocket"></script>\n\n<dafyn-icon name="rocket" variant="solid" size="32"></dafyn-icon>`,
+  svg: `<img src="/node_modules/dafyn/svg/solid/rocket.svg" width="32" height="32" alt="">`,
+};
+
+const STYLE_SAMPLES = ['home', 'search', 'bell', 'heart', 'user', 'calendar', 'camera', 'folder', 'chat', 'star', 'lock', 'gear'];
+const STYLE_USES = [
+  'The default. Pages, buttons and lists.',
+  'The selected state, like the tab you are on.',
+  'A softer body for menus, tiles and empty states.',
+];
+
+export default function Landing() {
+  const data = useIcons();
+  const total = data ? data.icons.length.toLocaleString() : '…';
+  const [specimen, setSpecimen] = useState('hard-hat');
+  const [style, setStyle] = useState(1);
+  const [size, setSize] = useState(160);
+  const [query, setQuery] = useState('');
+  const [fw, setFw] = useFramework();
+
+  const results = useMemo(() => (data ? searchIcons(data.icons, query).slice(0, 30) : []), [data, query]);
+
+  return (
+    <>
+      <div className="wrap">
+        <Header />
+      </div>
+      <main id="main">
+        {/* Hero: the pitch on the left, an icon you can play with on the right */}
+        <section className="wrap hero2">
+          <div className="hero2-text">
+            <p className="eyebrow">{total} icons · 3 styles · free to use</p>
+            <h1>Icons that feel drawn by hand.</h1>
+            <p className="muted">
+              Chunky, rounded SVG icons on one 24px grid, each in line, solid and two-tone. For React, Vue, Svelte,
+              Angular and plain HTML.
+            </p>
+            <Install />
+            <div className="actions">
+              <Link className="pill pill-ink" to="/docs">Read the docs</Link>
+              <Link className="pill pill-soft" to="/icons">Browse icons <span aria-hidden="true">→</span></Link>
+            </div>
+          </div>
+
+          <div className="specimen" aria-label="Try an icon">
+            <div className="specimen-stage">
+              <span className="specimen-size">{size}px</span>
+              <NamedGlyph data={data} name={specimen} style={style} size={size} className="specimen-icon" />
+              <span className="specimen-name">{specimen}</span>
+            </div>
+            <div className="specimen-controls">
+              <div className="segmented" role="radiogroup" aria-label="Style">
+                {STYLE_NAMES.map((label, i) => (
+                  <button key={label} type="button" role="radio" aria-checked={style === i} onClick={() => setStyle(i)}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <label className="size-range">
+                <span className="sr-only">Size</span>
+                <input type="range" min="24" max="200" step="4" value={size} onChange={(e) => setSize(Number(e.target.value))} />
+              </label>
+            </div>
+            <div className="specimen-picks" role="group" aria-label="Pick an icon">
+              {SPECIMENS.map((name) => (
+                <button key={name} type="button" aria-pressed={name === specimen} aria-label={name} onClick={() => setSpecimen(name)}>
+                  <NamedGlyph data={data} name={name} style={style} size={22} />
+                </button>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Search, right on the home page */}
+        <section className="wrap band" aria-labelledby="find-title">
+          <div className="band-head">
+            <h2 id="find-title">Find an icon</h2>
+            <Link to={query ? `/icons?q=${encodeURIComponent(query)}` : '/icons'} className="quiet-link">
+              Open the full browser <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <form
+            className="search"
+            role="search"
+            onSubmit={(e) => {
+              e.preventDefault();
+              navigate(`/icons?q=${encodeURIComponent(query)}`);
+            }}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m15.5 15.5 4.5 4.5" />
+              </g>
+            </svg>
+            <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
+          </form>
+          <div className="mini-grid" aria-live="polite">
+            {results.map((icon) => (
+              <Link key={icon.n} to={`/icons?q=${encodeURIComponent(icon.n)}`} className="mini" title={icon.n}>
+                <Glyph icon={icon} size={24} />
+              </Link>
+            ))}
+            {data && results.length === 0 && <p className="muted">No icons match “{query}”. Try a simpler word.</p>}
+          </div>
+        </section>
+
+        {/* Frameworks */}
+        <section className="wrap band" aria-labelledby="fw-title">
+          <div className="band-head">
+            <h2 id="fw-title">Works where you work</h2>
+            <Link to={`/docs/${fw}/getting-started`} className="quiet-link">
+              {FRAMEWORKS[fw].label} guide <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <div className="fw-tabs" role="tablist" aria-label="Framework">
+            {Object.entries(FRAMEWORKS).map(([id, f]) => (
+              <button key={id} type="button" role="tab" aria-selected={fw === id} onClick={() => setFw(id)}>
+                <FrameworkLogo id={id} />
+                {f.label}
+              </button>
+            ))}
+          </div>
+          <Code>{SNIPPETS[fw]}</Code>
+        </section>
+
+        {/* The three styles */}
+        <section className="wrap band" aria-labelledby="styles-title">
+          <div className="band-head">
+            <h2 id="styles-title">Three styles, one drawing</h2>
+          </div>
+          <div className="styles3">
+            {STYLE_NAMES.map((label, s) => (
+              <article key={label} className="style-card">
+                <div className="style-icons">
+                  {STYLE_SAMPLES.map((name) => (
+                    <NamedGlyph key={name} data={data} name={name} style={s} size={24} />
+                  ))}
+                </div>
+                <h3>{label}</h3>
+                <p className="muted">{STYLE_USES[s]}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* Categories */}
+        <section className="wrap band" aria-labelledby="cat-title">
+          <div className="band-head">
+            <h2 id="cat-title">Browse by category</h2>
+            <span className="muted small">{data ? `${data.categories.length} categories` : ''}</span>
+          </div>
+          <div className="cats">
+            {data?.categories.map((c) => {
+              const sample = data.icons.filter((icon) => icon.c === c.id).slice(0, 4);
+              return (
+                <Link key={c.id} to={`/icons?cat=${c.id}`} className="cat">
+                  <span className="cat-icons">
+                    {sample.map((icon) => (
+                      <Glyph key={icon.n} icon={icon} size={20} />
+                    ))}
+                  </span>
+                  <span className="cat-name">{c.id.replace('-', ' & ')}</span>
+                  <span className="cat-count">{c.count}</span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+
+        <section className="wrap band">
+          <div className="closing">
+            <div>
+              <h2>Free to use. Not open source.</h2>
+              <p className="muted">
+                Use Dafyn in your sites, apps and client work at no cost. Please don't resell it, share it as an icon
+                pack, or use it to make another icon set.
+              </p>
+            </div>
+            <Link className="pill pill-soft" to="https://github.com/markerspoint/Dafyn/blob/main/LICENSE.md">Read the license</Link>
+          </div>
+        </section>
+      </main>
+      <div className="wrap">
+        <Footer />
+      </div>
+    </>
+  );
+}
