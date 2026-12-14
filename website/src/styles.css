@@ -105,8 +105,6 @@ pre.code:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 .pill-lg { height: 48px; padding: 0 22px; font-size: 15px; }
 .install-pill { display: inline-flex; align-items: center; gap: 4px; margin-top: 14px; height: 44px; padding: 0 5px 0 6px; border-radius: 999px; background: var(--card); max-width: 100%; }
 .install-pm { position: relative; display: inline-flex; align-items: center; }
-.install-pm select { appearance: none; border: 0; height: 34px; padding: 0 26px 0 12px; border-radius: 999px; background: var(--bg); color: var(--ink); font: 500 13px/1 "JetBrains Mono", ui-monospace, monospace; cursor: pointer; box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
-.install-pm svg { position: absolute; right: 8px; width: 14px; height: 14px; color: var(--muted); pointer-events: none; }
 .install-pill code { padding: 0 6px 0 6px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .install-pill .copy { background: none; }
 .install-pill .copy:hover { background: var(--card-2); }
@@ -331,3 +329,18 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 .license-text p { margin: 0 0 10px; }
 .license-text ul { margin: 0 0 10px; }
 @media (max-width: 640px) { .license-text { padding: 18px 16px; } }
+
+/* Package manager menu in the hero install pill */
+.pm-trigger { display: inline-flex; align-items: center; gap: 4px; height: 34px; padding: 0 8px 0 12px; border: 0; border-radius: 999px; background: var(--bg); color: var(--ink); font: 500 13px/1 "JetBrains Mono", ui-monospace, monospace; cursor: pointer; box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); transition: background .2s, transform .15s var(--ease); }
+.pm-trigger:hover, .pm-trigger[aria-expanded="true"] { background: var(--card-2); }
+.pm-trigger:active { transform: scale(.96); }
+.pm-trigger svg { width: 14px; height: 14px; color: var(--muted); transition: transform .2s var(--ease); }
+.pm-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
+.pm-list { right: auto; width: 230px; top: calc(100% + 8px); z-index: 30; }
+.pm-list li { padding: 8px 10px; }
+.pm-list li span { display: grid; gap: 2px; font: 500 14px/1.2 "Inter", system-ui, sans-serif; }
+.pm-list small { font: 400 12px/1.2 "JetBrains Mono", ui-monospace, monospace; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .pm-trigger, .pm-trigger svg { transition: none; } .pm-trigger:active { transform: none; } }
+/* Dark mode: lift menus one shade above the page so they read as a layer */
+:root[data-theme="dark"] .fw-list { background: var(--card-2); }
+:root[data-theme="dark"] .fw-list li.is-active { background: rgb(255 255 255 / 0.07); }

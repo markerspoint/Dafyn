@@ -99,21 +99,83 @@ export function InstallPill() {
   const line = MANAGERS.find(([name]) => name === manager)[1];
   return (
     <div className="install-pill">
-      <label className="install-pm">
-        <span className="sr-only">Package manager</span>
-        <select value={manager} onChange={(e) => setManager(e.target.value)}>
-          {MANAGERS.map(([name]) => (
-            <option key={name} value={name}>{name}</option>
-          ))}
-        </select>
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="m8 10 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </label>
+      <PmMenu value={manager} onChange={setManager} />
       <code>{line.slice(manager.length + 1)}</code>
       <button className="copy" type="button" aria-label="Copy the install command" onClick={() => copy(line, 'Install command copied')}>
         <CopyIcon />
       </button>
+    </div>
+  );
+}
+
+/** The package manager picker in the install pill: the site's own menu, not the browser's select. */
+function PmMenu({ value, onChange }) {
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState(0);
+  const names = MANAGERS.map(([name]) => name);
+  const root = useRef(null);
+  const list = useRef(null);
+
+  useEffect(() => {
+    if (!open) return;
+    setActive(Math.max(0, names.indexOf(value)));
+    const close = (event) => {
+      if (!root.current?.contains(event.target)) setOpen(false);
+    };
+    document.addEventListener('pointerdown', close);
+    requestAnimationFrame(() => list.current?.focus());
+    return () => document.removeEventListener('pointerdown', close);
+  }, [open]);
+
+  const choose = (name) => {
+    onChange(name);
+    setOpen(false);
+    root.current?.querySelector('button')?.focus();
+  };
+  const onKeyDown = (event) => {
+    if (event.key === 'ArrowDown') setActive((a) => (a + 1) % names.length);
+    else if (event.key === 'ArrowUp') setActive((a) => (a - 1 + names.length) % names.length);
+    else if (event.key === 'Home') setActive(0);
+    else if (event.key === 'End') setActive(names.length - 1);
+    else if (event.key === 'Enter' || event.key === ' ') choose(names[active]);
+    else if (event.key === 'Escape' || event.key === 'Tab') setOpen(false);
+    else return;
+    event.preventDefault();
+  };
+
+  return (
+    <div className="install-pm" ref={root}>
+      <button type="button" className="pm-trigger" aria-haspopup="listbox" aria-expanded={open} aria-label={`Package manager: ${value}`} onClick={() => setOpen((o) => !o)}>
+        {value}
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m8 10 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+      {open && (
+        <ul className="fw-list pm-list" role="listbox" tabIndex={-1} ref={list} aria-label="Package manager" aria-activedescendant={`pm-${names[active]}`} onKeyDown={onKeyDown}>
+          {MANAGERS.map(([name, command], index) => (
+            <li
+              key={name}
+              id={`pm-${name}`}
+              role="option"
+              aria-selected={name === value}
+              className={index === active ? 'is-active' : undefined}
+              onPointerEnter={() => setActive(index)}
+              onClick={() => choose(name)}
+            >
+              <span>
+                {name}
+                <small>{command}</small>
+              </span>
+              {name === value && (
+                <svg className="fw-check" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 12.5 4 4 8-9" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
