@@ -190,7 +190,7 @@ python3 tools/build.py                             # check everything, rebuild s
 
 ## Website
 
-Browse and search every icon at the Dafyn website (`site/`, deployed on Vercel).
+Browse, search and copy every icon at **[dafyn.markiandelacruz.com](https://dafyn.markiandelacruz.com)**.
 
 ## License
 

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "1,000 hand-drawn icons in three styles: line, solid and two-tone.",
   "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://dafyn.markiandelacruz.com",
   "type": "module",
   "sideEffects": false,
   "main": "./react/index.js",
