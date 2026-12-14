@@ -2,6 +2,7 @@
   "name": "dafyn",
   "version": "0.1.0",
   "description": "1,000 hand-drawn icons in three styles: line, solid and two-tone.",
+  "license": "SEE LICENSE IN LICENSE.md",
   "type": "module",
   "sideEffects": false,
   "main": "./react/index.js",
@@ -17,7 +18,8 @@
   "files": [
     "react",
     "svg",
-    "icons.json"
+    "icons.json",
+    "LICENSE.md"
   ],
   "peerDependencies": {
     "react": ">=18"

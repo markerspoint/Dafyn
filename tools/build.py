@@ -187,6 +187,12 @@ python3 tools/sheet.py src/icons/<category>.json   # preview one category
 python3 tools/build.py                             # check everything, rebuild svg/, react/ and this README
 ```
 
+## License
+
+Free to use in your own websites, apps and documents, personal or commercial. Dafyn is **not open
+source**: you may not resell it, redistribute it as an icon pack, publish it as your own, or use it
+to make another icon set. See [LICENSE.md](LICENSE.md).
+
 ## The set
 
 {sections}
