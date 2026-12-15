@@ -52,6 +52,33 @@ const IconRow = ({ data, name, labels = ['Line', 'Solid', 'Two-tone'] }) => (
 );
 const isElement = (fw) => fw === 'angular' || fw === 'web';
 
+/** A prompt a coding agent can follow to use Dafyn in the framework picked. */
+function agentPrompt(fw) {
+  const how = {
+    react: `Import each icon as a component from 'dafyn', e.g. import { HomeIcon } from 'dafyn'; then <HomeIcon />.`,
+    vue: `Import each icon as a component from 'dafyn/vue' in <script setup>, e.g. import { HomeIcon } from 'dafyn/vue'; then <HomeIcon />.`,
+    svelte: `Import each icon as a component from 'dafyn/svelte', e.g. import { HomeIcon } from 'dafyn/svelte'; then <HomeIcon />.`,
+    angular: `Use the <dafyn-icon name="home"> web component. Import each icon used once in src/main.ts (import 'dafyn/web/home';) and add CUSTOM_ELEMENTS_SCHEMA to every component that uses the element. Bind with [attr.name].`,
+    web: `Use the <dafyn-icon name="home"> web component. Import each icon used once in the entry file (import 'dafyn/web/home';). Never import 'dafyn/web/all' in production code.`,
+    svg: `Use the SVG files in node_modules/dafyn/svg/<style>/<name>.svg (style is line, solid or duo). Inline the SVG when it must take the text colour; an <img> cannot.`,
+  }[fw];
+  const props = fw === 'svg' ? '' : isElement(fw)
+    ? `\n- Attributes: variant="line" | "solid" | "duo" (default line), size (default 24), label="..." for icons that stand alone.`
+    : `\n- Props: variant="line" | "solid" | "duo" (default line), size={24}, title="..." for icons that stand alone. Other props go onto the <svg>.`;
+  return `Use the Dafyn icon library (npm package "dafyn") for every icon in this ${FRAMEWORKS[fw].label} project.
+
+- If it is not installed, install it with the project's package manager.
+- ${how}
+- Before using an icon, look it up in node_modules/dafyn/icons.json (fields: name, component, category, tags). Only use names that exist there; search the tags to find the closest match. Never invent icon names.${props}
+- Use line by default and solid for the active or selected state.
+- Icons use currentColor: set the colour with CSS color on the icon or its parent, never fill.
+- Icons are hidden from screen readers by default. For an icon-only button, put aria-label on the button.
+- Import only the icons you use; do not import the whole library.
+- Do not add another icon library, and replace icons from other libraries with their Dafyn match when you touch that code.
+
+Docs: https://dafyn.markiandelacruz.com/docs/${fw}/getting-started`;
+}
+
 /** Step-by-step setup, one entry per framework, for the Getting started page. */
 const SETUP = {
   react: {
@@ -260,6 +287,30 @@ export const PAGES = [
         <H2 id="without-a-build-step">Without a build step</H2>
         <p>Load the web component straight from a CDN:</p>
         <Code>{`<script type="module" src="https://esm.sh/dafyn/web/home"></script>\n\n<dafyn-icon name="home"></dafyn-icon>`}</Code>
+      </>
+    ),
+  },
+  {
+    group: 'Introduction',
+    id: 'ai-agents',
+    title: 'Use with AI agents',
+    body: ({ fw }) => (
+      <>
+        <p className="lead">Building with Claude Code, Cursor, Copilot or another coding agent? Paste this prompt and it will use Dafyn the right way, for {FRAMEWORKS[fw].label}. Switch the framework in the menu to change it.</p>
+        <H2 id="the-prompt">The prompt</H2>
+        <Code>{agentPrompt(fw)}</Code>
+        <H2 id="keep-it">Make it stick</H2>
+        <p>Paste the same text into your agent's rules file, so every session follows it: <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>.cursor/rules</code> or <code>.github/copilot-instructions.md</code>.</p>
+        <H2 id="quick-asks">Quick asks</H2>
+        <p>Once it knows Dafyn, short requests work:</p>
+        <ul>
+          <li>“Add a settings icon to the gear button in the header.”</li>
+          <li>“Swap every icon in the sidebar for its Dafyn match.”</li>
+          <li>“Use the solid style for the active tab and line for the rest.”</li>
+          <li>“Find a Dafyn icon for ‘invoice’ and put it next to the Billing link.”</li>
+        </ul>
+        <H2 id="why-it-works">Why it works</H2>
+        <p>The package ships <code>icons.json</code>, a list of every icon with its name, component, category and search tags. The prompt tells your agent to look names up there, so it never invents an icon that does not exist.</p>
       </>
     ),
   },
