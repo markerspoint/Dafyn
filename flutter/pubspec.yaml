@@ -1,0 +1,25 @@
+name: dafyn
+description: 2,000 hand-drawn icons in line, solid and two-tone, as Flutter icon fonts.
+version: 0.2.0
+homepage: https://dafyn.markiandelacruz.com
+repository: https://github.com/markerspoint/Dafyn
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  fonts:
+    - family: DafynLine
+      fonts:
+        - asset: fonts/DafynLine.ttf
+    - family: DafynSolid
+      fonts:
+        - asset: fonts/DafynSolid.ttf
+    - family: DafynDuo
+      fonts:
+        - asset: fonts/DafynDuo.ttf

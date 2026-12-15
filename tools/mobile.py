@@ -1,0 +1,294 @@
+"""Builds the mobile packages from the icon sources:
+
+    android/  an Android library of vector drawables (Views and Jetpack Compose)
+    flutter/  a Flutter package: three icon fonts and a DafynIcon widget
+
+Android vector drawables and Flutter have no SVG masks, so every style is first flattened to plain
+filled outlines: strokes become shapes and the solid style's cut-outs are subtracted for real.
+
+    uv run --with skia-pathops --with fonttools python tools/mobile.py
+"""
+
+from __future__ import annotations
+
+import re
+import shutil
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import pathops
+from fontTools.fontBuilder import FontBuilder
+from fontTools.misc.transform import Transform
+from fontTools.pens.cu2quPen import Cu2QuPen
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.svgLib.path import parse_path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dafyn import DUO_OPACITY, ROOT, load, pascal  # noqa: E402
+
+SCALE = 100  # stroke at 100x: Skia's curve accuracy is relative to the coordinate size
+ROUND = dict(cap=pathops.LineCap.ROUND_CAP, join=pathops.LineJoin.ROUND_JOIN, miter_limit=4)
+
+
+# ---------- SVG element -> outline ----------
+
+def shape_d(node: ET.Element) -> str:
+    """Any allowed element as path data."""
+    a = {k: float(v) for k, v in node.attrib.items() if re.fullmatch(r"-?[\d.]+", v)}
+    tag = node.tag
+    if tag == "path":
+        return node.attrib["d"]
+    if tag in ("circle", "ellipse"):
+        cx, cy = a.get("cx", 0), a.get("cy", 0)
+        rx = a.get("r", a.get("rx", 0))
+        ry = a.get("r", a.get("ry", rx))
+        return f"M{cx - rx} {cy}a{rx} {ry} 0 1 0 {2 * rx} 0a{rx} {ry} 0 1 0 {-2 * rx} 0z"
+    if tag == "rect":
+        x, y, w, h = a.get("x", 0), a.get("y", 0), a["width"], a["height"]
+        rx = a.get("rx", a.get("ry", 0))
+        ry = a.get("ry", rx)
+        rx, ry = min(rx, w / 2), min(ry, h / 2)
+        if not rx or not ry:
+            return f"M{x} {y}h{w}v{h}h{-w}z"
+        return (f"M{x + rx} {y}h{w - 2 * rx}a{rx} {ry} 0 0 1 {rx} {ry}v{h - 2 * ry}a{rx} {ry} 0 0 1 {-rx} {ry}"
+                f"h{-(w - 2 * rx)}a{rx} {ry} 0 0 1 {-rx} {-ry}v{-(h - 2 * ry)}a{rx} {ry} 0 0 1 {rx} {-ry}z")
+    if tag == "line":
+        return f"M{a.get('x1', 0)} {a.get('y1', 0)}L{a.get('x2', 0)} {a.get('y2', 0)}"
+    points = node.attrib["points"].replace(",", " ").split()
+    d = "M" + " L".join(f"{points[i]} {points[i + 1]}" for i in range(0, len(points), 2))
+    return d + ("z" if tag == "polygon" else "")
+
+
+def transform_of(value: str) -> Transform:
+    t = Transform()
+    for kind, args in re.findall(r"(rotate|translate)\(([^)]*)\)", value or ""):
+        n = [float(v) for v in args.replace(",", " ").split()]
+        if kind == "translate":
+            t = t.translate(n[0], n[1] if len(n) > 1 else 0)
+        else:
+            cx, cy = (n[1], n[2]) if len(n) == 3 else (0, 0)
+            t = t.translate(cx, cy).rotate(n[0] * 3.141592653589793 / 180).translate(-cx, -cy)
+    return t
+
+
+def outline(element: str, fill: bool, stroke: bool) -> pathops.Path:
+    """One element as a filled outline. `fill` and `stroke` are the group's defaults;
+    the element's own fill/stroke/stroke-width attributes win."""
+    node = ET.fromstring(element)
+    fill = node.get("fill", "on" if fill else "none") != "none"
+    stroke = node.get("stroke", "on" if stroke else "none") != "none"
+    width = float(node.get("stroke-width", 2)) * SCALE
+    raw = pathops.Path()
+    parse_path(shape_d(node), TransformPen(raw.getPen(allow_open_paths=True), Transform().scale(SCALE).transform(transform_of(node.get("transform")))))
+    if node.get("fill-rule") == "evenodd":
+        raw.fillType = pathops.FillType.EVEN_ODD
+    parts = []
+    if fill:
+        filled = pathops.Path(raw)
+        filled.simplify()
+        parts.append(filled)
+    if stroke:
+        stroked = pathops.Path(raw)
+        stroked.stroke(width, **ROUND)
+        stroked.convertConicsToQuads(1)
+        # Fix each part's winding on its own: a union sums windings, so an outline running the
+        # other way would cancel out where two parts overlap.
+        stroked.simplify(fix_winding=True)
+        parts.append(stroked)
+    return union(parts)
+
+
+def op(one: pathops.Path, two: pathops.Path, kind: pathops.PathOp) -> pathops.Path:
+    """A boolean op. The binding drops the even-odd fill type Skia gives op results; restore it,
+    then normalise to non-zero windings, which Android and fonts expect."""
+    out = pathops.op(one, two, kind, fix_winding=False)
+    out.fillType = pathops.FillType.EVEN_ODD
+    out.simplify(fix_winding=True)
+    return out
+
+
+def union(paths: list[pathops.Path]) -> pathops.Path:
+    # Two at a time: Skia's one-shot simplify of many overlapping outlines can lose holes.
+    out = pathops.Path()
+    for path in paths:
+        out = op(out, path, pathops.PathOp.UNION)
+    return out
+
+
+def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
+    """Each style as filled outlines: line and solid are one outline; duo is [soft fill, line]."""
+    line = union([outline(e, False, True) for e in icon["lines"]])
+    solid = union([outline(e, True, True) for e in icon["body"]])
+    if icon.get("cuts"):
+        cut = union([outline(e, False, True) for e in icon["cuts"]])
+        solid = op(solid, cut, pathops.PathOp.DIFFERENCE)
+    solid = union([solid] + [outline(e, True, True) for e in icon.get("overFill", [])]
+                  + [outline(e, False, True) for e in icon.get("over", [])])
+    soft = union([outline(e, True, False) for e in icon["body"]])
+    return {"line": [line], "solid": [solid], "duo": [soft, line]}
+
+
+def svg_d(path: pathops.Path) -> str:
+    pen = SVGPathPen(None, ntos=lambda v: ("%.2f" % v).rstrip("0").rstrip("."))
+    path.draw(TransformPen(pen, Transform().scale(1 / SCALE)))
+    return pen.getCommands()
+
+
+# ---------- Android ----------
+
+ANDROID_PATH = '    <path\n        android:fillColor="@android:color/white"{alpha}\n        android:pathData="{d}" />\n'
+
+
+def drawable(paths: list[pathops.Path], duo: bool) -> str:
+    body = ""
+    for index, path in enumerate(paths):
+        alpha = f'\n        android:fillAlpha="0{DUO_OPACITY}"' if duo and index == 0 else ""
+        body += ANDROID_PATH.format(alpha=alpha, d=svg_d(path))
+    return (
+        '<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
+        '    android:width="24dp"\n    android:height="24dp"\n'
+        '    android:viewportWidth="24"\n    android:viewportHeight="24"\n'
+        '    android:tint="?android:attr/colorControlNormal">\n' + body + "</vector>\n"
+    )
+
+
+# ---------- Flutter ----------
+
+UPM = 2400  # 100 font units per icon unit, so 2-decimal coordinates survive
+
+
+def build_font(path: Path, family: str, glyphs: list[tuple[str, int, pathops.Path]]) -> None:
+    fb = FontBuilder(UPM, isTTF=True)
+    order = [".notdef"] + [g[0] for g in glyphs]
+    fb.setupGlyphOrder(order)
+    fb.setupCharacterMap({code: name for name, code, _ in glyphs})
+    flip = Transform(UPM / 24 / SCALE, 0, 0, -UPM / 24 / SCALE, 0, UPM)  # SVG is y-down, fonts are y-up
+    built = {".notdef": TTGlyphPen(None).glyph()}
+    for name, _, outline_path in glyphs:
+        pen = TTGlyphPen(None)
+        outline_path.draw(TransformPen(Cu2QuPen(pen, max_err=1, reverse_direction=True), flip))
+        built[name] = pen.glyph()
+    fb.setupGlyf(built)
+    glyf = fb.font["glyf"]
+    # The left side bearing must equal each glyph's left edge, or renderers shift the glyph.
+    fb.setupHorizontalMetrics({name: (UPM, getattr(glyf[name], "xMin", 0)) for name in order})
+    fb.setupHorizontalHeader(ascent=UPM, descent=0)
+    fb.setupNameTable({"familyName": family, "styleName": "Regular"})
+    fb.setupOS2(sTypoAscender=UPM, sTypoDescender=0, usWinAscent=UPM, usWinDescent=0)
+    fb.setupPost()
+    fb.save(str(path))
+
+
+def camel(name: str) -> str:
+    first, *rest = name.split("-")
+    out = first + "".join(part.capitalize() for part in rest)
+    if out[0].isdigit() or out in DART_RESERVED:
+        out = "i" + out[0].upper() + out[1:]
+    return out
+
+
+DART_RESERVED = {
+    "abstract", "as", "assert", "async", "await", "break", "case", "catch", "class", "const", "continue",
+    "default", "do", "else", "enum", "export", "extends", "external", "factory", "false", "final",
+    "finally", "for", "get", "if", "implements", "import", "in", "is", "library", "new", "null",
+    "operator", "part", "rethrow", "return", "set", "static", "super", "switch", "this", "throw",
+    "true", "try", "typedef", "var", "void", "while", "with", "yield", "values", "hashCode",
+}
+
+DART_WIDGET = """
+/// The three Dafyn styles.
+enum DafynVariant { line, solid, duo }
+
+/// A Dafyn icon in any of its three styles. Takes its colour and size from [IconTheme]
+/// unless you pass them, like Flutter's own [Icon].
+///
+/// ```dart
+/// DafynIcon(DafynIcons.home, variant: DafynVariant.solid, size: 32)
+/// ```
+class DafynIcon extends StatelessWidget {
+  const DafynIcon(this.icon, {super.key, this.variant = DafynVariant.line, this.size, this.color, this.semanticLabel});
+
+  final DafynIconData icon;
+  final DafynVariant variant;
+  final double? size;
+  final Color? color;
+
+  /// Names the icon for screen readers. Without it the icon is hidden from them.
+  final String? semanticLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = this.color ?? IconTheme.of(context).color ?? const Color(0xFF000000);
+    Widget glyph(IconData data, Color tint) => Icon(data, size: size, color: tint);
+    final Widget drawn = switch (variant) {
+      DafynVariant.line => glyph(icon.line, color),
+      DafynVariant.solid => glyph(icon.solid, color),
+      DafynVariant.duo => Stack(children: [glyph(icon.duo, color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
+    };
+    final hidden = ExcludeSemantics(child: drawn);
+    return semanticLabel == null ? hidden : Semantics(label: semanticLabel, image: true, child: hidden);
+  }
+}
+
+/// One icon's three glyphs. Use the constants on [DafynIcons].
+class DafynIconData {
+  const DafynIconData(this.line, this.solid, this.duo);
+
+  final IconData line;
+  final IconData solid;
+
+  /// The two-tone style's soft fill; [DafynIcon] draws the line on top.
+  final IconData duo;
+}
+""" % DUO_OPACITY
+
+
+def main() -> int:
+    icons = [icon for _, group in load() for icon in group]
+    android = ROOT / "android" / "src" / "main" / "res" / "drawable"
+    fonts = ROOT / "flutter" / "fonts"
+    for folder in (android, fonts):
+        shutil.rmtree(folder, ignore_errors=True)
+        folder.mkdir(parents=True)
+
+    glyphs = {"line": [], "solid": [], "duo": []}
+    dart = []
+    for index, icon in enumerate(icons):
+        styles = flatten(icon)
+        res = icon["name"].replace("-", "_")
+        for style, paths in styles.items():
+            (android / f"dafyn_{res}_{style}.xml").write_text(drawable(paths, style == "duo"))
+        code = 0xE000 + index  # Private Use Area, one code point per icon in every font
+        for style in glyphs:
+            glyphs[style].append((f"g{code:04X}", code, styles[style][0]))
+        hex_code = f"0x{code:04X}"
+        dart.append(
+            f"  /// {icon['name']}\n"
+            f"  static const {camel(icon['name'])} = DafynIconData(IconData({hex_code}, fontFamily: 'DafynLine', fontPackage: 'dafyn'), "
+            f"IconData({hex_code}, fontFamily: 'DafynSolid', fontPackage: 'dafyn'), "
+            f"IconData({hex_code}, fontFamily: 'DafynDuo', fontPackage: 'dafyn'));"
+        )
+
+    for style, family in (("line", "DafynLine"), ("solid", "DafynSolid"), ("duo", "DafynDuo")):
+        build_font(fonts / f"{family}.ttf", family, glyphs[style])
+
+    (ROOT / "flutter" / "lib").mkdir(parents=True, exist_ok=True)
+    (ROOT / "flutter" / "lib" / "dafyn.dart").write_text(
+        "// Generated by tools/mobile.py. Do not edit.\n"
+        "library;\n\nimport 'package:flutter/widgets.dart';\n"
+        + DART_WIDGET
+        + "\n/// Every Dafyn icon.\nabstract final class DafynIcons {\n"
+        + "\n".join(dart)
+        + "\n}\n"
+    )
+    names = [camel(icon["name"]) for icon in icons]
+    assert len(set(names)) == len(names), "two icons share a Dart name"
+    print(f"{len(icons)} icons -> android/ ({len(icons) * 3} drawables), flutter/ (3 fonts)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

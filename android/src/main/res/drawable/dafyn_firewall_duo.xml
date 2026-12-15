@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?android:attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.18"
+        android:pathData="M6.5 4H17.5C19.43 4 21 5.57 21 7.5V16.5C21 18.43 19.43 20 17.5 20H6.5C4.57 20 3 18.43 3 16.5V7.5C3 5.57 4.57 4 6.5 4Z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M6.5 3H17.5Q18.41 3 19.25 3.35Q20.06 3.7 20.68 4.32Q21.3 4.94 21.65 5.75Q22 6.59 22 7.5V16.5Q22 17.41 21.65 18.25Q21.3 19.06 20.68 19.68Q20.06 20.3 19.25 20.65Q18.41 21 17.5 21H6.5Q5.59 21 4.75 20.65Q3.94 20.3 3.32 19.68Q2.7 19.06 2.35 18.25Q2 17.41 2 16.5L2 14.5L2 14.5L2 14.5L2 9.5L2 9.5L2 9.5L2 7.5Q2 6.59 2.35 5.75Q2.7 4.94 3.32 4.32Q3.94 3.7 4.75 3.35Q5.59 3 6.5 3ZM10 19H17.5Q18.01 19 18.47 18.8Q18.92 18.61 19.27 18.27Q19.61 17.92 19.8 17.47Q20 17.01 20 16.5V15.5H10ZM20 8.5V7.5Q20 6.99 19.8 6.53Q19.61 6.08 19.27 5.73Q18.92 5.39 18.47 5.2Q18.01 5 17.5 5H11.5V8.5ZM4 10.5V13.5H13V10.5ZM6.5 5Q5.99 5 5.53 5.2Q5.08 5.39 4.73 5.73Q4.39 6.08 4.2 6.53Q4 6.99 4 7.5V8.5H9.5V5ZM20 13.5V10.5H15V13.5ZM4 15.5V16.5Q4 17.01 4.2 17.47Q4.39 17.92 4.73 18.27Q5.08 18.61 5.53 18.8Q5.99 19 6.5 19H8V15.5Z" />
+</vector>

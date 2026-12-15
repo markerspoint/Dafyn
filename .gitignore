@@ -1,3 +1,9 @@
 node_modules/
 .DS_Store
 __pycache__/
+
+# Android / Gradle
+local.properties
+.gradle/
+build/
+android/build/

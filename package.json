@@ -56,7 +56,8 @@
     "svelte": ">=4"
   },
   "scripts": {
-    "build": "python3 -I tools/build.py"
+    "build": "python3 -I tools/build.py",
+    "build:mobile": "uv run --with skia-pathops --with fonttools python tools/mobile.py"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",

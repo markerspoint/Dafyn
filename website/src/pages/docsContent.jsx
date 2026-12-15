@@ -320,9 +320,51 @@ export const PAGES = [
             [<Link key="g" to="/docs/svg/getting-started">Plain SVG</Link>, <code key="g2">dafyn/svg/line/home.svg</code>],
           ]}
         />
+        <p>Building a native mobile app? See <Link to="/docs/mobile">Android and Flutter</Link>.</p>
         <H2 id="without-a-build-step">Without a build step</H2>
         <p>Load the web component straight from a CDN:</p>
         <Code>{`<script type="module" src="https://esm.sh/dafyn/web/home"></script>\n\n<dafyn-icon name="home"></dafyn-icon>`}</Code>
+      </>
+    ),
+  },
+  {
+    group: 'Introduction',
+    id: 'mobile',
+    title: 'Android and Flutter',
+    body: () => (
+      <>
+        <p className="lead">Dafyn works in native mobile apps too: vector drawables for Android (Kotlin, Jetpack Compose and Views) and icon fonts for Flutter. Same icons, same three styles.</p>
+
+        <H2 id="android">Android</H2>
+        <p>Needs Android 5.0 (API 21) or later. The library comes from JitPack, built straight from the Dafyn repository.</p>
+        <p><strong>1. Add JitPack</strong> to the repositories in <code>settings.gradle.kts</code>:</p>
+        <Code>{`dependencyResolutionManagement {\n    repositories {\n        google()\n        mavenCentral()\n        maven("https://jitpack.io")\n    }\n}`}</Code>
+        <p><strong>2. Add the library</strong> to your app's <code>build.gradle.kts</code>. Use a release tag from the repository as the version:</p>
+        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:<version>")\n}`}</Code>
+        <p><strong>3. Use an icon.</strong> Every icon is a drawable named <code>dafyn_&lt;name&gt;_&lt;style&gt;</code>, with dashes turned into underscores: <code>hard-hat</code> in solid is <code>dafyn_hard_hat_solid</code>.</p>
+        <p>In Jetpack Compose:</p>
+        <Code>{`import androidx.compose.material3.Icon\nimport androidx.compose.ui.res.painterResource\nimport com.markiandelacruz.dafyn.R\n\n@Composable\nfun SettingsButton(onClick: () -> Unit) {\n    IconButton(onClick = onClick) {\n        Icon(\n            painter = painterResource(R.drawable.dafyn_gear_line),\n            contentDescription = "Settings",\n        )\n    }\n}`}</Code>
+        <p>In XML layouts:</p>
+        <Code>{`<ImageView\n    android:layout_width="24dp"\n    android:layout_height="24dp"\n    android:src="@drawable/dafyn_gear_line"\n    android:contentDescription="@string/settings" />`}</Code>
+        <H2 id="android-colour">Colour and size on Android</H2>
+        <p>Compose's <code>Icon</code> tints with <code>LocalContentColor</code>, so icons follow your theme; pass <code>tint</code> to change it and <code>Modifier.size(32.dp)</code> to resize. In Views the drawables tint with <code>colorControlNormal</code>; set <code>app:tint</code> on an <code>ImageView</code> to change it. Unused drawables are removed from release builds when <code>isShrinkResources = true</code>.</p>
+
+        <H2 id="flutter">Flutter</H2>
+        <p>Needs Flutter 3.27 or later. There are no other dependencies.</p>
+        <p><strong>1. Add the package</strong> to <code>pubspec.yaml</code>:</p>
+        <Code>{`dependencies:\n  dafyn:\n    git:\n      url: https://github.com/markerspoint/Dafyn.git\n      path: flutter`}</Code>
+        <p>Then run <code>flutter pub get</code>.</p>
+        <p><strong>2. Use an icon.</strong> Icon names are camelCase: <code>hard-hat</code> is <code>DafynIcons.hardHat</code>.</p>
+        <Code>{`import 'package:dafyn/dafyn.dart';\n\nDafynIcon(DafynIcons.hardHat)                                  // line\nDafynIcon(DafynIcons.hardHat, variant: DafynVariant.solid)     // solid\nDafynIcon(DafynIcons.hardHat, variant: DafynVariant.duo, size: 32, color: Colors.teal)`}</Code>
+        <H2 id="flutter-details">Colour, size and accessibility in Flutter</H2>
+        <p><code>DafynIcon</code> works like Flutter's own <code>Icon</code>: it takes its colour and size from <code>IconTheme</code> unless you pass them. Icons are hidden from screen readers by default; pass <code>semanticLabel</code> when an icon stands alone. Release builds keep only the icons you use, as with Material icons.</p>
+        <Table
+          head={['Problem', 'Fix']}
+          rows={[
+            ['A name is not found', <>Names are camelCase. A name that is a Dart keyword or starts with a digit gets an <code>i</code> in front: <code>DafynIcons.iSwitch</code>.</>],
+            ['Release build fails on icon tree shaking', <>Use the <code>DafynIcons</code> constants directly, not icons built at runtime.</>],
+          ]}
+        />
       </>
     ),
   },
