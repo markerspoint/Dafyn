@@ -499,6 +499,7 @@ import './icons/tree-structure.js';
 import './icons/network.js';
 import './icons/node.js';
 import './icons/sitemap.js';
+import './icons/usage.js';
 import './icons/code.js';
 import './icons/terminal.js';
 import './icons/command.js';

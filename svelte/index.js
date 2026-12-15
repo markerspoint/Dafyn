@@ -498,6 +498,7 @@ export { default as TreeStructureIcon } from './TreeStructureIcon.svelte';
 export { default as NetworkIcon } from './NetworkIcon.svelte';
 export { default as NodeIcon } from './NodeIcon.svelte';
 export { default as SitemapIcon } from './SitemapIcon.svelte';
+export { default as UsageIcon } from './UsageIcon.svelte';
 export { default as CodeIcon } from './CodeIcon.svelte';
 export { default as TerminalIcon } from './TerminalIcon.svelte';
 export { default as CommandIcon } from './CommandIcon.svelte';

@@ -499,6 +499,7 @@ export declare const TreeStructureIcon: typeof import('./types').DafynIcon;
 export declare const NetworkIcon: typeof import('./types').DafynIcon;
 export declare const NodeIcon: typeof import('./types').DafynIcon;
 export declare const SitemapIcon: typeof import('./types').DafynIcon;
+export declare const UsageIcon: typeof import('./types').DafynIcon;
 export declare const CodeIcon: typeof import('./types').DafynIcon;
 export declare const TerminalIcon: typeof import('./types').DafynIcon;
 export declare const CommandIcon: typeof import('./types').DafynIcon;

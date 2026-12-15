@@ -499,6 +499,7 @@ export { default as TreeStructureIcon } from './TreeStructureIcon';
 export { default as NetworkIcon } from './NetworkIcon';
 export { default as NodeIcon } from './NodeIcon';
 export { default as SitemapIcon } from './SitemapIcon';
+export { default as UsageIcon } from './UsageIcon';
 export { default as CodeIcon } from './CodeIcon';
 export { default as TerminalIcon } from './TerminalIcon';
 export { default as CommandIcon } from './CommandIcon';

@@ -498,6 +498,7 @@ export { default as TreeStructureIcon } from './TreeStructureIcon.js';
 export { default as NetworkIcon } from './NetworkIcon.js';
 export { default as NodeIcon } from './NodeIcon.js';
 export { default as SitemapIcon } from './SitemapIcon.js';
+export { default as UsageIcon } from './UsageIcon.js';
 export { default as CodeIcon } from './CodeIcon.js';
 export { default as TerminalIcon } from './TerminalIcon.js';
 export { default as CommandIcon } from './CommandIcon.js';
