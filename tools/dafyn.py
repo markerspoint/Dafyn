@@ -12,7 +12,7 @@ import scale
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
 STYLES = ("line", "solid", "duo", "color")
-LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack")
+LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack", "colorFeature")
 ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 ALLOWED_ATTRS = {
     "d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2",
@@ -28,18 +28,21 @@ OVER = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round
 SOLID = 'fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 # The two-tone's soft fill: the icon's own colour at 18%, so it works on any colour and in dark mode.
 DUO_OPACITY = ".18"
-# The colour style: each icon has a hue (its `hue` field), drawn in a main shade with its
-# details in a light shade of the same hue.
+# The colour style, with depth like the design team's: each icon has a hue (its `hue` field) in a
+# main and a light shade. An icon in pieces has its front piece (`colorFeature`, from
+# tools/solidify.py) in the main shade and the rest in the light one; an icon in one piece is all
+# main. Cut-out details show white.
+DETAIL = "#ffffff"
 PALETTE = {
-    "red": ("#ef4444", "#fecaca"),
-    "orange": ("#f97316", "#fed7aa"),
-    "amber": ("#f59e0b", "#fde68a"),
-    "green": ("#22c55e", "#bbf7d0"),
-    "teal": ("#14b8a6", "#99f6e4"),
-    "sky": ("#0ea5e9", "#bae6fd"),
-    "blue": ("#3b82f6", "#bfdbfe"),
-    "violet": ("#8b5cf6", "#ddd6fe"),
-    "pink": ("#ec4899", "#fbcfe8"),
+    "red": ("#ef4444", "#fca5a5"),
+    "orange": ("#f97316", "#fdba74"),
+    "amber": ("#f59e0b", "#fcd34d"),
+    "green": ("#22c55e", "#86efac"),
+    "teal": ("#14b8a6", "#5eead4"),
+    "sky": ("#0ea5e9", "#7dd3fc"),
+    "blue": ("#3b82f6", "#93c5fd"),
+    "violet": ("#8b5cf6", "#c4b5fd"),
+    "pink": ("#ec4899", "#f9a8d4"),
 }
 # A first guess at a hue from what the icon shows; designers can change `hue` by hand.
 MEANING = [
@@ -188,14 +191,16 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
         return soft + f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
     if style == "color":
         main, light = PALETTE[icon["hue"]]
-        # Fixed colours: the solid shape in the main shade, its cut-outs in the light one.
-        solid = inner(icon, "solid", mask_id).replace("currentColor", main)
+        front = icon.get("colorFeature", [])
+        solid = inner(icon, "solid", mask_id).replace("currentColor", light if front else main)
         if icon.get("solid"):
-            return f'<g fill="{light}" stroke="none">' + "".join(icon["solidBack"]) + "</g>" + solid
-        if not icon.get("cuts"):
-            return solid
-        under = [e.replace(" fill='currentColor'", "") for e in icon["body"]]
-        return f'<g fill="{light}" stroke="none">' + "".join(under) + "</g>" + solid
+            under = icon["solidBack"]
+        elif icon.get("cuts"):
+            under = [e.replace(" fill='currentColor'", "") for e in icon["body"]]
+        else:
+            under = []
+        out = (f'<g fill="{DETAIL}" stroke="none">' + "".join(under) + "</g>" if under else "") + solid
+        return out + (f'<g fill="{main}" stroke="none">' + "".join(front) + "</g>" if front else "")
     if style == "solid" and icon.get("solid"):
         # The design team's own drawing, used as it is: filled shapes, no extra line.
         out = '<g fill="currentColor" stroke="none">' + "".join(icon["solid"]) + "</g>"

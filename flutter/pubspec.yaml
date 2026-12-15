@@ -29,3 +29,6 @@ flutter:
     - family: DafynSolidAccent
       fonts:
         - asset: fonts/DafynSolidAccent.ttf
+    - family: DafynColorFeature
+      fonts:
+        - asset: fonts/DafynColorFeature.ttf

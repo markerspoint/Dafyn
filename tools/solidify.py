@@ -10,6 +10,9 @@ From each icon's `body`, `cuts`, `over` and `overFill`:
 The line style: drawn 1.5 wide and grown to the team's size (19.75 on the long side), as
 `lineGrow`; the team's own line drawings (redesign/line/) are used as they are.
 
+The colour style: an icon's big pieces above its base are its front, `colorFeature`, in the main
+shade over the rest in the light one, for the depth of the team's colour icons.
+
 The result is the icon's `solidFit`: how much it grows and how wide its gaps and details are. The
 build draws the solid from that (tools/dafyn.py, solid_rules), so the sources stay short.
 
@@ -28,7 +31,7 @@ import fit  # noqa: E402
 import import_team  # noqa: E402
 import mobile  # noqa: E402
 import pathops  # noqa: E402
-from dafyn import LINE_WIDTH, SOURCES  # noqa: E402
+from dafyn import LINE_WIDTH, SOURCES, solid_rules  # noqa: E402
 
 GAP, DETAIL, SQUARE_SIZE = 1.0, 1.5, 20.0
 # The team's line drawings reach 19-20 on their long side with the 1.5 line (bug 19, receipt 19.8, earth 20).
@@ -60,6 +63,57 @@ def parts(path: pathops.Path) -> tuple[int, int]:
     outer = max(contours, key=lambda c: abs(c.area)).clockwise
     pieces = sum(c.clockwise == outer for c in contours)
     return pieces, len(contours) - pieces
+
+
+def pieces(solid: pathops.Path, icon: dict) -> list[pathops.Path]:
+    """The solid's pieces: its parts split by gaps; or, for a solid in one piece drawn from several
+    shapes (a globe on a stand), those shapes, a smaller one in front of a bigger one."""
+    contours = list(solid.contours)
+    outer = max(contours, key=lambda c: abs(c.area)).clockwise
+    split = []
+    for c in contours:
+        if c.clockwise == outer:
+            c = pathops.Path(c)
+            c.simplify(fix_winding=True)
+            split.append(mobile.op(c, solid, pathops.PathOp.INTERSECTION))
+    if len(big(split)) > 1 or icon.get("solid") or len(icon["body"]) < 2:
+        return split
+    src, whole = solid_rules(icon)
+    shapes = [mobile.outline(e, True, True) for e in src["body"]]
+    shapes = [mobile.grow(r, whole) for r in shapes] if whole != 1 else shapes
+    out, taken = [], pathops.Path()
+    for shape in sorted(shapes, key=lambda r: abs(r.area)):
+        out.append(mobile.op(mobile.op(shape, solid, pathops.PathOp.INTERSECTION), taken, pathops.PathOp.DIFFERENCE))
+        taken = mobile.union([taken, shape])
+    return out
+
+
+def big(parts_: list[pathops.Path]) -> list[pathops.Path]:
+    total = sum(abs(p.area) for p in parts_)
+    return [p for p in parts_ if abs(p.area) >= 0.15 * total]
+
+
+def color_feature(icon: dict) -> list[str]:
+    """The colour style's front: every big piece but the base, in the main shade over the rest in
+    the light one, as in the team's colour icons (the sails over the hull, the lid over the case, a
+    bear's ears over its face). The base is the lowest big piece, with any level with it (a row of
+    wheels), so pairs stay paired. Empty for an icon in one piece, or all of whose pieces are level.
+    Stored before any whole-shape growth, which the build adds."""
+    solid = mobile.flatten(icon)["solid"][0]
+    middle = lambda p: (p.bounds[1] + p.bounds[3]) / 2 / mobile.SCALE
+    found = big(pieces(solid, icon))
+    if len(found) < 2:
+        return []
+    low = max(middle(p) for p in found)
+    front = [p for p in found if low - middle(p) > 1.0]
+    if not front:
+        return []
+    top = mobile.union(front)
+    _, whole = solid_rules(icon)
+    if whole != 1:
+        top = mobile.grow(top, 1 / whole)
+    # 1 decimal is plenty: the piece is drawn over the same solid, and its edges sit in 1px gaps.
+    return [f"<path d='{mobile.svg_d(top, 1)}'/>"]
 
 
 def solid(icon: dict, fit_: dict | None) -> pathops.Path:
@@ -98,14 +152,17 @@ def main() -> int:
             want = {} if icon["name"] in team else {"solidFit": choose(icon)}
             if icon["name"] not in team_line:
                 want["lineGrow"] = line_grow(icon)
-            have = {k: icon[k] for k in ("solidFit", "lineGrow") if k in icon}
+            front = color_feature({**icon, **want})
+            if front:
+                want["colorFeature"] = front
+            have = {k: icon[k] for k in ("solidFit", "lineGrow", "colorFeature") if k in icon}
             if have == want and ("solid" in icon) == (icon["name"] in team):
                 continue
             stale += 1
             if check:
-                print(f"{icon['name']}: solidFit or lineGrow is out of date; run tools/solidify.py")
+                print(f"{icon['name']}: solidFit, lineGrow or colorFeature is out of date; run tools/solidify.py")
                 continue
-            for k in ("solidFit", "lineGrow"):
+            for k in ("solidFit", "lineGrow", "colorFeature"):
                 icon.pop(k, None)
             if icon["name"] not in team:
                 icon.pop("solid", None)

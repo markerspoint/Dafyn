@@ -643,7 +643,7 @@ export const PAGES = [
           <p className="lead">Two ways to add colour: the <code>color</code> style, where every icon comes in its own colours, or a second colour of your choice on any style.</p>
           <IconRow data={data} name="camera" />
           <H2 id="colour-style">The colour style</H2>
-          <p>Each icon has its own hue, drawn as a solid shape in a main shade with its details in a light shade of the same hue: a red heart, an amber bell, a green wallet. It is made for feature lists, tiles and onboarding screens, where icons should look friendly and tell apart at a glance.</p>
+          <p>Each icon has its own hue, in two shades with a little depth: an icon in pieces has its front pieces in a main shade over the rest in a light one (the sails over the hull, the lid over the case), an icon in one piece is all main shade, and cut-out details show white: a red heart, an amber bell, a green wallet. It is made for feature lists, tiles and onboarding screens, where icons should look friendly and tell apart at a glance.</p>
           <Code>{{
             react: `<HeartIcon variant="color" />`,
             vue: `<HeartIcon variant="color" />`,

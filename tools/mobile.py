@@ -27,7 +27,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dafyn import DUO_OPACITY, LINE_WIDTH, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
+from dafyn import DETAIL, DUO_OPACITY, LINE_WIDTH, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
 
 SCALE = 100  # stroke at 100x: Skia's curve accuracy is relative to the coordinate size
 ROUND = dict(cap=pathops.LineCap.ROUND_CAP, join=pathops.LineJoin.ROUND_JOIN, miter_limit=4)
@@ -126,6 +126,18 @@ def grow(path: pathops.Path, s: float) -> pathops.Path:
     return out
 
 
+def front(icon: dict) -> pathops.Path:
+    """The colour style's front piece, grown with the solid when it is grown as one."""
+    path = union([outline(e, True, False) for e in icon.get("colorFeature", [])])
+    _, whole = solid_rules(icon)
+    return grow(path, whole) if whole != 1 and icon.get("colorFeature") else path
+
+
+def flat_styles(styles: dict) -> list:
+    """The styles that get a drawable of their own: not the colour style's front piece."""
+    return [(k, v) for k, v in styles.items() if k != "color_feature"]
+
+
 def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
     """Each style as filled outlines: line and solid are one outline; duo is [soft fill, line]."""
     drawn = line_rules(icon)
@@ -155,8 +167,8 @@ def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
     return {"line": [line], "solid": [solid], "duo": [soft, line], "line_accent": [line_accent], "solid_accent": [solid_accent]}
 
 
-def svg_d(path: pathops.Path) -> str:
-    pen = SVGPathPen(None, ntos=lambda v: ("%.2f" % v).rstrip("0").rstrip("."))
+def svg_d(path: pathops.Path, digits: int = 2) -> str:
+    pen = SVGPathPen(None, ntos=lambda v: (f"%.{digits}f" % v).rstrip("0").rstrip("."))
     path.draw(TransformPen(pen, Transform().scale(1 / SCALE)))
     return pen.getCommands()
 
@@ -261,7 +273,7 @@ class DafynIcon extends StatelessWidget {
     final Widget drawn = switch (variant) {
       DafynVariant.line => secondaryColor == null ? glyph(icon.line, color) : Stack(children: [glyph(icon.line, color), glyph(icon.lineAccent, secondaryColor!)]),
       DafynVariant.solid => secondaryColor == null ? glyph(icon.solid, color) : Stack(children: [glyph(icon.solidAccent, secondaryColor!), glyph(icon.solid, color)]),
-      DafynVariant.color => Stack(children: [glyph(icon.solidAccent, icon.light), glyph(icon.solid, icon.main)]),
+      DafynVariant.color => Stack(children: [glyph(icon.solidAccent, const Color(0xFFFFFFFF)), glyph(icon.solid, icon.shade), glyph(icon.colorFeature, icon.main)]),
       DafynVariant.duo => Stack(children: [glyph(icon.duo, secondaryColor ?? color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
     };
     final hidden = ExcludeSemantics(child: drawn);
@@ -271,7 +283,7 @@ class DafynIcon extends StatelessWidget {
 
 /// One icon's glyphs and colours. Use the constants on [DafynIcons].
 class DafynIconData {
-  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent, this.main, this.light);
+  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent, this.colorFeature, this.main, this.light, this.shade);
 
   final IconData line;
   final IconData solid;
@@ -285,9 +297,14 @@ class DafynIconData {
   /// The solid's cut-outs alone, for a second colour. Empty when it has none.
   final IconData solidAccent;
 
-  /// The colour style's main and light shades.
+  /// The colour style's front piece, drawn in [main] on top. Empty for an icon in one piece.
+  final IconData colorFeature;
+
+  /// The colour style's main and light shades, and the shade of the solid under the front piece
+  /// ([light] for an icon in pieces, [main] for one in one piece).
   final Color main;
   final Color light;
+  final Color shade;
 }
 """ % DUO_OPACITY
 
@@ -300,18 +317,21 @@ def main() -> int:
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
 
-    families = {"line": "DafynLine", "solid": "DafynSolid", "duo": "DafynDuo", "line_accent": "DafynLineAccent", "solid_accent": "DafynSolidAccent"}
+    families = {"line": "DafynLine", "solid": "DafynSolid", "duo": "DafynDuo", "line_accent": "DafynLineAccent", "solid_accent": "DafynSolidAccent", "color_feature": "DafynColorFeature"}
     glyphs = {style: [] for style in families}
     dart = []
     for index, icon in enumerate(icons):
         styles = flatten(icon)
         res = icon["name"].replace("-", "_")
-        for style, paths in styles.items():
+        for style, paths in flat_styles(styles):
             (android / f"dafyn_{res}_{style}.xml").write_text(drawable(paths, style == "duo"))
         main, light = PALETTE[icon["hue"]]
-        # The colour style: the cut-outs in the light shade under the solid in the main shade.
+        # The colour style: white cut-outs, the solid, and its front piece in the main shade on top;
+        # an icon in pieces has the rest in the light shade (see PALETTE in dafyn.py).
+        styles["color_feature"] = [front(icon)]
+        shade = light if icon.get("colorFeature") else main
         (android / f"dafyn_{res}_color.xml").write_text(
-            drawable(styles["solid_accent"] + styles["solid"], False, [light, main])
+            drawable(styles["solid_accent"] + styles["solid"] + styles["color_feature"], False, [DETAIL, shade, main])
         )
         # The two-tone fill on its own, at full strength, so Compose can tint it a second colour.
         (android / f"dafyn_{res}_duo_fill.xml").write_text(drawable(styles["duo"][:1], False))
@@ -323,7 +343,7 @@ def main() -> int:
             f"  /// {icon['name']}\n"
             f"  static const {camel(icon['name'])} = DafynIconData("
             + ", ".join(f"IconData({hex_code}, fontFamily: '{family}', fontPackage: 'dafyn')" for family in families.values())
-            + f", Color(0xFF{main[1:].upper()}), Color(0xFF{light[1:].upper()}));"
+            + f", Color(0xFF{main[1:].upper()}), Color(0xFF{light[1:].upper()}), Color(0xFF{shade[1:].upper()}));"
         )
 
     for style, family in families.items():

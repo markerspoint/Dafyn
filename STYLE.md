@@ -29,6 +29,15 @@ The design team draws lines by hand too (`redesign/line/`, see its README); thos
 - **Full size:** the drawing with its 1.5 line reaches **19.75** on its long side (the team's bug is 19, receipt 19.8, earth 20) and sits in the middle. Icons drawn smaller on purpose, like an arrow or close, grow by the same amount and stay lighter.
 - `npm run solidify` writes each icon's `lineGrow` and the build draws from it; never edit it by hand. The two-tone style uses the same line, and its soft fill grows with it.
 
+### The colour style: depth
+
+As in the team's colour icons, the solid gets depth from two shades of its hue (`PALETTE` in `tools/dafyn.py`: Tailwind 500 and 300):
+
+- An icon in pieces: the base (its lowest big piece, and any level with it) and small pieces in the **light** shade, every other big piece in the **main** shade on top: the sails over the hull, the lid over the case, a bear's ears over its face.
+- An icon in one piece: all **main** shade.
+- Cut-out details show **white**.
+- `npm run solidify` writes the front pieces as `colorFeature`; never edit it by hand. An icon gets more depth when it is drawn in pieces (1px gaps), as the team draws.
+
 ### The solid style: the design team's rules
 
 The design team draws the solid style by hand (`redesign/solid/`, see its README). Those drawings are used as they are, and every new or redrawn solid follows the same rules:
