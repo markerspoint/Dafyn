@@ -74,7 +74,7 @@ function agentPrompt(fw) {
     angular: `Use the <dafyn-icon name="home"> web component. Import each icon used once in src/main.ts (import 'dafyn/web/home';) and add CUSTOM_ELEMENTS_SCHEMA to every component that uses the element. Bind with [attr.name].`,
     web: `Use the <dafyn-icon name="home"> web component. Import each icon used once in the entry file (import 'dafyn/web/home';). Never import 'dafyn/web/all' in production code.`,
     svg: `Use the SVG files in node_modules/dafyn/svg/<style>/<name>.svg (style is line, solid or duo). Inline the SVG when it must take the text colour; an <img> cannot.`,
-    android: `Add the dependency implementation("com.github.markerspoint:Dafyn:v0.3.0") with maven("https://jitpack.io") in settings.gradle.kts. Each icon is a vector drawable R.drawable.dafyn_<name>_<style> (dashes become underscores; style is line, solid or duo), with R imported from com.markiandelacruz.dafyn. In Compose use Icon(painterResource(...), contentDescription); in XML use @drawable/....`,
+    android: `Add the dependency implementation("com.github.markerspoint:Dafyn:v0.4.0") with maven("https://jitpack.io") in settings.gradle.kts. Each icon is a vector drawable R.drawable.dafyn_<name>_<style> (dashes become underscores; style is line, solid, duo, color or tonal), with R imported from com.markiandelacruz.dafyn. In Compose use Icon(painterResource(...), contentDescription); in XML use @drawable/....`,
   }[fw];
   const props = fw === 'svg' || fw === 'android' ? '' : isElement(fw)
     ? `\n- Attributes: variant="line" | "solid" | "duo" | "color" | "tonal" (default line), size (default 24), label="..." for icons that stand alone.`
@@ -255,8 +255,8 @@ const SETUP = {
         <p>The library comes from JitPack, built straight from the Dafyn repository. First add JitPack to the repositories in <code>settings.gradle.kts</code>:</p>
         <Code>{`dependencyResolutionManagement {\n    repositories {\n        google()\n        mavenCentral()\n        maven("https://jitpack.io")\n    }\n}`}</Code>
         <p>Then add the library to your app module's <code>build.gradle.kts</code> and sync Gradle:</p>
-        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:v0.3.0")\n}`}</Code>
-        <p>Using Groovy? The same lines are <code>maven {'{'} url 'https://jitpack.io' {'}'}</code> and <code>implementation 'com.github.markerspoint:Dafyn:v0.3.0'</code>.</p>
+        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:v0.4.0")\n}`}</Code>
+        <p>Using Groovy? The same lines are <code>maven {'{'} url 'https://jitpack.io' {'}'}</code> and <code>implementation 'com.github.markerspoint:Dafyn:v0.4.0'</code>.</p>
       </>
     ),
     setupTitle: 'Find your icon',
@@ -407,7 +407,7 @@ export const PAGES = [
         <p><strong>1. Add JitPack</strong> to the repositories in <code>settings.gradle.kts</code>:</p>
         <Code>{`dependencyResolutionManagement {\n    repositories {\n        google()\n        mavenCentral()\n        maven("https://jitpack.io")\n    }\n}`}</Code>
         <p><strong>2. Add the library</strong> to your app's <code>build.gradle.kts</code>. Use a release tag from the repository as the version:</p>
-        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:v0.3.0")\n}`}</Code>
+        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:v0.4.0")\n}`}</Code>
         <p><strong>3. Use an icon.</strong> Every icon is a drawable named <code>dafyn_&lt;name&gt;_&lt;style&gt;</code>, with dashes turned into underscores: <code>hard-hat</code> in solid is <code>dafyn_hard_hat_solid</code>.</p>
         <p>In Jetpack Compose:</p>
         <Code>{`import androidx.compose.material3.Icon\nimport androidx.compose.ui.res.painterResource\nimport com.markiandelacruz.dafyn.R\n\n@Composable\nfun SettingsButton(onClick: () -> Unit) {\n    IconButton(onClick = onClick) {\n        Icon(\n            painter = painterResource(R.drawable.dafyn_gear_line),\n            contentDescription = "Settings",\n        )\n    }\n}`}</Code>
