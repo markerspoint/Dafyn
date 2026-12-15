@@ -340,7 +340,13 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 .pill-count { margin-left: 4px; padding: 3px 9px; border-radius: 999px; background: color-mix(in srgb, var(--pill-ink) 16%, var(--pill)); font-size: 13px; }
 .label { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
 .col > section.panel { display: block; }
-@media (max-width: 560px) { .sampler-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } .sampler-grid figure:last-child { grid-column: span 2 !important; } .sampler-grid figure { padding: 14px 10px 10px; } .sampler-icons { gap: 12px 4px; } .sampler-icons > :nth-child(n + 21) { display: none; } }
+/* Phones: the five styles become one row to swipe, each card wide enough for its icons. */
+@media (max-width: 560px) {
+  .sampler-grid { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; scroll-padding-inline: 16px; }
+  .sampler-grid::-webkit-scrollbar { display: none; }
+  .sampler-grid figure, .sampler-grid figure:last-child { grid-column: auto !important; scroll-snap-align: start; padding: 16px 12px 12px; }
+  .sampler-icons > :nth-child(n + 21) { display: none; }
+}
 /* The style panel steps out of the column, so five styles fit side by side. */
 .sampler { width: min(1180px, calc(100vw - 32px)); justify-self: center; }
 .sampler-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
@@ -385,4 +391,20 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 @media (max-width: 420px) {
   .links a { padding: 6px 7px; font-size: 13.5px; }
   .brand { gap: 7px; }
+}
+/* Phones: full-width actions stacked evenly, and less air between sections. */
+@media (max-width: 560px) {
+  .col { gap: 44px; padding-top: 12px; }
+  .intro .actions { display: grid; gap: 8px; }
+  .intro .actions .pill { justify-content: center; width: 100%; }
+  .intro .install-pill { display: flex; width: 100%; }
+}
+/* Small phones: slimmer panels, so the white cards inside get the width. */
+@media (max-width: 400px) {
+  .panel { padding: 18px 10px; border-radius: 22px; }
+  .panel-head { padding: 0 6px; margin-bottom: 14px; }
+  .panel-head h2 { font-size: 20px; }
+  .panel-card { padding: 14px 12px; border-radius: 16px; }
+  .license-list li { font-size: 13.5px; }
+  .sampler-grid { margin: 0 -10px !important; padding: 0 10px !important; scroll-padding-inline: 10px !important; }
 }
