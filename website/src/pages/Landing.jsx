@@ -41,6 +41,24 @@ const LICENSE_NO = [
   'Suggest the Dafyn project made or endorses your work.',
 ];
 
+// Every section after the hero: a soft panel with a title, a line under it and one action, holding white cards.
+function Panel({ id, title, sub, action, children }) {
+  return (
+    <section className="wrap band reveal" aria-labelledby={`${id}-title`}>
+      <div className="panel">
+        <div className="panel-head">
+          <div>
+            <h2 id={`${id}-title`}>{title}</h2>
+            <p className="muted">{sub}</p>
+          </div>
+          {action}
+        </div>
+        {children}
+      </div>
+    </section>
+  );
+}
+
 export default function Landing() {
   const data = useIcons();
   const total = data ? data.icons.length.toLocaleString() : '…';
@@ -69,8 +87,8 @@ export default function Landing() {
               Icons that feel <em>drawn by hand.</em>
             </h1>
             <p className="hero-sub">
-              Chunky, rounded SVG icons on one 24px grid, in line, solid and two-tone. Free to use in React, Vue,
-              Svelte, Angular and plain HTML.
+              Rounded SVG icons on one 24px grid, in five styles. Free to use in React, Vue, Svelte, Angular, plain
+              HTML, Android and Flutter.
             </p>
             <div className="actions">
               <Link className="pill pill-ink pill-lg" to="/icons">
@@ -110,74 +128,56 @@ export default function Landing() {
           </div>
         </section>
 
-        {/* Search, right on the home page */}
-        <section className="wrap band reveal" aria-labelledby="find-title">
-          <div className="band-head">
-            <h2 id="find-title">Find an icon</h2>
-            <Link to={query ? `/icons?q=${encodeURIComponent(query)}` : '/icons'} className="quiet-link">
-              Open the full browser <span aria-hidden="true">→</span>
-            </Link>
+        <Panel
+          id="find"
+          title="Find an icon."
+          sub={`Search ${total} icons by name or tag.`}
+          action={<Link className="pill pill-ink" to={query ? `/icons?q=${encodeURIComponent(query)}` : '/icons'}>Open the browser</Link>}
+        >
+          <div className="panel-card">
+            <form
+              className="search"
+              role="search"
+              onSubmit={(e) => {
+                e.preventDefault();
+                navigate(`/icons?q=${encodeURIComponent(query)}`);
+              }}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <circle cx="10.5" cy="10.5" r="6.5" />
+                  <path d="m15.5 15.5 4.5 4.5" />
+                </g>
+              </svg>
+              <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={80} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
+            </form>
+            <div className="mini-grid" aria-live="polite">
+              {results.map((icon) => (
+                <Link key={icon.n} to={`/icons?${query ? `q=${encodeURIComponent(query)}&` : ''}icon=${icon.n}`} className="mini" title={icon.n} aria-label={`Open ${icon.n}`}>
+                  <Glyph icon={icon} size={24} />
+                </Link>
+              ))}
+              {data && results.length === 0 && (
+                <div className="mini-empty">
+                  <p>
+                    <strong>No icons match “{shorten(query)}”.</strong> <span className="muted">Try a simpler word, like “clock” or “truck”.</span>
+                  </p>
+                  <button className="pill pill-soft" type="button" onClick={() => setQuery('')}>Clear search</button>
+                </div>
+              )}
+            </div>
           </div>
-          <form
-            className="search"
-            role="search"
-            onSubmit={(e) => {
-              e.preventDefault();
-              navigate(`/icons?q=${encodeURIComponent(query)}`);
-            }}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <circle cx="10.5" cy="10.5" r="6.5" />
-                <path d="m15.5 15.5 4.5 4.5" />
-              </g>
-            </svg>
-            <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={80} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
-          </form>
-          <div className="mini-grid" aria-live="polite">
-            {results.map((icon) => (
-              <Link key={icon.n} to={`/icons?${query ? `q=${encodeURIComponent(query)}&` : ''}icon=${icon.n}`} className="mini" title={icon.n} aria-label={`Open ${icon.n}`}>
-                <Glyph icon={icon} size={24} />
-              </Link>
-            ))}
-            {data && results.length === 0 && (
-              <div className="mini-empty">
-                <p>
-                  <strong>No icons match “{shorten(query)}”.</strong> <span className="muted">Try a simpler word, like “clock” or “truck”.</span>
-                </p>
-                <button className="pill pill-soft" type="button" onClick={() => setQuery('')}>Clear search</button>
-              </div>
-            )}
-          </div>
-        </section>
+        </Panel>
 
-        {/* Frameworks */}
-        <section className="wrap band reveal" aria-labelledby="fw-title">
-          <div className="band-head">
-            <h2 id="fw-title">Works where you work</h2>
-            <Link to={`/docs/${fw}/getting-started`} className="quiet-link">
-              {FRAMEWORKS[fw].label} guide <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-          <div className="fw-tabs" role="tablist" aria-label="Framework">
-            {Object.entries(FRAMEWORKS).map(([id, f]) => (
-              <button key={id} type="button" role="tab" aria-selected={fw === id} onClick={() => setFw(id)}>
-                <FrameworkLogo id={id} />
-                {f.label}
-              </button>
-            ))}
-          </div>
-          <Code>{SNIPPETS[fw]}</Code>
-        </section>
-
-        {/* The five styles */}
-        <section className="wrap band reveal" aria-labelledby="styles-title">
-          <div className="band-head">
-            <h2 id="styles-title">Five styles, one drawing</h2>
-          </div>
+        <Panel
+          id="styles"
+          title="Five styles, one drawing."
+          sub="Every icon in every style, so they always match."
+          action={<Link className="pill pill-ink" to="/docs/styles">Compare styles</Link>}
+        >
           <div className="styles3">
             {STYLE_NAMES.map((label, s) => (
-              <article key={label} className="style-card" style={{ '--i': s }}>
+              <article key={label} className="panel-card style-card" style={{ '--i': s }}>
                 <div className="style-icons">
                   {STYLE_SAMPLES.map((name) => (
                     <NamedGlyph key={name} data={data} name={name} style={s} size={24} />
@@ -188,19 +188,38 @@ export default function Landing() {
               </article>
             ))}
           </div>
-        </section>
+        </Panel>
 
-        {/* Categories */}
-        <section className="wrap band reveal" aria-labelledby="cat-title">
-          <div className="band-head">
-            <h2 id="cat-title">Browse by category</h2>
-            <span className="muted small">{data ? `${data.categories.length} categories` : ''}</span>
+        <Panel
+          id="fw"
+          title="Works where you work."
+          sub="React, Vue, Svelte, Angular, plain HTML, Android and Flutter."
+          action={<Link className="pill pill-ink" to={`/docs/${fw}/getting-started`}>{FRAMEWORKS[fw].label} guide</Link>}
+        >
+          <div className="panel-card">
+            <div className="fw-tabs" role="tablist" aria-label="Framework">
+              {Object.entries(FRAMEWORKS).map(([id, f]) => (
+                <button key={id} type="button" role="tab" aria-selected={fw === id} onClick={() => setFw(id)}>
+                  <FrameworkLogo id={id} />
+                  {f.label}
+                </button>
+              ))}
+            </div>
+            <Code>{SNIPPETS[fw]}</Code>
           </div>
+        </Panel>
+
+        <Panel
+          id="cat"
+          title="Browse by category."
+          sub={data ? `${data.categories.length} categories, from animals to weather.` : ' '}
+          action={<Link className="pill pill-ink" to="/icons">All icons</Link>}
+        >
           <div className="cats">
-            {data?.categories.map((c) => {
+            {data?.categories.slice(0, 10).map((c) => {
               const sample = data.icons.filter((icon) => icon.c === c.id).slice(0, 4);
               return (
-                <Link key={c.id} to={`/icons?cat=${c.id}`} className="cat">
+                <Link key={c.id} to={`/icons?cat=${c.id}`} className="panel-card cat">
                   <span className="cat-icons">
                     {sample.map((icon) => (
                       <Glyph key={icon.n} icon={icon} size={20} />
@@ -212,33 +231,29 @@ export default function Landing() {
               );
             })}
           </div>
-        </section>
+        </Panel>
 
-        <section className="wrap band reveal">
-          <div className="closing" aria-labelledby="license-title">
-            <div className="closing-head">
-              <div>
-                <h2 id="license-title">Free and open source.</h2>
-                <p className="muted">The MIT License, in short.</p>
-              </div>
-              <Link className="pill pill-ink" to="/docs/license">Read the license</Link>
+        <Panel
+          id="license"
+          title="Free and open source."
+          sub="The MIT License, in short."
+          action={<Link className="pill pill-ink" to="/docs/license">Read the license</Link>}
+        >
+          <div className="license-cols">
+            <div className="panel-card">
+              <h3>You may</h3>
+              <ul className="license-list is-yes">
+                {LICENSE_YES.map((item) => <li key={item}>{item}</li>)}
+              </ul>
             </div>
-            <div className="license-cols">
-              <div>
-                <h3>You may</h3>
-                <ul className="license-list is-yes">
-                  {LICENSE_YES.map((item) => <li key={item}>{item}</li>)}
-                </ul>
-              </div>
-              <div>
-                <h3>You may not</h3>
-                <ul className="license-list is-no">
-                  {LICENSE_NO.map((item) => <li key={item}>{item}</li>)}
-                </ul>
-              </div>
+            <div className="panel-card">
+              <h3>You may not</h3>
+              <ul className="license-list is-no">
+                {LICENSE_NO.map((item) => <li key={item}>{item}</li>)}
+              </ul>
             </div>
           </div>
-        </section>
+        </Panel>
       </main>
       <div className="wrap">
         <Footer />
