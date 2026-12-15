@@ -62,15 +62,24 @@ def problems(icon: dict) -> list[str]:
     return found
 
 
-def inner(icon: dict, style: str, mask_id: str) -> str:
-    """The SVG markup inside <svg>, for one style. `mask_id` names the solid's cut mask."""
+def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
+    """The SVG markup inside <svg>, for one style. `mask_id` names the solid's cut mask.
+
+    `themable` lets inline icons take a second colour from CSS: --dafyn-secondary and
+    --dafyn-secondary-opacity. Only for inline use; SVG files keep plain attributes, since an
+    <img> cannot see CSS variables and some tools mis-draw them."""
     if style == "line":
         return f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
     if style == "duo":
         # The soft fill is painted without an outline: an outline would poke out past the line
         # drawing and read as a blurry halo, worst on thin glyphs like arrows and checks.
+        theme = (
+            f' style="fill:var(--dafyn-secondary,currentColor);fill-opacity:var(--dafyn-secondary-opacity,{DUO_OPACITY})"'
+            if themable
+            else ""
+        )
         soft = (
-            f'<g fill="currentColor" stroke="none" fill-opacity="{DUO_OPACITY}">' + "".join(icon["body"]) + "</g>"
+            f'<g fill="currentColor" stroke="none" fill-opacity="{DUO_OPACITY}"{theme}>' + "".join(icon["body"]) + "</g>"
         )
         return soft + f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
     out = ""

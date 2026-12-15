@@ -106,7 +106,7 @@ def main() -> int:
                 (ROOT / "svg" / style / f"{name}.svg").write_text(svg(icon, style) + "\n")
                 total += 1
             component = pascal(name)
-            drawings = {style: inner(icon, style, "MASK") for style in STYLES}
+            drawings = {style: inner(icon, style, "MASK", themable=True) for style in STYLES}
             framework_icons.append((name, component, drawings))
             (react / f"{component}.js").write_text(
                 "import createIcon from './create-icon.js';\n\n"

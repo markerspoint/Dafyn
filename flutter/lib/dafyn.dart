@@ -13,12 +13,15 @@ enum DafynVariant { line, solid, duo }
 /// DafynIcon(DafynIcons.home, variant: DafynVariant.solid, size: 32)
 /// ```
 class DafynIcon extends StatelessWidget {
-  const DafynIcon(this.icon, {super.key, this.variant = DafynVariant.line, this.size, this.color, this.semanticLabel});
+  const DafynIcon(this.icon, {super.key, this.variant = DafynVariant.line, this.size, this.color, this.secondaryColor, this.semanticLabel});
 
   final DafynIconData icon;
   final DafynVariant variant;
   final double? size;
   final Color? color;
+
+  /// The two-tone style's fill colour, used as given. Defaults to [color] at 18%.
+  final Color? secondaryColor;
 
   /// Names the icon for screen readers. Without it the icon is hidden from them.
   final String? semanticLabel;
@@ -30,7 +33,7 @@ class DafynIcon extends StatelessWidget {
     final Widget drawn = switch (variant) {
       DafynVariant.line => glyph(icon.line, color),
       DafynVariant.solid => glyph(icon.solid, color),
-      DafynVariant.duo => Stack(children: [glyph(icon.duo, color.withValues(alpha: color.a * 0.18)), glyph(icon.line, color)]),
+      DafynVariant.duo => Stack(children: [glyph(icon.duo, secondaryColor ?? color.withValues(alpha: color.a * 0.18)), glyph(icon.line, color)]),
     };
     final hidden = ExcludeSemantics(child: drawn);
     return semanticLabel == null ? hidden : Semantics(label: semanticLabel, image: true, child: hidden);

@@ -212,12 +212,15 @@ enum DafynVariant { line, solid, duo }
 /// DafynIcon(DafynIcons.home, variant: DafynVariant.solid, size: 32)
 /// ```
 class DafynIcon extends StatelessWidget {
-  const DafynIcon(this.icon, {super.key, this.variant = DafynVariant.line, this.size, this.color, this.semanticLabel});
+  const DafynIcon(this.icon, {super.key, this.variant = DafynVariant.line, this.size, this.color, this.secondaryColor, this.semanticLabel});
 
   final DafynIconData icon;
   final DafynVariant variant;
   final double? size;
   final Color? color;
+
+  /// The two-tone style's fill colour, used as given. Defaults to [color] at 18%%.
+  final Color? secondaryColor;
 
   /// Names the icon for screen readers. Without it the icon is hidden from them.
   final String? semanticLabel;
@@ -229,7 +232,7 @@ class DafynIcon extends StatelessWidget {
     final Widget drawn = switch (variant) {
       DafynVariant.line => glyph(icon.line, color),
       DafynVariant.solid => glyph(icon.solid, color),
-      DafynVariant.duo => Stack(children: [glyph(icon.duo, color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
+      DafynVariant.duo => Stack(children: [glyph(icon.duo, secondaryColor ?? color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
     };
     final hidden = ExcludeSemantics(child: drawn);
     return semanticLabel == null ? hidden : Semantics(label: semanticLabel, image: true, child: hidden);
@@ -264,6 +267,8 @@ def main() -> int:
         res = icon["name"].replace("-", "_")
         for style, paths in styles.items():
             (android / f"dafyn_{res}_{style}.xml").write_text(drawable(paths, style == "duo"))
+        # The two-tone fill on its own, at full strength, so Compose can tint it a second colour.
+        (android / f"dafyn_{res}_duo_fill.xml").write_text(drawable(styles["duo"][:1], False))
         code = 0xE000 + index  # Private Use Area, one code point per icon in every font
         for style in glyphs:
             glyphs[style].append((f"g{code:04X}", code, styles[style][0]))
@@ -289,7 +294,7 @@ def main() -> int:
     )
     names = [camel(icon["name"]) for icon in icons]
     assert len(set(names)) == len(names), "two icons share a Dart name"
-    print(f"{len(icons)} icons -> android/ ({len(icons) * 3} drawables), flutter/ (3 fonts)")
+    print(f"{len(icons)} icons -> android/ ({len(icons) * 4} drawables), flutter/ (3 fonts)")
     return 0
 
 

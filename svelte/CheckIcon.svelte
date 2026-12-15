@@ -5,7 +5,7 @@
     export let size = 24;
     export let title = undefined;
 
-    const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.25 12.75 L9.5 18 L19.75 7.25'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3.26 13.74 L9.52 20 L20.76 8.22 L18.74 6.28 L9.48 16 L5.24 11.76z'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"none\" fill-opacity=\".18\"><path d='M3.26 13.74 L9.52 20 L20.76 8.22 L18.74 6.28 L9.48 16 L5.24 11.76z'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.25 12.75 L9.5 18 L19.75 7.25'/></g>"};
+    const drawings = {"line": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.25 12.75 L9.5 18 L19.75 7.25'/></g>", "solid": "<g fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M3.26 13.74 L9.52 20 L20.76 8.22 L18.74 6.28 L9.48 16 L5.24 11.76z'/></g>", "duo": "<g fill=\"currentColor\" stroke=\"none\" fill-opacity=\".18\" style=\"fill:var(--dafyn-secondary,currentColor);fill-opacity:var(--dafyn-secondary-opacity,.18)\"><path d='M3.26 13.74 L9.52 20 L20.76 8.22 L18.74 6.28 L9.48 16 L5.24 11.76z'/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M4.25 12.75 L9.5 18 L19.75 7.25'/></g>"};
     const id = nextId();
 
     $: markup = (title ? '<title>' + escape(title) + '</title>' : '') + (drawings[variant] ?? drawings.line).split('MASK').join(id);

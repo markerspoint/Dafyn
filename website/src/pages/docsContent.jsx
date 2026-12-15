@@ -623,6 +623,55 @@ export const PAGES = [
     ),
   },
   {
+    group: 'Basics',
+    id: 'multicolor',
+    title: 'Multicolor',
+    body: ({ fw }) => {
+      const css = `/* Your CSS */\n.brand-icon {\n  color: #1e293b;                    /* the outline */\n  --dafyn-secondary: #f59e0b;        /* the fill */\n  --dafyn-secondary-opacity: 1;      /* 0.18 by default */\n}`;
+      const code = {
+        react: `${css}\n\n// Component\n<HomeIcon variant="duo" className="brand-icon" />\n\n// Or with Tailwind\n<HomeIcon variant="duo" className="text-slate-800 [--dafyn-secondary:#f59e0b] [--dafyn-secondary-opacity:1]" />`,
+        vue: `${css}\n\n<HomeIcon variant="duo" class="brand-icon" />`,
+        svelte: `${css}\n\n<HomeIcon variant="duo" class="brand-icon" />`,
+        angular: `${css}\n\n<dafyn-icon name="home" variant="duo" class="brand-icon"></dafyn-icon>`,
+        web: `${css}\n\n<dafyn-icon name="home" variant="duo" class="brand-icon"></dafyn-icon>`,
+        svg: `<!-- In the duo file, the first <g> is the fill. Change its colour and strength: -->\n<g fill="#f59e0b" stroke="none" fill-opacity="1">…</g>`,
+        android: `// Draw the fill and the outline as two layers, each with its own colour\nBox {\n    Icon(\n        painterResource(R.drawable.dafyn_home_duo_fill),\n        contentDescription = null,\n        tint = Color(0xFFF59E0B),\n    )\n    Icon(\n        painterResource(R.drawable.dafyn_home_line),\n        contentDescription = "Home",\n        tint = Color(0xFF1E293B),\n    )\n}`,
+      }[fw];
+      return (
+        <>
+          <p className="lead">The two-tone style can take a second colour. By default its fill is the icon's own colour at 18%; set your own for brand colours, status colours or illustrations.</p>
+          <H2 id="two-colours">Two colours</H2>
+          <Code>{code}</Code>
+          {fw === 'svg' ? (
+            <p>An <code>&lt;img&gt;</code> cannot be recoloured from outside, so edit the file, or use one of the framework packages, which take the colours from CSS.</p>
+          ) : fw === 'android' ? (
+            <p>Every icon has a <code>dafyn_&lt;name&gt;_duo_fill</code> drawable: the two-tone fill alone, at full strength. Tint it any colour, then draw the line icon on top.</p>
+          ) : (
+            <>
+              <p>Two CSS variables control the fill. Set them on the icon or on any parent, like a theme or a whole toolbar:</p>
+              <Table
+                head={['Variable', 'Default', 'What it does']}
+                rows={[
+                  [<code key="a">--dafyn-secondary</code>, <code key="b">currentColor</code>, 'The fill colour.'],
+                  [<code key="c">--dafyn-secondary-opacity</code>, <code key="d">0.18</code>, <>How strong the fill is. Set <code>1</code> to use your colour exactly.</>],
+                ]}
+              />
+              <p>The outline keeps following <code>color</code>, so the two can be set apart.</p>
+            </>
+          )}
+          <H2 id="flutter">Flutter</H2>
+          <Code>{`DafynIcon(\n  DafynIcons.home,\n  variant: DafynVariant.duo,\n  color: const Color(0xFF1E293B),          // the outline\n  secondaryColor: const Color(0xFFF59E0B), // the fill\n)`}</Code>
+          <H2 id="tips">Tips</H2>
+          <ul>
+            <li>Keep the outline dark and the fill light: the outline carries the shape, so it needs the contrast.</li>
+            <li>Use one fill colour per meaning, like amber for warnings and green for done, so colour adds information instead of noise.</li>
+            <li>Line and solid stay one colour; only the two-tone style has a fill to recolour.</li>
+          </ul>
+        </>
+      );
+    },
+  },
+  {
     group: 'Advanced',
     id: 'typescript',
     title: 'TypeScript',
