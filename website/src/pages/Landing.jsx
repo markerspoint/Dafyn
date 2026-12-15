@@ -1,4 +1,4 @@
-import { lazy, Suspense, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
 import { Glyph, Link, NamedGlyph, navigate, shorten, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
@@ -43,8 +43,57 @@ const FAQ = [
   ['Can I request an icon?', 'Yes. Open an issue on GitHub and say what you need it for.'],
 ];
 
+// Icons near the cursor lift and grow, falling off with distance: moving across the grid sends a
+// wave through it. Mouse only, and not with reduced motion.
+function useHoverWave() {
+  const ref = useRef(null);
+  useEffect(() => {
+    const grid = ref.current;
+    if (!grid || !matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) return;
+    const RADIUS = 96;
+    let icons = [];
+    let frame = 0;
+    let pointer = null;
+    const measure = () => {
+      icons = [...grid.querySelectorAll('.sampler-icons svg')].map((el) => {
+        const r = el.getBoundingClientRect();
+        return { el, x: r.left + r.width / 2, y: r.top + r.height / 2 };
+      });
+    };
+    const draw = () => {
+      frame = 0;
+      for (const icon of icons) {
+        const d = pointer ? Math.hypot(icon.x - pointer.x, icon.y - pointer.y) : RADIUS;
+        const k = Math.max(0, 1 - d / RADIUS) ** 2;
+        icon.el.style.transform = k ? `translateY(${(-6 * k).toFixed(2)}px) scale(${(1 + 0.55 * k).toFixed(3)})` : '';
+      }
+    };
+    const move = (e) => {
+      pointer = { x: e.clientX, y: e.clientY };
+      frame ||= requestAnimationFrame(draw);
+    };
+    const leave = () => {
+      pointer = null;
+      frame ||= requestAnimationFrame(draw);
+    };
+    grid.addEventListener('pointerenter', measure);
+    window.addEventListener('scroll', measure, { passive: true });
+    grid.addEventListener('pointermove', move);
+    grid.addEventListener('pointerleave', leave);
+    return () => {
+      cancelAnimationFrame(frame);
+      grid.removeEventListener('pointerenter', measure);
+      window.removeEventListener('scroll', measure);
+      grid.removeEventListener('pointermove', move);
+      grid.removeEventListener('pointerleave', leave);
+    };
+  }, []);
+  return ref;
+}
+
 export default function Landing() {
   const data = useIcons();
+  const wave = useHoverWave();
   const total = data ? data.icons.length.toLocaleString() : '…';
   const [query, setQuery] = useState('');
   const results = useMemo(() => (data ? searchIcons(data.icons, query).slice(0, 24) : []), [data, query]);
@@ -84,7 +133,7 @@ export default function Landing() {
             </div>
             <Link className="pill pill-ink" to="/docs/styles">Compare styles</Link>
           </div>
-          <div className="sampler-grid">
+          <div className="sampler-grid" ref={wave}>
             {STYLE_NAMES.map((label, s) => (
               <figure key={label} className="panel-card">
                 <div className="sampler-icons">
