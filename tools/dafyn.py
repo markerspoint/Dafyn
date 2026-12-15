@@ -11,12 +11,12 @@ import scale
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
-STYLES = ("line", "solid", "duo", "color")
-LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack", "colorFeature")
+STYLES = ("line", "solid", "duo", "color", "tonal")
+LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack", "colorFeature", "tonal")
 ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 ALLOWED_ATTRS = {
     "d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2",
-    "points", "fill", "stroke", "stroke-width", "transform", "fill-rule", "clip-rule",
+    "points", "fill", "stroke", "stroke-width", "transform", "fill-rule", "clip-rule", "fill-opacity",
 }
 NAME = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 # The line and two-tone styles draw 1.5 wide, the design team's line (STYLE.md). Sources are still
@@ -28,6 +28,9 @@ OVER = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round
 SOLID = 'fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 # The two-tone's soft fill: the icon's own colour at 18%, so it works on any colour and in dark mode.
 DUO_OPACITY = ".18"
+# The tonal style, like the design team's: the shape at 35% of the colour, its details (cut-outs,
+# lines on top, the colour style's front pieces) at full strength. A shape with no details is full.
+TONAL_OPACITY = ".35"
 # The colour style, with depth like the design team's: each icon has a hue (its `hue` field) in a
 # main and a light shade. An icon in pieces has its front piece (`colorFeature`, from
 # tools/solidify.py) in the main shade and the rest in the light one; an icon in one piece is all
@@ -201,6 +204,8 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
             under = []
         out = (f'<g fill="{DETAIL}" stroke="none">' + "".join(under) + "</g>" if under else "") + solid
         return out + (f'<g fill="{main}" stroke="none">' + "".join(front) + "</g>" if front else "")
+    if style == "tonal":
+        return tonal(icon, mask_id)
     if style == "solid" and icon.get("solid"):
         # The design team's own drawing, used as it is: filled shapes, no extra line.
         out = '<g fill="currentColor" stroke="none">' + "".join(icon["solid"]) + "</g>"
@@ -231,6 +236,45 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
     if icon.get("over"):
         out += f"<g {OVER}>" + "".join(icon["over"]) + "</g>"
     return out
+
+
+def tonal(icon: dict, mask_id: str) -> str:
+    front = icon.get("colorFeature", [])
+    full = lambda elements: '<g fill="currentColor" stroke="none">' + "".join(elements) + "</g>"
+    if icon.get("tonal"):
+        return full(icon["tonal"])  # the team's drawing, its opacities as drawn
+    if icon.get("solid"):
+        if not front:
+            return inner(icon, "solid", mask_id)
+        return f'<g fill="currentColor" stroke="none" fill-opacity="{TONAL_OPACITY}">' + "".join(icon["solid"]) + "</g>" + full(front)
+    # Details are cut-outs and front pieces. Lines and shapes outside the body (a bell's clapper,
+    # a headphone band) belong to the shape: with no details, the icon is full, like the solid.
+    if not (icon.get("cuts") or front):
+        return inner(icon, "solid", mask_id)
+    fit = icon.get("solidFit") or {}
+    whole = fit["grow"] if fit.get("whole") else 1
+    src = scale.scale_icon(icon, fit["grow"]) if fit and not fit.get("whole") and fit["grow"] != 1 else icon
+    over = [with_width(e, fit["over"]) for e in src.get("over", [])] if fit.get("over") else src.get("over", [])
+    # One group at 35%, so the fill, its 2px edge and the lines outside it do not darken where they overlap.
+    out = (
+        f'<g opacity="{TONAL_OPACITY}"><g {SOLID}>' + "".join(src["body"] + src.get("overFill", [])) + "</g>"
+        + (f"<g {OVER}>" + "".join(over) + "</g>" if over else "") + "</g>"
+    )
+    cuts = [e.replace("'black'", "'currentColor'") for e in src.get("cuts", [])]
+    if cuts:
+        # Details drawn at the width they were cut, kept inside the shape.
+        body = [e.replace(" fill='currentColor'", "") for e in src["body"]]
+        out += (
+            f'<mask id="{mask_id}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">'
+            '<g fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+            + "".join(body) + "</g></mask>"
+            + f'<g mask="url(#{mask_id})"><g {OVER}>' + "".join(cuts) + "</g></g>"
+        )
+    out += full(front) if front else ""
+    if whole == 1:
+        return out
+    c = scale.fmt(12 * (1 - whole))
+    return f'<g transform="matrix({scale.fmt(whole)} 0 0 {scale.fmt(whole)} {c} {c})">{out}</g>'
 
 
 def svg(icon: dict, style: str, size: int = 24, mask_id: str | None = None, extra: str = "") -> str:

@@ -3,7 +3,7 @@ import { Code, Footer, FrameworkLogo, Header, InstallPill } from '../components/
 import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, shorten, useFramework, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
-const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour'];
+const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour', 'Tonal'];
 const SPECIMENS = ['hard-hat', 'rocket', 'coffee', 'bell', 'camera', 'leaf', 'piggy-bank', 'gift'];
 
 const SNIPPETS = {
@@ -27,6 +27,7 @@ const STYLE_USES = [
   'The selected state, like the tab you are on.',
   'A softer body for menus, tiles and empty states.',
   'Full colour, each icon in its own hue: feature lists, tiles and onboarding.',
+  'Soft and in one colour: the shape light, its details full. Tiles, cards and empty states.',
 ];
 
 const LICENSE_YES = [
@@ -62,7 +63,7 @@ export default function Landing() {
           <div className="hero2-text">
             <p className="badge">
               <span className="badge-new">New</span>
-              {total} icons, each in 3 styles
+              {total} icons, each in 5 styles
             </p>
             <h1>
               Icons that feel <em>drawn by hand.</em>
@@ -169,10 +170,10 @@ export default function Landing() {
           <Code>{SNIPPETS[fw]}</Code>
         </section>
 
-        {/* The four styles */}
+        {/* The five styles */}
         <section className="wrap band reveal" aria-labelledby="styles-title">
           <div className="band-head">
-            <h2 id="styles-title">Four styles, one drawing</h2>
+            <h2 id="styles-title">Five styles, one drawing</h2>
           </div>
           <div className="styles3">
             {STYLE_NAMES.map((label, s) => (

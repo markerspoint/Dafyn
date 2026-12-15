@@ -26,7 +26,7 @@ const escape = (text) =>
 
 /**
  * Makes a Dafyn icon component from its three drawings. `variant` picks the style:
- * 'line' (default), 'solid', 'duo' or 'color'. All but 'color' take the text colour (currentColor).
+ * 'line' (default), 'solid', 'duo', 'color' or 'tonal'. All but 'color' take the text colour (currentColor).
  */
 export default function createIcon(displayName, drawings) {
     function Icon({ variant = 'line', size = 24, title, ...props }) {
@@ -55,10 +55,10 @@ export default function createIcon(displayName, drawings) {
 
 TYPES = """import type { SVGProps } from 'react';
 
-export type DafynVariant = 'line' | 'solid' | 'duo' | 'color';
+export type DafynVariant = 'line' | 'solid' | 'duo' | 'color' | 'tonal';
 
 export type DafynIconProps = Omit<SVGProps<SVGSVGElement>, 'dangerouslySetInnerHTML'> & {
-    /** 'line' (default), 'solid', 'duo' (two-tone) or 'color' (full colour). */
+    /** 'line' (default), 'solid', 'duo' (two-tone), 'color' (full colour) or 'tonal' (soft, one colour). */
     variant?: DafynVariant;
     /** Width and height in pixels; 24 by default. */
     size?: number | string;
@@ -146,10 +146,10 @@ def write_readme(categories: list[tuple[str, list[dict]]], icons: int, files: in
     sections = " · ".join(f"{category.replace('-', ' ').capitalize()} ({len(items)})" for category, items in categories)
     (ROOT / "README.md").write_text(f"""# Dafyn
 
-{icons:,} hand-drawn icons, each in three styles: **{files:,} icons** in all.
+{icons:,} hand-drawn icons, each in five styles: **{files:,} icons** in all.
 
 Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): soft rounded shapes of one optical size in a
-24px frame, soft squircle corners, a 1.5px round line, and four styles built from one drawing.
+24px frame, soft squircle corners, a 1.5px round line, and five styles built from one drawing.
 
 | Style | Use it for |
 | --- | --- |
@@ -157,6 +157,7 @@ Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): soft rounded sha
 | `solid` | the selected state: the tab or page you are on |
 | `duo` | a softer two-tone: menus, tiles, empty states |
 | `color` | full colour, each icon in its own hue: feature lists, tiles, onboarding |
+| `tonal` | soft, in one colour: the shape at 35%, its details full: tiles, cards, empty states |
 
 Icons take the text colour (`currentColor`), so they follow your theme, light or dark. The
 `color` style has its own colours instead.
@@ -168,7 +169,7 @@ npm install dafyn    # or: pnpm add dafyn · yarn add dafyn · bun add dafyn · 
 ```
 
 One package works in every framework. Every icon takes the text colour (`currentColor`), and
-takes `variant` (`line`, `solid`, `duo` or `color`), `size` (24 by default) and `title` (a name for screen
+takes `variant` (`line`, `solid`, `duo`, `color` or `tonal`), `size` (24 by default) and `title` (a name for screen
 readers; without it the icon is hidden from them).
 
 Icons can take a second colour for their details, cut-outs or two-tone fill: set

@@ -53,7 +53,7 @@ const Table = ({ head, rows }) => (
     </table>
   </div>
 );
-const IconRow = ({ data, name, labels = ['Line', 'Solid', 'Two-tone', 'Colour'] }) => (
+const IconRow = ({ data, name, labels = ['Line', 'Solid', 'Two-tone', 'Colour', 'Tonal'] }) => (
   <div className="icon-row">
     {labels.map((l, s) => (
       <span key={l}>
@@ -77,8 +77,8 @@ function agentPrompt(fw) {
     android: `Add the dependency implementation("com.github.markerspoint:Dafyn:v0.3.0") with maven("https://jitpack.io") in settings.gradle.kts. Each icon is a vector drawable R.drawable.dafyn_<name>_<style> (dashes become underscores; style is line, solid or duo), with R imported from com.markiandelacruz.dafyn. In Compose use Icon(painterResource(...), contentDescription); in XML use @drawable/....`,
   }[fw];
   const props = fw === 'svg' || fw === 'android' ? '' : isElement(fw)
-    ? `\n- Attributes: variant="line" | "solid" | "duo" | "color" (default line), size (default 24), label="..." for icons that stand alone.`
-    : `\n- Props: variant="line" | "solid" | "duo" | "color" (default line), size={24}, title="..." for icons that stand alone. Other props go onto the <svg>.`;
+    ? `\n- Attributes: variant="line" | "solid" | "duo" | "color" | "tonal" (default line), size (default 24), label="..." for icons that stand alone.`
+    : `\n- Props: variant="line" | "solid" | "duo" | "color" | "tonal" (default line), size={24}, title="..." for icons that stand alone. Other props go onto the <svg>.`;
   return `Use the Dafyn icon library (npm package "dafyn") for every icon in this ${FRAMEWORKS[fw].label} project.
 
 - If it is not installed, install it with the project's package manager.
@@ -335,7 +335,7 @@ export const PAGES = [
     body: ({ data }) => (
       <>
         <p className="lead">
-          Dafyn is a set of {data ? data.icons.length.toLocaleString() : ''} hand-drawn SVG icons. Every icon comes in four styles, line, solid, two-tone and colour, and works in React, Vue, Svelte, Angular, plain HTML, Android and Flutter.
+          Dafyn is a set of {data ? data.icons.length.toLocaleString() : ''} hand-drawn SVG icons. Every icon comes in five styles, line, solid, two-tone, colour and tonal, and works in React, Vue, Svelte, Angular, plain HTML, Android and Flutter.
         </p>
         <H2 id="available-icons">Available icons</H2>
         <p>
@@ -400,7 +400,7 @@ export const PAGES = [
     title: 'Android and Flutter',
     body: () => (
       <>
-        <p className="lead">Dafyn works in native mobile apps too: vector drawables for Android (Kotlin, Jetpack Compose and Views) and icon fonts for Flutter. Same icons, same four styles.</p>
+        <p className="lead">Dafyn works in native mobile apps too: vector drawables for Android (Kotlin, Jetpack Compose and Views) and icon fonts for Flutter. Same icons, same five styles.</p>
 
         <H2 id="android">Android</H2>
         <p>Needs Android 5.0 (API 21) or later. The library comes from JitPack, built straight from the Dafyn repository.</p>
@@ -480,17 +480,18 @@ export const PAGES = [
   {
     group: 'Introduction',
     id: 'styles',
-    title: 'The four styles',
+    title: 'The five styles',
     body: ({ data, fw }) => (
       <>
-        <p className="lead">Every icon comes in four styles, built from one drawing so they always match.</p>
-        <IconRow data={data} name="bell" labels={['line', 'solid', 'duo', 'color']} />
+        <p className="lead">Every icon comes in five styles, built from one drawing so they always match.</p>
+        <IconRow data={data} name="bell" labels={['line', 'solid', 'duo', 'color', 'tonal']} />
         <Table
           head={['Style', 'Value', 'Use it for']}
           rows={[
             ['Line', <code key="l">line</code>, 'The default: pages, buttons, lists.'],
             ['Solid', <code key="s">solid</code>, 'The selected state: the tab or page you are on.'],
             ['Two-tone', <code key="d">duo</code>, 'A softer look: menus, tiles, empty states.'],
+            ['Tonal', <code key="t">tonal</code>, 'Soft and in one colour: the shape at 35% of the text colour, its details full. Tiles, cards, empty states.'],
             ['Colour', <code key="c">color</code>, <>Full colour, each icon in its own hue: feature lists, tiles, onboarding. It ignores the text colour; see <Link to="/docs/multicolor">Multicolor</Link>.</>],
           ]}
         />
@@ -559,7 +560,7 @@ export const PAGES = [
                 head={[isElement(fw) ? 'Attribute' : 'Prop', 'Type', 'Default', 'What it does']}
                 rows={[
                   ...(isElement(fw) ? [[<code key="n">name</code>, 'string', '', <>Which icon, like <code>hard-hat</code>.</>]] : []),
-                  [<code key="v">variant</code>, <code key="v2">'line' | 'solid' | 'duo' | 'color'</code>, <code key="v3">line</code>, 'The style.'],
+                  [<code key="v">variant</code>, <code key="v2">'line' | 'solid' | 'duo' | 'color' | 'tonal'</code>, <code key="v3">line</code>, 'The style.'],
                   [<code key="s">size</code>, 'number or string', <code key="s3">24</code>, 'Width and height.'],
                   [<code key="t">{isElement(fw) ? 'label' : 'title'}</code>, 'string', '', 'Names the icon for screen readers. Without it the icon is hidden from them.'],
                 ]}
@@ -619,7 +620,7 @@ export const PAGES = [
       <>
         <p className="lead">Pick a style with <code>variant</code>: <code>line</code> (default), <code>solid</code> or <code>duo</code>.</p>
         <Code>{usage(fw, { variant: 'duo' })}</Code>
-        <p>See <Link to="/docs/styles">The four styles</Link> for when to use each.</p>
+        <p>See <Link to="/docs/styles">The five styles</Link> for when to use each.</p>
       </>
     ),
   },

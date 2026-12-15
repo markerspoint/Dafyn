@@ -27,7 +27,8 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dafyn import DETAIL, DUO_OPACITY, LINE_WIDTH, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
+import scale  # noqa: E402
+from dafyn import DETAIL, DUO_OPACITY, LINE_WIDTH, TONAL_OPACITY, with_width, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
 
 SCALE = 100  # stroke at 100x: Skia's curve accuracy is relative to the coordinate size
 ROUND = dict(cap=pathops.LineCap.ROUND_CAP, join=pathops.LineJoin.ROUND_JOIN, miter_limit=4)
@@ -133,9 +134,32 @@ def front(icon: dict) -> pathops.Path:
     return grow(path, whole) if whole != 1 and icon.get("colorFeature") else path
 
 
+def tonal(icon: dict, solid: pathops.Path) -> tuple[pathops.Path, pathops.Path]:
+    """The tonal style as (shape at 35%, details at full), drawn as tools/dafyn.py draws it."""
+    front_ = front(icon)
+    if icon.get("tonal"):
+        light = [e for e in icon["tonal"] if "fill-opacity" in e]
+        return (union([outline(e, True, False) for e in light]),
+                union([outline(e, True, False) for e in icon["tonal"] if e not in light]))
+    if icon.get("solid"):
+        return (solid, front_) if icon.get("colorFeature") else (pathops.Path(), solid)
+    if not (icon.get("cuts") or icon.get("colorFeature")):
+        return pathops.Path(), solid
+    fit = icon.get("solidFit") or {}
+    whole = fit["grow"] if fit.get("whole") else 1
+    src = scale.scale_icon(icon, fit["grow"]) if fit and not fit.get("whole") and fit["grow"] != 1 else icon
+    over = [with_width(e, fit["over"]) for e in src.get("over", [])] if fit.get("over") else src.get("over", [])
+    body = union([outline(e, True, True) for e in src["body"]])
+    base = union([body] + [outline(e, True, True) for e in src.get("overFill", [])] + [outline(e, False, True) for e in over])
+    detail = op(union([outline(e, False, True) for e in src.get("cuts", [])]), body, pathops.PathOp.INTERSECTION)
+    if whole != 1:
+        base, detail = grow(base, whole), grow(detail, whole)
+    return base, union([detail, front_])
+
+
 def flat_styles(styles: dict) -> list:
     """The styles that get a drawable of their own: not the colour style's front piece."""
-    return [(k, v) for k, v in styles.items() if k != "color_feature"]
+    return [(k, v) for k, v in styles.items() if k not in ("color_feature", "tonal_detail")]
 
 
 def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
@@ -164,7 +188,9 @@ def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
         solid_accent = pathops.Path()
     if whole != 1:
         solid, solid_accent = grow(solid, whole), grow(solid_accent, whole)
-    return {"line": [line], "solid": [solid], "duo": [soft, line], "line_accent": [line_accent], "solid_accent": [solid_accent]}
+    base, detail = tonal(icon, solid)
+    return {"line": [line], "solid": [solid], "duo": [soft, line], "line_accent": [line_accent], "solid_accent": [solid_accent],
+            "tonal": [base, detail], "tonal_detail": [detail]}
 
 
 def svg_d(path: pathops.Path, digits: int = 2) -> str:
@@ -178,12 +204,12 @@ def svg_d(path: pathops.Path, digits: int = 2) -> str:
 ANDROID_PATH = '    <path\n        android:fillColor="{fill}"{alpha}\n        android:pathData="{d}" />\n'
 
 
-def drawable(paths: list[pathops.Path], duo: bool, colors: list[str] | None = None) -> str:
+def drawable(paths: list[pathops.Path], duo: bool, colors: list[str] | None = None, opacity: str = DUO_OPACITY) -> str:
     """A vector drawable. Without `colors` it is white and tinted by the theme; with them (the
     colour style) each path keeps its own colour and nothing tints it."""
     body = ""
     for index, path in enumerate(paths):
-        alpha = f'\n        android:fillAlpha="0{DUO_OPACITY}"' if duo and index == 0 else ""
+        alpha = f'\n        android:fillAlpha="0{opacity}"' if duo and index == 0 else ""
         fill = colors[index] if colors else "@android:color/white"
         # An icon without that layer still gets the drawable, so every name exists; it draws nothing.
         body += ANDROID_PATH.format(fill=fill, alpha=alpha, d=svg_d(path) or "M0 0")
@@ -243,7 +269,7 @@ DART_RESERVED = {
 
 DART_WIDGET = """
 /// The four Dafyn styles. [DafynVariant.color] has each icon's own colours.
-enum DafynVariant { line, solid, duo, color }
+enum DafynVariant { line, solid, duo, color, tonal }
 
 /// A Dafyn icon in any of its three styles. Takes its colour and size from [IconTheme]
 /// unless you pass them, like Flutter's own [Icon].
@@ -274,6 +300,7 @@ class DafynIcon extends StatelessWidget {
       DafynVariant.line => secondaryColor == null ? glyph(icon.line, color) : Stack(children: [glyph(icon.line, color), glyph(icon.lineAccent, secondaryColor!)]),
       DafynVariant.solid => secondaryColor == null ? glyph(icon.solid, color) : Stack(children: [glyph(icon.solidAccent, secondaryColor!), glyph(icon.solid, color)]),
       DafynVariant.color => Stack(children: [glyph(icon.solidAccent, const Color(0xFFFFFFFF)), glyph(icon.solid, icon.shade), glyph(icon.colorFeature, icon.main)]),
+      DafynVariant.tonal => Stack(children: [glyph(icon.tonal, color.withValues(alpha: color.a * 0%s)), glyph(icon.tonalDetail, color)]),
       DafynVariant.duo => Stack(children: [glyph(icon.duo, secondaryColor ?? color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
     };
     final hidden = ExcludeSemantics(child: drawn);
@@ -283,7 +310,7 @@ class DafynIcon extends StatelessWidget {
 
 /// One icon's glyphs and colours. Use the constants on [DafynIcons].
 class DafynIconData {
-  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent, this.colorFeature, this.main, this.light, this.shade);
+  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent, this.colorFeature, this.tonal, this.tonalDetail, this.main, this.light, this.shade);
 
   final IconData line;
   final IconData solid;
@@ -297,6 +324,10 @@ class DafynIconData {
   /// The solid's cut-outs alone, for a second colour. Empty when it has none.
   final IconData solidAccent;
 
+  /// The tonal style's shape, drawn at 35%%, and its details, at full strength on top.
+  final IconData tonal;
+  final IconData tonalDetail;
+
   /// The colour style's front piece, drawn in [main] on top. Empty for an icon in one piece.
   final IconData colorFeature;
 
@@ -306,7 +337,7 @@ class DafynIconData {
   final Color light;
   final Color shade;
 }
-""" % DUO_OPACITY
+""" % (TONAL_OPACITY, DUO_OPACITY)
 
 
 def main() -> int:
@@ -317,14 +348,15 @@ def main() -> int:
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
 
-    families = {"line": "DafynLine", "solid": "DafynSolid", "duo": "DafynDuo", "line_accent": "DafynLineAccent", "solid_accent": "DafynSolidAccent", "color_feature": "DafynColorFeature"}
+    families = {"line": "DafynLine", "solid": "DafynSolid", "duo": "DafynDuo", "line_accent": "DafynLineAccent", "solid_accent": "DafynSolidAccent", "color_feature": "DafynColorFeature", "tonal": "DafynTonal", "tonal_detail": "DafynTonalDetail"}
     glyphs = {style: [] for style in families}
     dart = []
     for index, icon in enumerate(icons):
         styles = flatten(icon)
         res = icon["name"].replace("-", "_")
         for style, paths in flat_styles(styles):
-            (android / f"dafyn_{res}_{style}.xml").write_text(drawable(paths, style == "duo"))
+            (android / f"dafyn_{res}_{style}.xml").write_text(
+                drawable(paths, style in ("duo", "tonal"), opacity=TONAL_OPACITY if style == "tonal" else DUO_OPACITY))
         main, light = PALETTE[icon["hue"]]
         # The colour style: white cut-outs, the solid, and its front piece in the main shade on top;
         # an icon in pieces has the rest in the light shade (see PALETTE in dafyn.py).

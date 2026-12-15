@@ -1,4 +1,4 @@
-export type DafynVariant = 'line' | 'solid' | 'duo' | 'color';
+export type DafynVariant = 'line' | 'solid' | 'duo' | 'color' | 'tonal';
 export type DafynDrawings = Record<DafynVariant, string>;
 
 export declare function toSvg(

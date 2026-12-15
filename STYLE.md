@@ -11,14 +11,15 @@ Every Dafyn icon is drawn by hand to these rules. They are what make 1,000 icons
 - Coordinates on a 0.25 grid where possible (`3.5`, `12.25`), and at most 2 decimals.
 - Details are few and bold: at most 3–4 inner details per icon. If it needs more to read, simplify the subject.
 
-## The three styles
+## The five styles
 
-Every icon has three styles, built from one drawing:
+Every icon has five styles, built from one drawing:
 
 | Style | What you see | Built from |
 | --- | --- | --- |
 | **line** | the outline drawing, 1.5px | `lines`, grown by `lineGrow`; or the team's drawing (`teamLine`) |
 | **solid** | the silhouette filled, with inner details cut out of it | `body` filled, minus `cuts`, plus `over` and `overFill` ; or the design team's drawing from `redesign/solid/`, which wins |
+| **tonal** | the shape at 35%, its details full, one colour | the solid's shapes: `body`, `cuts` and the colour style's front pieces; or the team's drawing (`tonal`) |
 | **duo** (two-tone) | a soft fill (18% of the colour) under the line drawing | `body` at 18%, then `lines` |
 
 ### The line style: the design team's rules
@@ -28,6 +29,14 @@ The design team draws lines by hand too (`redesign/line/`, see its README); thos
 - **1.5 line**, round ends and joins.
 - **Full size:** the drawing with its 1.5 line reaches **19.75** on its long side (the team's bug is 19, receipt 19.8, earth 20) and sits in the middle. Icons drawn smaller on purpose, like an arrow or close, grow by the same amount and stay lighter.
 - `npm run solidify` writes each icon's `lineGrow` and the build draws from it; never edit it by hand. The two-tone style uses the same line, and its soft fill grows with it.
+
+### The tonal style
+
+The design team's tonal icons (`redesign/tonal/`) are one colour in two strengths: the shape at **35%**, its details at **full** strength.
+
+- Details are the solid's cut-outs (drawn at the width they were cut, inside the shape) and the colour style's front pieces. Lines and shapes outside the body (a bell's clapper, a headphone band) belong to the shape.
+- An icon with no details is full, like the solid (a heart, a star).
+- Like the line, solid and two-tone styles, it takes the text colour.
 
 ### The colour style: depth
 

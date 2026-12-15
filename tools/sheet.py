@@ -32,7 +32,7 @@ def sheet(category: str, icons: list[dict]) -> str:
         y = 56 + (index // COLUMNS) * CELL_H
         parts.append(f'<rect x="{x}" y="{y}" width="{CELL_W - 10}" height="{CELL_H - 10}" rx="12" fill="#ffffff"/>')
         parts.append(f'<text x="{x + 10}" y="{y + 18}" font-family="sans-serif" font-size="12" fill="{MUTED}">{icon["name"]}</text>')
-        for column, style in enumerate(("line", "solid", "duo", "color")):
+        for column, style in enumerate(("line", "solid", "duo", "color", "tonal")):
             mask = f"m{index}{style}"
             big = svg(icon, style, 44, mask + "b", f' x="{x + 12 + column * 52}" y="{y + 28}" color="{INK}"')
             small = svg(icon, style, 24, mask + "s", f' x="{x + 226}" y="{y + 26 + column * 26}" color="{INK}"')

@@ -32,3 +32,9 @@ flutter:
     - family: DafynColorFeature
       fonts:
         - asset: fonts/DafynColorFeature.ttf
+    - family: DafynTonal
+      fonts:
+        - asset: fonts/DafynTonal.ttf
+    - family: DafynTonalDetail
+      fonts:
+        - asset: fonts/DafynTonalDetail.ttf

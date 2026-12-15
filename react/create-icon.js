@@ -5,7 +5,7 @@ const escape = (text) =>
 
 /**
  * Makes a Dafyn icon component from its three drawings. `variant` picks the style:
- * 'line' (default), 'solid', 'duo' or 'color'. All but 'color' take the text colour (currentColor).
+ * 'line' (default), 'solid', 'duo', 'color' or 'tonal'. All but 'color' take the text colour (currentColor).
  */
 export default function createIcon(displayName, drawings) {
     function Icon({ variant = 'line', size = 24, title, ...props }) {

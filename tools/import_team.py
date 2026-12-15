@@ -6,7 +6,8 @@ of drawing them from `body` and `cuts`; `solidBack` is the same shape with its h
 second colour behind the cut-outs. A line file's paths become `teamLine`, drawn 1.5 wide for the
 line and two-tone styles instead of `lines`; `teamLineBack` is its closed shapes filled, the
 two-tone's soft fill. Files may be named like the icon (feather.svg) or with the team's prefix and
-suffix (jigg-feather-solid.svg, jigg-bug-outline.svg).
+suffix (jigg-feather-solid.svg, jigg-bug-outline.svg). A tonal file (redesign/tonal/) becomes `tonal`,
+used as it is, its opacities included.
 
     uv run --with skia-pathops==0.9.2 --with fonttools==4.69.1 python tools/import_team.py
 """
@@ -25,11 +26,12 @@ from dafyn import ROOT, SOURCES  # noqa: E402
 
 FOLDER = ROOT / "redesign" / "solid"
 LINE_FOLDER = ROOT / "redesign" / "line"
+TONAL_FOLDER = ROOT / "redesign" / "tonal"
 NS = "{http://www.w3.org/2000/svg}"
 
 
 def icon_name(path: Path) -> str:
-    return re.sub(r"(-solid|-fill(ed)?|-outline|-line)$", "", re.sub(r"^jigg-", "", path.stem.lower()))
+    return re.sub(r"(-solid|-fill(ed)?|-outline|-line|-tonal)$", "", re.sub(r"^jigg-", "", path.stem.lower()))
 
 
 def elements(path: Path) -> list[str]:
@@ -39,7 +41,7 @@ def elements(path: Path) -> list[str]:
         tag = node.tag.replace(NS, "")
         if tag not in ("path", "rect", "circle", "ellipse", "polygon"):
             continue
-        keep = {k: v for k, v in node.attrib.items() if k in ("d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "points", "fill-rule", "transform", "stroke-width")}
+        keep = {k: v for k, v in node.attrib.items() if k in ("d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "points", "fill-rule", "transform", "stroke-width", "fill-opacity")}
         out.append(f"<{tag} " + " ".join(f"{k}='{v}'" for k, v in keep.items()) + "/>")
     return out
 
@@ -64,7 +66,7 @@ def team_names(folder: Path) -> set[str]:
 
 def main() -> int:
     missing = 0
-    for folder, layer in ((FOLDER, "solid"), (LINE_FOLDER, "teamLine")):
+    for folder, layer in ((FOLDER, "solid"), (LINE_FOLDER, "teamLine"), (TONAL_FOLDER, "tonal")):
         files = {icon_name(p): p for p in sorted(folder.glob("*.svg"))}
         found = set()
         for source in sorted(SOURCES.glob("*.json")):
@@ -76,7 +78,8 @@ def main() -> int:
                     continue
                 shapes = elements(path)
                 icon[layer] = shapes
-                icon[layer + "Back"] = back(shapes)
+                if layer != "tonal":  # a tonal drawing has its own light shape
+                    icon[layer + "Back"] = back(shapes)
                 found.add(icon["name"])
                 changed = True
             if changed:

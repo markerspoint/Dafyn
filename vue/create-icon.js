@@ -7,7 +7,7 @@ let counter = 0;
 
 /**
  * Makes a Dafyn icon component for Vue 3 from its three drawings. Props: variant
- * ('line', 'solid', 'duo' or 'color'), size (24 by default) and title (names it for screen readers).
+ * ('line', 'solid', 'duo', 'color' or 'tonal'), size (24 by default) and title (names it for screen readers).
  */
 export default function createIcon(name, drawings) {
     return Vue.defineComponent({
