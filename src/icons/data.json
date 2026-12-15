@@ -1023,6 +1023,98 @@
       "overFill": [
         "<path d='M12 7a5 5 0 1 1-5 5h.75A4.25 4.25 0 1 0 12 7.75z' fill='currentColor'/>"
       ]
+    },
+    {
+      "name": "usage-low",
+      "tags": [
+        "low usage",
+        "quota",
+        "meter",
+        "plenty left"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.5'/>",
+        "<path d='M12 7a5 5 0 0 1 5 5h-.75A4.25 4.25 0 0 0 12 7.75z' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.75a6.25 6.25 0 1 1 0 12.5a6.25 6.25 0 1 1 0-12.5zM12 8.75a3.25 3.25 0 1 0 0 6.5a3.25 3.25 0 1 0 0-6.5z' fill='black' fill-rule='evenodd'/>"
+      ],
+      "overFill": [
+        "<path d='M12 7a5 5 0 0 1 5 5h-.75A4.25 4.25 0 0 0 12 7.75z' fill='currentColor'/>"
+      ]
+    },
+    {
+      "name": "usage-half",
+      "tags": [
+        "half used",
+        "quota",
+        "meter",
+        "50 percent"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.5'/>",
+        "<path d='M12 7a5 5 0 0 1 0 10v-.75a4.25 4.25 0 0 0 0-8.5z' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.75a6.25 6.25 0 1 1 0 12.5a6.25 6.25 0 1 1 0-12.5zM12 8.75a3.25 3.25 0 1 0 0 6.5a3.25 3.25 0 1 0 0-6.5z' fill='black' fill-rule='evenodd'/>"
+      ],
+      "overFill": [
+        "<path d='M12 7a5 5 0 0 1 0 10v-.75a4.25 4.25 0 0 0 0-8.5z' fill='currentColor'/>"
+      ]
+    },
+    {
+      "name": "usage-full",
+      "tags": [
+        "limit reached",
+        "quota full",
+        "meter",
+        "maxed out"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.5'/>",
+        "<path d='M12 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10zM12 7.75a4.25 4.25 0 1 0 0 8.5a4.25 4.25 0 1 0 0-8.5z' fill='currentColor' fill-rule='evenodd'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.75a6.25 6.25 0 1 1 0 12.5a6.25 6.25 0 1 1 0-12.5zM12 8.75a3.25 3.25 0 1 0 0 6.5a3.25 3.25 0 1 0 0-6.5z' fill='black' fill-rule='evenodd'/>"
+      ],
+      "overFill": [
+        "<path d='M12 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10zM12 7.75a4.25 4.25 0 1 0 0 8.5a4.25 4.25 0 1 0 0-8.5z' fill='currentColor' fill-rule='evenodd'/>"
+      ]
+    },
+    {
+      "name": "usage-bars",
+      "tags": [
+        "usage meters",
+        "quota",
+        "limits",
+        "resources",
+        "plan"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='17' height='6.5' rx='3.25'/>",
+        "<rect x='3.5' y='14' width='17' height='6.5' rx='3.25'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='17' height='6.5' rx='3.25'/>",
+        "<rect x='3.5' y='14' width='17' height='6.5' rx='3.25'/>",
+        "<path d='M7 6.75h5M7 17.25h10'/>"
+      ],
+      "cuts": [
+        "<rect x='5.25' y='5.25' width='13.5' height='3' rx='1.5' fill='black'/>",
+        "<rect x='5.25' y='15.75' width='13.5' height='3' rx='1.5' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M7 6.75h5M7 17.25h10'/>"
+      ]
     }
   ]
 }

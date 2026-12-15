@@ -5009,6 +5009,51 @@
     ]
   },
   {
+    "name": "usage-low",
+    "component": "UsageLowIcon",
+    "category": "data",
+    "tags": [
+      "low usage",
+      "quota",
+      "meter",
+      "plenty left"
+    ]
+  },
+  {
+    "name": "usage-half",
+    "component": "UsageHalfIcon",
+    "category": "data",
+    "tags": [
+      "half used",
+      "quota",
+      "meter",
+      "50 percent"
+    ]
+  },
+  {
+    "name": "usage-full",
+    "component": "UsageFullIcon",
+    "category": "data",
+    "tags": [
+      "limit reached",
+      "quota full",
+      "meter",
+      "maxed out"
+    ]
+  },
+  {
+    "name": "usage-bars",
+    "component": "UsageBarsIcon",
+    "category": "data",
+    "tags": [
+      "usage meters",
+      "quota",
+      "limits",
+      "resources",
+      "plan"
+    ]
+  },
+  {
     "name": "code",
     "component": "CodeIcon",
     "category": "development",
