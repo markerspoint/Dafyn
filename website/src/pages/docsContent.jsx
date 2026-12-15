@@ -79,6 +79,42 @@ function agentPrompt(fw) {
 Docs: https://dafyn.markiandelacruz.com/docs/${fw}/getting-started`;
 }
 
+/** Where each AI coding tool reads project rules from. */
+const AGENT_FILES = [
+  ['Claude Code', 'CLAUDE.md', 'Read at the start of every session. A skill (below) is the lighter option.'],
+  ['Cursor', '.cursor/rules/dafyn.mdc', 'Needs the header shown below.'],
+  ['GitHub Copilot (VS Code, JetBrains)', '.github/copilot-instructions.md', 'Used by Copilot Chat and the coding agent.'],
+  ['Windsurf', '.windsurf/rules/dafyn.md', 'Set the activation to Always On in the rule settings.'],
+  ['OpenAI Codex', 'AGENTS.md', 'Also read by Jules, Amp, Zed and many others.'],
+  ['Gemini CLI', 'GEMINI.md', ''],
+  ['Cline', '.clinerules/dafyn.md', ''],
+];
+
+/** The same instructions as a skill file. */
+function agentSkill(fw) {
+  return `---
+name: dafyn-icons
+description: Add, find or replace icons in this ${FRAMEWORKS[fw].label} project with the Dafyn icon library. Use whenever a task involves an icon, an icon button, or swapping icons from another library.
+---
+
+# Dafyn icons
+
+${agentPrompt(fw)}
+
+## Finding an icon
+
+1. Search node_modules/dafyn/icons.json for the word you need in "name" and "tags", e.g. "invoice" or "settings".
+2. Pick the closest match. If none fits, say so and suggest the nearest one instead of inventing a name.
+3. Use the "component" field for the component name (React, Vue, Svelte) or "name" for the element and SVG files.
+
+## Checklist before you finish
+
+- Every icon used exists in icons.json.
+- Only the icons used are imported.
+- Icon-only buttons have an aria-label.
+- No other icon library was added.`;
+}
+
 /** Step-by-step setup, one entry per framework, for the Getting started page. */
 const SETUP = {
   react: {
@@ -298,9 +334,27 @@ export const PAGES = [
       <>
         <p className="lead">Building with Claude Code, Cursor, Copilot or another coding agent? Paste this prompt and it will use Dafyn the right way, for {FRAMEWORKS[fw].label}. Switch the framework in the menu to change it.</p>
         <H2 id="the-prompt">The prompt</H2>
-        <Code>{agentPrompt(fw)}</Code>
-        <H2 id="keep-it">Make it stick</H2>
-        <p>Paste the same text into your agent's rules file, so every session follows it: <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>.cursor/rules</code> or <code>.github/copilot-instructions.md</code>.</p>
+        <Code wrap>{agentPrompt(fw)}</Code>
+        <H2 id="ai-ides">Add it to your AI IDE</H2>
+        <p>Pasting the prompt works for one chat. To make every session follow it, save it as a rules file in your project. Each tool reads its own file:</p>
+        <Table
+          head={['Tool', 'File', 'Notes']}
+          rows={AGENT_FILES.map(([tool, file, note]) => [tool, <code key={file}>{file}</code>, note])}
+        />
+        <p>Steps for any of them:</p>
+        <ol>
+          <li>Create the file at the root of your project (make the folders if they do not exist).</li>
+          <li>Paste the prompt above into it. For Cursor, start with the header shown below.</li>
+          <li>Commit it, so your whole team and every new chat gets the same rules.</li>
+          <li>Start a new chat. Rules are read when a session starts.</li>
+        </ol>
+        <p>Cursor rules need a short header so they always apply:</p>
+        <Code>{`---\ndescription: Use the Dafyn icon library for icons\nalwaysApply: true\n---\n\n(paste the prompt here)`}</Code>
+        <H2 id="skill">As a skill</H2>
+        <p>A skill is better than a rules file when you only want the instructions loaded while the agent works on icons. Claude Code, Claude.ai and other tools that support Agent Skills read a <code>SKILL.md</code> file with a name and a description; the agent loads the rest when a task matches the description.</p>
+        <p>Save this as <code>.claude/skills/dafyn/SKILL.md</code> in your project, or <code>~/.claude/skills/dafyn/SKILL.md</code> to use it in every project:</p>
+        <Code wrap>{agentSkill(fw)}</Code>
+        <p>On Claude.ai, put the file in a folder named <code>dafyn</code>, zip the folder, and upload it under Settings, Capabilities, Skills. Then ask for icons as usual; you will see the agent load the Dafyn skill.</p>
         <H2 id="quick-asks">Quick asks</H2>
         <p>Once it knows Dafyn, short requests work:</p>
         <ul>

@@ -179,16 +179,19 @@ function PmMenu({ value, onChange }) {
   );
 }
 
-export function Code({ children }) {
+export function Code({ children, wrap = false }) {
   const copy = useCopy();
   const text = String(children).trim();
+  // The button sits outside the <pre>, so it stays put when long lines scroll sideways.
   return (
-    <pre className="code">
-      <code>{text}</code>
+    <div className="code-box">
+      <pre className={wrap ? 'code is-wrapped' : 'code'}>
+        <code>{text}</code>
+      </pre>
       <button className="copy code-copy" type="button" aria-label="Copy the code" onClick={() => copy(text, 'Code copied')}>
         <CopyIcon />
       </button>
-    </pre>
+    </div>
   );
 }
 

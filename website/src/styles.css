@@ -33,6 +33,8 @@
 * { box-sizing: border-box; }
 /* Always keep room for the scrollbar, so short and long pages line up (no sideways jump between them) */
 html { scrollbar-gutter: stable; }
+/* Thin, quiet scrollbars everywhere, with no arrow buttons */
+* { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--faint) 60%, transparent) transparent; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
 p a, li a, td a { text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; }
@@ -73,9 +75,11 @@ p code, li code, td code { font-size: .86em; background: var(--card); padding: 2
 @media (prefers-reduced-motion: reduce) { .pill:active, .copy:active { transform: none; } }
 
 /* Code and install tabs */
-pre.code { position: relative; margin: 0; padding: 14px 48px 14px 16px; background: var(--card); border-radius: 14px; overflow-x: auto; font-size: 13px; line-height: 1.65; }
+pre.code { margin: 0; padding: 14px 48px 14px 16px; background: var(--card); border-radius: 14px; overflow-x: auto; font-size: 13px; line-height: 1.65; }
+.code-box { position: relative; min-width: 0; }
+pre.code.is-wrapped { white-space: pre-wrap; overflow-wrap: anywhere; }
 .code-copy { position: absolute; top: 8px; right: 8px; background: var(--bg); opacity: 0; transition: opacity .2s; }
-pre.code:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
+.code-box:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 @media (hover: none) { .code-copy { opacity: 1; } }
 .pm { background: var(--card); border-radius: 14px; overflow: hidden; }
 .pm-tabs { display: flex; gap: 2px; padding: 4px 6px 0; overflow-x: auto; scrollbar-width: none; }
@@ -249,9 +253,9 @@ pre.code:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 .article h3 { margin: 24px 0 8px; font-size: 16px; font-weight: 600; }
 .article p, .article li { color: color-mix(in srgb, var(--ink) 82%, var(--bg)); }
 .article p { margin: 0 0 14px; max-width: 68ch; }
-.article ul { padding-left: 20px; margin: 0 0 14px; }
+.article ul, .article ol { padding-left: 20px; margin: 0 0 14px; }
 .article li { margin-bottom: 4px; }
-.article pre.code, .article .pm { margin: 10px 0 18px; }
+.article .code-box, .article .pm { margin: 10px 0 18px; }
 .lead { font-size: 17px; }
 table { width: 100%; border-collapse: collapse; margin: 6px 0 20px; font-size: 14px; }
 th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
