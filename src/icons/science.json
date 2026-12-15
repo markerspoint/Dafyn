@@ -27,7 +27,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "molecule",
@@ -58,7 +59,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "beaker",
@@ -89,7 +91,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "test-tubes",
@@ -118,7 +121,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "flask-round",
@@ -146,7 +150,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "microscope-lab",
@@ -173,7 +178,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "telescope",
@@ -202,7 +208,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "magnet",
@@ -226,7 +233,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "magnifier",
@@ -260,7 +268,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "dna-strand",
@@ -286,7 +295,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cell",
@@ -316,7 +326,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "virus-science",
@@ -348,7 +359,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bacteria-science",
@@ -382,7 +394,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "petri-dish",
@@ -414,7 +427,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "pipette",
@@ -441,7 +455,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "burner",
@@ -470,7 +485,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "scale-lab",
@@ -506,7 +522,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "thermometer-lab",
@@ -534,7 +551,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "radiation-science",
@@ -560,7 +578,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "nuclear",
@@ -586,7 +605,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lightning-science",
@@ -613,7 +633,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "circuit",
@@ -652,7 +673,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "battery-science",
@@ -681,7 +703,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bulb-science",
@@ -707,7 +730,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "prism",
@@ -731,7 +755,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lens",
@@ -755,7 +780,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rocket-science",
@@ -789,7 +815,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "satellite-science",
@@ -821,7 +848,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "orbit",
@@ -848,7 +876,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "planet-ring",
@@ -876,7 +905,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "black-hole",
@@ -912,7 +942,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "gravity",
@@ -939,7 +970,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "formula-science",
@@ -972,7 +1004,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "periodic-table",
@@ -998,7 +1031,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "element",
@@ -1028,7 +1062,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "fossil",
@@ -1055,7 +1090,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "dinosaur",
@@ -1079,7 +1115,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "volcano-science",
@@ -1110,7 +1147,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "seismograph",
@@ -1137,7 +1175,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "weather-station",
@@ -1171,7 +1210,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "wind-gauge",
@@ -1200,7 +1240,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rain-gauge",
@@ -1230,7 +1271,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "solar-system",
@@ -1266,7 +1308,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "astronaut",
@@ -1296,7 +1339,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "space-station",
@@ -1336,7 +1380,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lab-coat",
@@ -1360,7 +1405,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "goggles-lab",
@@ -1390,7 +1436,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "experiment",
@@ -1422,7 +1469,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hypothesis",
@@ -1454,7 +1502,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "data-science",
@@ -1484,7 +1533,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     }
   ]
 }

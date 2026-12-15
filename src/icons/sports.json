@@ -25,7 +25,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "soccer-ball",
@@ -56,7 +57,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "basketball",
@@ -79,7 +81,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "baseball",
@@ -102,7 +105,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tennis",
@@ -130,7 +134,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "badminton",
@@ -156,7 +161,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "volleyball",
@@ -183,7 +189,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rugby",
@@ -209,7 +216,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "golf",
@@ -238,7 +246,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hockey",
@@ -264,7 +273,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bowling",
@@ -299,7 +309,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "boxing",
@@ -326,7 +337,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "karate",
@@ -349,7 +361,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "wrestling",
@@ -375,7 +388,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fencing",
@@ -401,7 +415,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "archery",
@@ -424,7 +439,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "darts",
@@ -458,7 +474,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "billiards",
@@ -492,7 +509,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ping-pong",
@@ -518,7 +536,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "pickleball",
@@ -547,7 +566,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "skateboard",
@@ -577,7 +597,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "surfboard",
@@ -603,7 +624,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ski",
@@ -631,7 +653,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "snowboard",
@@ -654,7 +677,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ice-skate",
@@ -682,7 +706,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "swimming",
@@ -707,7 +732,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "diving",
@@ -741,7 +767,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "rowing",
@@ -773,7 +800,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "sailing",
@@ -801,7 +829,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cycling",
@@ -830,7 +859,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "running",
@@ -854,7 +884,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "marathon",
@@ -880,7 +911,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hurdles",
@@ -908,7 +940,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "high-jump",
@@ -935,7 +968,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "weightlifting",
@@ -961,7 +995,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "dumbbell",
@@ -993,7 +1028,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "kettlebell",
@@ -1017,7 +1053,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "jump-rope",
@@ -1042,7 +1079,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "whistle",
@@ -1068,7 +1106,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "stopwatch-sport",
@@ -1100,7 +1139,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "scoreboard",
@@ -1134,7 +1174,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "stadium-sport",
@@ -1167,7 +1208,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "jersey",
@@ -1193,7 +1235,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "sneakers",
@@ -1216,7 +1259,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "trophy-cup",
@@ -1242,7 +1286,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "medal-gold",
@@ -1272,7 +1317,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "podium",
@@ -1295,7 +1341,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "referee",
@@ -1320,7 +1367,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "goal-net",
@@ -1350,7 +1398,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fitness-tracker",
@@ -1375,7 +1424,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

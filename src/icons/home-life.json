@@ -25,7 +25,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "tea",
@@ -58,7 +59,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cup",
@@ -84,7 +86,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "mug",
@@ -115,7 +118,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "food",
@@ -146,7 +150,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "utensils",
@@ -179,7 +184,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fork-knife",
@@ -208,7 +214,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "pizza",
@@ -239,7 +246,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "burger",
@@ -266,7 +274,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bread",
@@ -292,7 +301,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rice-bowl",
@@ -321,7 +331,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "noodles",
@@ -352,7 +363,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fish",
@@ -381,7 +393,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "chicken",
@@ -416,7 +429,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "egg",
@@ -442,7 +456,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "apple",
@@ -474,7 +489,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "banana",
@@ -505,7 +521,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "carrot",
@@ -533,7 +550,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ice-cream",
@@ -562,7 +580,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cake",
@@ -592,7 +611,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "candy",
@@ -620,7 +640,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "wine",
@@ -648,7 +669,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "beer",
@@ -677,7 +699,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "water-bottle",
@@ -706,7 +729,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lunchbox",
@@ -734,7 +758,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "sofa",
@@ -763,7 +788,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bed",
@@ -792,7 +818,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "chair",
@@ -821,7 +848,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "table-furniture",
@@ -845,7 +873,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lamp",
@@ -871,7 +900,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lightbulb",
@@ -899,7 +929,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fan",
@@ -930,7 +961,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "aircon",
@@ -964,7 +996,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fridge",
@@ -988,7 +1021,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "washing-machine",
@@ -1021,7 +1055,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "iron",
@@ -1052,7 +1087,8 @@
         "grow": 1.0,
         "gap": 1.5,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "broom",
@@ -1080,7 +1116,8 @@
         "grow": 1.0,
         "gap": 1.5,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bucket",
@@ -1108,7 +1145,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "soap",
@@ -1138,7 +1176,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "toothbrush",
@@ -1163,7 +1202,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "shower",
@@ -1188,7 +1228,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bathtub",
@@ -1221,7 +1262,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "toilet",
@@ -1245,7 +1287,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "plant-pot",
@@ -1277,7 +1320,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "clothes",
@@ -1300,7 +1344,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "shirt",
@@ -1323,7 +1368,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "shoe",
@@ -1348,7 +1394,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "glasses",
@@ -1381,7 +1428,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bag-hand",
@@ -1409,7 +1457,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "keys-home",
@@ -1440,7 +1489,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

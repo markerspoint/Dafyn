@@ -23,7 +23,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "moon",
@@ -42,7 +43,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cloud-sun",
@@ -74,7 +76,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cloud-moon",
@@ -101,7 +104,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cloudy",
@@ -128,7 +132,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rain",
@@ -152,7 +157,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "drizzle",
@@ -176,7 +182,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "storm",
@@ -203,7 +210,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lightning",
@@ -222,7 +230,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "snow",
@@ -254,7 +263,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "snowflake",
@@ -282,7 +292,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "wind",
@@ -313,7 +324,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tornado",
@@ -335,7 +347,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fog",
@@ -359,7 +372,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rainbow",
@@ -386,7 +400,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "umbrella",
@@ -410,7 +425,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "thermometer",
@@ -442,7 +458,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "thermometer-hot",
@@ -474,7 +491,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "thermometer-cold",
@@ -506,7 +524,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "droplet",
@@ -532,7 +551,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "drops",
@@ -560,7 +580,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "humidity",
@@ -591,7 +612,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "sunrise-sky",
@@ -616,7 +638,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "sunset-sky",
@@ -641,7 +664,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "star-night",
@@ -662,7 +686,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "stars",
@@ -683,7 +708,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "leaf",
@@ -710,7 +736,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "leaves",
@@ -740,7 +767,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "flower",
@@ -773,7 +801,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "plant",
@@ -801,7 +830,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "sprout",
@@ -829,7 +859,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cactus",
@@ -855,7 +886,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "palm",
@@ -887,7 +919,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "pine",
@@ -911,7 +944,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "mushroom",
@@ -943,7 +977,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "seed",
@@ -969,7 +1004,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fire",
@@ -997,7 +1033,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "flame",
@@ -1020,7 +1057,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "water",
@@ -1044,7 +1082,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "wave",
@@ -1063,7 +1102,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "volcano",
@@ -1091,7 +1131,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "earthquake",
@@ -1119,7 +1160,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "flood",
@@ -1143,7 +1185,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "typhoon",
@@ -1174,7 +1217,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "air",
@@ -1201,7 +1245,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "recycle",
@@ -1228,7 +1273,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "eco",
@@ -1257,7 +1303,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "globe-leaf",
@@ -1288,7 +1335,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "solar-panel",
@@ -1316,7 +1364,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "wind-turbine",
@@ -1346,7 +1395,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

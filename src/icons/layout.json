@@ -24,7 +24,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "layout-columns",
@@ -47,7 +48,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-rows",
@@ -70,7 +72,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-sidebar-left",
@@ -93,7 +96,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-sidebar-right",
@@ -116,7 +120,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-header",
@@ -139,7 +144,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-footer",
@@ -162,7 +168,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-split",
@@ -183,7 +190,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-masonry",
@@ -208,7 +216,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "layout-cards",
@@ -238,7 +247,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "app-window",
@@ -272,7 +282,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "window-plus",
@@ -300,7 +311,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "window-close",
@@ -328,7 +340,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "window-maximize",
@@ -356,7 +369,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "window-minimize",
@@ -384,7 +398,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "browser",
@@ -414,7 +429,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "tab",
@@ -440,7 +456,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tabs",
@@ -468,7 +485,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "modal",
@@ -500,7 +518,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "drawer",
@@ -528,7 +547,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "toast",
@@ -557,7 +577,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tooltip",
@@ -583,7 +604,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "dropdown",
@@ -614,7 +636,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "accordion",
@@ -648,7 +671,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "carousel",
@@ -672,7 +696,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "pagination",
@@ -696,7 +721,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "breadcrumb",
@@ -717,7 +743,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "stepper",
@@ -752,7 +779,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "progress",
@@ -783,7 +811,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "loader",
@@ -816,7 +845,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "skeleton",
@@ -842,7 +872,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "badge-ui",
@@ -869,7 +900,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "filter-chip",
@@ -898,7 +930,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "avatar",
@@ -927,7 +960,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "slider",
@@ -951,7 +985,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "checkbox",
@@ -977,7 +1012,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "radio-button",
@@ -1003,7 +1039,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "switch",
@@ -1029,7 +1066,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "input",
@@ -1055,7 +1093,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "textarea",
@@ -1084,7 +1123,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "select-box",
@@ -1113,7 +1153,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "date-input",
@@ -1145,7 +1186,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "button",
@@ -1171,7 +1213,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "button-group",
@@ -1194,7 +1237,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "component",
@@ -1219,7 +1263,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "frame-select",
@@ -1248,7 +1293,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "align-top",
@@ -1274,7 +1320,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "align-bottom",
@@ -1300,7 +1347,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "distribute-horizontal",
@@ -1324,7 +1372,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "distribute-vertical",
@@ -1348,7 +1397,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     }
   ]
 }

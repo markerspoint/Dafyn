@@ -35,7 +35,9 @@ TOLERANCE = 0.15  # rounding to 2 decimals moves edges a little
 
 
 def ink(icon: dict) -> tuple[float, float, float, float]:
-    return tuple(v / mobile.SCALE for v in mobile.flatten(icon)["line"][0].bounds)
+    # The source drawing with the 2px line it is drawn with, not the line style's grown 1.5 one.
+    line = mobile.union([mobile.outline(e, False, True) for e in icon["lines"]])
+    return tuple(v / mobile.SCALE for v in line.bounds)
 
 
 def limit(icon: dict, box: tuple[float, float, float, float]) -> float:

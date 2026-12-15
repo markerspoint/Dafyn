@@ -33,7 +33,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "luggage",
@@ -70,7 +71,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "passport",
@@ -102,7 +104,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "boarding-pass",
@@ -133,7 +136,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ticket-travel",
@@ -162,7 +166,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "airport",
@@ -197,7 +202,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "departure",
@@ -223,7 +229,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "arrival",
@@ -249,7 +256,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "seat",
@@ -279,7 +287,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hotel-bed",
@@ -312,7 +321,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "key-card",
@@ -344,7 +354,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "reception",
@@ -378,7 +389,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "map-travel",
@@ -402,7 +414,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "compass-travel",
@@ -433,7 +446,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "camera-travel",
@@ -462,7 +476,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "binoculars",
@@ -500,7 +515,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tent-camping",
@@ -523,7 +539,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "campfire",
@@ -554,7 +571,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "backpacking",
@@ -587,7 +605,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hiking",
@@ -616,7 +635,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "mountain-travel",
@@ -641,7 +661,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "beach-umbrella",
@@ -669,7 +690,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "sunglasses",
@@ -702,7 +724,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "swimsuit",
@@ -725,7 +748,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "palm-beach",
@@ -755,7 +779,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cruise",
@@ -786,7 +811,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "train-travel",
@@ -820,7 +846,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bus-stop",
@@ -855,7 +882,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "taxi-stand",
@@ -892,7 +920,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "car-rental",
@@ -928,7 +957,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "road-trip",
@@ -961,7 +991,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fuel-stop",
@@ -987,7 +1018,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rest-area",
@@ -1013,7 +1045,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "souvenir",
@@ -1042,7 +1075,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "postcard-travel",
@@ -1074,7 +1108,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "globe-travel",
@@ -1104,7 +1139,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "flag-travel",
@@ -1128,7 +1164,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "landmark-tower",
@@ -1162,7 +1199,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "pyramid",
@@ -1191,7 +1229,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "statue",
@@ -1222,7 +1261,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "temple-travel",
@@ -1249,7 +1289,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "visa",
@@ -1281,7 +1322,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "currency-exchange",
@@ -1311,7 +1353,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "travel-insurance",
@@ -1340,7 +1383,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "itinerary",
@@ -1376,7 +1420,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "check-in",
@@ -1408,7 +1453,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "check-out",
@@ -1439,7 +1485,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "lost-luggage",
@@ -1473,7 +1520,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "duty-free",
@@ -1510,7 +1558,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "wifi-travel",
@@ -1539,7 +1588,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

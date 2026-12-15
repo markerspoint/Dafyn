@@ -30,7 +30,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "rack",
@@ -59,7 +60,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "pallet-jack",
@@ -96,7 +98,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "forklift-logistics",
@@ -135,7 +138,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "conveyor",
@@ -172,7 +176,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "loading-dock",
@@ -202,7 +207,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "dock-door",
@@ -233,7 +239,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "shipping-container",
@@ -261,7 +268,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cargo-ship",
@@ -291,7 +299,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cargo-plane",
@@ -322,7 +331,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "freight-truck",
@@ -359,7 +369,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "delivery-van",
@@ -395,7 +406,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "courier",
@@ -423,7 +435,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "parcel",
@@ -448,7 +461,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "box-open",
@@ -478,7 +492,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "box-closed",
@@ -506,7 +521,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "box-fragile",
@@ -535,7 +551,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "box-stack",
@@ -561,7 +578,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tape-box",
@@ -589,7 +607,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "label-shipping",
@@ -618,7 +637,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "barcode-label",
@@ -647,7 +667,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "scanner-hand",
@@ -678,7 +699,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tracking",
@@ -712,7 +734,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "route-delivery",
@@ -741,7 +764,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "address",
@@ -767,7 +791,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "signature-delivery",
@@ -796,7 +821,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "proof-of-delivery",
@@ -824,7 +850,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "returns",
@@ -852,7 +879,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "exchange-item",
@@ -882,7 +910,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "customs",
@@ -912,7 +941,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "border-check",
@@ -938,7 +968,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "weight-cargo",
@@ -969,7 +1000,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "dimensions",
@@ -997,7 +1029,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "inventory-check",
@@ -1031,7 +1064,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "stock-level",
@@ -1061,7 +1095,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "reorder",
@@ -1089,7 +1124,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "supplier-truck",
@@ -1126,7 +1162,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "distribution",
@@ -1159,7 +1196,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hub",
@@ -1194,7 +1232,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "fleet",
@@ -1229,7 +1268,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "driver-route",
@@ -1270,7 +1310,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "gps-tracker",
@@ -1301,7 +1342,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "eta",
@@ -1334,7 +1376,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "on-time",
@@ -1366,7 +1409,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "delayed",
@@ -1400,7 +1444,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "cold-chain",
@@ -1426,7 +1471,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "hazmat",
@@ -1452,7 +1498,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "bill-of-lading",
@@ -1486,7 +1533,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "manifest",
@@ -1521,7 +1569,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "dispatch-center",
@@ -1549,7 +1598,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

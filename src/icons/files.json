@@ -22,7 +22,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-text",
@@ -50,7 +51,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-plus",
@@ -78,7 +80,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-minus",
@@ -106,7 +109,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-check",
@@ -134,7 +138,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-x",
@@ -162,7 +167,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-search",
@@ -193,7 +199,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-lock",
@@ -224,7 +231,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-pdf",
@@ -252,7 +260,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-image",
@@ -283,7 +292,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-video",
@@ -311,7 +321,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-audio",
@@ -342,7 +353,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-code",
@@ -370,7 +382,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-zip",
@@ -401,7 +414,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-spreadsheet",
@@ -432,7 +446,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "file-chart",
@@ -460,7 +475,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "files",
@@ -489,7 +505,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder",
@@ -508,7 +525,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder-open",
@@ -536,7 +554,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder-plus",
@@ -562,7 +581,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder-minus",
@@ -588,7 +608,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder-lock",
@@ -617,7 +638,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder-upload",
@@ -643,7 +665,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folder-download",
@@ -669,7 +692,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "folders",
@@ -693,7 +717,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "note",
@@ -721,7 +746,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "notes",
@@ -753,7 +779,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "notebook",
@@ -786,7 +813,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "book",
@@ -814,7 +842,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "book-open",
@@ -837,7 +866,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "books",
@@ -866,7 +896,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "newspaper",
@@ -897,7 +928,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "receipt",
@@ -923,7 +955,16 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "teamLine": [
+        "<path d='M4.75 5.25A2.5 2.5 0 0 1 7.25 2.75L16.75 2.75A2.5 2.5 0 0 1 19.25 5.25L19.25 19.87A0.6 0.6 0 0 1 18.24 20.31L17.24 19.38A0.6 0.6 0 0 0 16.42 19.38L14.83 20.87A0.6 0.6 0 0 1 14.01 20.87L12.41 19.38A0.6 0.6 0 0 0 11.59 19.38L9.99 20.87A0.6 0.6 0 0 1 9.17 20.87L7.58 19.38A0.6 0.6 0 0 0 6.76 19.38L5.76 20.31A0.6 0.6 0 0 1 4.75 19.87Z'/>",
+        "<path d='M8.5 7.25L15.5 7.25'/>",
+        "<path d='M8.5 10.75L15.5 10.75'/>",
+        "<path d='M8.5 14.25L12.25 14.25'/>"
+      ],
+      "teamLineBack": [
+        "<path d='M4.75 5.25C4.75 3.87 5.87 2.75 7.25 2.75H16.75C18.13 2.75 19.25 3.87 19.25 5.25V19.87C19.25 20.11 19.11 20.33 18.89 20.42C18.67 20.52 18.41 20.47 18.24 20.31L17.24 19.38C17.01 19.16 16.65 19.16 16.42 19.38L14.83 20.87C14.6 21.09 14.24 21.09 14.01 20.87L12.41 19.38C12.18 19.16 11.82 19.16 11.59 19.38L9.99 20.87C9.76 21.09 9.4 21.09 9.17 20.87L7.58 19.38C7.35 19.16 6.99 19.16 6.76 19.38L5.76 20.31C5.59 20.47 5.33 20.52 5.11 20.42C4.89 20.33 4.75 20.11 4.75 19.87Z'/>"
+      ]
     },
     {
       "name": "invoice",
@@ -951,7 +992,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "contract",
@@ -982,7 +1024,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "certificate",
@@ -1013,7 +1056,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "id-card",
@@ -1045,7 +1089,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "badge",
@@ -1079,7 +1124,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ticket",
@@ -1105,7 +1151,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tag",
@@ -1131,7 +1178,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tags",
@@ -1161,7 +1209,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "label",
@@ -1190,7 +1239,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "stamp",
@@ -1218,7 +1268,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "signature",
@@ -1243,7 +1294,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "scroll",
@@ -1274,7 +1326,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "page-break",
@@ -1300,7 +1353,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "document-stack",
@@ -1331,7 +1385,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "clipboard-list",
@@ -1368,7 +1423,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "clipboard-text",
@@ -1399,7 +1455,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "form",
@@ -1431,7 +1488,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

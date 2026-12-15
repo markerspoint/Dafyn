@@ -343,7 +343,7 @@ export const PAGES = [
         </p>
         <IconRow data={data} name="home" />
         <h3 id="one-set-of-rules">One set of rules</h3>
-        <p>Every icon is drawn to the same rules: a 24px grid, a 2px round line, chunky shapes that fill the frame and soft, rounded corners. That is why any two Dafyn icons sit well together.</p>
+        <p>Every icon is drawn to the same rules: a 24px grid, a 1.5px round line, chunky shapes that fill the frame and soft, rounded corners. That is why any two Dafyn icons sit well together.</p>
         <H2 id="code-optimization">Code optimization</H2>
         <p>Each icon is its own small module, about 1 kB. Bundlers only include the icons you import, so a page downloads just the icons it shows.</p>
         <H2 id="accessibility">Accessibility</H2>
@@ -607,7 +607,7 @@ export const PAGES = [
         <H2 id="with-css">With CSS</H2>
         <p>CSS width and height win over the size attribute, so utility classes like <code>size-5</code> or <code>w-8 h-8</code> work too.</p>
         <H2 id="good-sizes">Good sizes</H2>
-        <p>The 2px line looks best at 20, 24, 32 and 48px. Below 16px, details start to blur.</p>
+        <p>The 1.5px line looks best at 20, 24, 32 and 48px. Below 16px, details start to blur.</p>
       </>
     ),
   },
@@ -846,7 +846,7 @@ export const PAGES = [
         <p className="lead">Every Dafyn icon follows the same rules, so the set reads as one.</p>
         <ul>
           <li>A 24px grid, drawn inside 2 to 22.</li>
-          <li>A 2px line with round ends and corners.</li>
+          <li>A 1.5px line with round ends and corners.</li>
           <li>Chunky shapes that fill the frame, never small shapes floating in the middle.</li>
           <li>Soft corners: rounded squares over circles where a container is needed.</li>
           <li>At most three or four details inside an icon.</li>

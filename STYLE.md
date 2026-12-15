@@ -5,7 +5,7 @@ Every Dafyn icon is drawn by hand to these rules. They are what make 1,000 icons
 ## The grid
 
 - Canvas: `viewBox="0 0 24 24"`. Keep all drawing inside **2–22** on both axes (the 2px margin is the padding).
-- Line: **2px**, round ends, round joins (`stroke-linecap="round" stroke-linejoin="round"`). Never thinner, never thicker, except cut-outs in the solid style, which may be 1.4–2.4.
+- Line: **1.5px** in the line and two-tone styles, the design team's line, with round ends and round joins (`stroke-linecap="round" stroke-linejoin="round"`). Sources are still drawn and measured with a **2px** line, as below: the build draws them 1.5 wide and grows them to the team's size (see "The line style").
 - Shapes are **soft and friendly, never clunky**, and every icon has the same optical size. Measured on the line style with its 2px line, a squarish solid shape (a box, a phone, a calendar) is at most **17.5** across; anything else is at most **19** on its long side; and the drawing sits in the middle of the frame. Light glyphs like close or an arrow may be smaller. `tools/fit.py` resizes and centres icons to this rule, and CI checks it.
 - Corners are **soft**: rectangles get `rx` 2.5–5.5 (the bigger the shape, the rounder), never sharp corners. Prefer squircles (a rounded square with `rx` ≈ 5) over circles where a container is needed.
 - Coordinates on a 0.25 grid where possible (`3.5`, `12.25`), and at most 2 decimals.
@@ -17,9 +17,17 @@ Every icon has three styles, built from one drawing:
 
 | Style | What you see | Built from |
 | --- | --- | --- |
-| **line** | the outline drawing, 2px | `lines` |
+| **line** | the outline drawing, 1.5px | `lines`, grown by `lineGrow`; or the team's drawing (`teamLine`) |
 | **solid** | the silhouette filled, with inner details cut out of it | `body` filled, minus `cuts`, plus `over` and `overFill` ; or the design team's drawing from `redesign/solid/`, which wins |
 | **duo** (two-tone) | a soft fill (18% of the colour) under the line drawing | `body` at 18%, then `lines` |
+
+### The line style: the design team's rules
+
+The design team draws lines by hand too (`redesign/line/`, see its README); those drawings are used as they are. Every other icon follows their measurable rules:
+
+- **1.5 line**, round ends and joins.
+- **Full size:** the drawing with its 1.5 line reaches **19.75** on its long side (the team's bug is 19, receipt 19.8, earth 20) and sits in the middle. Icons drawn smaller on purpose, like an arrow or close, grow by the same amount and stay lighter.
+- `npm run solidify` writes each icon's `lineGrow` and the build draws from it; never edit it by hand. The two-tone style uses the same line, and its soft fill grows with it.
 
 ### The solid style: the design team's rules
 

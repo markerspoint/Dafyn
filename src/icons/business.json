@@ -34,7 +34,8 @@
       ],
       "solidBack": [
         "<path d='M5.5 6.75H18.5C19.43 6.75 20.32 7.12 20.98 7.77C21.63 8.43 22 9.32 22 10.25V12.5C22 12.9 21.85 13.28 21.56 13.56C21.28 13.85 20.9 14 20.5 14H12.75V13.25C12.75 12.84 12.41 12.5 12 12.5C11.59 12.5 11.25 12.84 11.25 13.25V14H3.5C3.1 14 2.72 13.85 2.44 13.56C2.15 13.28 2 12.9 2 12.5V10.25C2 9.32 2.37 8.43 3.02 7.77C3.68 7.12 4.57 6.75 5.5 6.75ZM11.25 15V15.75C11.25 16.16 11.59 16.5 12 16.5C12.41 16.5 12.75 16.16 12.75 15.75V15H20.5C21.04 15 21.57 14.83 22 14.5V17.5C22 18.43 21.63 19.32 20.98 19.98C20.32 20.63 19.43 21 18.5 21H5.5C4.57 21 3.68 20.63 3.02 19.98C2.37 19.32 2 18.43 2 17.5V14.5C2.43 14.83 2.96 15 3.5 15ZM16.25 5.75H14.75C14.75 5.42 14.62 5.1 14.39 4.86C14.15 4.63 13.83 4.5 13.5 4.5H10.5C10.17 4.5 9.85 4.63 9.61 4.86C9.38 5.1 9.25 5.42 9.25 5.75H7.75C7.75 5.02 8.04 4.32 8.55 3.8C9.07 3.29 9.77 3 10.5 3H13.5C14.23 3 14.93 3.29 15.45 3.8C15.96 4.32 16.25 5.02 16.25 5.75Z'/>"
-      ]
+      ],
+      "lineGrow": 1.1774
     },
     {
       "name": "handshake-deal",
@@ -73,7 +74,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "meeting",
@@ -108,7 +110,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "presentation",
@@ -139,7 +142,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "pitch",
@@ -174,7 +178,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "strategy",
@@ -203,7 +208,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "goal",
@@ -235,7 +241,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "milestone",
@@ -266,7 +273,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "roadmap",
@@ -299,7 +307,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "kanban",
@@ -325,7 +334,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "task",
@@ -354,7 +364,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "tasks",
@@ -387,7 +398,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "project",
@@ -413,7 +425,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "portfolio",
@@ -447,7 +460,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "client",
@@ -472,7 +486,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "contract-sign",
@@ -503,7 +518,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "proposal",
@@ -535,7 +551,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "invoice-send",
@@ -567,7 +584,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "quotation",
@@ -598,7 +616,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "report-chart",
@@ -629,7 +648,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "growth",
@@ -657,7 +677,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "decline",
@@ -685,7 +706,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "revenue",
@@ -715,7 +737,8 @@
       "solidFit": {
         "grow": 1.1429,
         "whole": true
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "expense",
@@ -746,7 +769,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "forecast",
@@ -778,7 +802,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "target-market",
@@ -804,7 +829,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "funnel",
@@ -827,7 +853,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "lead",
@@ -852,7 +879,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "customer",
@@ -879,7 +907,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "support",
@@ -907,7 +936,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "headset-support",
@@ -937,7 +967,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ticket-support",
@@ -966,7 +997,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "feedback",
@@ -992,7 +1024,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "survey",
@@ -1029,7 +1062,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "poll",
@@ -1055,7 +1089,8 @@
       "solidFit": {
         "grow": 1.1613,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "vote",
@@ -1086,7 +1121,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "award",
@@ -1112,7 +1148,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "trophy",
@@ -1138,7 +1175,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "medal",
@@ -1167,7 +1205,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "ribbon",
@@ -1197,7 +1236,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "certificate-award",
@@ -1229,7 +1269,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "office-chair",
@@ -1258,7 +1299,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "desk",
@@ -1288,7 +1330,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "conference",
@@ -1322,7 +1365,8 @@
         "grow": 1.1613,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.1774
     },
     {
       "name": "org-structure",
@@ -1350,7 +1394,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "hierarchy",
@@ -1378,7 +1423,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "workflow",
@@ -1407,7 +1453,8 @@
       "solidFit": {
         "grow": 1.0,
         "whole": true
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "process",
@@ -1428,7 +1475,8 @@
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "approval-flow",
@@ -1461,7 +1509,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     },
     {
       "name": "deadline-flag",
@@ -1494,7 +1543,8 @@
         "grow": 1.0,
         "gap": 1.0,
         "over": 1.5
-      }
+      },
+      "lineGrow": 1.0735
     }
   ]
 }

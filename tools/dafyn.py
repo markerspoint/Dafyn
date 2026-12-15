@@ -12,14 +12,19 @@ import scale
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
 STYLES = ("line", "solid", "duo", "color")
-LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack")
+LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack")
 ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 ALLOWED_ATTRS = {
     "d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2",
     "points", "fill", "stroke", "stroke-width", "transform", "fill-rule", "clip-rule",
 }
 NAME = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-LINE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+# The line and two-tone styles draw 1.5 wide, the design team's line (STYLE.md). Sources are still
+# drawn and measured with a 2px line; line_rules grows them to the team's size.
+LINE_WIDTH = 1.5
+LINE = f'fill="none" stroke="currentColor" stroke-width="{LINE_WIDTH:g}" stroke-linecap="round" stroke-linejoin="round"'
+# Lines drawn on top of the solid (`over`) keep the 2px they were drawn for, or solidFit's width.
+OVER = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 SOLID = 'fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 # The two-tone's soft fill: the icon's own colour at 18%, so it works on any colour and in dark mode.
 DUO_OPACITY = ".18"
@@ -131,6 +136,18 @@ def solid_rules(icon: dict) -> tuple[dict, float]:
     return out, 1.0
 
 
+def line_rules(icon: dict) -> dict:
+    """The icon's `lines` and `body` (the two-tone's soft fill) as the line style draws them: the
+    team's own drawing (`teamLine`) as it is, or the source grown by `lineGrow` (tools/solidify.py)."""
+    if icon.get("teamLine"):
+        return {**icon, "lines": icon["teamLine"], "body": icon["teamLineBack"], "accent": []}
+    g = icon.get("lineGrow", 1)
+    grow = (lambda e: scale.scale_element(e, g)) if g != 1 else (lambda e: e)
+    # A part drawn at its own width keeps its weight next to the 2px line it was drawn with.
+    thin = lambda e: with_width(e, float(ET.fromstring(e).get("stroke-width")) * LINE_WIDTH / 2) if "stroke-width=" in e else e
+    return {**icon, "lines": [thin(grow(e)) for e in icon["lines"]], "body": [grow(e) for e in icon["body"]]}
+
+
 def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
     """The SVG markup inside <svg>, for one style. `mask_id` names the solid's cut mask.
 
@@ -144,6 +161,8 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
             return out
         c = scale.fmt(12 * (1 - whole))
         return f'<g transform="matrix({scale.fmt(whole)} 0 0 {scale.fmt(whole)} {c} {c})">{out}</g>'
+    if style in ("line", "duo"):
+        icon = line_rules(icon)
     if style == "line":
         accent = icon.get("accent", []) if themable else []
         if not accent:
@@ -205,7 +224,7 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
     if icon.get("overFill"):
         out += f"<g {SOLID}>" + "".join(icon["overFill"]) + "</g>"
     if icon.get("over"):
-        out += f"<g {LINE}>" + "".join(icon["over"]) + "</g>"
+        out += f"<g {OVER}>" + "".join(icon["over"]) + "</g>"
     return out
 
 

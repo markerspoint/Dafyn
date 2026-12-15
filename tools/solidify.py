@@ -1,5 +1,5 @@
 """Redraws every solid icon by the design team's rules (STYLE.md, "The solid style"), except the
-ones the team drew themselves (redesign/solid/), which import_solid.py brings in as they are.
+ones the team drew themselves (redesign/solid/), which import_team.py brings in as they are.
 
 From each icon's `body`, `cuts`, `over` and `overFill`:
   - a cut-out detail becomes a 1px gap between pieces, or 1.5 or its drawn width where 1px would
@@ -7,6 +7,9 @@ From each icon's `body`, `cuts`, `over` and `overFill`:
   - a detail drawn outside the shape (`over`, a handle) is 1.5 thick, unless it is the icon (an arrow);
   - a squarish shape fills the frame to 20 across, like the team's briefcase; other shapes keep the
     line style's size, like the team's feather and cube (19).
+The line style: drawn 1.5 wide and grown to the team's size (19.75 on the long side), as
+`lineGrow`; the team's own line drawings (redesign/line/) are used as they are.
+
 The result is the icon's `solidFit`: how much it grows and how wide its gaps and details are. The
 build draws the solid from that (tools/dafyn.py, solid_rules), so the sources stay short.
 
@@ -22,22 +25,31 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit  # noqa: E402
-import import_solid  # noqa: E402
+import import_team  # noqa: E402
 import mobile  # noqa: E402
 import pathops  # noqa: E402
-from dafyn import SOURCES  # noqa: E402
+from dafyn import LINE_WIDTH, SOURCES  # noqa: E402
 
 GAP, DETAIL, SQUARE_SIZE = 1.0, 1.5, 20.0
+# The team's line drawings reach 19-20 on their long side with the 1.5 line (bug 19, receipt 19.8, earth 20).
+LINE_SIZE = 19.75
 
 
 def team_drawn() -> set[str]:
-    return {import_solid.icon_name(p) for p in import_solid.FOLDER.glob("*.svg")}
+    return {import_team.icon_name(p) for p in import_team.FOLDER.glob("*.svg")}
 
 
 def growth(icon: dict) -> float:
     box = fit.ink(icon)
     # The body's 2px stroke does not grow, so grow the drawing inside it (as fit.py does).
     return (SQUARE_SIZE - 2) / (fit.SQUARE - 2) if fit.limit(icon, box) == fit.SQUARE else 1.0
+
+
+def line_grow(icon: dict) -> float:
+    """How much the line drawing grows so that, drawn 1.5 wide, it is as big as the team's. Icons
+    smaller than the size rule, like an arrow, grow by the same amount and stay lighter."""
+    limit = fit.limit(icon, fit.ink(icon))
+    return round((LINE_SIZE - LINE_WIDTH) / (limit - 2), 4)
 
 
 def parts(path: pathops.Path) -> tuple[int, int]:
@@ -78,25 +90,30 @@ def choose(icon: dict) -> dict:
 def main() -> int:
     check = "--check" in sys.argv
     team = team_drawn()
+    team_line = import_team.team_names(import_team.LINE_FOLDER)
     stale = 0
     for path in sorted(SOURCES.glob("*.json")):
         data = json.loads(path.read_text())
         for icon in data["icons"]:
-            if icon["name"] in team:
-                continue
-            fit_ = choose(icon)
-            if icon.get("solidFit") == fit_ and "solid" not in icon:
+            want = {} if icon["name"] in team else {"solidFit": choose(icon)}
+            if icon["name"] not in team_line:
+                want["lineGrow"] = line_grow(icon)
+            have = {k: icon[k] for k in ("solidFit", "lineGrow") if k in icon}
+            if have == want and ("solid" in icon) == (icon["name"] in team):
                 continue
             stale += 1
             if check:
-                print(f"{icon['name']}: solidFit is out of date; run tools/solidify.py")
+                print(f"{icon['name']}: solidFit or lineGrow is out of date; run tools/solidify.py")
                 continue
-            icon.pop("solid", None)
-            icon.pop("solidBack", None)
-            icon["solidFit"] = fit_
+            for k in ("solidFit", "lineGrow"):
+                icon.pop(k, None)
+            if icon["name"] not in team:
+                icon.pop("solid", None)
+                icon.pop("solidBack", None)
+            icon.update(want)
         if not check:
             path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    print(f"{stale} solids {'out of date' if check else 'redrawn'} ({len(team)} drawn by the team)")
+    print(f"{stale} icons {'out of date' if check else 'redrawn'} ({len(team)} solids and {len(team_line)} lines drawn by the team)")
     return 1 if check and stale else 0
 
 

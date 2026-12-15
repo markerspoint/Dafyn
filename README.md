@@ -3,7 +3,7 @@
 2,006 hand-drawn icons, each in three styles: **8,024 icons** in all.
 
 Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): soft rounded shapes of one optical size in a
-24px frame, soft squircle corners, a 2px round line, and four styles built from one drawing.
+24px frame, soft squircle corners, a 1.5px round line, and four styles built from one drawing.
 
 | Style | Use it for |
 | --- | --- |

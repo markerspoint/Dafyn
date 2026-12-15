@@ -27,7 +27,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dafyn import DUO_OPACITY, PALETTE, ROOT, load, pascal, solid_rules  # noqa: E402
+from dafyn import DUO_OPACITY, LINE_WIDTH, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
 
 SCALE = 100  # stroke at 100x: Skia's curve accuracy is relative to the coordinate size
 ROUND = dict(cap=pathops.LineCap.ROUND_CAP, join=pathops.LineJoin.ROUND_JOIN, miter_limit=4)
@@ -74,13 +74,13 @@ def transform_of(value: str) -> Transform:
     return t
 
 
-def outline(element: str, fill: bool, stroke: bool) -> pathops.Path:
+def outline(element: str, fill: bool, stroke: bool, width: float = 2) -> pathops.Path:
     """One element as a filled outline. `fill` and `stroke` are the group's defaults;
-    the element's own fill/stroke/stroke-width attributes win."""
+    the element's own fill/stroke/stroke-width attributes win; `width` is the group's line width."""
     node = ET.fromstring(element)
     fill = node.get("fill", "on" if fill else "none") != "none"
     stroke = node.get("stroke", "on" if stroke else "none") != "none"
-    width = float(node.get("stroke-width", 2)) * SCALE
+    width = float(node.get("stroke-width", width)) * SCALE
     raw = pathops.Path()
     parse_path(shape_d(node), TransformPen(raw.getPen(allow_open_paths=True), Transform().scale(SCALE).transform(transform_of(node.get("transform")))))
     if node.get("fill-rule") == "evenodd":
@@ -128,7 +128,8 @@ def grow(path: pathops.Path, s: float) -> pathops.Path:
 
 def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
     """Each style as filled outlines: line and solid are one outline; duo is [soft fill, line]."""
-    line = union([outline(e, False, True) for e in icon["lines"]])
+    drawn = line_rules(icon)
+    line = union([outline(e, False, True, LINE_WIDTH) for e in drawn["lines"]])
     src, whole = solid_rules(icon)
     solid = union([outline(e, True, True) for e in src["body"]])
     if src.get("cuts"):
@@ -139,9 +140,9 @@ def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
     if icon.get("solid"):
         # The design team's own drawing replaces the one built from body and cuts.
         solid = union([outline(e, True, False) for e in icon["solid"]])
-    soft = union([outline(e, True, False) for e in icon["body"]])
+    soft = union([outline(e, True, False) for e in drawn["body"]])
     # Two-colour layers: the line's details, and the solid's cut-outs (inside the shape, not in it).
-    line_accent = union([outline(icon["lines"][i], False, True) for i in icon.get("accent", [])])
+    line_accent = union([outline(drawn["lines"][i], False, True, LINE_WIDTH) for i in drawn.get("accent", [])])
     if icon.get("solid"):
         back = union([outline(e, True, False) for e in icon["solidBack"]])
         solid_accent = op(back, solid, pathops.PathOp.DIFFERENCE)

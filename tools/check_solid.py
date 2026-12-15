@@ -2,6 +2,7 @@
 drawings, not built on solidify's code: it compares each solid with the one the old rules build
 from the same source.
 
+  - line:    the line style inside the frame, at most 20 across, centred;
   - frame:   inside the frame, at most 20 across, centred (the team's own drawings may sit off centre);
   - details: as many pieces and holes as the old solid, so no detail was lost or merged by the
              1px gaps (a cut that no longer reaches the edge, a gap that closed);
@@ -19,7 +20,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import import_solid  # noqa: E402
+import import_team  # noqa: E402
 import mobile  # noqa: E402
 import solidify  # noqa: E402
 from dafyn import load  # noqa: E402
@@ -47,6 +48,12 @@ def problems(icon: dict, team: set[str]) -> list[str]:
         out.append(f"outside the frame ({x0:.2f},{y0:.2f})-({x1:.2f},{y1:.2f})")
     if max(x1 - x0, y1 - y0) > 20.25:
         out.append(f"{max(x1 - x0, y1 - y0):.2f} across, over 20")
+    lx0, ly0, lx1, ly1 = (v / mobile.SCALE for v in mobile.flatten(icon)["line"][0].bounds)
+    # 19.75 plus a little rounding at diagonal round ends.
+    if max(lx1 - lx0, ly1 - ly0) > 20.35 or min(lx0, ly0) < 1.4 or max(lx1, ly1) > 22.6:
+        out.append(f"line is {max(lx1 - lx0, ly1 - ly0):.2f} across ({lx0:.2f},{ly0:.2f})-({lx1:.2f},{ly1:.2f}), over 20 or outside the frame")
+    if not icon.get("teamLine") and max(abs((lx0 + lx1) / 2 - 12), abs((ly0 + ly1) / 2 - 12)) > 0.4:
+        out.append("line is off centre")
     if icon["name"] in team:
         return out
     off = max(abs((x0 + x1) / 2 - 12), abs((y0 + y1) / 2 - 12))
@@ -60,7 +67,7 @@ def problems(icon: dict, team: set[str]) -> list[str]:
     if crumbs:
         out.append(f"{len(crumbs)} sliver(s) under {SLIVER} px²")
     s = solidify.growth(icon)
-    filled = lambda path: mobile.union([mobile.outline(e, True, False) for e in import_solid.back([f"<path d='{mobile.svg_d(path)}'/>"])])
+    filled = lambda path: mobile.union([mobile.outline(e, True, False) for e in import_team.back([f"<path d='{mobile.svg_d(path)}'/>"])])
     back, old_back = filled(solid), filled(old)
     ratio = abs(back.area) / max(abs(old_back.area) * s * s, 1)
     # Thinner details (1.5) and the 2px edge that does not grow move the area a little.
