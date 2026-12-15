@@ -1,10 +1,10 @@
 import type { SvelteComponent } from 'svelte';
 import type { SVGAttributes } from 'svelte/elements';
 
-export type DafynVariant = 'line' | 'solid' | 'duo';
+export type DafynVariant = 'line' | 'solid' | 'duo' | 'color';
 
 export type DafynIconProps = SVGAttributes<SVGSVGElement> & {
-    /** 'line' (default), 'solid' or 'duo' (two-tone). */
+    /** 'line' (default), 'solid', 'duo' (two-tone) or 'color' (full colour). */
     variant?: DafynVariant;
     /** Width and height; 24 by default. */
     size?: number | string;

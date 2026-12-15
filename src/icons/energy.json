@@ -17,7 +17,8 @@
       ],
       "over": [
         "<path d='M9.33 3.5v4.61M14.67 3.5v4.61M12 17.83v2.67'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "socket",
@@ -44,7 +45,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "outlet",
@@ -65,7 +67,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "light-switch",
@@ -89,7 +92,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "fuse",
@@ -116,7 +120,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "circuit-breaker",
@@ -148,7 +153,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "generator",
@@ -173,7 +179,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "transformer",
@@ -198,7 +205,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "power-line",
@@ -218,7 +226,8 @@
       ],
       "over": [
         "<path d='M12 3.5V20.5M9.09 20.5h5.83M5.69 6.42V3.99M18.31 6.42V3.99'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "electric-tower",
@@ -240,7 +249,8 @@
       ],
       "over": [
         "<path d='M3.74 7.87h16.51M5.69 12.25h12.63'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "solar",
@@ -262,7 +272,8 @@
       ],
       "over": [
         "<path d='M12 13.69v6.07M8.86 19.75h6.29'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "solar-roof",
@@ -285,7 +296,8 @@
         "<path d='M8.93 8.93h6.14M12 6.09v5.19' stroke-width='1.5'/>",
         "<path d='M5.86 11.29h12.28' stroke-width='1.5'/>",
         "<path d='M10.58 19.79v-2.36a1.42 1.42 0 0 1 2.83 0v2.36z' fill='black'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "wind-farm",
@@ -316,7 +328,8 @@
       ],
       "over": [
         "<path d='M9.2 9.85V20.5M17.36 14.61V20.5M3.76 20.5h16.32'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "hydro",
@@ -337,7 +350,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "nuclear-plant",
@@ -357,7 +371,8 @@
       ],
       "over": [
         "<path d='M4.74 5.58a1.99 1.99 0 0 1 3.48 -1.39 1.99 1.99 0 0 1 3.48 1.39'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "oil-rig",
@@ -379,7 +394,8 @@
       "over": [
         "<path d='M5.86 7.63 18.61 4.32M18.14 4.56v3.78'/>",
         "<path d='M8.93 19.67 12.47 6.68 16.01 19.67M3.5 19.67h17M6.57 10.23v9.44'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "oil-barrel",
@@ -402,7 +418,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "gas-tank",
@@ -430,7 +447,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "propane",
@@ -455,7 +473,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "coal",
@@ -477,7 +496,8 @@
       ],
       "cuts": [
         "<path d='M5.39 12.82 7.75 16.13h2.83M14.83 12.35l1.89 3.07h3.78M10.58 4.09 12 6.92h3.54' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "battery-full",
@@ -505,7 +525,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "battery-half",
@@ -533,7 +554,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "battery-empty",
@@ -554,7 +576,8 @@
       ],
       "over": [
         "<path d='M20.5 10.35v3.31'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "charging",
@@ -579,7 +602,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "ev-plug",
@@ -613,7 +637,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "energy-meter",
@@ -640,7 +665,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "smart-meter",
@@ -667,7 +693,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "thermostat",
@@ -688,7 +715,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "radiator",
@@ -713,7 +741,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "heater",
@@ -738,7 +767,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "boiler",
@@ -767,7 +797,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "water-heater",
@@ -794,7 +825,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "air-conditioner",
@@ -819,7 +851,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "ventilation",
@@ -846,7 +879,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "pipe-water",
@@ -862,7 +896,8 @@
       "lines": [
         "<path d='M4.75 3.87h9a5.5 5.5 0 0 1 5.5 5.5V13.12h-5v-3.75a0.5 0.5 0 0 0 -0.5 -0.5H4.75z'/>",
         "<path d='M16.75 16.12c0.9 1 1.5 1.75 1.5 2.5a1.5 1.5 0 0 1 -3 0c0 -0.75 0.6 -1.5 1.5 -2.5z'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "faucet",
@@ -882,7 +917,8 @@
       ],
       "over": [
         "<path d='M9.87 7.88V4.88M6.62 3.63h6.5'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "water-tank",
@@ -907,7 +943,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "pump",
@@ -932,7 +969,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "dam-energy",
@@ -957,7 +995,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "lightbulb-led",
@@ -980,7 +1019,8 @@
       ],
       "over": [
         "<path d='M9.5 15.38v5M14.5 15.38v3.75'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "lamp-energy",
@@ -1000,7 +1040,8 @@
       ],
       "over": [
         "<path d='M8.14 18.01 5.15 12.03l6.48 -5.48'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "energy-saving",
@@ -1025,7 +1066,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "eco-energy",
@@ -1050,7 +1092,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "carbon",
@@ -1077,7 +1120,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "emissions",
@@ -1102,7 +1146,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "grid-power",
@@ -1135,7 +1180,8 @@
       ],
       "accent": [
         6
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "power-outage",
@@ -1156,7 +1202,8 @@
       ],
       "over": [
         "<path d='M4.42 4.42 19.58 19.58'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "voltage",
@@ -1177,7 +1224,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "ampere",
@@ -1198,7 +1246,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "wattage",
@@ -1219,7 +1268,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     }
   ]
 }

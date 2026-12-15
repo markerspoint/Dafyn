@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dafyn import ROOT, problems, svg  # noqa: E402
 
 COLUMNS = 5
-CELL_W, CELL_H = 236, 118
+CELL_W, CELL_H = 290, 140
 INK, MUTED = "#161a18", "#6b726e"
 
 
@@ -32,10 +32,10 @@ def sheet(category: str, icons: list[dict]) -> str:
         y = 56 + (index // COLUMNS) * CELL_H
         parts.append(f'<rect x="{x}" y="{y}" width="{CELL_W - 10}" height="{CELL_H - 10}" rx="12" fill="#ffffff"/>')
         parts.append(f'<text x="{x + 10}" y="{y + 18}" font-family="sans-serif" font-size="12" fill="{MUTED}">{icon["name"]}</text>')
-        for column, style in enumerate(("line", "solid", "duo")):
+        for column, style in enumerate(("line", "solid", "duo", "color")):
             mask = f"m{index}{style}"
             big = svg(icon, style, 44, mask + "b", f' x="{x + 12 + column * 52}" y="{y + 28}" color="{INK}"')
-            small = svg(icon, style, 24, mask + "s", f' x="{x + 172 + 0}" y="{y + 26 + column * 26}" color="{INK}"')
+            small = svg(icon, style, 24, mask + "s", f' x="{x + 226}" y="{y + 26 + column * 26}" color="{INK}"')
             parts.append(big.replace('xmlns="http://www.w3.org/2000/svg" ', ""))
             parts.append(small.replace('xmlns="http://www.w3.org/2000/svg" ', ""))
     parts.append("</svg>")

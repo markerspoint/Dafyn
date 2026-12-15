@@ -25,7 +25,8 @@
       ],
       "overFill": [
         "<rect x='11.14' y='11.46' width='1.72' height='2.15' rx='0.65'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "handshake-deal",
@@ -58,7 +59,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "meeting",
@@ -87,7 +89,8 @@
       ],
       "over": [
         "<path d='M6.81 18.14v1.89M17.19 18.14v1.89'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "presentation",
@@ -112,7 +115,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "pitch",
@@ -141,7 +145,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "strategy",
@@ -165,7 +170,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "goal",
@@ -191,7 +197,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "milestone",
@@ -216,7 +223,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "roadmap",
@@ -243,7 +251,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "kanban",
@@ -264,7 +273,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "task",
@@ -288,7 +298,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "tasks",
@@ -315,7 +326,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "project",
@@ -336,7 +348,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "portfolio",
@@ -364,7 +377,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "client",
@@ -384,7 +398,8 @@
       ],
       "cuts": [
         "<path d='M10.25 14.25 12 16.5l1.75-2.25M12 16.5v4' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "contract-sign",
@@ -410,7 +425,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "proposal",
@@ -437,7 +453,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "invoice-send",
@@ -463,7 +480,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "quotation",
@@ -489,7 +507,8 @@
       "accent": [
         1,
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "report-chart",
@@ -515,7 +534,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "growth",
@@ -537,7 +557,8 @@
       ],
       "over": [
         "<path d='M3.75 11.5 9 6.75l3 2.5 7.25-5.75M15.25 3.5h4v4'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "decline",
@@ -559,7 +580,8 @@
       ],
       "over": [
         "<path d='M3.75 3.5 9 8.25l3-2.5 7.25 5.75M15.25 11.5h4v-4'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "revenue",
@@ -584,7 +606,8 @@
       ],
       "over": [
         "<path d='M17.45 18.81V5.2M15.14 7.5l2.3 -2.3L19.75 7.5'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "expense",
@@ -609,7 +632,8 @@
       ],
       "over": [
         "<path d='M17.45 4.88v13.61M15.14 16.19l2.3 2.3L19.75 16.19'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "forecast",
@@ -636,7 +660,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "target-market",
@@ -656,7 +681,8 @@
       ],
       "over": [
         "<path d='M3.5 8.5v-1a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "funnel",
@@ -674,7 +700,8 @@
         "<rect x='3.5' y='3.97' width='17' height='3.31' rx='1.65'/>",
         "<rect x='6.33' y='10.35' width='11.33' height='3.31' rx='1.65'/>",
         "<rect x='9.17' y='16.72' width='5.67' height='3.31' rx='1.65'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "lead",
@@ -694,7 +721,8 @@
       ],
       "cuts": [
         "<path d='M4.39 12.44h4.03M15.58 12.44h4.03' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "customer",
@@ -716,7 +744,8 @@
       ],
       "over": [
         "<path d='M16.28 12.22v-0.54a1.36 1.36 0 0 1 2.72 0v0.54'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "support",
@@ -739,7 +768,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "headset-support",
@@ -763,7 +793,8 @@
       ],
       "over": [
         "<path d='M6.35 9.38V9.15a5.65 5.65 0 0 1 11.3 0V9.38M17.65 13.55v0.23a1.62 1.62 0 0 1 -1.62 1.62H14.32'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "ticket-support",
@@ -787,7 +818,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "feedback",
@@ -808,7 +840,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "survey",
@@ -840,7 +873,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "poll",
@@ -861,7 +895,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "vote",
@@ -887,7 +922,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "award",
@@ -908,7 +944,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "trophy",
@@ -928,7 +965,8 @@
       ],
       "over": [
         "<path d='M7 5.25H5.5a1.75 1.75 0 0 0-1.75 1.75v.25a3.5 3.5 0 0 0 3.5 3.5M17 5.25h1.5a1.75 1.75 0 0 1 1.75 1.75v.25a3.5 3.5 0 0 1-3.5 3.5M12 14.25v3'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "medal",
@@ -952,7 +990,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "ribbon",
@@ -977,7 +1016,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "certificate-award",
@@ -1004,7 +1044,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "office-chair",
@@ -1027,7 +1068,8 @@
       ],
       "over": [
         "<path d='M12 15.78v3.31M7.75 20.5l4.25 -1.42 4.25 1.42'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "desk",
@@ -1051,7 +1093,8 @@
       ],
       "over": [
         "<path d='M6.18 9.32v8.95'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "conference",
@@ -1079,7 +1122,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "org-structure",
@@ -1101,7 +1145,8 @@
       ],
       "over": [
         "<path d='M12 8.7v3.07M6.1 15.31v-1.65a1.89 1.89 0 0 1 1.89 -1.89h8.03a1.89 1.89 0 0 1 1.89 1.89v1.65'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "hierarchy",
@@ -1123,7 +1168,8 @@
       ],
       "over": [
         "<path d='M7.04 8.22v8.03a1.89 1.89 0 0 0 1.89 1.89h2.6M7.04 10.35a1.89 1.89 0 0 0 1.89 1.89h2.6'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "workflow",
@@ -1147,7 +1193,8 @@
       "over": [
         "<path d='M9.78 6.52h5.12a2.33 2.33 0 0 1 2.33 2.33v3.49M15.14 10.25l2.1 2.1 2.1 -2.1'/>",
         "<path d='M9.78 17.24h1.4'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "process",
@@ -1163,7 +1210,8 @@
       "lines": [
         "<path d='M3.5 5.5h4.5l3.5 6.5-3.5 6.5H3.5l3.5-6.5z'/>",
         "<path d='M12.5 5.5h4.5l3.5 6.5-3.5 6.5H12.5l3.5-6.5z'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "approval-flow",
@@ -1190,7 +1238,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "deadline-flag",
@@ -1217,7 +1266,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     }
   ]
 }

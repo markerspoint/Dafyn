@@ -13,7 +13,8 @@
       ],
       "lines": [
         "<path d='M10.7 3.73a3.73 3.73 0 0 1 2.61 0l4.38 1.63A2.79 2.79 0 0 1 19.45 7.97v3.45c0 4.28 -2.98 7.68 -7.45 9.08-4.47 -1.4 -7.45 -4.8 -7.45 -9.08V7.97a2.79 2.79 0 0 1 1.77 -2.61z'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "shield-check",
@@ -34,7 +35,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "shield-x",
@@ -55,7 +57,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "shield-alert",
@@ -79,7 +82,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "shield-lock",
@@ -103,7 +107,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "warning",
@@ -127,7 +132,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "alert",
@@ -151,7 +157,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "alert-circle",
@@ -175,7 +182,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "alert-octagon",
@@ -199,7 +207,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "danger",
@@ -225,7 +234,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "first-aid",
@@ -246,7 +256,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "medical-kit",
@@ -271,7 +282,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "pill",
@@ -289,7 +301,8 @@
       ],
       "cuts": [
         "<path d='M7.5 12h9' transform='rotate(45 12 12)' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "syringe",
@@ -311,7 +324,8 @@
       ],
       "over": [
         "<path d='M11.12 6.88V3.63M8.62 3.63h5M11.12 17.38v4.75' transform='rotate(45 11.12 12.88)'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "stethoscope",
@@ -332,7 +346,8 @@
       ],
       "over": [
         "<path d='M4.75 4.25H4v5.25a5 5 0 0 0 10 0V4.25h-0.75M9 14.5v1a4.25 4.25 0 0 0 8.5 0v-1.5'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "heart-pulse",
@@ -353,7 +368,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "thermometer-body",
@@ -378,7 +394,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "bandage",
@@ -396,7 +413,8 @@
       ],
       "cuts": [
         "<path d='M8.75 7.75v8.5M15.25 7.75v8.5' transform='rotate(-45 12 12)' stroke-width='1.8'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "hospital-cross",
@@ -410,7 +428,8 @@
       ],
       "lines": [
         "<path d='M9 5.5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2V9h3.5a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H15v3.5a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V15H5.5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2H9z'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "wheelchair",
@@ -434,7 +453,8 @@
       ],
       "over": [
         "<path d='M10.85 9.47v5.05h4.59l2.3 4.82h1.61' stroke-width='2.5'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "fire-extinguisher",
@@ -463,7 +483,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "fire-alarm",
@@ -484,7 +505,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "smoke-detector",
@@ -507,7 +529,8 @@
       "over": [
         "<path d='M4.25 5.33h15.5'/>",
         "<path d='M8.56 13.51c-0.86 0.86 -0.86 1.72 0 2.58s0.86 1.72 0 2.58M12 13.51c-0.86 0.86 -0.86 1.72 0 2.58s0.86 1.72 0 2.58M15.44 13.51c-0.86 0.86 -0.86 1.72 0 2.58s0.86 1.72 0 2.58'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "emergency-exit",
@@ -533,7 +556,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "evacuation",
@@ -553,7 +577,8 @@
       ],
       "over": [
         "<path d='M13.47 9.85 10.3 10.07 7.81 12.57M13.7 9.85l2.04 2.72h2.72M11.21 14.15l3.63 2.27-0.68 4.08M11.21 14.15 9.62 17.55H5.54' stroke-width='2.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "siren",
@@ -581,7 +606,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "helmet",
@@ -604,7 +630,8 @@
       ],
       "over": [
         "<path d='M6.26 15.44v1.38a2.07 2.07 0 0 0 2.07 2.07H11.31'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "harness",
@@ -624,7 +651,8 @@
       ],
       "cuts": [
         "<path d='M9.4 13.42V20.5M14.6 13.42V20.5M9.4 16.96h5.19' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "hazard",
@@ -649,7 +677,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "biohazard",
@@ -674,7 +703,8 @@
         "<circle cx='12' cy='8.81' r='1.25' fill='black' stroke='none'/>",
         "<circle cx='15.68' cy='15.19' r='1.25' fill='black' stroke='none'/>",
         "<circle cx='8.32' cy='15.19' r='1.25' fill='black' stroke='none'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "radiation",
@@ -694,7 +724,8 @@
         "<path d='M20.5 12.95A8.51 8.51 0 0 1 16.51 19.87L13.67 15.33A3.16 3.16 0 0 0 15.16 12.76z'/>",
         "<path d='M7.49 19.87A8.51 8.51 0 0 1 3.5 12.95L8.84 12.76A3.16 3.16 0 0 0 10.33 15.33z'/>",
         "<circle cx='12' cy='12.65' r='0.73' fill='currentColor'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "toxic",
@@ -718,7 +749,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "flammable",
@@ -739,7 +771,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "electric-hazard",
@@ -760,7 +793,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "no-entry",
@@ -781,7 +815,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "stop-sign",
@@ -806,7 +841,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "caution-tape",
@@ -824,7 +860,8 @@
       ],
       "cuts": [
         "<path d='M8.11 8.76 5.95 15.24M12.43 8.76 10.27 15.24M16.76 8.76 14.59 15.24' transform='rotate(-15 12 12)' stroke-width='2.2'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "inspection",
@@ -850,7 +887,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "incident",
@@ -879,7 +917,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "injury",
@@ -898,7 +937,8 @@
       "cuts": [
         "<path d='M12.6 9.75 11.4 12l1.2 2.25' transform='rotate(-45 12 12)' stroke-width='1.8'/>",
         "<path d='M2.53 12h2.1M21.47 12h-2.1' transform='rotate(-45 12 12)' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "eye-wash",
@@ -924,7 +964,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "fall-arrest",
@@ -949,7 +990,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "lockout",
@@ -982,7 +1024,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "permit",
@@ -1008,7 +1051,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "checklist-safety",
@@ -1029,7 +1073,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "toolbox-talk",
@@ -1053,7 +1098,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "ppe",
@@ -1073,7 +1119,8 @@
       "cuts": [
         "<path d='M12 10.01v9.74' stroke-width='1.5'/>",
         "<path d='M4.91 14.66h14.17' stroke-width='1.8'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "lifebuoy",
@@ -1096,7 +1143,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "dust-mask",
@@ -1121,7 +1169,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "safety-sign",
@@ -1146,7 +1195,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     }
   ]
 }

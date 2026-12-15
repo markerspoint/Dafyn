@@ -27,7 +27,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dafyn import DUO_OPACITY, ROOT, load, pascal  # noqa: E402
+from dafyn import DUO_OPACITY, PALETTE, ROOT, load, pascal  # noqa: E402
 
 SCALE = 100  # stroke at 100x: Skia's curve accuracy is relative to the coordinate size
 ROUND = dict(cap=pathops.LineCap.ROUND_CAP, join=pathops.LineJoin.ROUND_JOIN, miter_limit=4)
@@ -142,20 +142,23 @@ def svg_d(path: pathops.Path) -> str:
 
 # ---------- Android ----------
 
-ANDROID_PATH = '    <path\n        android:fillColor="@android:color/white"{alpha}\n        android:pathData="{d}" />\n'
+ANDROID_PATH = '    <path\n        android:fillColor="{fill}"{alpha}\n        android:pathData="{d}" />\n'
 
 
-def drawable(paths: list[pathops.Path], duo: bool) -> str:
+def drawable(paths: list[pathops.Path], duo: bool, colors: list[str] | None = None) -> str:
+    """A vector drawable. Without `colors` it is white and tinted by the theme; with them (the
+    colour style) each path keeps its own colour and nothing tints it."""
     body = ""
     for index, path in enumerate(paths):
         alpha = f'\n        android:fillAlpha="0{DUO_OPACITY}"' if duo and index == 0 else ""
+        fill = colors[index] if colors else "@android:color/white"
         # An icon without that layer still gets the drawable, so every name exists; it draws nothing.
-        body += ANDROID_PATH.format(alpha=alpha, d=svg_d(path) or "M0 0")
+        body += ANDROID_PATH.format(fill=fill, alpha=alpha, d=svg_d(path) or "M0 0")
+    tint = "" if colors else '\n    android:tint="?android:attr/colorControlNormal"'
     return (
         '<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
         '    android:width="24dp"\n    android:height="24dp"\n'
-        '    android:viewportWidth="24"\n    android:viewportHeight="24"\n'
-        '    android:tint="?android:attr/colorControlNormal">\n' + body + "</vector>\n"
+        f'    android:viewportWidth="24"\n    android:viewportHeight="24"{tint}>\n' + body + "</vector>\n"
     )
 
 
@@ -206,8 +209,8 @@ DART_RESERVED = {
 }
 
 DART_WIDGET = """
-/// The three Dafyn styles.
-enum DafynVariant { line, solid, duo }
+/// The four Dafyn styles. [DafynVariant.color] has each icon's own colours.
+enum DafynVariant { line, solid, duo, color }
 
 /// A Dafyn icon in any of its three styles. Takes its colour and size from [IconTheme]
 /// unless you pass them, like Flutter's own [Icon].
@@ -237,6 +240,7 @@ class DafynIcon extends StatelessWidget {
     final Widget drawn = switch (variant) {
       DafynVariant.line => secondaryColor == null ? glyph(icon.line, color) : Stack(children: [glyph(icon.line, color), glyph(icon.lineAccent, secondaryColor!)]),
       DafynVariant.solid => secondaryColor == null ? glyph(icon.solid, color) : Stack(children: [glyph(icon.solidAccent, secondaryColor!), glyph(icon.solid, color)]),
+      DafynVariant.color => Stack(children: [glyph(icon.solidAccent, icon.light), glyph(icon.solid, icon.main)]),
       DafynVariant.duo => Stack(children: [glyph(icon.duo, secondaryColor ?? color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
     };
     final hidden = ExcludeSemantics(child: drawn);
@@ -244,9 +248,9 @@ class DafynIcon extends StatelessWidget {
   }
 }
 
-/// One icon's three glyphs. Use the constants on [DafynIcons].
+/// One icon's glyphs and colours. Use the constants on [DafynIcons].
 class DafynIconData {
-  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent);
+  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent, this.main, this.light);
 
   final IconData line;
   final IconData solid;
@@ -259,6 +263,10 @@ class DafynIconData {
 
   /// The solid's cut-outs alone, for a second colour. Empty when it has none.
   final IconData solidAccent;
+
+  /// The colour style's main and light shades.
+  final Color main;
+  final Color light;
 }
 """ % DUO_OPACITY
 
@@ -279,6 +287,11 @@ def main() -> int:
         res = icon["name"].replace("-", "_")
         for style, paths in styles.items():
             (android / f"dafyn_{res}_{style}.xml").write_text(drawable(paths, style == "duo"))
+        main, light = PALETTE[icon["hue"]]
+        # The colour style: the cut-outs in the light shade under the solid in the main shade.
+        (android / f"dafyn_{res}_color.xml").write_text(
+            drawable(styles["solid_accent"] + styles["solid"], False, [light, main])
+        )
         # The two-tone fill on its own, at full strength, so Compose can tint it a second colour.
         (android / f"dafyn_{res}_duo_fill.xml").write_text(drawable(styles["duo"][:1], False))
         code = 0xE000 + index  # Private Use Area, one code point per icon in every font
@@ -289,7 +302,7 @@ def main() -> int:
             f"  /// {icon['name']}\n"
             f"  static const {camel(icon['name'])} = DafynIconData("
             + ", ".join(f"IconData({hex_code}, fontFamily: '{family}', fontPackage: 'dafyn')" for family in families.values())
-            + ");"
+            + f", Color(0xFF{main[1:].upper()}), Color(0xFF{light[1:].upper()}));"
         )
 
     for style, family in families.items():
@@ -306,7 +319,7 @@ def main() -> int:
     )
     names = [camel(icon["name"]) for icon in icons]
     assert len(set(names)) == len(names), "two icons share a Dart name"
-    print(f"{len(icons)} icons -> android/ ({len(icons) * 6} drawables), flutter/ ({len(families)} fonts)")
+    print(f"{len(icons)} icons -> android/ ({len(icons) * 7} drawables), flutter/ ({len(families)} fonts)")
     return 0
 
 

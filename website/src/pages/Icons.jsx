@@ -3,8 +3,8 @@ import { Code, Footer, Header } from '../components/ui.jsx';
 import { Glyph, MOD_KEY, shorten, useCopy, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
-const STYLES = ['line', 'solid', 'duo'];
-const STYLE_NAMES = ['Line', 'Solid', 'Two-tone'];
+const STYLES = ['line', 'solid', 'duo', 'color'];
+const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour'];
 const label = (id) => id.replace('-', ' & ').replace(/^./, (c) => c.toUpperCase());
 
 /** A standalone SVG file's markup for an icon. */

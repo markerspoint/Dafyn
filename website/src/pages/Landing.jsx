@@ -3,7 +3,7 @@ import { Code, Footer, FrameworkLogo, Header, InstallPill } from '../components/
 import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, shorten, useFramework, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
-const STYLE_NAMES = ['Line', 'Solid', 'Two-tone'];
+const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour'];
 const SPECIMENS = ['hard-hat', 'rocket', 'coffee', 'bell', 'camera', 'leaf', 'piggy-bank', 'gift'];
 
 const SNIPPETS = {
@@ -26,6 +26,7 @@ const STYLE_USES = [
   'The default. Pages, buttons and lists.',
   'The selected state, like the tab you are on.',
   'A softer body for menus, tiles and empty states.',
+  'Full colour, each icon in its own hue: feature lists, tiles and onboarding.',
 ];
 
 const LICENSE_YES = [
@@ -168,10 +169,10 @@ export default function Landing() {
           <Code>{SNIPPETS[fw]}</Code>
         </section>
 
-        {/* The three styles */}
+        {/* The four styles */}
         <section className="wrap band reveal" aria-labelledby="styles-title">
           <div className="band-head">
-            <h2 id="styles-title">Three styles, one drawing</h2>
+            <h2 id="styles-title">Four styles, one drawing</h2>
           </div>
           <div className="styles3">
             {STYLE_NAMES.map((label, s) => (

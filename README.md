@@ -1,17 +1,19 @@
 # Dafyn
 
-2,006 hand-drawn icons, each in three styles: **6,018 icons** in all.
+2,006 hand-drawn icons, each in three styles: **8,024 icons** in all.
 
-Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): chunky rounded shapes that fill a
-24px frame, soft squircle corners, a 2px round line, and three styles built from one drawing.
+Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): soft rounded shapes of one optical size in a
+24px frame, soft squircle corners, a 2px round line, and four styles built from one drawing.
 
 | Style | Use it for |
 | --- | --- |
 | `line` | the default: pages, buttons, lists |
 | `solid` | the selected state: the tab or page you are on |
 | `duo` | a softer two-tone: menus, tiles, empty states |
+| `color` | full colour, each icon in its own hue: feature lists, tiles, onboarding |
 
-Icons take the text colour (`currentColor`), so they follow your theme, light or dark.
+Icons take the text colour (`currentColor`), so they follow your theme, light or dark. The
+`color` style has its own colours instead.
 
 ## Install
 
@@ -20,7 +22,7 @@ npm install dafyn    # or: pnpm add dafyn · yarn add dafyn · bun add dafyn · 
 ```
 
 One package works in every framework. Every icon takes the text colour (`currentColor`), and
-takes `variant` (`line`, `solid` or `duo`), `size` (24 by default) and `title` (a name for screen
+takes `variant` (`line`, `solid`, `duo` or `color`), `size` (24 by default) and `title` (a name for screen
 readers; without it the icon is hidden from them).
 
 Icons can take a second colour for their details, cut-outs or two-tone fill: set

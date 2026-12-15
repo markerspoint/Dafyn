@@ -23,7 +23,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "dog",
@@ -53,7 +54,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "bird",
@@ -81,7 +83,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "fish-pet",
@@ -105,7 +108,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "rabbit",
@@ -132,7 +136,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "turtle",
@@ -158,7 +163,8 @@
         "<path d='M3.5 14.41h12.85' stroke-width='1.5'/>",
         "<path d='M4.65 11.2h10.55'/>",
         "<path d='M18.64 10.97v0.01'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "horse",
@@ -182,7 +188,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "cow",
@@ -213,7 +220,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "pig",
@@ -243,7 +251,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "sheep",
@@ -272,7 +281,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "goat",
@@ -303,7 +313,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "chicken-farm",
@@ -333,7 +344,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "duck",
@@ -358,7 +370,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "owl",
@@ -385,7 +398,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "eagle",
@@ -408,7 +422,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "penguin",
@@ -439,7 +454,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "parrot",
@@ -469,7 +485,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "butterfly",
@@ -495,7 +512,8 @@
       ],
       "over": [
         "<path d='M12 9.04 10.58 5.5M12 9.04 13.42 5.5'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "bee",
@@ -526,7 +544,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "ant",
@@ -548,7 +567,8 @@
       ],
       "over": [
         "<path d='M10.26 14.33 8.16 18.99M11.89 14.33l1.86 4.66M5.37 8.28 4.44 5.02'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "ladybug",
@@ -578,7 +598,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "spider",
@@ -600,7 +621,8 @@
       "over": [
         "<path d='M12 3.75v4'/>",
         "<path d='M8.75 13.75 6.5 10.5 3.75 11.5M8.25 15.75H5L3.5 17.5M8.75 17.75 6.5 20.25M15.25 13.75l2.25 -3.25 2.75 1M15.75 15.75H19l1.5 1.75M15.25 17.75l2.25 2.5'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "snail",
@@ -628,7 +650,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "frog",
@@ -652,7 +675,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "snake",
@@ -674,7 +698,8 @@
       ],
       "over": [
         "<path d='M18.41 6.41h2.1'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "lizard",
@@ -694,7 +719,8 @@
       "over": [
         "<path d='M9.85 9.24 7.22 7.81 6.26 5.89M14.15 9.24l2.63 -1.43 0.96 -1.91M9.85 13.54 7.22 14.98l-0.96 1.91M14.15 13.54l2.63 1.43 0.96 1.91'/>",
         "<path d='M12 16.65c0 1.91 0.96 3.59 2.87 3.83 1.2 0.14 2.15 -0.38 2.39 -1.2'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "crocodile",
@@ -718,7 +744,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "elephant",
@@ -743,7 +770,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "lion",
@@ -773,7 +801,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "tiger",
@@ -804,7 +833,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "bear",
@@ -837,7 +867,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "panda",
@@ -874,7 +905,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "koala",
@@ -903,7 +935,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "monkey",
@@ -932,7 +965,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "giraffe",
@@ -959,7 +993,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "zebra",
@@ -982,7 +1017,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "deer",
@@ -1013,7 +1049,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "fox",
@@ -1040,7 +1077,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "wolf",
@@ -1063,7 +1101,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "squirrel",
@@ -1087,7 +1126,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "hedgehog",
@@ -1113,7 +1153,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "whale",
@@ -1141,7 +1182,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "dolphin",
@@ -1161,7 +1203,8 @@
       "cuts": [
         "<path d='M10.74 14.73l0.93 1.87'/>",
         "<path d='M8.41 11.69v0.01'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "shark",
@@ -1185,7 +1228,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "octopus",
@@ -1210,7 +1254,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "crab",
@@ -1239,7 +1284,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "jellyfish",
@@ -1264,7 +1310,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "paw",
@@ -1286,7 +1333,8 @@
         "<ellipse cx='8.88' cy='6.24' rx='1.54' ry='2.16'/>",
         "<ellipse cx='15.12' cy='6.24' rx='1.54' ry='2.16'/>",
         "<ellipse cx='18.96' cy='11.28' rx='1.44' ry='1.92' transform='rotate(25 18.96 11.28)'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "bone-pet",
@@ -1300,7 +1348,8 @@
       ],
       "lines": [
         "<path d='M8 9.75h8a2.25 2.25 0 1 1 2.25 2.25A2.25 2.25 0 1 1 16 14.25H8A2.25 2.25 0 1 1 5.75 12 2.25 2.25 0 1 1 8 9.75z' transform='rotate(-45 12 12)'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "feather",
@@ -1323,7 +1372,8 @@
       ],
       "over": [
         "<path d='M4.5 19.5 15 9'/>"
-      ]
+      ],
+      "hue": "blue"
     }
   ]
 }

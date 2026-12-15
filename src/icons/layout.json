@@ -19,7 +19,8 @@
         "<rect x='13.25' y='3.5' width='7.25' height='7.25' rx='2.5'/>",
         "<rect x='3.5' y='13.25' width='7.25' height='7.25' rx='2.5'/>",
         "<rect x='13.25' y='13.25' width='7.25' height='7.25' rx='2.5'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "layout-columns",
@@ -37,7 +38,8 @@
       ],
       "cuts": [
         "<path d='M9.49 4.25v15.5M14.51 4.25v15.5'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "layout-rows",
@@ -55,7 +57,8 @@
       ],
       "cuts": [
         "<path d='M4.25 9.49h15.5M4.25 14.51h15.5'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "layout-sidebar-left",
@@ -73,7 +76,8 @@
       ],
       "cuts": [
         "<path d='M9.72 4.25v15.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "layout-sidebar-right",
@@ -91,7 +95,8 @@
       ],
       "cuts": [
         "<path d='M14.28 4.25v15.5'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "layout-header",
@@ -109,7 +114,8 @@
       ],
       "cuts": [
         "<path d='M4.25 9.49h15.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "layout-footer",
@@ -127,7 +133,8 @@
       ],
       "cuts": [
         "<path d='M4.25 14.51h15.5'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "layout-split",
@@ -143,7 +150,8 @@
       "lines": [
         "<rect x='4.25' y='4.25' width='6.61' height='15.5' rx='3.19'/>",
         "<rect x='13.14' y='4.25' width='6.61' height='15.5' rx='3.19'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "layout-masonry",
@@ -163,7 +171,8 @@
         "<rect x='4.25' y='15.19' width='6.61' height='4.56' rx='1.82'/>",
         "<rect x='13.14' y='4.25' width='6.61' height='4.56' rx='1.82'/>",
         "<rect x='13.14' y='10.63' width='6.61' height='9.12' rx='2.51'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "layout-cards",
@@ -188,7 +197,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "app-window",
@@ -217,7 +227,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "window-plus",
@@ -240,7 +251,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "window-close",
@@ -263,7 +275,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "window-maximize",
@@ -286,7 +299,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "window-minimize",
@@ -309,7 +323,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "browser",
@@ -334,7 +349,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "tab",
@@ -355,7 +371,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "tabs",
@@ -378,7 +395,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "modal",
@@ -405,7 +423,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "drawer",
@@ -428,7 +447,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "toast",
@@ -452,7 +472,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "tooltip",
@@ -473,7 +494,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "dropdown",
@@ -499,7 +521,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "accordion",
@@ -528,7 +551,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "carousel",
@@ -546,7 +570,8 @@
       ],
       "over": [
         "<path d='M4.25 7.44v9.12M19.75 7.44v9.12'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "pagination",
@@ -564,7 +589,8 @@
       ],
       "over": [
         "<path d='M5.5 8.75 3.5 12l2 3.25M18.5 8.75l2 3.25-2 3.25'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "breadcrumb",
@@ -580,7 +606,8 @@
       "lines": [
         "<path d='M3.75 8.5h6.25l3.25 3.5-3.25 3.5H3.75z'/>",
         "<path d='M12.75 8.5h4.5l3 3.5-3 3.5H12.75l3 -3.5z'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "stepper",
@@ -609,7 +636,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "progress",
@@ -634,7 +662,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "loader",
@@ -662,7 +691,8 @@
         "<circle cx='6.6' cy='17.4' r='0.83' fill='currentColor'/>",
         "<circle cx='4.46' cy='12.25' r='0.7' fill='currentColor'/>",
         "<circle cx='6.6' cy='7.1' r='0.57' fill='currentColor'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "skeleton",
@@ -682,7 +712,8 @@
       ],
       "over": [
         "<path d='M12.25 15.63h7.25M12.25 19.13h4.5'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "badge-ui",
@@ -704,7 +735,8 @@
       ],
       "overFill": [
         "<circle cx='17.5' cy='6.5' r='3'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "filter-chip",
@@ -728,7 +760,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "avatar",
@@ -752,7 +785,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "slider",
@@ -770,7 +804,8 @@
       ],
       "over": [
         "<path d='M3.5 12h1.65M14.12 12h6.38'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "checkbox",
@@ -791,7 +826,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "radio-button",
@@ -812,7 +848,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "switch",
@@ -833,7 +870,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "input",
@@ -854,7 +892,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "textarea",
@@ -878,7 +917,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "select-box",
@@ -902,7 +942,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "date-input",
@@ -929,7 +970,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "button",
@@ -950,7 +992,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "button-group",
@@ -968,7 +1011,8 @@
       ],
       "cuts": [
         "<path d='M9.01 7.41v9.19M14.99 7.41v9.19' stroke-width='1.8'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "component",
@@ -988,7 +1032,8 @@
         "<rect x='15.65' y='9.9' width='4.2' height='4.2' rx='1.1' transform='rotate(45 17.75 12)'/>",
         "<rect x='9.9' y='15.65' width='4.2' height='4.2' rx='1.1' transform='rotate(45 12 17.75)'/>",
         "<rect x='4.15' y='9.9' width='4.2' height='4.2' rx='1.1' transform='rotate(45 6.25 12)'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "frame-select",
@@ -1012,7 +1057,8 @@
       ],
       "over": [
         "<path d='M8.84 5.2h6.31M8.84 18.8h6.31M5.2 8.84v6.31M18.8 8.84v6.31'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "align-top",
@@ -1032,7 +1078,8 @@
       ],
       "over": [
         "<path d='M3.5 3.5h17'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "align-bottom",
@@ -1052,7 +1099,8 @@
       ],
       "over": [
         "<path d='M3.5 20.5h17'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "distribute-horizontal",
@@ -1070,7 +1118,8 @@
       ],
       "over": [
         "<path d='M4.25 4.25v15.5M19.75 4.25v15.5'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "distribute-vertical",
@@ -1088,7 +1137,8 @@
       ],
       "over": [
         "<path d='M4.25 4.25h15.5M4.25 19.75h15.5'/>"
-      ]
+      ],
+      "hue": "orange"
     }
   ]
 }

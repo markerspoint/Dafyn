@@ -26,7 +26,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "joystick",
@@ -53,7 +54,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "arcade",
@@ -80,7 +82,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "console",
@@ -107,7 +110,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "handheld-console",
@@ -134,7 +138,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "vr-headset",
@@ -159,7 +164,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "dice",
@@ -186,7 +192,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "dice-two",
@@ -215,7 +222,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "cards-playing",
@@ -238,7 +246,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "chess-pawn",
@@ -262,7 +271,8 @@
       "cuts": [
         "<path d='M7.75 16.96h8.5' stroke-width='1.5'/>",
         "<path d='M9.64 9.64h4.72' stroke-width='1.3'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "chess-knight",
@@ -286,7 +296,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "chess-king",
@@ -311,7 +322,8 @@
       ],
       "over": [
         "<path d='M12 3.5v5.59M9.9 5.37h4.19'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "chess-queen",
@@ -341,7 +353,8 @@
       ],
       "accent": [
         5
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "chess-rook",
@@ -365,7 +378,8 @@
         "<path d='M7.69 16.91h8.62' stroke-width='1.5'/>",
         "<path d='M10.32 1.82v3.83M13.68 1.82v3.83' stroke-width='1.8'/>",
         "<path d='M7.69 8.53h8.62' stroke-width='1.4'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "chess-bishop",
@@ -394,7 +408,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "puzzle",
@@ -412,7 +427,8 @@
       ],
       "cuts": [
         "<path d='M12 4.25v2.51a1.82 1.82 0 0 1 0 3.65V19.75M4.25 13.82h2.51a1.82 1.82 0 0 0 3.65 0H19.75'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "puzzle-piece",
@@ -426,7 +442,8 @@
       ],
       "lines": [
         "<path d='M6.33 7.28h3.07a2.36 2.36 0 1 1 3.78 0H14.83a2.36 2.36 0 0 1 2.36 2.36v1.65a2.36 2.36 0 1 1 0 3.78V17.67a2.36 2.36 0 0 1 -2.36 2.36H6.33A2.36 2.36 0 0 1 3.97 17.67V9.64A2.36 2.36 0 0 1 6.33 7.28z' transform='translate(-0.47 0.24)'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "trophy-game",
@@ -453,7 +470,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "crown-game",
@@ -474,7 +492,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "sword",
@@ -499,7 +518,8 @@
       ],
       "over": [
         "<path d='M12 15.75v3' transform='rotate(45 12 12)'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "shield-game",
@@ -520,7 +540,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "bow-arrow",
@@ -540,7 +561,8 @@
       ],
       "over": [
         "<path d='M8.94 0.56C16.94 3.06 16.94 17.06 8.94 19.56M8.94 0.56v19M4.94 10.06h13.5' transform='rotate(-45 13.94 10.06)'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "potion",
@@ -564,7 +586,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "treasure-chest",
@@ -587,7 +610,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "coin-game",
@@ -608,7 +632,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "gem",
@@ -629,7 +654,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "heart-life",
@@ -650,7 +676,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "star-power",
@@ -668,7 +695,8 @@
       ],
       "over": [
         "<path d='M3.5 15.61h1.8M4.4 19.21h2.71'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "level-up",
@@ -689,7 +717,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "achievement",
@@ -713,7 +742,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "leaderboard",
@@ -736,7 +766,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "controller-wireless",
@@ -764,7 +795,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "mouse-gaming",
@@ -787,7 +819,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "keyboard-gaming",
@@ -820,7 +853,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "headset-gaming",
@@ -844,7 +878,8 @@
       "over": [
         "<path d='M5.15 12.36V10.94a6.85 6.85 0 0 1 13.69 0v1.42'/>",
         "<path d='M5.86 17.55a2.12 2.12 0 0 0 2.12 2.12h2.36'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "ghost",
@@ -868,7 +903,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "alien",
@@ -889,7 +925,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "robot",
@@ -922,7 +959,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "rocket-game",
@@ -948,7 +986,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "spaceship",
@@ -978,7 +1017,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "target-game",
@@ -1004,7 +1044,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "bomb",
@@ -1031,7 +1072,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "flag-finish",
@@ -1057,7 +1099,8 @@
       ],
       "over": [
         "<path d='M4.92 3.5v17'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "timer-game",
@@ -1085,7 +1128,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "pause-game",
@@ -1106,7 +1150,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "play-game",
@@ -1127,7 +1172,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "score",
@@ -1154,7 +1200,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "multiplayer",
@@ -1177,7 +1224,8 @@
       ],
       "cuts": [
         "<path d='M12 12.67v6.26' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "map-game",
@@ -1201,7 +1249,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "quest",
@@ -1230,7 +1279,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "teal"
     }
   ]
 }

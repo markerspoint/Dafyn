@@ -21,7 +21,8 @@
       ],
       "over": [
         "<path d='M6.99 6.7 14.37 4.6A1.82 1.82 0 0 1 16.65 6.33V6.7'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "money",
@@ -45,7 +46,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "cash",
@@ -70,7 +72,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "coins",
@@ -95,7 +98,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "coin",
@@ -116,7 +120,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "credit-card",
@@ -139,7 +144,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "bank",
@@ -162,7 +168,8 @@
       ],
       "over": [
         "<path d='M6 12.5v4.25M10 12.5v4.25M14 12.5v4.25M18 12.5v4.25'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "piggy-bank",
@@ -190,7 +197,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "safe",
@@ -218,7 +226,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "currency-peso",
@@ -239,7 +248,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "currency-dollar",
@@ -260,7 +270,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "currency-euro",
@@ -281,7 +292,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "currency-yen",
@@ -302,7 +314,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "currency-pound",
@@ -323,7 +336,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "payment",
@@ -346,7 +360,8 @@
         "<circle cx='15.91' cy='15.22' r='6.2' stroke-width='1.5'/>",
         "<path d='M3.5 7.64h14.7'/>",
         "<circle cx='15.91' cy='15.22' r='2.3'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "pay",
@@ -369,7 +384,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "payroll",
@@ -393,7 +409,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "salary",
@@ -416,7 +433,8 @@
         "<path d='M5.88 8.94h12.24' stroke-width='1.5'/>",
         "<circle cx='12' cy='7.31' r='1.02'/>",
         "<path d='M4.45 11.39l6.61 3.43a2.04 2.04 0 0 0 1.88 0l6.61 -3.43'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "bill",
@@ -437,7 +455,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "bills",
@@ -462,7 +481,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "budget",
@@ -478,7 +498,8 @@
       "lines": [
         "<path d='M10.5 6.5a7 7 0 1 0 7 7h-7z'/>",
         "<path d='M13.5 3.5a7 7 0 0 1 7 7h-7z'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "calculator",
@@ -502,7 +523,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "percent",
@@ -522,7 +544,8 @@
       ],
       "over": [
         "<path d='M18.5 5.5l-13 13'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "discount",
@@ -543,7 +566,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "price-tag",
@@ -564,7 +588,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "cash-register",
@@ -593,7 +618,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "atm",
@@ -619,7 +645,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "transfer",
@@ -639,7 +666,8 @@
       ],
       "over": [
         "<path d='M3.5 8h11.5M20.5 16H9'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "deposit",
@@ -664,7 +692,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "withdraw",
@@ -689,7 +718,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "invest",
@@ -711,7 +741,8 @@
       ],
       "over": [
         "<path d='M12 15.87V10.62'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "chart-money",
@@ -731,7 +762,8 @@
         "<rect x='10.3' y='12' width='3.89' height='8.26' rx='1.46'/>",
         "<rect x='16.61' y='7.63' width='3.89' height='12.63' rx='1.46'/>",
         "<circle cx='6.9' cy='7.14' r='3.4'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "loan",
@@ -757,7 +789,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "cash-advance",
@@ -782,7 +815,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "tax",
@@ -803,7 +837,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "fee",
@@ -829,7 +864,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "refund",
@@ -850,7 +886,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "exchange",
@@ -868,7 +905,8 @@
       ],
       "over": [
         "<path d='M4.5 12A7.5 7.5 0 0 1 18.5 8.25M19.25 4.25v4.5h-4.5M19.5 12A7.5 7.5 0 0 1 5.5 15.75M4.75 19.75v-4.5h4.5'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "pos",
@@ -895,7 +933,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "qr-pay",
@@ -925,7 +964,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "check-book",
@@ -953,7 +993,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "ledger",
@@ -976,7 +1017,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "audit",
@@ -1004,7 +1046,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "profit",
@@ -1025,7 +1068,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "loss",
@@ -1046,7 +1090,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "balance",
@@ -1068,7 +1113,8 @@
       ],
       "over": [
         "<path d='M12 4.88v14.24M5.57 7.63h12.86M6.49 7.63 3.96 13.61M6.49 7.63 9.01 13.61M17.51 7.63 14.99 13.61M17.51 7.63l2.53 5.97'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "treasure",
@@ -1094,7 +1140,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "gift-card",
@@ -1117,7 +1164,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "voucher",
@@ -1141,7 +1189,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "petty-cash",
@@ -1165,7 +1214,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     }
   ]
 }

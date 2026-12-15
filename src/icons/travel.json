@@ -27,7 +27,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "luggage",
@@ -58,7 +59,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "passport",
@@ -85,7 +87,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "boarding-pass",
@@ -111,7 +114,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "ticket-travel",
@@ -135,7 +139,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "airport",
@@ -164,7 +169,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "departure",
@@ -185,7 +191,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "arrival",
@@ -206,7 +213,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "seat",
@@ -230,7 +238,8 @@
       "over": [
         "<path d='M10.3 10.05h4.86'/>",
         "<path d='M12 17.58v2.91M8.36 20.5h7.29'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "hotel-bed",
@@ -257,7 +266,8 @@
       ],
       "over": [
         "<path d='M18.66 16.36v3.22'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "key-card",
@@ -284,7 +294,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "reception",
@@ -312,7 +323,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "map-travel",
@@ -331,7 +343,8 @@
       ],
       "cuts": [
         "<path d='M8.56 5.12v12.05M14.58 6.84v12.05' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "compass-travel",
@@ -356,7 +369,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "camera-travel",
@@ -380,7 +394,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "binoculars",
@@ -413,7 +428,8 @@
       "accent": [
         5,
         6
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "tent-camping",
@@ -431,7 +447,8 @@
       ],
       "cuts": [
         "<path d='M9.17 19.58l2.83 -8.03 2.83 8.03z' fill='black' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "campfire",
@@ -456,7 +473,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "backpacking",
@@ -483,7 +501,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "hiking",
@@ -507,7 +526,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "mountain-travel",
@@ -527,7 +547,8 @@
       ],
       "cuts": [
         "<path d='M7.28 12.11l1.89 1.18 1.89 -1.23' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "beach-umbrella",
@@ -549,7 +570,8 @@
       ],
       "over": [
         "<path d='M12 11.5v8.25M4 20.5h16'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "sunglasses",
@@ -576,7 +598,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "swimsuit",
@@ -594,7 +617,8 @@
       ],
       "cuts": [
         "<path d='M5.69 13.22c4.13 0.97 8.5 0.97 12.63 0' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "palm-beach",
@@ -618,7 +642,8 @@
       ],
       "over": [
         "<path d='M12 8.49c1 3.5 1 7.5 0 11.5M3.5 19.99h17'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "cruise",
@@ -644,7 +669,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "train-travel",
@@ -672,7 +698,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "bus-stop",
@@ -701,7 +728,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "taxi-stand",
@@ -732,7 +760,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "car-rental",
@@ -762,7 +791,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "road-trip",
@@ -790,7 +820,8 @@
       "overFill": [
         "<circle cx='8.42' cy='18.26' r='1.79'/>",
         "<circle cx='15.58' cy='18.26' r='1.79'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "fuel-stop",
@@ -811,7 +842,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "rest-area",
@@ -831,7 +863,8 @@
       ],
       "over": [
         "<path d='M8.69 8.69 6.33 18.61M15.31 8.69l2.36 9.92'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "souvenir",
@@ -855,7 +888,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "postcard-travel",
@@ -882,7 +916,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "globe-travel",
@@ -906,7 +941,8 @@
       ],
       "over": [
         "<path d='M5.8 5a9 9 0 0 0 11.75 12.75M13.05 18.5v2M10.05 20.5h6'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "flag-travel",
@@ -924,7 +960,8 @@
       ],
       "over": [
         "<path d='M6.95 3.5v17M4.52 20.5h4.86'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "landmark-tower",
@@ -952,7 +989,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "pyramid",
@@ -976,7 +1014,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "statue",
@@ -1001,7 +1040,8 @@
       ],
       "over": [
         "<path d='M15.03 10.72 17.12 6.53'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "temple-travel",
@@ -1022,7 +1062,8 @@
       ],
       "over": [
         "<path d='M6.59 11.89v4.42M10.03 11.89v4.42M13.97 11.89v4.42M17.41 11.89v4.42'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "visa",
@@ -1049,7 +1090,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "currency-exchange",
@@ -1074,7 +1116,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "travel-insurance",
@@ -1098,7 +1141,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "itinerary",
@@ -1129,7 +1173,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "check-in",
@@ -1155,7 +1200,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "check-out",
@@ -1180,7 +1226,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "lost-luggage",
@@ -1208,7 +1255,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "duty-free",
@@ -1239,7 +1287,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "wifi-travel",
@@ -1263,7 +1312,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "sky"
     }
   ]
 }

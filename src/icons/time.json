@@ -20,7 +20,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "alarm",
@@ -47,7 +48,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "stopwatch",
@@ -72,7 +74,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "timer",
@@ -93,7 +96,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "hourglass",
@@ -114,7 +118,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "calendar",
@@ -137,7 +142,8 @@
       ],
       "over": [
         "<path d='M8.46 4.25v3.1M15.54 4.25v3.1'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "calendar-plus",
@@ -164,7 +170,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "calendar-minus",
@@ -191,7 +198,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "calendar-check",
@@ -219,7 +227,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "calendar-x",
@@ -247,7 +256,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "calendar-days",
@@ -275,7 +285,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "calendar-week",
@@ -303,7 +314,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "calendar-clock",
@@ -331,7 +343,8 @@
       ],
       "over": [
         "<path d='M8.34 4.25v3.01M15.22 4.25v3.01'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "calendar-heart",
@@ -359,7 +372,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "calendar-star",
@@ -387,7 +401,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "calendar-search",
@@ -417,7 +432,8 @@
       ],
       "overFill": [
         "<circle cx='15.54' cy='15.76' r='2.66'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "calendar-edit",
@@ -444,7 +460,8 @@
       ],
       "overFill": [
         "<path d='M12.76 19.44v-2.04l4.59 -4.59a1.45 1.45 0 0 1 2.04 2.04l-4.59 4.59z'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "calendar-range",
@@ -478,7 +495,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "schedule",
@@ -504,7 +522,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "clock-in",
@@ -530,7 +549,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "clock-out",
@@ -556,7 +576,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "clock-history",
@@ -582,7 +603,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "clock-plus",
@@ -607,7 +629,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "clock-check",
@@ -633,7 +656,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "clock-pause",
@@ -659,7 +683,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "overtime",
@@ -683,7 +708,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "shift",
@@ -705,7 +731,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "day",
@@ -723,7 +750,8 @@
       ],
       "over": [
         "<path d='M18.7 12L20.5 12M16.74 16.74L18.01 18.01M12 18.7L12 20.5M7.26 16.74L5.99 18.01M5.3 12L3.5 12M7.26 7.26L5.99 5.99M12 5.3L12 3.5M16.74 7.26L18.01 5.99'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "night",
@@ -737,7 +765,8 @@
       ],
       "lines": [
         "<path d='M20.32 14.28A8.5 8.5 0 1 1 9.72 3.68a6.75 6.75 0 0 0 10.6 10.6z'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "sunrise",
@@ -759,7 +788,8 @@
         "<path d='M3.5 19.46h17'/>",
         "<path d='M4.19 14.64l1.61 0.92M19.81 14.64l-1.61 0.92'/>",
         "<path d='M12 4.53v6.89M9.47 7.06 12 4.53 14.53 7.06'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "sunset",
@@ -781,7 +811,8 @@
         "<path d='M3.5 19.46h17'/>",
         "<path d='M4.19 14.64l1.61 0.92M19.81 14.64l-1.61 0.92'/>",
         "<path d='M12 4.53v6.89M9.47 8.89 12 11.42 14.53 8.89'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "watch",
@@ -803,7 +834,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "smartwatch",
@@ -826,7 +858,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "metronome",
@@ -849,7 +882,8 @@
       ],
       "over": [
         "<path d='M12 16.25 17.25 5.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "event",
@@ -877,7 +911,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "deadline",
@@ -903,7 +938,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "anniversary",
@@ -928,7 +964,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "birthday",
@@ -952,7 +989,8 @@
       ],
       "over": [
         "<path d='M9.04 12.12V9.16M14.96 12.12V9.16'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "holiday",
@@ -974,7 +1012,8 @@
       ],
       "over": [
         "<path d='M12 11.75v8.26M4.71 20.5h14.57'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "weekend",
@@ -1005,7 +1044,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "today",
@@ -1033,7 +1073,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "tomorrow",
@@ -1061,7 +1102,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "yesterday",
@@ -1089,7 +1131,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "agenda",
@@ -1110,7 +1153,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "planner",
@@ -1136,7 +1180,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "countdown",
@@ -1157,7 +1202,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "snooze",
@@ -1184,7 +1230,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "time-zone",
@@ -1207,7 +1254,8 @@
         "<path d='M3.5 10.55h13.11M10.55 3.5c-2.33 1.94 -3.4 4.37 -3.4 7.04s1.07 5.1 3.4 7.04M10.55 3.5c2.33 1.94 3.4 4.37 3.4 7.04' stroke-width='1.5'/>",
         "<circle cx='16.62' cy='16.62' r='5.59' stroke-width='2'/>",
         "<path d='M16.62 14.67v1.94l1.21 0.97'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "timeline",
@@ -1231,7 +1279,8 @@
       "over": [
         "<path d='M6.29 7.87v1.94M6.29 14.19v1.94'/>",
         "<path d='M11.15 5.69h8.74M11.15 12h5.83M11.15 18.31h7.77'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "pace",
@@ -1255,7 +1304,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "teal"
     }
   ]
 }

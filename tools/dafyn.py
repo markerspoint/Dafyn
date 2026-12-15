@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
-STYLES = ("line", "solid", "duo")
+STYLES = ("line", "solid", "duo", "color")
 LAYERS = ("body", "lines", "cuts", "over", "overFill")
 ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 ALLOWED_ATTRS = {
@@ -21,6 +21,42 @@ LINE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round
 SOLID = 'fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 # The two-tone's soft fill: the icon's own colour at 18%, so it works on any colour and in dark mode.
 DUO_OPACITY = ".18"
+# The colour style: each icon has a hue (its `hue` field), drawn in a main shade with its
+# details in a light shade of the same hue.
+PALETTE = {
+    "red": ("#ef4444", "#fecaca"),
+    "orange": ("#f97316", "#fed7aa"),
+    "amber": ("#f59e0b", "#fde68a"),
+    "green": ("#22c55e", "#bbf7d0"),
+    "teal": ("#14b8a6", "#99f6e4"),
+    "sky": ("#0ea5e9", "#bae6fd"),
+    "blue": ("#3b82f6", "#bfdbfe"),
+    "violet": ("#8b5cf6", "#ddd6fe"),
+    "pink": ("#ec4899", "#fbcfe8"),
+}
+# A first guess at a hue from what the icon shows; designers can change `hue` by hand.
+MEANING = [
+    ("red", "heart love fire flame danger error delete trash stop alarm lock record rose hospital emergency ban siren"),
+    ("orange", "warning sun sunrise sunset food pizza burger box package shipping truck tool build construction puzzle"),
+    ("amber", "star bulb idea lightbulb lightning bolt energy coin trophy award key bell notification crown medal"),
+    ("green", "check success leaf plant tree nature eco money cash dollar wallet bank growth done recycle"),
+    ("teal", "chat message megaphone speaker sound music headphones water wave pool sync refresh"),
+    ("sky", "cloud weather rain wind sky plane flight air snow ice wifi bluetooth signal download upload"),
+    ("blue", "user people team home house building office phone laptop computer file document folder settings gear info link"),
+    ("violet", "magic wand game play video film camera photo image art palette brush smile emoji face"),
+    ("pink", "gift party celebration cake baby flower beauty fashion shop bag cart"),
+]
+
+
+def guess_hue(icon: dict) -> str:
+    words = set(re.split(r"[-\s]", icon["name"])) | {w for t in icon.get("tags", []) for w in re.split(r"[-\s]", t)}
+    for hue, keys in MEANING:
+        if words & set(keys.split()):
+            return hue
+    # No clue in the name: spread the rest evenly, always the same for the same name.
+    return list(PALETTE)[sum(map(ord, icon["name"])) % len(PALETTE)]
+
+
 # The second colour of two-colour icons; the icon's own colour when none is set.
 SECONDARY = "var(--dafyn-secondary,currentColor)"
 
@@ -59,6 +95,8 @@ def problems(icon: dict) -> list[str]:
                     found.append(f"{name}.{layer}: only rotate/translate transforms")
                 if attribute in ("fill", "stroke") and value not in ("black", "currentColor", "none"):
                     found.append(f"{name}.{layer}: colour {value!r} is not allowed")
+    if icon.get("hue") not in PALETTE:
+        found.append(f"{name}: 'hue' must be one of {', '.join(PALETTE)}; run tools/fit.py")
     accent = icon.get("accent", [])
     if not isinstance(accent, list) or any(not isinstance(i, int) or not 0 <= i < len(icon.get("lines", [])) for i in accent):
         found.append(f"{name}: 'accent' must list indexes into 'lines'")
@@ -96,6 +134,14 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
             f'<g fill="currentColor" stroke="none" fill-opacity="{DUO_OPACITY}"{theme}>' + "".join(icon["body"]) + "</g>"
         )
         return soft + f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
+    if style == "color":
+        main, light = PALETTE[icon["hue"]]
+        # Fixed colours: the solid shape in the main shade, its cut-outs in the light one.
+        solid = inner(icon, "solid", mask_id).replace("currentColor", main)
+        if not icon.get("cuts"):
+            return solid
+        under = [e.replace(" fill='currentColor'", "") for e in icon["body"]]
+        return f'<g fill="{light}" stroke="none">' + "".join(under) + "</g>" + solid
     out = ""
     cuts = icon.get("cuts", [])
     if cuts:

@@ -19,7 +19,8 @@
       ],
       "cuts": [
         "<path d='M10.54 12.24h2.91M8.6 16.37h6.8'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "party-popper",
@@ -43,7 +44,8 @@
       ],
       "over": [
         "<path d='M12.13 6.7c0.74 -1.23 0.49 -2.46 -0.49 -3.2M17.3 12.86c1.23 -0.74 2.46 -0.49 3.2 0.49M15.33 8.92l3.7 -3.7'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "confetti",
@@ -67,7 +69,8 @@
       ],
       "over": [
         "<path d='M4.4 17.51q1.25 -2 2.5 0t2.5 0 2.5 0'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "balloon",
@@ -94,7 +97,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "balloons",
@@ -120,7 +124,8 @@
       ],
       "overFill": [
         "<ellipse cx='15.34' cy='10.39' rx='4.14' ry='4.82'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "cake-birthday",
@@ -148,7 +153,8 @@
       ],
       "over": [
         "<path d='M7.5 8.75v2.75M12 8.75v2.75M16.5 8.75v2.75'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "candle",
@@ -171,7 +177,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "gift-box",
@@ -196,7 +203,8 @@
       "cuts": [
         "<path d='M12 8.43v10.25' stroke-width='1.6'/>",
         "<path d='M5 11.43h14' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "present",
@@ -216,7 +224,8 @@
       ],
       "cuts": [
         "<path d='M12 8.52v10M5 13.02h14' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "ribbon-bow",
@@ -244,7 +253,8 @@
       ],
       "overFill": [
         "<rect x='10.25' y='7.36' width='3.5' height='4.5' rx='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "fireworks",
@@ -265,7 +275,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "sparkler",
@@ -287,7 +298,8 @@
         "<path d='M3.75 20.5l7.39 -7.39'/>",
         "<circle cx='8.18' cy='4.74' r='0.99' fill='currentColor' stroke='none'/>",
         "<circle cx='19.51' cy='15.08' r='0.99' fill='currentColor' stroke='none'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "champagne",
@@ -310,7 +322,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "toast-glasses",
@@ -338,7 +351,8 @@
       "over": [
         "<path d='M7.26 12.98v5.87M5 19.08h4.52' transform='rotate(15 7.26 12.98)'/>",
         "<path d='M16.74 12.98v5.87M14.48 19.08h4.52' transform='rotate(-15 16.74 12.98)'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "christmas-tree",
@@ -365,7 +379,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "ornament",
@@ -390,7 +405,8 @@
       ],
       "over": [
         "<path d='M11.04 4.46a0.96 0.96 0 0 1 1.92 0'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "santa-hat",
@@ -415,7 +431,8 @@
       ],
       "overFill": [
         "<circle cx='18.29' cy='10.27' r='2.22'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "snowflake-xmas",
@@ -433,7 +450,8 @@
       ],
       "over": [
         "<path d='M12 9.09L12 3.5M14.51 10.55L19.36 7.75M14.51 13.45L19.36 16.25M12 14.91L12 20.5M9.49 13.45L4.64 16.25M9.49 10.55L4.64 7.75M12 5.96l-1.54 -1.3M12 5.96l1.54 -1.3M17.23 8.98l0.35 -1.99M17.23 8.98l1.89 0.69M17.23 15.02l1.89 -0.69M17.23 15.02l0.35 1.99M12 18.04l1.54 1.3M12 18.04l-1.54 1.3M6.77 15.02l-0.35 1.99M6.77 15.02l-1.89 -0.69M6.77 8.98l-1.89 0.69M6.77 8.98l-0.35 -1.99'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "candy-cane",
@@ -451,7 +469,8 @@
       ],
       "cuts": [
         "<path d='M7.38 13.74l1.99 -1M7.38 17.37l1.99 -1M14.63 7.49l1.99 -0.73' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "stocking",
@@ -472,7 +491,8 @@
       "cuts": [
         "<path d='M9.83 7.38h7.31' stroke-width='1.5'/>",
         "<path d='M9.38 15.83l1.83 1.83' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "pumpkin",
@@ -494,7 +514,8 @@
       ],
       "over": [
         "<path d='M12 7.26c0 -1.7 0.73 -2.91 2.19 -3.64'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "ghost-halloween",
@@ -518,7 +539,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "bat",
@@ -536,7 +558,8 @@
       "cuts": [
         "<circle cx='11.11' cy='11.03' r='0.63' fill='black' stroke='none'/>",
         "<circle cx='12.89' cy='11.03' r='0.63' fill='black' stroke='none'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "skull",
@@ -562,7 +585,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "easter-egg",
@@ -588,7 +612,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "bunny",
@@ -620,7 +645,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "heart-love",
@@ -636,7 +662,8 @@
       "lines": [
         "<path d='M10.42 20.5C5.71 17.55 3.55 14.81 3.55 11.86A3.54 3.54 0 0 1 10.42 10.29A3.54 3.54 0 0 1 17.29 11.86C17.29 14.81 15.13 17.55 10.42 20.5z'/>",
         "<path d='M18.09 7.9C16.47 6.89 15.72 5.94 15.72 4.92A1.22 1.22 0 0 1 18.09 4.39A1.22 1.22 0 0 1 20.47 4.92C20.47 5.94 19.72 6.89 18.09 7.9z' fill='currentColor'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "valentine",
@@ -662,7 +689,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "rose-love",
@@ -691,7 +719,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "ring-wedding",
@@ -718,7 +747,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "wedding-cake",
@@ -741,7 +771,8 @@
       ],
       "cuts": [
         "<path d='M6.15 16.01h11.69M8.4 11.74h7.19' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "dove",
@@ -768,7 +799,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "lantern",
@@ -791,7 +823,8 @@
       "cuts": [
         "<ellipse cx='12' cy='12' rx='3.5' ry='5.5' stroke-width='1.6'/>",
         "<path d='M8.75 6h6.5M8.75 18h6.5' stroke-width='1.4'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "firecracker",
@@ -815,7 +848,8 @@
       "over": [
         "<path d='M10.28 9.47c0 -1.84 1.15 -2.99 2.99 -2.99'/>",
         "<path d='M14.88 4.65l1.15 -1.15M15.56 6.49h1.84M14.88 8.32l1.15 1.15'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "red-envelope",
@@ -838,7 +872,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "moon-festival",
@@ -862,7 +897,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "flag-party",
@@ -891,7 +927,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "garland",
@@ -913,7 +950,8 @@
       ],
       "over": [
         "<path d='M3.5 7.08Q12 14.24 20.5 7.08'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "invitation",
@@ -940,7 +978,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "rsvp",
@@ -964,7 +1003,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "dj",
@@ -991,7 +1031,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "disco-ball",
@@ -1015,7 +1056,8 @@
       ],
       "over": [
         "<path d='M12 3.5V6.72'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "microphone-party",
@@ -1042,7 +1084,8 @@
       "over": [
         "<circle cx='4.72' cy='6.53' r='1' fill='currentColor' stroke='none'/>",
         "<circle cx='8.22' cy='4.28' r='1' fill='currentColor' stroke='none'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "photo-booth",
@@ -1070,7 +1113,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "mask-party",
@@ -1098,7 +1142,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "crown-party",
@@ -1125,7 +1170,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "calendar-party",
@@ -1153,7 +1199,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "countdown-party",
@@ -1180,7 +1227,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "toast-bread",
@@ -1201,7 +1249,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "celebrate",
@@ -1219,7 +1268,8 @@
       ],
       "over": [
         "<path d='M4.81 4.7l1.2 1.68M19.19 4.7l-1.2 1.68M12 3.5v1.44'/>"
-      ]
+      ],
+      "hue": "green"
     }
   ]
 }

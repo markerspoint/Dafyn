@@ -24,7 +24,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "keys",
@@ -54,7 +55,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "key-round",
@@ -79,7 +81,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "padlock",
@@ -104,7 +107,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "padlock-open",
@@ -129,7 +133,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "password",
@@ -156,7 +161,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "pin-code",
@@ -201,7 +207,8 @@
         7,
         8,
         9
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "otp",
@@ -231,7 +238,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "two-factor",
@@ -255,7 +263,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "passkey",
@@ -284,7 +293,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "login-secure",
@@ -312,7 +322,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "user-shield",
@@ -336,7 +347,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "vault",
@@ -360,7 +372,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "safe-box",
@@ -388,7 +401,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "badge-check",
@@ -409,7 +423,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "verified",
@@ -430,7 +445,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "certificate-check",
@@ -461,7 +477,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "id-badge",
@@ -488,7 +505,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "access-card",
@@ -512,7 +530,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "keycard",
@@ -536,7 +555,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "door-lock",
@@ -564,7 +584,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "camera-security",
@@ -591,7 +612,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "alarm-security",
@@ -619,7 +641,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "spy",
@@ -641,7 +664,8 @@
       ],
       "over": [
         "<path d='M3.5 10.32h17M11.06 16.46h1.89'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "incognito",
@@ -662,7 +686,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "privacy",
@@ -691,7 +716,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "eye-scan",
@@ -716,7 +742,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "face-scan",
@@ -741,7 +768,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "fingerprint-scan",
@@ -766,7 +794,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "retina",
@@ -790,7 +819,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "bug",
@@ -818,7 +848,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "virus",
@@ -846,7 +877,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "firewall",
@@ -864,7 +896,8 @@
       ],
       "cuts": [
         "<path d='M4.25 9.85h15.5M4.25 14.15h15.5M10.71 5.11v4.74M13.72 9.85v4.31M9.42 14.15V18.89' stroke-width='1.75'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "encrypted",
@@ -895,7 +928,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "decrypted",
@@ -926,7 +960,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "shield-key",
@@ -950,7 +985,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "lock-clock",
@@ -978,7 +1014,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "lock-reset",
@@ -998,7 +1035,8 @@
       "over": [
         "<path d='M19.54 12.21A7.54 7.54 0 1 1 17.33 6.88M17.65 4.25V7.19h-2.93'/>",
         "<path d='M10.53 11.79v-1.05a1.47 1.47 0 0 1 2.93 0v1.05'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "session",
@@ -1023,7 +1061,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "token",
@@ -1044,7 +1083,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "api-key",
@@ -1072,7 +1112,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "audit-log",
@@ -1101,7 +1142,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "permission",
@@ -1122,7 +1164,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "role",
@@ -1145,7 +1188,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "admin",
@@ -1163,7 +1207,8 @@
         "<circle cx='8.76' cy='8' r='3.43'/>",
         "<path d='M3.5 19.44a5.26 5.26 0 0 1 10.53 0z'/>",
         "<path d='M17.23 4.57L18.18 6.7L20.5 6.94L18.75 8.49L19.25 10.77L17.23 9.6L15.22 10.77L15.71 8.49L13.96 6.94L16.29 6.7z'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "superadmin",
@@ -1188,7 +1233,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "guest",
@@ -1210,7 +1256,8 @@
       "over": [
         "<path d='M15.31 7.64a2.6 2.6 0 1 1 3.78 2.31c-0.85 0.42 -1.42 1.04 -1.42 1.94v0.71'/>",
         "<circle cx='17.67' cy='16.37' r='1.04' fill='currentColor' stroke='none'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "banned",
@@ -1231,7 +1278,8 @@
       ],
       "overFill": [
         "<rect x='10.79' y='4.71' width='2.43' height='14.57' rx='1.21' transform='rotate(-45 12 12)'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "report-abuse",
@@ -1255,7 +1303,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "secure-file",
@@ -1278,7 +1327,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     }
   ]
 }

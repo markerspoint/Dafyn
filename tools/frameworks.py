@@ -23,7 +23,7 @@ let counter = 0;
 
 /**
  * Makes a Dafyn icon component for Vue 3 from its three drawings. Props: variant
- * ('line', 'solid' or 'duo'), size (24 by default) and title (names it for screen readers).
+ * ('line', 'solid', 'duo' or 'color'), size (24 by default) and title (names it for screen readers).
  */
 export default function createIcon(name, drawings) {
     return Vue.defineComponent({
@@ -57,10 +57,10 @@ export default function createIcon(name, drawings) {
 
 VUE_TYPES = """import type { DefineComponent } from 'vue';
 
-export type DafynVariant = 'line' | 'solid' | 'duo';
+export type DafynVariant = 'line' | 'solid' | 'duo' | 'color';
 
 export type DafynIconProps = {
-    /** 'line' (default), 'solid' or 'duo' (two-tone). */
+    /** 'line' (default), 'solid', 'duo' (two-tone) or 'color' (full colour). */
     variant?: DafynVariant;
     /** Width and height; 24 by default. */
     size?: number | string;
@@ -83,10 +83,10 @@ export { escape };
 SVELTE_TYPES = """import type { SvelteComponent } from 'svelte';
 import type { SVGAttributes } from 'svelte/elements';
 
-export type DafynVariant = 'line' | 'solid' | 'duo';
+export type DafynVariant = 'line' | 'solid' | 'duo' | 'color';
 
 export type DafynIconProps = SVGAttributes<SVGSVGElement> & {
-    /** 'line' (default), 'solid' or 'duo' (two-tone). */
+    /** 'line' (default), 'solid', 'duo' (two-tone) or 'color' (full colour). */
     variant?: DafynVariant;
     /** Width and height; 24 by default. */
     size?: number | string;
@@ -165,7 +165,7 @@ if (typeof customElements !== 'undefined' && !customElements.get('dafyn-icon')) 
 }
 """
 
-WEB_TYPES = """export type DafynVariant = 'line' | 'solid' | 'duo';
+WEB_TYPES = """export type DafynVariant = 'line' | 'solid' | 'duo' | 'color';
 export type DafynDrawings = Record<DafynVariant, string>;
 
 export declare function toSvg(

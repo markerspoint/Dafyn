@@ -32,7 +32,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "barn-farm",
@@ -59,7 +60,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "silo",
@@ -79,7 +81,8 @@
       "cuts": [
         "<path d='M6 9.5h12M6 14.5h12'/>",
         "<path d='M10.5 21v-2.5a1.5 1.5 0 0 1 3 0V21z' fill='black'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "windmill",
@@ -107,7 +110,8 @@
       "cuts": [
         "<path d='M11 20.5v-2.25a1 1 0 0 1 2 0v2.25z' fill='black'/>",
         "<circle cx='12' cy='8.5' r='.9' fill='black' stroke='none'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "fence-farm",
@@ -129,7 +133,8 @@
       ],
       "over": [
         "<path d='M7 9.38h3.25M13.75 9.38H17M7 14.63h3.25M13.75 14.63H17'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "field",
@@ -154,7 +159,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "crops",
@@ -178,7 +184,8 @@
       ],
       "over": [
         "<path d='M3.73 19.47h16.54M12 19.47V7.07M6.03 19.47v-4.59M17.97 19.47v-4.59'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "wheat",
@@ -204,7 +211,8 @@
       ],
       "over": [
         "<path d='M12 20.5V8.48'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "rice-plant",
@@ -230,7 +238,8 @@
       ],
       "over": [
         "<path d='M8.58 19.53V11.69c0 -3.69 2.54 -6.23 6.69 -6L18.04 12.15'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "corn-plant",
@@ -261,7 +270,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "sprout-farm",
@@ -283,7 +293,8 @@
       ],
       "over": [
         "<path d='M12 15.62V9.12'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "seeds",
@@ -314,7 +325,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "watering-can",
@@ -337,7 +349,8 @@
       "over": [
         "<path d='M13.84 15.2l4.68 -5.17M17.54 7.57l2.96 2.96'/>",
         "<path d='M5.96 8.06a3.2 3.2 0 0 1 5.42 -2.32'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "hose",
@@ -365,7 +378,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "sprinkler",
@@ -389,7 +403,8 @@
       ],
       "over": [
         "<path d='M7.53 10.85C8.65 5.48 14.46 3.24 18.71 8.61M7.53 10.85c2.01 -2.91 6.49 -3.36 8.28 1.12'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "shovel-farm",
@@ -419,7 +434,8 @@
       "accent": [
         3,
         4
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "rake",
@@ -441,7 +457,8 @@
       "over": [
         "<path d='M12 7.92v4.89'/>",
         "<path d='M6.41 15.84v4.66M10.14 15.84v4.66M13.86 15.84v4.66M17.59 15.84v4.66'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "hoe",
@@ -461,7 +478,8 @@
       ],
       "over": [
         "<path d='M15.6 7.92v7.22'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "pitchfork",
@@ -479,7 +497,8 @@
       ],
       "over": [
         "<path d='M7.41 3.5v5.05a4.59 4.59 0 0 0 9.19 0v-5.05M12 3.5v11.49'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "sickle",
@@ -498,7 +517,8 @@
       ],
       "cuts": [
         "<path d='M5.23 14.98h3.39' transform='rotate(35 6.2 17.16)' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "scythe",
@@ -516,7 +536,8 @@
       ],
       "over": [
         "<path d='M19.36 4.06 12.98 20.5M14.95 14.12l3.19 1.47'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "wheelbarrow-farm",
@@ -542,7 +563,8 @@
       ],
       "over": [
         "<path d='M16.61 17.1 15.15 14.92M6.9 13.46 3.5 17.34M9.08 14.92v4.37'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "harvest",
@@ -571,7 +593,8 @@
       ],
       "over": [
         "<path d='M12 9.96v3.75M8.53 11.13l2.06 2.58M15.47 11.13l-2.06 2.58M10.83 16.28 9.19 20.5M12 16.28v4.21M13.17 16.28 14.81 20.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "basket-farm",
@@ -596,7 +619,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "hay",
@@ -619,7 +643,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "cow-farm",
@@ -655,7 +680,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "chicken-coop",
@@ -677,7 +703,8 @@
       ],
       "over": [
         "<path d='M5.5 16v4.5M18.5 16v4.5M10.25 16 8.25 20.5'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "egg-farm",
@@ -699,7 +726,8 @@
       "cuts": [
         "<path d='M3.97 11.44h16.06' stroke-width='1.4'/>",
         "<path d='M12 3.97v7.56' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "milk-can",
@@ -720,7 +748,8 @@
       "cuts": [
         "<path d='M9.17 5.62h5.67' stroke-width='1.4'/>",
         "<path d='M6.33 14.6h11.33'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "beehive",
@@ -743,7 +772,8 @@
         "<path d='M7.5 9h9M5.75 13.25h12.5'/>",
         "<path d='M10.5 17.75v-1.25a1.5 1.5 0 0 1 3 0V17.75z' fill='black'/>",
         "<path d='M4 17h16' stroke-width='1.4'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "honey-jar",
@@ -767,7 +797,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "greenhouse",
@@ -785,7 +816,8 @@
       ],
       "cuts": [
         "<path d='M9.49 4.93V19.75M14.51 4.93V19.75M4.25 12.91h15.5'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "irrigation",
@@ -809,7 +841,8 @@
       ],
       "over": [
         "<path d='M3.73 19.81h16.54'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "fertilizer",
@@ -833,7 +866,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "compost",
@@ -859,7 +893,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "soil",
@@ -886,7 +921,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "weather-farm",
@@ -906,7 +942,8 @@
       ],
       "over": [
         "<path d='M7.93 6.7h8.87M12.12 6.7v13.3M9.16 20.01h5.91'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "scarecrow",
@@ -934,7 +971,8 @@
       ],
       "over": [
         "<path d='M12 18.66v1.84'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "orchard",
@@ -954,7 +992,8 @@
       ],
       "over": [
         "<path d='M7.28 11.88v7.32M16.72 11.88v7.32M3.5 19.2h17'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "apple-tree",
@@ -985,7 +1024,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "vegetable",
@@ -1007,7 +1047,8 @@
       ],
       "over": [
         "<path d='M11.61 7.13V2.88M11.61 7.13 9.11 4.38M11.61 7.13l2.5 -2.75' transform='rotate(40 11.61 12.13)'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "fruit-basket",
@@ -1037,7 +1078,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "market-stall",
@@ -1061,7 +1103,8 @@
       ],
       "over": [
         "<path d='M5.5 11.5v2.75M18.5 11.5v2.75M5.5 17.75v2.75M18.5 17.75v2.75'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "farmer-hat",
@@ -1082,7 +1125,8 @@
       "cuts": [
         "<path d='M8.42 11.7h7.16'/>",
         "<path d='M7.97 13.72h8.05' stroke-width='1.4'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "boots-farm",
@@ -1100,7 +1144,8 @@
       ],
       "cuts": [
         "<path d='M4.84 7.38h8.26M4.84 17.58h14.33'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "gloves-farm",
@@ -1118,7 +1163,8 @@
       ],
       "cuts": [
         "<path d='M12.35 3.73V9.16M15.19 3.73V9.16M9.28 16.72h8.74' stroke-width='1.6'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "trailer-farm",
@@ -1150,7 +1196,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "feed",
@@ -1178,7 +1225,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "stable",
@@ -1205,7 +1253,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "pasture",
@@ -1225,7 +1274,8 @@
       ],
       "over": [
         "<path d='M7.75 8.23h8.5M7.75 12.48h8.5M3.5 19.09h17M11.06 19.09l-0.71 -2.36M12.94 19.09l0.71 -2.36'/>"
-      ]
+      ],
+      "hue": "violet"
     }
   ]
 }

@@ -13,7 +13,8 @@
       ],
       "lines": [
         "<path d='M13.18 5.21Q12 6.26 10.82 5.21L10.17 4.61Q9.64 4.14 8.96 4.35L6.76 5.04Q5.86 5.32 5.35 6.11L3.65 8.74Q3.27 9.33 3.87 9.7L5.02 10.38Q5.63 10.75 6.18 10.31L6.44 10.1Q6.81 9.81 6.81 10.28L6.81 18.07Q6.81 19.72 8.46 19.72L12 19.72L15.54 19.72Q17.19 19.72 17.19 18.07L17.19 10.28Q17.19 9.81 17.56 10.1L17.82 10.31Q18.37 10.75 18.98 10.38L20.13 9.7Q20.73 9.33 20.35 8.74L18.65 6.11Q18.14 5.32 17.24 5.04L15.04 4.35Q14.36 4.14 13.83 4.61z'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "polo",
@@ -36,7 +37,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "hoodie",
@@ -60,7 +62,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "jacket",
@@ -83,7 +86,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "coat",
@@ -108,7 +112,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "blazer",
@@ -131,7 +136,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "dress",
@@ -149,7 +155,8 @@
       ],
       "cuts": [
         "<path d='M8.11 11.75h7.77' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "skirt",
@@ -173,7 +180,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "pants",
@@ -193,7 +201,8 @@
       "cuts": [
         "<path d='M5.69 6.9h12.63' stroke-width='1.5'/>",
         "<path d='M12 6.9v2.91' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "shorts",
@@ -216,7 +225,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "jeans",
@@ -235,7 +245,8 @@
       "cuts": [
         "<path d='M5.69 6.9h12.63' stroke-width='1.5'/>",
         "<path d='M9.81 6.9c0 1.94 -1.21 3.16 -3.4 3.4M14.19 6.9c0 1.94 1.21 3.16 3.4 3.4' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "socks",
@@ -255,7 +266,8 @@
       "cuts": [
         "<path d='M5.65 7.12h8.69' stroke-width='1.5'/>",
         "<path d='M13.86 15.81l-1.69 3.38' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "underwear",
@@ -273,7 +285,8 @@
       ],
       "cuts": [
         "<path d='M2.5 8.75h19' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "bra",
@@ -298,7 +311,8 @@
       ],
       "over": [
         "<path d='M6.1 11.76 6.81 4.91M17.9 11.76 17.19 4.91'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "pajamas",
@@ -319,7 +333,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "scarf",
@@ -348,7 +363,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "gloves-fashion",
@@ -372,7 +388,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "hat",
@@ -393,7 +410,8 @@
       "cuts": [
         "<path d='M7.08 11.45h9.84'/>",
         "<path d='M3.05 14.58h17.89' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "cap",
@@ -414,7 +432,8 @@
       "cuts": [
         "<path d='M10.25 6.53c-1.16 1.86 -1.63 4.66 -1.63 8.15' stroke-width='1.5'/>",
         "<path d='M2.8 14.68h14.44' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "beanie",
@@ -440,7 +459,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "tie",
@@ -461,7 +481,8 @@
       "cuts": [
         "<path d='M9.11 7.36h5.78' stroke-width='1.5'/>",
         "<path d='M10.55 13.14l3.37 -2.41' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "bowtie",
@@ -485,7 +506,8 @@
       ],
       "overFill": [
         "<rect x='9.88' y='9.17' width='4.25' height='5.67' rx='1.42'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "belt",
@@ -514,7 +536,8 @@
       ],
       "accent": [
         4
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "watch-fashion",
@@ -540,7 +563,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "ring",
@@ -562,7 +586,8 @@
         "<circle cx='12' cy='14.36' r='4.01' fill='black' stroke='none'/>",
         "<path d='M8.93 6.1h6.14' stroke-width='1.5'/>",
         "<path d='M10.11 9.4h3.78' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "necklace",
@@ -583,7 +608,8 @@
       ],
       "over": [
         "<path d='M4.82 3.5c0.24 5.99 3.11 9.82 7.18 10.54 4.07 -0.72 6.94 -4.55 7.18 -10.54'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "earrings",
@@ -607,7 +633,8 @@
       ],
       "over": [
         "<path d='M7.5 7v4.5M16.5 7v4.5'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "bracelet",
@@ -634,7 +661,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "sunglasses-fashion",
@@ -657,7 +685,8 @@
       ],
       "over": [
         "<path d='M10.41 10.6a1.81 1.81 0 0 1 3.18 0'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "handbag",
@@ -684,7 +713,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "purse",
@@ -707,7 +737,8 @@
       "cuts": [
         "<path d='M2.5 11.5h19' stroke-width='1.5'/>",
         "<path d='M12 4v4' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "wallet-fashion",
@@ -735,7 +766,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "backpack-fashion",
@@ -763,7 +795,8 @@
       "accent": [
         2,
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "high-heels",
@@ -777,7 +810,8 @@
       ],
       "lines": [
         "<path d='M3.5 6.12Q3.5 5.14 4.18 5.86L5.91 7.67Q7.94 9.82 10.73 10.82L12.52 11.46Q14.84 12.28 17.06 13.35L19.17 14.35Q20.5 14.99 20.5 16.47L20.5 16.96Q20.5 17.95 19.52 17.95L16.31 17.95Q14.84 17.95 13.67 17.04L9.95 14.13Q9.17 13.52 8.18 13.39L7.69 13.33Q7.2 13.27 7.15 13.76L6.76 17.95Q6.71 18.44 6.21 18.44L5.47 18.44Q4.98 18.44 4.88 17.96L3.69 11.77Q3.5 10.81 3.5 9.82z'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "boots-fashion",
@@ -799,7 +833,8 @@
         "<path d='M3.84 6.81h8.5' stroke-width='1.5'/>",
         "<path d='M3.84 17.91h16.53' stroke-width='1.5'/>",
         "<path d='M8.09 17.91v2.83' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "sandals",
@@ -822,7 +857,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "slippers",
@@ -846,7 +882,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "hanger",
@@ -867,7 +904,8 @@
       ],
       "over": [
         "<path d='M9.5 6.5a2.5 2.5 0 1 1 3.5 2.3c-0.6 0.3 -1 0.8 -1 1.45V11'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "wardrobe",
@@ -894,7 +932,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "sewing-machine",
@@ -919,7 +958,8 @@
       ],
       "over": [
         "<path d='M6.26 11.77v2.99'/>"
-      ]
+      ],
+      "hue": "orange"
     },
     {
       "name": "needle",
@@ -944,7 +984,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "thread",
@@ -967,7 +1008,8 @@
       "cuts": [
         "<path d='M4.65 6.49h14.7M4.65 17.51h14.7' stroke-width='1.5'/>",
         "<path d='M7.41 10.62l9.19 -1.84M7.41 14.76l9.19 -1.84' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "button-sew",
@@ -1000,7 +1042,8 @@
         3,
         4,
         5
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "measuring-tape",
@@ -1024,7 +1067,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "mannequin",
@@ -1049,7 +1093,8 @@
       ],
       "over": [
         "<path d='M12 15.38v5.12M8.97 20.5h6.05'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "lipstick",
@@ -1070,7 +1115,8 @@
       ],
       "cuts": [
         "<path d='M7.38 12.19h9.23M8.31 9.42h7.39' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "perfume",
@@ -1096,7 +1142,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "comb",
@@ -1114,7 +1161,8 @@
       ],
       "over": [
         "<path d='M6.26 11.19v6.66M9.47 11.19v6.66M12.69 11.19v6.66M15.91 11.19v6.66'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "hairdryer",
@@ -1136,7 +1184,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "nail-polish",
@@ -1160,7 +1209,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     }
   ]
 }

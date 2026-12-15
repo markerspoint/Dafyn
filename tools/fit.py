@@ -9,6 +9,8 @@ The rule (measured on the line style, 2px line included, in a 24px frame):
 Icons over the limit shrink (the line stays 2px); smaller icons, like close or an arrow, are
 kept at their drawn size, since they are meant to be lighter.
 
+Hue: the colour style's hue; a new icon gets a first guess from its name and tags.
+
 Details: `accent` lists the line parts drawn inside the icon's shape (a door, a lens, receipt lines),
 which take the second colour in two-colour icons. An icon with no clear outline has none.
 
@@ -26,7 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mobile  # noqa: E402
 import pathops  # noqa: E402
 import scale  # noqa: E402
-from dafyn import SOURCES  # noqa: E402
+from dafyn import PALETTE, SOURCES, guess_hue  # noqa: E402
 
 SQUARE, LONG = 17.5, 19.0
 TOLERANCE = 0.15  # rounding to 2 decimals moves edges a little
@@ -82,6 +84,9 @@ def with_accents(icon: dict) -> dict:
     found = accents(icon)
     if found:
         out["accent"] = found
+    # A hue chosen by hand stays; a new icon gets a first guess from its name and tags.
+    if out.get("hue") not in PALETTE:
+        out["hue"] = guess_hue(icon)
     return out
 
 

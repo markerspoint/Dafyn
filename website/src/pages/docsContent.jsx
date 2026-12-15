@@ -53,7 +53,7 @@ const Table = ({ head, rows }) => (
     </table>
   </div>
 );
-const IconRow = ({ data, name, labels = ['Line', 'Solid', 'Two-tone'] }) => (
+const IconRow = ({ data, name, labels = ['Line', 'Solid', 'Two-tone', 'Colour'] }) => (
   <div className="icon-row">
     {labels.map((l, s) => (
       <span key={l}>
@@ -77,8 +77,8 @@ function agentPrompt(fw) {
     android: `Add the dependency implementation("com.github.markerspoint:Dafyn:v0.3.0") with maven("https://jitpack.io") in settings.gradle.kts. Each icon is a vector drawable R.drawable.dafyn_<name>_<style> (dashes become underscores; style is line, solid or duo), with R imported from com.markiandelacruz.dafyn. In Compose use Icon(painterResource(...), contentDescription); in XML use @drawable/....`,
   }[fw];
   const props = fw === 'svg' || fw === 'android' ? '' : isElement(fw)
-    ? `\n- Attributes: variant="line" | "solid" | "duo" (default line), size (default 24), label="..." for icons that stand alone.`
-    : `\n- Props: variant="line" | "solid" | "duo" (default line), size={24}, title="..." for icons that stand alone. Other props go onto the <svg>.`;
+    ? `\n- Attributes: variant="line" | "solid" | "duo" | "color" (default line), size (default 24), label="..." for icons that stand alone.`
+    : `\n- Props: variant="line" | "solid" | "duo" | "color" (default line), size={24}, title="..." for icons that stand alone. Other props go onto the <svg>.`;
   return `Use the Dafyn icon library (npm package "dafyn") for every icon in this ${FRAMEWORKS[fw].label} project.
 
 - If it is not installed, install it with the project's package manager.
@@ -335,7 +335,7 @@ export const PAGES = [
     body: ({ data }) => (
       <>
         <p className="lead">
-          Dafyn is a set of {data ? data.icons.length.toLocaleString() : ''} hand-drawn SVG icons. Every icon comes in three styles, line, solid and two-tone, and works in React, Vue, Svelte, Angular and plain HTML.
+          Dafyn is a set of {data ? data.icons.length.toLocaleString() : ''} hand-drawn SVG icons. Every icon comes in four styles, line, solid, two-tone and colour, and works in React, Vue, Svelte, Angular, plain HTML, Android and Flutter.
         </p>
         <H2 id="available-icons">Available icons</H2>
         <p>
@@ -400,7 +400,7 @@ export const PAGES = [
     title: 'Android and Flutter',
     body: () => (
       <>
-        <p className="lead">Dafyn works in native mobile apps too: vector drawables for Android (Kotlin, Jetpack Compose and Views) and icon fonts for Flutter. Same icons, same three styles.</p>
+        <p className="lead">Dafyn works in native mobile apps too: vector drawables for Android (Kotlin, Jetpack Compose and Views) and icon fonts for Flutter. Same icons, same four styles.</p>
 
         <H2 id="android">Android</H2>
         <p>Needs Android 5.0 (API 21) or later. The library comes from JitPack, built straight from the Dafyn repository.</p>
@@ -480,17 +480,18 @@ export const PAGES = [
   {
     group: 'Introduction',
     id: 'styles',
-    title: 'The three styles',
+    title: 'The four styles',
     body: ({ data, fw }) => (
       <>
-        <p className="lead">Every icon comes in three styles, built from one drawing so they always match.</p>
-        <IconRow data={data} name="bell" labels={['line', 'solid', 'duo']} />
+        <p className="lead">Every icon comes in four styles, built from one drawing so they always match.</p>
+        <IconRow data={data} name="bell" labels={['line', 'solid', 'duo', 'color']} />
         <Table
           head={['Style', 'Value', 'Use it for']}
           rows={[
             ['Line', <code key="l">line</code>, 'The default: pages, buttons, lists.'],
             ['Solid', <code key="s">solid</code>, 'The selected state: the tab or page you are on.'],
             ['Two-tone', <code key="d">duo</code>, 'A softer look: menus, tiles, empty states.'],
+            ['Colour', <code key="c">color</code>, <>Full colour, each icon in its own hue: feature lists, tiles, onboarding. It ignores the text colour; see <Link to="/docs/multicolor">Multicolor</Link>.</>],
           ]}
         />
         <H2 id="choosing-a-style">Choosing a style</H2>
@@ -558,7 +559,7 @@ export const PAGES = [
                 head={[isElement(fw) ? 'Attribute' : 'Prop', 'Type', 'Default', 'What it does']}
                 rows={[
                   ...(isElement(fw) ? [[<code key="n">name</code>, 'string', '', <>Which icon, like <code>hard-hat</code>.</>]] : []),
-                  [<code key="v">variant</code>, <code key="v2">'line' | 'solid' | 'duo'</code>, <code key="v3">line</code>, 'The style.'],
+                  [<code key="v">variant</code>, <code key="v2">'line' | 'solid' | 'duo' | 'color'</code>, <code key="v3">line</code>, 'The style.'],
                   [<code key="s">size</code>, 'number or string', <code key="s3">24</code>, 'Width and height.'],
                   [<code key="t">{isElement(fw) ? 'label' : 'title'}</code>, 'string', '', 'Names the icon for screen readers. Without it the icon is hidden from them.'],
                 ]}
@@ -618,7 +619,7 @@ export const PAGES = [
       <>
         <p className="lead">Pick a style with <code>variant</code>: <code>line</code> (default), <code>solid</code> or <code>duo</code>.</p>
         <Code>{usage(fw, { variant: 'duo' })}</Code>
-        <p>See <Link to="/docs/styles">The three styles</Link> for when to use each.</p>
+        <p>See <Link to="/docs/styles">The four styles</Link> for when to use each.</p>
       </>
     ),
   },
@@ -639,8 +640,20 @@ export const PAGES = [
       }[fw];
       return (
         <>
-          <p className="lead">Every style can take a second colour: the details of a line icon, the cut-outs of a solid one, and the fill of a two-tone one. Without one, icons stay a single colour, exactly as before.</p>
+          <p className="lead">Two ways to add colour: the <code>color</code> style, where every icon comes in its own colours, or a second colour of your choice on any style.</p>
           <IconRow data={data} name="camera" />
+          <H2 id="colour-style">The colour style</H2>
+          <p>Each icon has its own hue, drawn as a solid shape in a main shade with its details in a light shade of the same hue: a red heart, an amber bell, a green wallet. It is made for feature lists, tiles and onboarding screens, where icons should look friendly and tell apart at a glance.</p>
+          <Code>{{
+            react: `<HeartIcon variant="color" />`,
+            vue: `<HeartIcon variant="color" />`,
+            svelte: `<HeartIcon variant="color" />`,
+            angular: `<dafyn-icon name="heart" variant="color"></dafyn-icon>`,
+            web: `<dafyn-icon name="heart" variant="color"></dafyn-icon>`,
+            svg: `<img src="/node_modules/dafyn/svg/color/heart.svg" width="24" height="24" alt="">`,
+            android: `// Image, not Icon: Icon would tint it a single colour\nImage(\n    painter = painterResource(R.drawable.dafyn_heart_color),\n    contentDescription = null,\n)`,
+          }[fw]}</Code>
+          <p>The colour style keeps its own colours whatever the text colour is. The hues are red, orange, amber, green, teal, sky, blue, violet and pink. For colours of your own, use the solid style with a second colour, below.{fw === 'android' ? ' In XML layouts, use the drawable in an ImageView without app:tint.' : ''}</p>
           <H2 id="what-changes">What the second colour paints</H2>
           <Table
             head={['Style', 'Second colour', 'Without it']}
@@ -651,7 +664,7 @@ export const PAGES = [
             ]}
           />
           <p>Some icons are a single stroke with no inside, like close or an arrow. They stay one colour.</p>
-          <H2 id="two-colours">Two colours</H2>
+          <H2 id="two-colours">Your own second colour</H2>
           <Code>{code}</Code>
           {fw === 'android' ? (
             <p>Every icon has two extra drawables: <code>dafyn_&lt;name&gt;_line_accent</code> (the line's details) and <code>dafyn_&lt;name&gt;_solid_accent</code> (the solid's cut-outs), plus <code>_duo_fill</code> for the two-tone fill. They draw nothing for icons without details.</p>
@@ -668,7 +681,7 @@ export const PAGES = [
             </>
           )}
           <H2 id="flutter">Flutter</H2>
-          <Code>{`DafynIcon(\n  DafynIcons.camera,\n  variant: DafynVariant.line,              // or solid, or duo\n  color: const Color(0xFF1E293B),          // the main colour\n  secondaryColor: const Color(0xFFF59E0B), // the second colour\n)`}</Code>
+          <Code>{`DafynIcon(DafynIcons.heart, variant: DafynVariant.color)  // its own colours\n\nDafynIcon(\n  DafynIcons.camera,\n  variant: DafynVariant.line,              // or solid, or duo\n  color: const Color(0xFF1E293B),          // the main colour\n  secondaryColor: const Color(0xFFF59E0B), // the second colour\n)`}</Code>
           <H2 id="tips">Tips</H2>
           <ul>
             <li>Keep the main colour dark and the second one bright: the outline carries the shape, so it needs the contrast.</li>

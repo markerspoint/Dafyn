@@ -21,7 +21,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "tablet",
@@ -42,7 +43,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "laptop",
@@ -60,7 +62,8 @@
       ],
       "over": [
         "<path d='M3.5 18.94h17'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "desktop",
@@ -84,7 +87,8 @@
       ],
       "over": [
         "<path d='M8.87 14.24v4.47M6.63 19.16h4.47'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "monitor",
@@ -101,7 +105,8 @@
       ],
       "over": [
         "<path d='M12 15.67v3.26M9.14 18.93h5.71'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "tv",
@@ -119,7 +124,8 @@
       ],
       "over": [
         "<path d='M9.14 4.86 12 7.71 14.86 4.86'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "keyboard",
@@ -140,7 +146,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "mouse",
@@ -161,7 +168,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "printer",
@@ -191,7 +199,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "scanner",
@@ -217,7 +226,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "camera",
@@ -238,7 +248,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "webcam",
@@ -263,7 +274,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "headphones",
@@ -284,7 +296,8 @@
       ],
       "over": [
         "<path d='M4.71 12.97V11.51a7.29 7.29 0 0 1 14.57 0v1.46'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "speaker",
@@ -308,7 +321,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "microphone",
@@ -327,7 +341,8 @@
       ],
       "over": [
         "<path d='M6.03 11.31a5.97 5.97 0 0 0 11.95 0M12 17.28v3.22M9.24 20.5h5.51'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "watch-device",
@@ -352,7 +367,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "router",
@@ -377,7 +393,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "wifi",
@@ -395,7 +412,8 @@
       ],
       "cuts": [
         "<path d='M4.31 11.55a10.04 10.04 0 0 1 15.37 0M7.32 14.09a6.1 6.1 0 0 1 9.36 0M10.3 16.58a2.22 2.22 0 0 1 3.4 0'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "wifi-off",
@@ -417,7 +435,8 @@
       ],
       "over": [
         "<path d='M4.14 4.14l15.72 15.72'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "bluetooth",
@@ -435,7 +454,8 @@
       ],
       "over": [
         "<path d='M7.08 7.75l9.84 8.5-4.92 4.25V3.5l4.92 4.25-9.84 8.5'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "signal",
@@ -453,7 +473,8 @@
       ],
       "lines": [
         "<path d='M4 20V16.5M9.33 20V12.5M14.67 20V8.5M20 20V4'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "signal-off",
@@ -474,7 +495,8 @@
       ],
       "over": [
         "<path d='M14.75 4.25l5 5M19.75 4.25l-5 5'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "battery",
@@ -502,7 +524,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "battery-low",
@@ -530,7 +553,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "battery-charging",
@@ -555,7 +579,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "plug",
@@ -573,7 +598,8 @@
       ],
       "over": [
         "<path d='M9.57 3.5V7.87M14.43 3.5V7.87M12 17.1V20.5'/>"
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "cable",
@@ -601,7 +627,8 @@
       ],
       "accent": [
         3
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "usb",
@@ -626,7 +653,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "sd-card",
@@ -647,7 +675,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "hard-drive",
@@ -671,7 +700,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "pink"
     },
     {
       "name": "server",
@@ -694,7 +724,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "database",
@@ -715,7 +746,8 @@
       "cuts": [
         "<path d='M5.3 6.97c0 1.51 3.02 2.72 6.7 2.72S18.7 8.48 18.7 6.97' stroke-width='1.5'/>",
         "<path d='M5.3 12c0 1.51 3.02 2.72 6.7 2.72S18.7 13.51 18.7 12' stroke-width='1.5'/>"
-      ]
+      ],
+      "hue": "amber"
     },
     {
       "name": "cloud",
@@ -730,7 +762,8 @@
       ],
       "lines": [
         "<path d='M7.73 18.26A4.03 4.03 0 0 1 7.33 10.21A5.16 5.16 0 0 1 17.59 10.74A3.81 3.81 0 0 1 16.69 18.26z'/>"
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "cloud-upload",
@@ -751,7 +784,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "cloud-download",
@@ -772,7 +806,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "cloud-off",
@@ -793,7 +828,8 @@
       ],
       "over": [
         "<path d='M4.37 4.38l15.24 15.24'/>"
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "cloud-check",
@@ -814,7 +850,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "cpu",
@@ -839,7 +876,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "chip",
@@ -862,7 +900,8 @@
       ],
       "over": [
         "<path d='M4.25 8.23h3.14M4.25 12h3.14M4.25 15.77h3.14M16.61 8.23h3.14M16.61 12h3.14M16.61 15.77h3.14'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "qr-code",
@@ -890,7 +929,8 @@
       ],
       "cuts": [
         "<path d='M7 7h0M17 7h0M7 17h0'/>"
-      ]
+      ],
+      "hue": "blue"
     },
     {
       "name": "barcode",
@@ -910,7 +950,8 @@
       "cuts": [
         "<path d='M5.5 7.25v9.5M9 7.25v9.5M18.5 7.25v9.5'/>",
         "<rect x='12.5' y='7.25' width='2' height='9.5' rx='.25' fill='black'/>"
-      ]
+      ],
+      "hue": "red"
     },
     {
       "name": "barcode-scan",
@@ -932,7 +973,8 @@
       ],
       "over": [
         "<path d='M4.25 8.81V7.9a3.65 3.65 0 0 1 3.65 -3.65h0.91M15.19 4.25h0.91a3.65 3.65 0 0 1 3.65 3.65v0.91M19.75 15.19v0.91a3.65 3.65 0 0 1 -3.65 3.65h-0.91M8.81 19.75h-0.91a3.65 3.65 0 0 1 -3.65 -3.65v-0.91'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "nfc",
@@ -954,7 +996,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "sky"
     },
     {
       "name": "fingerprint",
@@ -980,7 +1023,8 @@
       ],
       "accent": [
         2
-      ]
+      ],
+      "hue": "teal"
     },
     {
       "name": "face-id",
@@ -1005,7 +1049,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "rfid",
@@ -1030,7 +1075,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "cctv",
@@ -1051,7 +1097,8 @@
       ],
       "over": [
         "<path d='M13.38 13.81v3.11h5.34'/>"
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "projector",
@@ -1079,7 +1126,8 @@
       "accent": [
         1,
         2
-      ]
+      ],
+      "hue": "green"
     },
     {
       "name": "game-controller",
@@ -1101,7 +1149,8 @@
       ],
       "accent": [
         1
-      ]
+      ],
+      "hue": "violet"
     },
     {
       "name": "remote",
@@ -1128,7 +1177,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "hue": "teal"
     }
   ]
 }
