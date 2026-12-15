@@ -23,14 +23,14 @@ const STYLE_USES = [
 ];
 
 const LICENSE_YES = [
-  'Use the icons in websites, apps, documents and print, personal or commercial.',
-  'Change their size and colour.',
+  'Use the icons anywhere, personal or commercial, for free.',
+  'Change them, fork them and share them.',
   'Ship them inside the products you build, client work included.',
 ];
 const LICENSE_NO = [
-  'Sell or share Dafyn as an icon pack, font or design kit.',
-  'Publish the icons, or edited versions, as your own.',
-  'Use them to make or train another icon set, or in a logo.',
+  'Remove the copyright and license notice from copies.',
+  'Call your changed copy or fork "Dafyn".',
+  'Suggest the Dafyn project made or endorses your work.',
 ];
 
 export default function Landing() {
@@ -210,8 +210,8 @@ export default function Landing() {
           <div className="closing" aria-labelledby="license-title">
             <div className="closing-head">
               <div>
-                <h2 id="license-title">Free to use. Not open source.</h2>
-                <p className="muted">The Dafyn Free Use License, in short.</p>
+                <h2 id="license-title">Free and open source.</h2>
+                <p className="muted">The MIT License, in short.</p>
               </div>
               <Link className="pill pill-ink" to="/docs/license">Read the license</Link>
             </div>

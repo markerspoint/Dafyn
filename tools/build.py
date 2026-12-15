@@ -242,9 +242,8 @@ Browse, search and copy every icon at **[dafyn.markiandelacruz.com](https://dafy
 
 ## License
 
-Free to use in your own websites, apps and documents, personal or commercial. Dafyn is **not open
-source**: you may not resell it, redistribute it as an icon pack, publish it as your own, or use it
-to make another icon set. See [LICENSE.md](LICENSE.md).
+Open source under the [MIT License](LICENSE.md): use, change and share it, personal or commercial.
+Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the original project.
 
 ## The set
 

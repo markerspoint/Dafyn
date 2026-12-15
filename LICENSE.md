@@ -1,41 +1,27 @@
-# Dafyn Free Use License
+# MIT License
 
-Copyright © 2026 markerspoint. All rights reserved.
+Copyright © 2026 markerspoint
 
-Dafyn ("the Icons") is free to use, but it is **not open source**. The Icons stay the property of
-the copyright holder. This license lets you use them; it does not give them to you.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-## You may, free of charge
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
 
-- Use the Icons in your own websites, apps, software, documents, presentations and printed
-  material, for personal or commercial work.
-- Change an icon's size and colour to fit your design.
-- Include the Icons in a product you build (for example, bundled inside your app), as long as
-  people can't pull them back out of your product and use them as an icon set of their own.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## You may not
+---
 
-- Sell, sublicense or redistribute the Icons on their own, or as part of an icon pack, font,
-  template kit, design asset bundle or similar product, whether paid or free.
-- Publish the Icons, or edited versions of them, as your own icon set or claim you drew them.
-- Use the Icons, or edited versions of them, to make or train another icon set.
-- Use the Icons in a logo or trademark.
-- Remove this license, or the copyright notice, from copies of the files.
+## The Dafyn name
 
-## Sharing
-
-Share Dafyn by pointing people to its official source (https://dafyn.markiandelacruz.com or
-https://github.com/markerspoint/Dafyn).
-Don't put copies of the files up for download elsewhere.
-
-## No warranty
-
-The Icons are provided "as is", without any warranty. The copyright holder is not liable for any
-claim or damage arising from their use.
-
-## Anything else
-
-Any use not allowed above needs written permission from the copyright holder. Ask through
-https://github.com/markerspoint/Dafyn.
-
-If you break these terms, your right to use the Icons ends.
+The MIT License covers the icons and code. It does not cover the name "Dafyn" or its logo.
+You may say your project uses Dafyn, or is based on it. A copy or fork that you change and publish
+must use a different name, and must not suggest that the Dafyn project made or endorses it.
+The official source is https://dafyn.markiandelacruz.com.

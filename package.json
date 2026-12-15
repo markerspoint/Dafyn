@@ -2,7 +2,7 @@
   "name": "dafyn",
   "version": "0.2.0",
   "description": "1,000 hand-drawn icons in line, solid and two-tone, for React, Vue, Svelte, Angular, Solid and plain HTML.",
-  "license": "SEE LICENSE IN LICENSE.md",
+  "license": "MIT",
   "homepage": "https://dafyn.markiandelacruz.com",
   "type": "module",
   "sideEffects": false,
