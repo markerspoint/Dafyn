@@ -127,10 +127,17 @@ def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
         solid = op(solid, cut, pathops.PathOp.DIFFERENCE)
     solid = union([solid] + [outline(e, True, True) for e in icon.get("overFill", [])]
                   + [outline(e, False, True) for e in icon.get("over", [])])
+    if icon.get("solid"):
+        # The design team's own drawing replaces the one built from body and cuts.
+        solid = union([outline(e, True, False) for e in icon["solid"]])
     soft = union([outline(e, True, False) for e in icon["body"]])
     # Two-colour layers: the line's details, and the solid's cut-outs (inside the shape, not in it).
     line_accent = union([outline(icon["lines"][i], False, True) for i in icon.get("accent", [])])
-    solid_accent = op(soft, solid, pathops.PathOp.DIFFERENCE) if icon.get("cuts") else pathops.Path()
+    if icon.get("solid"):
+        back = union([outline(e, True, False) for e in icon["solidBack"]])
+        solid_accent = op(back, solid, pathops.PathOp.DIFFERENCE)
+    else:
+        solid_accent = op(soft, solid, pathops.PathOp.DIFFERENCE) if icon.get("cuts") else pathops.Path()
     return {"line": [line], "solid": [solid], "duo": [soft, line], "line_accent": [line_accent], "solid_accent": [solid_accent]}
 
 

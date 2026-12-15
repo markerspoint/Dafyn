@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
 STYLES = ("line", "solid", "duo", "color")
-LAYERS = ("body", "lines", "cuts", "over", "overFill")
+LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack")
 ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 ALLOWED_ATTRS = {
     "d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2",
@@ -138,10 +138,19 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
         main, light = PALETTE[icon["hue"]]
         # Fixed colours: the solid shape in the main shade, its cut-outs in the light one.
         solid = inner(icon, "solid", mask_id).replace("currentColor", main)
+        if icon.get("solid"):
+            return f'<g fill="{light}" stroke="none">' + "".join(icon["solidBack"]) + "</g>" + solid
         if not icon.get("cuts"):
             return solid
         under = [e.replace(" fill='currentColor'", "") for e in icon["body"]]
         return f'<g fill="{light}" stroke="none">' + "".join(under) + "</g>" + solid
+    if style == "solid" and icon.get("solid"):
+        # The design team's own drawing, used as it is: filled shapes, no extra line.
+        out = '<g fill="currentColor" stroke="none">' + "".join(icon["solid"]) + "</g>"
+        if themable:
+            back = '<g stroke="none" style="fill:var(--dafyn-secondary,transparent)">' + "".join(icon["solidBack"]) + "</g>"
+            out = back + out
+        return out
     out = ""
     cuts = icon.get("cuts", [])
     if cuts:

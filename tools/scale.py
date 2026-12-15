@@ -122,7 +122,7 @@ def scale_element(element: str, s: float, dx: float = 0, dy: float = 0, o: float
 
 def scale_icon(icon: dict, s: float, dx: float = 0, dy: float = 0) -> dict:
     out = dict(icon)
-    for layer in ("body", "lines", "cuts", "over", "overFill"):
+    for layer in ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack"):
         if layer in icon:
             out[layer] = [scale_element(e, s, dx, dy) for e in icon[layer]]
     return out
