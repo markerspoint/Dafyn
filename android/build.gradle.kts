@@ -15,7 +15,7 @@ publishing {
         register<MavenPublication>("release") {
             groupId = "com.github.markerspoint"
             artifactId = "dafyn"
-            version = "0.2.0"
+            version = "0.3.0"
             afterEvaluate { from(components["release"]) }
         }
     }

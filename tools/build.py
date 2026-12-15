@@ -235,7 +235,7 @@ dependencyResolutionManagement {{
 }}
 
 dependencies {{
-    implementation("com.github.markerspoint:Dafyn:<version>")
+    implementation("com.github.markerspoint:Dafyn:v0.3.0")
 }}
 ```
 

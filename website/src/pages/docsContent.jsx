@@ -340,7 +340,7 @@ export const PAGES = [
         <p><strong>1. Add JitPack</strong> to the repositories in <code>settings.gradle.kts</code>:</p>
         <Code>{`dependencyResolutionManagement {\n    repositories {\n        google()\n        mavenCentral()\n        maven("https://jitpack.io")\n    }\n}`}</Code>
         <p><strong>2. Add the library</strong> to your app's <code>build.gradle.kts</code>. Use a release tag from the repository as the version:</p>
-        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:<version>")\n}`}</Code>
+        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:v0.3.0")\n}`}</Code>
         <p><strong>3. Use an icon.</strong> Every icon is a drawable named <code>dafyn_&lt;name&gt;_&lt;style&gt;</code>, with dashes turned into underscores: <code>hard-hat</code> in solid is <code>dafyn_hard_hat_solid</code>.</p>
         <p>In Jetpack Compose:</p>
         <Code>{`import androidx.compose.material3.Icon\nimport androidx.compose.ui.res.painterResource\nimport com.markiandelacruz.dafyn.R\n\n@Composable\nfun SettingsButton(onClick: () -> Unit) {\n    IconButton(onClick = onClick) {\n        Icon(\n            painter = painterResource(R.drawable.dafyn_gear_line),\n            contentDescription = "Settings",\n        )\n    }\n}`}</Code>
