@@ -388,8 +388,10 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 .sampler-icons svg { transition: transform .35s var(--ease); will-change: transform; }
 .tile-reel { display: block; min-height: 0; margin: -8px -8px 0; }
 /* Small phones: the header fits on one line. */
+@media (max-width: 560px) { html { scrollbar-gutter: auto; } }
 @media (max-width: 420px) {
-  .links a { padding: 6px 7px; font-size: 13.5px; }
+  .links { gap: 0; }
+  .links a { padding: 6px 6px; font-size: 13.5px; }
   .brand { gap: 7px; }
 }
 /* Phones: full-width actions stacked evenly, and less air between sections. */
@@ -407,4 +409,26 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
   .panel-card { padding: 14px 12px; border-radius: 16px; }
   .license-list li { font-size: 13.5px; }
   .sampler-grid { margin: 0 -10px !important; padding: 0 10px !important; scroll-padding-inline: 10px !important; }
+}
+/* Phones: the docs' five-style row stays one row, five small tiles. */
+@media (max-width: 560px) {
+  .icon-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .icon-row span { width: auto; height: auto; aspect-ratio: 1; gap: 4px; border-radius: 12px; font-size: 10.5px; }
+  .icon-row svg { width: 24px; height: 24px; }
+}
+/* Phones: the style switch fits (or scrolls), and long inline code wraps instead of widening the page. */
+p code, li code { overflow-wrap: break-word; }
+@media (max-width: 420px) {
+  .segmented { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .segmented::-webkit-scrollbar { display: none; }
+  .segmented button { padding: 9px 9px; font-size: 12.5px; flex: none; }
+}
+/* Phones: four icons a row in the browser, and the five styles in one row in the icon sheet. */
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 6px; }
+  .previews { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .preview { gap: 5px; border-radius: 12px; font-size: 10px; }
+  .preview svg { width: 26px; height: 26px; }
+  .cell { gap: 6px; border-radius: 12px; }
+  .cell span { font-size: 10px; }
 }
