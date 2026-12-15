@@ -7,3 +7,8 @@ local.properties
 .gradle/
 build/
 android/build/
+
+# Flutter
+flutter/.dart_tool/
+flutter/pubspec.lock
+flutter/build/
