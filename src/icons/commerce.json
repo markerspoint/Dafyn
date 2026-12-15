@@ -28,7 +28,12 @@
       "accent": [
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cart-plus",
@@ -57,7 +62,12 @@
       "accent": [
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cart-check",
@@ -86,7 +96,12 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "basket",
@@ -115,7 +130,12 @@
       "accent": [
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bag",
@@ -141,7 +161,12 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "shopping-bag",
@@ -163,7 +188,12 @@
       "over": [
         "<path d='M8.81 7.9V7.44a3.19 3.19 0 0 1 6.38 0v0.46'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "store-front",
@@ -187,7 +217,11 @@
         "<path d='M5.93 12.24h12.14' stroke-width='1.5'/>",
         "<path d='M10.06 20.26v-2.91a1.94 1.94 0 0 1 3.89 0v2.91z' fill='black'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "gift",
@@ -213,7 +247,12 @@
       "over": [
         "<path d='M12 7.45C10.71 4.66 7.91 4.23 7.91 5.95 7.91 7.02 9.2 7.45 12 7.45zM12 7.45c1.29 -2.8 4.09 -3.23 4.09 -1.51 0 1.08 -1.29 1.51 -4.09 1.51z'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "receipt-long",
@@ -235,7 +274,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "order",
@@ -257,7 +300,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "orders",
@@ -283,7 +330,12 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "purchase",
@@ -309,7 +361,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "purchase-request",
@@ -331,7 +388,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "quote-request",
@@ -353,7 +414,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "supplier",
@@ -375,7 +440,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "inventory",
@@ -401,7 +470,12 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "stock",
@@ -422,7 +496,11 @@
       "cuts": [
         "<path d='M12 3.73v2.76M12 12.46v3.22' stroke-width='1.8'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "stock-in",
@@ -448,7 +526,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "stock-out",
@@ -474,7 +556,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "barcode-tag",
@@ -496,7 +582,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "scale",
@@ -527,7 +617,12 @@
         3,
         4
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "weight",
@@ -553,7 +648,12 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "measure",
@@ -572,7 +672,11 @@
       "cuts": [
         "<path d='M7.5 8v3M10.5 8v2M13.5 8v3M16.5 8v2' transform='rotate(-45 12 12)' stroke-width='1.8'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "crate",
@@ -591,7 +695,11 @@
       "cuts": [
         "<path d='M4.25 9.34h15.5M4.25 14.66h15.5M8.68 9.34v5.31M15.32 9.34v5.31' stroke-width='1.7'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "shipment",
@@ -616,7 +724,11 @@
         "<circle cx='16.59' cy='16.7' r='3.45' stroke-width='1.5'/>",
         "<path d='M14.07 9.35v5.51' stroke-width='1.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "dispatch",
@@ -639,7 +751,11 @@
       "over": [
         "<path d='M4.25 9.07h2.09M4.25 12h2.93M4.25 14.93h2.09'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "return",
@@ -665,7 +781,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "warranty",
@@ -687,7 +808,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "coupon",
@@ -715,7 +840,11 @@
         2,
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sale",
@@ -743,7 +872,11 @@
         2,
         3
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "price",
@@ -765,7 +898,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "auction",
@@ -789,7 +926,12 @@
       "over": [
         "<path d='M11.32 8.87v8.26' transform='rotate(45 11.32 11.91) translate(1.09 -0.43)'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "catalog",
@@ -808,7 +950,11 @@
       "cuts": [
         "<path d='M12 7.13v11.07' stroke-width='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "product",
@@ -827,7 +973,11 @@
       "cuts": [
         "<path d='M4.63 7.63l7.37 4.14 7.37 -4.14M12 11.77v8.52' stroke-width='1.6'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "products",
@@ -848,7 +998,11 @@
         "<rect x='3.5' y='14.25' width='6.25' height='6.25' rx='2'/>",
         "<circle cx='17.25' cy='17.25' r='3.25'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "brand",
@@ -870,7 +1024,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "membership",
@@ -895,7 +1053,11 @@
         1,
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "loyalty",
@@ -920,7 +1082,11 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "subscription",
@@ -942,7 +1108,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.5
+      }
     },
     {
       "name": "checkout",
@@ -967,7 +1137,11 @@
         1,
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wishlist",
@@ -989,7 +1163,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "compare",
@@ -1011,7 +1189,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "review",
@@ -1033,7 +1215,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "rating",
@@ -1048,7 +1234,11 @@
       "lines": [
         "<path d='M11.33 4.61Q12 3.18 12.67 4.61L14.08 7.58Q14.76 9.02 16.33 9.21L19.6 9.63Q21.16 9.84 20.01 10.91L17.61 13.18Q16.47 14.26 16.75 15.81L17.36 19.05Q17.66 20.61 16.28 19.85L13.38 18.26Q12 17.5 10.62 18.26L7.72 19.85Q6.34 20.61 6.64 19.05L7.25 15.81Q7.53 14.26 6.39 13.18L3.99 10.91Q2.84 9.84 4.4 9.63L7.67 9.21Q9.24 9.02 9.92 7.58z'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "delivery-time",
@@ -1075,7 +1265,11 @@
       "accent": [
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pickup-point",
@@ -1097,7 +1291,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sample",
@@ -1121,7 +1319,11 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bulk",
@@ -1144,7 +1346,11 @@
       "cuts": [
         "<path d='M7.82 5.3V7.4M16.18 5.3V7.4' stroke-width='1.8'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "restock",
@@ -1167,7 +1373,11 @@
       "over": [
         "<path d='M5.07 12A6.93 6.93 0 0 1 16.89 7.11M16.89 4.25V7.11h-2.86M18.93 12A6.93 6.93 0 0 1 7.11 16.89M7.11 19.75V16.89h2.86'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "procurement",
@@ -1194,7 +1404,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     }
   ]
 }

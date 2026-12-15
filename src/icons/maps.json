@@ -19,7 +19,11 @@
       "cuts": [
         "<path d='M9.41 5.14v13.03M14.63 5.83v13.03' stroke-width='1.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "map-pin",
@@ -42,7 +46,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "map-pin-plus",
@@ -64,7 +72,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "map-pin-check",
@@ -86,7 +98,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "map-pin-x",
@@ -108,7 +124,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "map-pins",
@@ -135,7 +155,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "location",
@@ -162,7 +187,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "location-off",
@@ -184,7 +213,12 @@
       "over": [
         "<path d='M4.02 4.13l15.96 15.96'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "navigation-arrow",
@@ -200,7 +234,11 @@
       "lines": [
         "<path d='M18.95 3.97c0.92 -0.39 1.84 0.53 1.45 1.45l-5.95 14.02c-0.39 0.92 -1.69 0.87 -1.98 -0.1l-1.69 -5.56a1.45 1.45 0 0 0 -0.97 -0.97l-5.56 -1.69c-0.97 -0.29 -1.02 -1.6 -0.1 -1.98z'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "gps",
@@ -226,7 +264,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "crosshair",
@@ -245,7 +288,11 @@
       "cuts": [
         "<path d='M12 3.5v4.25M12 16.25v4.25M3.5 12h4.25M16.25 12h4.25'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "globe",
@@ -266,7 +313,11 @@
         "<ellipse cx='12' cy='12' rx='3.75' ry='8.5' stroke-width='1.6'/>",
         "<path d='M3.5 12h17' stroke-width='1.6'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "globe-asia",
@@ -288,7 +339,11 @@
         "<path d='M12.75 4.6c2.3-.2 4.55.9 5.95 2.75.6.8.05 1.9-.95 1.9h-1.1c-1 0-1.75.75-1.75 1.75v.6c0 1.1-1.05 1.9-2.1 1.55l-.35-.1c-1-.35-1.5-1.45-1.1-2.4l.25-.6c.35-.85.05-1.8-.7-2.3l-.45-.3c-.95-.6-.65-2.05.45-2.3z' stroke-width='1.5'/>",
         "<path d='M15.25 16.25c.6-.85 1.95-1 2.75-.3.55.5.45 1.35-.2 1.7l-1.4.75c-.9.5-1.75-.45-1.15-2.15z' stroke-width='1.5'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "earth",
@@ -310,7 +365,11 @@
         "<path d='M6.1 6.6c1.45-1.35 3.4-2.1 5.4-2.1.75 0 1 .9.45 1.4l-1.2 1.1c-.6.55-.55 1.5.15 1.95l.35.2c.8.5.7 1.7-.15 2.05l-1.6.7c-.6.25-.95.85-.95 1.5v1c0 .85-1 1.3-1.65.75C5.1 13.6 4.6 9.15 6.1 6.6z' fill='black' stroke-width='1.5'/>",
         "<path d='M14.4 12.4c1.6-.5 3.45.3 4.05 1.9.4 1.1-.1 2.25-1 2.95l-2.35 1.85c-.7.55-1.7.05-1.7-.85v-1.55c0-.5-.2-1-.6-1.35-.9-.8-.65-2.5.6-2.95z' fill='black' stroke-width='1.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "compass-rose",
@@ -333,7 +392,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "direction",
@@ -356,7 +419,12 @@
       "over": [
         "<path d='M11.13 12.46v7.29M11.13 4.25v1.75M8.07 19.75h6.11'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "directions",
@@ -379,7 +447,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "distance",
@@ -400,7 +472,12 @@
         "<path d='M6 12h12'/>",
         "<path d='M12 4.5v2M12 17.5v2'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "area",
@@ -424,7 +501,11 @@
         "<circle cx='19.14' cy='15.57' r='1.23' fill='currentColor'/>",
         "<circle cx='8.55' cy='19.26' r='1.23' fill='currentColor'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "radius",
@@ -450,7 +531,11 @@
         1,
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "geofence",
@@ -476,7 +561,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "route-pin",
@@ -505,7 +594,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "waypoint",
@@ -536,7 +630,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flag-map",
@@ -558,7 +657,11 @@
         "<path d='M9.1 18.45V4.25'/>",
         "<path d='M7.16 17.42c-1.21 0.26 -1.94 0.65 -1.94 1.03 0 0.73 1.94 1.29 3.88 1.29s3.88 -0.56 3.88 -1.29c0 -0.39 -0.73 -0.78 -1.94 -1.03'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1428,
+        "whole": true
+      }
     },
     {
       "name": "landmark",
@@ -580,7 +683,11 @@
       "over": [
         "<path d='M6.92 11.79v4.36M10.31 11.79v4.36M13.69 11.79v4.36M17.08 11.79v4.36'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "mountain",
@@ -600,7 +707,11 @@
       "cuts": [
         "<path d='M12.49 9.91l1.21 1.12 1.46 -1.36 1.07 1.12' stroke-width='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "hills",
@@ -619,7 +730,11 @@
       "cuts": [
         "<path d='M12.69 11.29c2.02 1.1 3.49 2.94 4.14 5.42' stroke-width='1.6'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "island",
@@ -639,7 +754,11 @@
       "over": [
         "<path d='M12 15.75c0-3.4-.65-6.3-2.1-8.75M9.9 7c-1.85-1.6-4.4-1.6-6 .1M9.9 7c.35-2 2.45-3.25 4.6-2.75M9.9 7c2.25-.5 4.45.65 5.35 2.85'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "beach",
@@ -663,7 +782,12 @@
       "over": [
         "<path d='M12 11.38v8.13M3.62 20.5h16.75'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "forest",
@@ -685,7 +809,12 @@
       "over": [
         "<path d='M7.33 16.31v3.83M15.71 16.31v3.83'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "tree",
@@ -708,7 +837,12 @@
       "over": [
         "<path d='M12 20.5v-4.96'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "park",
@@ -730,7 +864,12 @@
         "<path d='M8.05 12.96v7.18'/>",
         "<path d='M12.84 12.24h7.66M12.84 15.59h7.66M13.8 15.59v4.31M19.54 15.59v4.31'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "camp",
@@ -754,7 +893,12 @@
       "over": [
         "<path d='M10.37 6.98 8.89 4.35M13.63 6.98l1.48 -2.63'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "city",
@@ -777,7 +921,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "village",
@@ -801,7 +949,11 @@
         "<path d='M7.04 18.22v-2.12'/>",
         "<path d='M11.06 10.19v8.03' stroke-width='1.5'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "street",
@@ -824,7 +976,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "intersection",
@@ -843,7 +999,11 @@
       "cuts": [
         "<path d='M12 4.75v2M12 17.25v2M4.75 12h2M17.25 12h2' stroke-width='1.8'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "roundabout",
@@ -866,7 +1026,12 @@
       "over": [
         "<path d='M12 4.3V6.63M6.35 16.44l-2.85 1.63M17.65 16.44l2.85 1.63'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "north",
@@ -886,7 +1051,12 @@
       "over": [
         "<path d='M9.7 20.5v-4.14l4.59 4.14v-4.14'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "elevation",
@@ -906,7 +1076,12 @@
       "over": [
         "<path d='M18.34 9.37V3.86M16.19 6.01l2.15 -2.15L20.5 6.01'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "layers-map",
@@ -926,7 +1101,12 @@
       "over": [
         "<path d='M3.75 12.55l7.35 3.7a2 2 0 0 0 1.8 0l7.35 -3.7M3.75 16.55l7.35 3.7a2 2 0 0 0 1.8 0l7.35 -3.7'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "satellite",
@@ -956,7 +1136,12 @@
       "over": [
         "<path d='M7.71 12H9.14M14.86 12h1.43M12 15.33v2.86' transform='rotate(45 12 12)'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "terrain",
@@ -982,7 +1167,11 @@
         1,
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "zone",
@@ -1005,7 +1194,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "region",
@@ -1028,7 +1221,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "border",
@@ -1055,7 +1252,12 @@
       "over": [
         "<path d='M3.5 17.83h5.83'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pin-drop",
@@ -1077,7 +1279,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "here",
@@ -1099,7 +1305,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "nearby",
@@ -1128,7 +1338,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "track",
@@ -1150,7 +1365,11 @@
         "<ellipse cx='16.25' cy='11' rx='2.75' ry='4.25' transform='rotate(12 16.25 11)'/>",
         "<ellipse cx='15.4' cy='18.75' rx='2' ry='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

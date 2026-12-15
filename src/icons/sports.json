@@ -21,7 +21,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "soccer-ball",
@@ -48,7 +52,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "basketball",
@@ -67,7 +75,11 @@
       "cuts": [
         "<path d='M12 3.5v17M3.5 12h17M6.52 5.58c1.98 1.7 3.12 3.87 3.12 6.42s-1.13 4.72 -3.12 6.42M17.48 5.58c-1.98 1.7 -3.12 3.87 -3.12 6.42s1.13 4.72 3.12 6.42' stroke-width='1.6'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "baseball",
@@ -86,7 +98,11 @@
       "cuts": [
         "<path d='M6.57 5.62c1.89 1.75 2.83 3.87 2.83 6.38s-0.94 4.63 -2.83 6.38M17.43 5.62c-1.89 1.75 -2.83 3.87 -2.83 6.38s0.94 4.63 2.83 6.38' stroke-width='1.7'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tennis",
@@ -110,7 +126,11 @@
         "<path d='M12.84 2.07v12.6M7.49 6.5h10.7M7.49 10.23h10.7' stroke-width='1.5' transform='rotate(-45 12.84 12.1)'/>",
         "<path d='M10.97 14.9h3.73' stroke-width='1.5' transform='rotate(-45 12.84 12.1)'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "badminton",
@@ -132,7 +152,11 @@
         "<path d='M12 3.5v12.5M7.6 10.5h8.8' stroke-width='1.6'/>",
         "<path d='M9 16.25h6' stroke-width='1.5'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "volleyball",
@@ -155,7 +179,11 @@
         "<path d='M12.24 12C12.24 8.56 13.71 5.94 16.6 4.43' stroke-width='1.7' transform='rotate(120 12.24 12)'/>",
         "<path d='M12.24 12C12.24 8.56 13.71 5.94 16.6 4.43' stroke-width='1.7' transform='rotate(240 12.24 12)'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "rugby",
@@ -177,7 +205,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "golf",
@@ -201,7 +233,12 @@
       "over": [
         "<path d='M8.93 10.59v7.56'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "hockey",
@@ -222,7 +259,12 @@
       "over": [
         "<path d='M17.67 3.86 10.58 16.61'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bowling",
@@ -253,7 +295,11 @@
         3,
         4
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "boxing",
@@ -276,7 +322,11 @@
         "<path d='M9.01 15.47h9.58' stroke-width='1.5'/>",
         "<path d='M7.91 9.49v4.31' stroke-width='1.5'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "karate",
@@ -295,7 +345,11 @@
       "cuts": [
         "<path d='M9.02 3.96 12 9.93l2.98 -5.97M7.87 14.3h8.27M11.08 14.3l-0.92 3.21M12.92 14.3l0.92 3.21' stroke-width='1.7'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wrestling",
@@ -317,7 +371,11 @@
         "<ellipse cx='12' cy='12' rx='5.14' ry='6.26' stroke-width='1.5'/>",
         "<path d='M12 9.54 12.68 11.28 14.55 11.39 13.11 12.58 13.57 14.4 12 13.39 10.43 14.4 10.89 12.58 9.45 11.39 11.32 11.28z' fill='black' stroke-width='1'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "fencing",
@@ -338,7 +396,12 @@
       "over": [
         "<path d='M3.5 3.5 14.4 14.4M17.6 17.6l2.65 2.65M20.5 3.5 9.6 14.4M6.4 17.6l-2.65 2.65'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "archery",
@@ -357,7 +420,11 @@
       "over": [
         "<path d='M6.81 3.5c5.19 1.89 8.26 4.96 8.26 8.5s-3.07 6.61 -8.26 8.5V3.5M3.97 12H17.19M3.5 9.4 5.86 12 3.5 14.6'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "darts",
@@ -386,7 +453,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "billiards",
@@ -415,7 +487,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "ping-pong",
@@ -437,7 +514,11 @@
       "cuts": [
         "<path d='M10.38 16.4h3.68' stroke-width='1.5' transform='rotate(-45 12.22 12.95)'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pickleball",
@@ -462,7 +543,11 @@
         "<circle cx='7.8' cy='17.3' r='0.69' fill='black' stroke='none'/>",
         "<circle cx='7.07' cy='19.22' r='0.69' fill='black' stroke='none'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "skateboard",
@@ -487,7 +572,12 @@
       "over": [
         "<path d='M3.5 7.63c0.55 1.38 1.61 2.07 2.99 2.07h11.03c1.38 0 2.44 -0.69 2.99 -2.07'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "surfboard",
@@ -509,7 +599,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ski",
@@ -532,7 +626,12 @@
       "over": [
         "<path d='M3.5 19h14.24a2.76 2.76 0 0 0 2.76 -2.76'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "snowboard",
@@ -551,7 +650,11 @@
       "cuts": [
         "<path d='M9.75 7.75h4.5M9.75 16.25h4.5' stroke-width='1.7' transform='rotate(45 12 12)'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ice-skate",
@@ -574,7 +677,12 @@
       "over": [
         "<path d='M3.74 20.5h13.6a2.91 2.91 0 0 0 2.91 -2.91M7.63 15.15v5.34M15.89 15.15v5.34'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "swimming",
@@ -595,7 +703,11 @@
         "<path d='M4.21 10.7 9.4 6.69l4.25 4.25'/>",
         "<path d='M3.5 14.95c1.42 0 1.42 -1.18 2.83 -1.18s1.42 1.18 2.83 1.18 1.42 -1.18 2.83 -1.18 1.42 1.18 2.83 1.18 1.42 -1.18 2.83 -1.18 1.42 1.18 2.83 1.18M3.5 18.73c1.42 0 1.42 -1.18 2.83 -1.18s1.42 1.18 2.83 1.18 1.42 -1.18 2.83 -1.18 1.42 1.18 2.83 1.18 1.42 -1.18 2.83 -1.18 1.42 1.18 2.83 1.18'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "diving",
@@ -624,7 +736,12 @@
         1,
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "rowing",
@@ -651,7 +768,12 @@
         "<path d='M12 11.13v10.75' transform='rotate(-45 12 12.63)'/>",
         "<path d='M12 11.13v10.75' transform='rotate(45 12 12.63)'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sailing",
@@ -674,7 +796,12 @@
       "over": [
         "<path d='M12.71 14.48V16.6'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cycling",
@@ -699,7 +826,11 @@
       "over": [
         "<path d='M6.86 14.24 9.76 8.43h5.14l2.24 5.82M9.76 8.43l2.01 5.82h-4.92M11.78 14.24 14.91 8.43M9.76 8.43V6.86M8.64 6.86h2.24M14.91 8.43l-0.67 -2.01h1.79'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "running",
@@ -719,7 +850,11 @@
       "over": [
         "<path d='M13.49 9.47 10.96 14.07M13.49 9.47 10.5 8.78 8.66 11.08M13.49 9.47l2.07 2.99 2.76 0.46M10.96 14.07l3.45 2.3-0.92 4.14M10.96 14.07l-1.84 3.45H5.68'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "marathon",
@@ -741,7 +876,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "hurdles",
@@ -764,7 +903,12 @@
       "over": [
         "<path d='M6.33 9.05v10.15M17.67 9.05v10.15M3.97 19.2h4.72M15.31 19.2h4.72'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "high-jump",
@@ -786,7 +930,12 @@
         "<path d='M3.5 13.26h17M5.57 13.26v5.51M18.43 13.26v5.51'/>",
         "<path d='M18.89 7.74l0.46 3.22'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "weightlifting",
@@ -807,7 +956,12 @@
       "over": [
         "<path d='M3.5 12h1.79M8.87 12h6.26M18.71 12h1.79'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "dumbbell",
@@ -834,7 +988,12 @@
       "over": [
         "<path d='M9.32 12h5.37'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "kettlebell",
@@ -853,7 +1012,12 @@
       "over": [
         "<path d='M7.75 9.63V7.88a4.25 4.25 0 0 1 8.5 0v1.75'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "jump-rope",
@@ -874,7 +1038,11 @@
       "over": [
         "<path d='M9.75 14C5.91 13.06 3.56 10.63 3.56 7.96 3.56 5.14 7.31 3.5 12 3.5s8.44 1.64 8.44 4.45c0 2.67 -2.34 5.11 -6.19 6.05'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "whistle",
@@ -896,7 +1064,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "stopwatch-sport",
@@ -923,7 +1095,12 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "scoreboard",
@@ -952,7 +1129,12 @@
         1,
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "stadium-sport",
@@ -980,7 +1162,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "jersey",
@@ -1002,7 +1189,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sneakers",
@@ -1021,7 +1212,11 @@
       "cuts": [
         "<path d='M3.5 14.53h17M11.54 10.85l0.92 -1.61M14.3 12.23l0.92 -1.61' stroke-width='1.6'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "trophy-cup",
@@ -1042,7 +1237,12 @@
       "over": [
         "<path d='M6.81 5.51H5.39a1.89 1.89 0 0 0 -1.89 1.89v0.47a3.31 3.31 0 0 0 3.54 3.31M17.19 5.51H18.61a1.89 1.89 0 0 1 1.89 1.89v0.47a3.31 3.31 0 0 1 -3.54 3.31M12 14.24V17.07'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "medal-gold",
@@ -1068,7 +1268,11 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "podium",
@@ -1087,7 +1291,11 @@
       "cuts": [
         "<path d='M9.17 10.35v8.03M14.83 12.24v6.14M11.53 8.93l0.94 -0.71v3.78' stroke-width='1.6'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "referee",
@@ -1108,7 +1316,11 @@
       "cuts": [
         "<path d='M9.75 14v6.5M14.25 14v6.5' stroke-width='1.8'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "goal-net",
@@ -1134,7 +1346,11 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "fitness-tracker",
@@ -1155,7 +1371,11 @@
       "cuts": [
         "<path d='M8.84 12.49h1.7l0.97 -1.94 1.46 3.89 0.97 -1.94h1.21' stroke-width='1.6'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

@@ -14,7 +14,11 @@
       "lines": [
         "<path d='M8 7.25 3.75 12 8 16.75M16 7.25 20.25 12 16 16.75M13.5 5.25l-3 13.5'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "terminal",
@@ -36,7 +40,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "command",
@@ -51,7 +59,11 @@
       "lines": [
         "<path d='M9.5 9.5V7a2.5 2.5 0 1 0-2.5 2.5h10A2.5 2.5 0 1 0 14.5 7v10a2.5 2.5 0 1 0 2.5-2.5H7a2.5 2.5 0 1 0 2.5 2.5z'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "brackets",
@@ -66,7 +78,11 @@
       "lines": [
         "<path d='M8.5 3.75H7.25a2.25 2.25 0 0 0-2.25 2.25v12a2.25 2.25 0 0 0 2.25 2.25H8.5M15.5 3.75h1.25A2.25 2.25 0 0 1 19 6v12a2.25 2.25 0 0 1-2.25 2.25H15.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "curly-braces",
@@ -81,7 +97,11 @@
       "lines": [
         "<path d='M9.09 3.99h-0.49A2.43 2.43 0 0 0 6.17 6.41v2.91A2.67 2.67 0 0 1 3.5 12 2.67 2.67 0 0 1 6.17 14.67v2.91a2.43 2.43 0 0 0 2.43 2.43H9.09M14.91 3.99h0.49A2.43 2.43 0 0 1 17.83 6.41v2.91A2.67 2.67 0 0 0 20.5 12 2.67 2.67 0 0 0 17.83 14.67v2.91a2.43 2.43 0 0 1 -2.43 2.43H14.91'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "function-code",
@@ -103,7 +123,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "variable-code",
@@ -120,7 +144,11 @@
         "<path d='M7.39 4.71h-0.49A1.94 1.94 0 0 0 4.96 6.66v3.16L3.5 12l1.46 2.19v3.16a1.94 1.94 0 0 0 1.94 1.94h0.49M16.61 4.71h0.49a1.94 1.94 0 0 1 1.94 1.94v3.16L20.5 12l-1.46 2.19v3.16a1.94 1.94 0 0 1 -1.94 1.94h-0.49'/>",
         "<path d='M9.81 9.33l4.37 5.34M14.19 9.33l-4.37 5.34'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "git-branch",
@@ -141,7 +169,11 @@
         "<circle cx='17.1' cy='7.63' r='2.43'/>",
         "<path d='M6.9 8.36v7.29M17.1 10.06v0.73a4.13 4.13 0 0 1 -4.13 4.13H6.9'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "git-commit",
@@ -161,7 +193,11 @@
       "cuts": [
         "<circle cx='12' cy='12' r='1.42' fill='black' stroke='none'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "git-merge",
@@ -182,7 +218,11 @@
         "<circle cx='17.1' cy='14.91' r='2.43'/>",
         "<path d='M6.9 8.36v7.29M6.9 8.36c0 3.89 2.67 6.56 7.53 6.56'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "git-pull-request",
@@ -203,7 +243,11 @@
         "<circle cx='17.34' cy='18.07' r='2.43'/>",
         "<path d='M6.66 8.36v7.29M17.34 15.64V9.57a2.91 2.91 0 0 0 -2.91 -2.91H11.27M13.7 4.23l-2.43 2.43 2.43 2.43'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "git-fork",
@@ -224,7 +268,11 @@
         "<circle cx='12' cy='18.07' r='2.43'/>",
         "<path d='M6.9 8.36v0.49a2.91 2.91 0 0 0 2.91 2.91h4.37a2.91 2.91 0 0 0 2.91 -2.91v-0.49M12 11.76v3.89'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "repository",
@@ -246,7 +294,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "package-box",
@@ -265,7 +317,11 @@
       "cuts": [
         "<path d='M4.88 7.64 12 11.31l7.12 -3.67M12 11.31v8.72M8.33 5.43l7.25 3.86' stroke-width='1.75'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "npm-package",
@@ -290,7 +346,11 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "bug-report",
@@ -319,7 +379,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "debug",
@@ -346,7 +411,12 @@
         "<path d='M6.5 13H3.5M17.5 13h3M6.75 17.25 4.25 19M17.25 17.25 19.75 19M7.5 9.5 5 7.5M16.5 9.5 19 7.5'/>",
         "<path d='M4 4 20 20'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "breakpoint",
@@ -363,7 +433,11 @@
         "<circle cx='6.75' cy='12' r='3.25'/>",
         "<path d='M12.5 7.25h7.75M12.5 12h7.75M12.5 16.75h5'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "deploy",
@@ -391,7 +465,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "build",
@@ -410,7 +489,11 @@
         "<rect x='12.71' y='12.94' width='7.79' height='7.08' rx='2.36'/>",
         "<rect x='7.99' y='3.97' width='8.03' height='7.08' rx='2.36'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pipeline",
@@ -431,7 +514,12 @@
       "over": [
         "<path d='M10 6.75h4.5a2.75 2.75 0 0 1 2.75 2.75v1.25M14.75 9.25l2.5 2.5 2.5-2.5'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "container-docker",
@@ -453,7 +541,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "server-stack",
@@ -477,7 +569,11 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "api",
@@ -498,7 +594,11 @@
       "over": [
         "<path d='M9.47 9.47h5.05M12.69 7.41 14.76 9.47l-2.07 2.07M14.53 14.53h-5.05M11.31 12.46 9.24 14.53 11.31 16.59'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "webhook",
@@ -519,7 +619,11 @@
         "<circle cx='17.97' cy='17.39' r='2.53'/>",
         "<path d='M10.53 8.76Q7.5 11.42 6.95 15M8.69 18.68Q12 20.06 15.31 18.68M17.05 15Q16.5 11.42 13.47 8.76'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "endpoint",
@@ -539,7 +643,11 @@
       "cuts": [
         "<circle cx='15.71' cy='12' r='1.68' fill='black' stroke='none'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "json",
@@ -558,7 +666,11 @@
         "<circle cx='12' cy='9.33' r='1.21' fill='currentColor'/>",
         "<circle cx='12' cy='14.67' r='1.21' fill='currentColor'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "regex",
@@ -575,7 +687,11 @@
         "<rect x='4.25' y='14.88' width='5.5' height='5.5' rx='1.75'/>",
         "<path d='M16 3.63v8.5M12.25 5.78l7.5 4.2M19.75 5.78l-7.5 4.2'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "database-query",
@@ -604,7 +720,12 @@
       "overFill": [
         "<circle cx='15.77' cy='15.54' r='2.88'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "schema",
@@ -627,7 +748,12 @@
       "over": [
         "<path d='M12 8.46v3.31M6.81 15.54v-1.65a2.12 2.12 0 0 1 2.12 -2.12h6.14A2.12 2.12 0 0 1 17.19 13.89v1.65'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "migration",
@@ -651,7 +777,12 @@
       "over": [
         "<path d='M15.23 12h4.79M17.87 9.37 20.5 12l-2.63 2.63'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "test-tube-code",
@@ -679,7 +810,12 @@
       "accent": [
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "unit-test",
@@ -705,7 +841,12 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "coverage",
@@ -733,7 +874,11 @@
         2,
         3
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "lint",
@@ -750,7 +895,11 @@
         "<path d='M4 5.16h16M4 10.16h10'/>",
         "<path d='M4 17.16c1.25 -2.25 2.75 -2.25 4 0s2.75 2.25 4 0 2.75 -2.25 4 0 2.75 2.25 4 0'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "format-code",
@@ -772,7 +921,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "plugin",
@@ -791,7 +944,12 @@
       "over": [
         "<path d='M9.09 3.5v3.89M14.91 3.5v3.89M12 17.1v3.4'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "extension",
@@ -806,7 +964,11 @@
       "lines": [
         "<path d='M3.5 7.88a2 2 0 0 1 2 -2h3.25a2.25 2.25 0 1 1 4.5 0h3a2 2 0 0 1 2 2v3a2.25 2.25 0 1 1 0 4.5v3a2 2 0 0 1 -2 2H5.5a2 2 0 0 1 -2 -2z'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sdk",
@@ -832,7 +994,12 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cli",
@@ -849,7 +1016,11 @@
         "<path d='M4.5 6.25 10.5 12l-6 5.75'/>",
         "<path d='M13.25 17.75h6.25'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cloud-function",
@@ -871,7 +1042,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cron",
@@ -896,7 +1071,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "log",
@@ -927,7 +1107,11 @@
         3,
         4
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "monitor-code",
@@ -953,7 +1137,12 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "performance",
@@ -978,7 +1167,11 @@
         1,
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "memory",
@@ -1007,7 +1200,12 @@
         2,
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cache",
@@ -1031,7 +1229,11 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "cdn",
@@ -1056,7 +1258,11 @@
         "<circle cx='18.37' cy='18.37' r='2.12'/>",
         "<path d='M7.18 7.18l2.6 2.6M16.82 7.18l-2.6 2.6M7.18 16.82l2.6 -2.6M16.82 16.82l-2.6 -2.6'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "dns",
@@ -1084,7 +1290,11 @@
       "accent": [
         4
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "environment",
@@ -1110,7 +1320,12 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     }
   ]
 }

@@ -21,7 +21,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "alarm",
@@ -49,7 +53,12 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "stopwatch",
@@ -75,7 +84,12 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "timer",
@@ -97,7 +111,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "hourglass",
@@ -119,7 +137,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "calendar",
@@ -143,7 +165,12 @@
       "over": [
         "<path d='M8.46 4.25v3.1M15.54 4.25v3.1'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-plus",
@@ -171,7 +198,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-minus",
@@ -199,7 +231,12 @@
       "accent": [
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-check",
@@ -228,7 +265,12 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-x",
@@ -257,7 +299,12 @@
       "accent": [
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-days",
@@ -286,7 +333,12 @@
       "accent": [
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-week",
@@ -315,7 +367,12 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-clock",
@@ -344,7 +401,11 @@
       "over": [
         "<path d='M8.34 4.25v3.01M15.22 4.25v3.01'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1424,
+        "whole": true
+      }
     },
     {
       "name": "calendar-heart",
@@ -373,7 +434,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-star",
@@ -402,7 +468,11 @@
       "accent": [
         3
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "calendar-search",
@@ -433,7 +503,12 @@
       "overFill": [
         "<circle cx='15.54' cy='15.76' r='2.66'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.5,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-edit",
@@ -461,7 +536,12 @@
       "overFill": [
         "<path d='M12.76 19.44v-2.04l4.59 -4.59a1.45 1.45 0 0 1 2.04 2.04l-4.59 4.59z'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-range",
@@ -496,7 +576,12 @@
         4,
         5
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "schedule",
@@ -523,7 +608,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "clock-in",
@@ -550,7 +639,12 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "clock-out",
@@ -577,7 +671,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "clock-history",
@@ -604,7 +703,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "clock-plus",
@@ -630,7 +734,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "clock-check",
@@ -657,7 +765,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "clock-pause",
@@ -684,7 +796,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "overtime",
@@ -709,7 +825,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "shift",
@@ -732,7 +852,11 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "day",
@@ -751,7 +875,12 @@
       "over": [
         "<path d='M18.7 12L20.5 12M16.74 16.74L18.01 18.01M12 18.7L12 20.5M7.26 16.74L5.99 18.01M5.3 12L3.5 12M7.26 7.26L5.99 5.99M12 5.3L12 3.5M16.74 7.26L18.01 5.99'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "night",
@@ -766,7 +895,11 @@
       "lines": [
         "<path d='M20.32 14.28A8.5 8.5 0 1 1 9.72 3.68a6.75 6.75 0 0 0 10.6 10.6z'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sunrise",
@@ -789,7 +922,11 @@
         "<path d='M4.19 14.64l1.61 0.92M19.81 14.64l-1.61 0.92'/>",
         "<path d='M12 4.53v6.89M9.47 7.06 12 4.53 14.53 7.06'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sunset",
@@ -812,7 +949,11 @@
         "<path d='M4.19 14.64l1.61 0.92M19.81 14.64l-1.61 0.92'/>",
         "<path d='M12 4.53v6.89M9.47 8.89 12 11.42 14.53 8.89'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "watch",
@@ -835,7 +976,11 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "smartwatch",
@@ -859,7 +1004,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "metronome",
@@ -883,7 +1032,12 @@
       "over": [
         "<path d='M12 16.25 17.25 5.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "event",
@@ -912,7 +1066,12 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "deadline",
@@ -939,7 +1098,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "anniversary",
@@ -965,7 +1128,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "birthday",
@@ -990,7 +1157,12 @@
       "over": [
         "<path d='M9.04 12.12V9.16M14.96 12.12V9.16'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "holiday",
@@ -1013,7 +1185,12 @@
       "over": [
         "<path d='M12 11.75v8.26M4.71 20.5h14.57'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "weekend",
@@ -1045,7 +1222,12 @@
         3,
         4
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "today",
@@ -1074,7 +1256,12 @@
       "accent": [
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "tomorrow",
@@ -1103,7 +1290,12 @@
       "accent": [
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "yesterday",
@@ -1132,7 +1324,12 @@
       "accent": [
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "agenda",
@@ -1154,7 +1351,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "planner",
@@ -1181,7 +1382,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "countdown",
@@ -1203,7 +1409,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "snooze",
@@ -1231,7 +1441,12 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "time-zone",
@@ -1255,7 +1470,11 @@
         "<circle cx='16.62' cy='16.62' r='5.59' stroke-width='2'/>",
         "<path d='M16.62 14.67v1.94l1.21 0.97'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "timeline",
@@ -1280,7 +1499,12 @@
         "<path d='M6.29 7.87v1.94M6.29 14.19v1.94'/>",
         "<path d='M11.15 5.69h8.74M11.15 12h5.83M11.15 18.31h7.77'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pace",
@@ -1305,7 +1529,11 @@
         1,
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

@@ -21,7 +21,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "heartbeat",
@@ -43,7 +47,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "lungs",
@@ -67,7 +75,12 @@
       "over": [
         "<path d='M12 3.87v7.29M12 11.15l-2.91 2.43M12 11.15l2.91 2.43'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "brain",
@@ -92,7 +105,11 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tooth",
@@ -114,7 +131,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bone",
@@ -129,7 +150,11 @@
       "lines": [
         "<path d='M8.14 10.21H15.86A2.47 2.47 0 1 1 19.31 12 2.47 2.47 0 1 1 15.86 13.79H8.14A2.47 2.47 0 1 1 4.69 12 2.47 2.47 0 1 1 8.14 10.21z' transform='rotate(-45 12 12)'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "kidney",
@@ -155,7 +180,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "stomach",
@@ -177,7 +207,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "eye-health",
@@ -202,7 +236,11 @@
         1,
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ear",
@@ -224,7 +262,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "nose",
@@ -246,7 +288,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "hand",
@@ -264,7 +310,11 @@
       "cuts": [
         "<path d='M11.11 6.95v4.14M13.87 5.8v5.28M16.63 7.64v3.45' stroke-width='1.4'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "foot",
@@ -287,7 +337,11 @@
         "<circle cx='14.2' cy='3.97' r='1.26' fill='currentColor' stroke='none'/>",
         "<circle cx='16.87' cy='5.38' r='1.12' fill='currentColor' stroke='none'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "dna",
@@ -312,7 +366,11 @@
         "<path d='M16.36 3.5C16.36 5.57 14.3 6.49 12 7.86 9.7 9.24 7.64 10.16 7.64 12 7.64 13.84 9.7 14.76 12 16.14 14.3 17.51 16.36 18.43 16.36 20.5'/>",
         "<path d='M9.93 5.34h4.14M9.93 18.66h4.14'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "virus-health",
@@ -357,7 +415,12 @@
         10,
         11
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bacteria",
@@ -386,7 +449,12 @@
         2,
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "microscope",
@@ -413,7 +481,12 @@
       "over": [
         "<path d='M5.92 15.06h6.35'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "test-tube",
@@ -436,7 +509,12 @@
       "over": [
         "<path d='M5.83 5.17h9' transform='rotate(40 10.33 13.67)'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flask",
@@ -459,7 +537,12 @@
       "over": [
         "<path d='M8.06 3.5h7.88'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pill-bottle",
@@ -484,7 +567,11 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "capsule",
@@ -508,7 +595,11 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tablet-pill",
@@ -532,7 +623,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "vaccine",
@@ -554,7 +649,11 @@
         "<path d='M8.78 7.18h6.43' stroke-width='1.4'/>",
         "<path d='M6.49 13.15h11.03' stroke-width='1.6'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "drip",
@@ -580,7 +679,12 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "blood",
@@ -602,7 +706,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "blood-pressure",
@@ -634,7 +742,12 @@
         2,
         4
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "thermometer-fever",
@@ -661,7 +774,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "x-ray",
@@ -686,7 +804,11 @@
         1,
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "scan-body",
@@ -707,7 +829,12 @@
       "over": [
         "<path d='M3.5 8.5V7.5a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "hospital-bed",
@@ -733,7 +860,12 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "clinic",
@@ -757,7 +889,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "nurse",
@@ -780,7 +916,11 @@
         "<path d='M12 4.6v2.2M10.9 5.7h2.2' stroke-width='1.3'/>",
         "<path d='M8.17 7.81h7.66' stroke-width='1.3'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "doctor-bag",
@@ -806,7 +946,12 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "prescription",
@@ -828,7 +973,11 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "medicine",
@@ -859,7 +1008,11 @@
         3,
         4
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "first-aid-box",
@@ -887,7 +1040,11 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "crutch",
@@ -910,7 +1067,12 @@
         "<path d='M8.78 6.49 10.71 14.99h2.57L15.22 6.49'/>",
         "<path d='M12 14.99V17.51M9.7 10.62h4.59'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cast-arm",
@@ -932,7 +1094,11 @@
         "<path d='M9.88 12.95v7.56' stroke-width='1.6'/>",
         "<path d='M15.78 13.18v6.85' stroke-width='1.4'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wheelchair-access",
@@ -957,7 +1123,11 @@
         1,
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "walker",
@@ -976,7 +1146,12 @@
       "over": [
         "<path d='M6.99 8.12V19.75M17.01 8.12V19.75M6.99 13.6h10.03M5.39 19.75h3.19M15.42 19.75h3.19'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pregnancy",
@@ -1000,7 +1175,11 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "baby-bottle",
@@ -1024,7 +1203,11 @@
         "<path d='M7.86 6.39h8.27M7.86 8.88h8.27' stroke-width='1.3'/>",
         "<path d='M6.49 12.69h3.68M6.49 15.91h3.68' stroke-width='1.6'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "diet",
@@ -1053,7 +1236,12 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "fitness",
@@ -1074,7 +1262,12 @@
       "over": [
         "<path d='M8.36 12h7.29'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "yoga",
@@ -1091,7 +1284,11 @@
         "<path d='M6.17 3.87L11.18 8.56Q12 9.7 12.82 8.56L17.83 3.87A1.28 1.28 0 0 1 19.63 5.67L14.64 10.34 14.05 15.26V19.36A1.14 1.14 0 0 1 11.77 19.36V17.76L7.9 17.63A1.23 1.23 0 0 1 7.67 15.17L9.95 15.03 9.36 10.34 4.37 5.67A1.28 1.28 0 0 1 6.17 3.87z'/>",
         "<circle cx='12' cy='5.01' r='1.46'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "meditation",
@@ -1117,7 +1314,12 @@
       "over": [
         "<path d='M8.22 11.53 5.63 15.3M15.78 11.53l2.6 3.78'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sleep",
@@ -1136,7 +1338,12 @@
       "over": [
         "<path d='M15.8 3.5h3.96l-3.96 4.45h3.96'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "water-intake",
@@ -1160,7 +1367,11 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "weight-scale",
@@ -1185,7 +1396,11 @@
         1,
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.5
+      }
     },
     {
       "name": "health-record",
@@ -1209,7 +1424,11 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

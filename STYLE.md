@@ -28,8 +28,10 @@ The design team draws the solid style by hand (`redesign/solid/`, see its README
 - **Built from pieces, not cut-outs.** A detail is a **1px gap** between separate filled pieces (the faces of a cube, the lid and body of a briefcase), not a line knocked out of one big shape.
 - **Details are 1.5 thick** with round ends (radius 0.75): a handle, a latch, a strap.
 - **Nested corners differ by 1.5.** A corner inside another is 1.5 tighter (handle: 2.75 outside, 1.25 inside). Big outer corners are around 3.5.
-- **Full size.** The solid fills the 2–22 safe area on its long side (a briefcase is 20 × 18) and sits in the middle of the frame. The 17.5/19 size rule above is for the line style; `tools/fit.py` does not resize imported solids.
+- **Full size.** A squarish solid fills the 2–22 safe area (a briefcase is 20 × 18); other shapes keep the line style's size (the feather and cube are 19). It sits in the middle of the frame.
 - Numbers on the 0.25 grid, 2 decimals at most (the team's tool exports 3.49 for 3.5; that is fine).
+- Every other icon's solid is redrawn by these rules: `npm run solidify` writes each icon's `solidFit` (how much it grows, how wide its gaps and details are) and the build draws from it. Where a 1px gap would lose a detail, it takes 1.5, or the old solid is grown as one. Never edit `solidFit` by hand.
+- Two checkers watch the result from different sides: `tools/check_solid.py` measures the shapes (frame, centre, no lost piece or hole, no crumbs), `tools/check_render.py` draws the built SVGs with librsvg and checks every gap still shows at 24px. `npm run check:solid` runs both; issues already looked at are listed in `tools/known/`, and CI fails only on new ones.
 - Files keep **Dafyn's names**: the team's `cube` is our `package`. The `jigg-` prefix and `-solid` suffix are dropped on import.
 
 ## How an icon is written

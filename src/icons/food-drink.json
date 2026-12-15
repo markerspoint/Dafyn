@@ -18,7 +18,12 @@
       "over": [
         "<path d='M9.61 3.5c-0.72 0.72 -0.72 1.44 0 2.15s0.72 1.44 0 2.15M14.39 3.5c-0.72 0.72 -0.72 1.44 0 2.15s0.72 1.44 0 2.15'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "plate",
@@ -40,7 +45,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "spoon",
@@ -66,7 +75,12 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "fork",
@@ -89,7 +103,12 @@
       "over": [
         "<path d='M11.25 12.25v10' transform='translate(-0.75 0.75) rotate(45 11.25 12.75)'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "knife",
@@ -108,7 +127,12 @@
       "over": [
         "<path d='M11.87 12.23v8' transform='translate(-0.75 0.75) rotate(45 11.87 10.73)'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "chopsticks",
@@ -131,7 +155,11 @@
       "over": [
         "<path d='M11.31 12.12 20.04 4.31M12.92 14.65 20.5 9.36'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "pan",
@@ -155,7 +183,11 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pot",
@@ -179,7 +211,12 @@
       "over": [
         "<path d='M12 6.61V4.89M5.97 12.64H4.25M18.03 12.64h1.72'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "kettle",
@@ -205,7 +242,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "toaster",
@@ -230,7 +272,11 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "microwave",
@@ -261,7 +307,11 @@
         3,
         4
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "oven",
@@ -291,7 +341,11 @@
         3,
         4
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.5
+      }
     },
     {
       "name": "blender",
@@ -319,7 +373,11 @@
         2,
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "grill",
@@ -343,7 +401,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bbq",
@@ -371,7 +433,12 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "salad",
@@ -394,7 +461,11 @@
         "<path d='M2.77 11.15h18.46' stroke-width='1.6'/>",
         "<path d='M7.87 9.45l2.43 -2.67' stroke-width='1.4'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "soup",
@@ -420,7 +491,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sandwich",
@@ -443,7 +519,11 @@
         "<path d='M2.56 9.64h18.89M2.56 14.83h18.89' stroke-width='1.5'/>",
         "<path d='M3.74 12.24c1.18 -0.94 2.36 -0.94 3.54 0s2.36 0.94 3.54 0 2.36 -0.94 3.54 0 2.36 0.94 3.54 0 1.65 -0.71 2.36 -0.47' stroke-width='1.6'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "taco",
@@ -465,7 +545,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sushi",
@@ -487,7 +571,11 @@
         "<path d='M3.26 11.52h17.49' stroke-width='1.5'/>",
         "<path d='M10.54 6.66l-1.21 2.91M14.67 6.66l-1.21 2.91' stroke-width='1.6'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "steak",
@@ -512,7 +600,11 @@
         1,
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "shrimp",
@@ -531,7 +623,11 @@
       "cuts": [
         "<path d='M9.07 7.86L7.7 6.23M7.32 13.38L5.92 13.89' stroke-width='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cheese",
@@ -558,7 +654,11 @@
         2,
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "milk",
@@ -584,7 +684,11 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "juice",
@@ -610,7 +714,12 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "soda",
@@ -641,7 +750,12 @@
         3,
         4
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cocktail",
@@ -669,7 +783,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "coffee-bean",
@@ -688,7 +807,11 @@
       "cuts": [
         "<path d='M12 3.5c-2.75 3-2.75 5.5 0 8.5s2.75 5.5 0 8.5' stroke-width='1.8' transform='rotate(40 12 12)'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "teapot-cup",
@@ -715,7 +838,12 @@
         "<path d='M9.17 7.13V5.31'/>",
         "<path d='M14.7 12.11 17.1 9.17h1.13'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bottle",
@@ -735,7 +863,11 @@
         "<path d='M6.25 13.8h11.49M6.25 17.15h11.49' stroke-width='1.5'/>",
         "<path d='M10.08 5.9h3.83' stroke-width='1.4'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "can",
@@ -759,7 +891,11 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cookie",
@@ -787,7 +923,11 @@
         2,
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "donut",
@@ -812,7 +952,11 @@
         1,
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cupcake",
@@ -838,7 +982,11 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pie",
@@ -863,7 +1011,11 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "lollipop",
@@ -889,7 +1041,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "chocolate",
@@ -908,7 +1065,11 @@
       "cuts": [
         "<path d='M12 1.89v20.22M3.73 9.24h16.54M3.73 14.76h16.54' stroke-width='1.6'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "honey",
@@ -933,7 +1094,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "salt",
@@ -963,7 +1128,11 @@
         3,
         4
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pepper",
@@ -989,7 +1158,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "lemon",
@@ -1011,7 +1185,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "orange",
@@ -1033,7 +1211,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "grapes",
@@ -1074,7 +1256,12 @@
         "<circle cx='14.53' cy='13.83' r='2.3'/>",
         "<circle cx='12' cy='18.2' r='2.3'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "strawberry",
@@ -1108,7 +1295,11 @@
         4,
         5
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "watermelon",
@@ -1141,7 +1332,11 @@
         4,
         5
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cherry",
@@ -1168,7 +1363,12 @@
       "over": [
         "<path d='M7.46 13.1C8.18 9.27 10.57 6.17 13.91 4.26M16.54 13.33c-0.24 -3.58 -1.19 -6.69 -2.63 -9.07'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "avocado",
@@ -1190,7 +1390,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "corn",
@@ -1222,7 +1426,11 @@
       "accent": [
         3
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "chili",
@@ -1248,7 +1456,12 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "mushroom-food",
@@ -1276,7 +1489,11 @@
         2,
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

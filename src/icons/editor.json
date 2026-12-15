@@ -19,7 +19,11 @@
       "cuts": [
         "<path d='M9.25 11.75h3.25' stroke-width='1.6'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "italic",
@@ -34,7 +38,11 @@
       "lines": [
         "<path d='M10 4h8M6 20h8M14.75 4l-5.5 16'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "underline",
@@ -51,7 +59,11 @@
         "<path d='M7 3.75v6.75a5 5 0 0 0 10 0V3.75'/>",
         "<path d='M5 20.25h14'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "strikethrough",
@@ -70,7 +82,11 @@
         "<path d='M3.75 12h16.5'/>",
         "<path d='M15.75 14.5c.5.55.75 1.2.75 1.95 0 2.2-2 3.8-4.5 3.8-2.25 0-4-1.1-4.65-2.9'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "heading",
@@ -85,7 +101,11 @@
       "lines": [
         "<path d='M6 4v16M18 4v16M6 12h12'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "heading-1",
@@ -102,7 +122,11 @@
         "<path d='M4.25 5.5v13M12.75 5.5v13M4.25 12h8.5'/>",
         "<path d='M16.75 8.5 19.75 6v12.5'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "heading-2",
@@ -119,7 +143,11 @@
         "<path d='M3.5 5.59v12.81M11.39 5.59v12.81M3.5 12h7.88'/>",
         "<path d='M15.33 9.29a2.56 2.56 0 0 1 5.12 0.1c0 0.94 -0.49 1.72 -1.23 2.46L15.33 18.41h5.17'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "paragraph",
@@ -137,7 +165,12 @@
       "over": [
         "<path d='M13 4.5v15M17 4.5v15M19 4.5h-6'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "text-size",
@@ -154,7 +187,11 @@
         "<path d='M3.5 4.75h10.5M8.75 4.75v14.5'/>",
         "<path d='M14.5 11.25h6M17.5 11.25v8'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "font",
@@ -173,7 +210,11 @@
         "<path d='M20.5 12.96v6.23'/>",
         "<path d='M20.5 16.07a2.87 2.87 0 1 1 -5.75 0 2.87 2.87 0 0 1 5.75 0z'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "align-left",
@@ -191,7 +232,11 @@
       "lines": [
         "<path d='M4 5H20M4 9.75H14M4 14.25H20M4 19H12'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "align-center",
@@ -209,7 +254,11 @@
       "lines": [
         "<path d='M4 5H20M7.5 9.75H16.5M4 14.25H20M8.5 19H15.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "align-right",
@@ -227,7 +276,11 @@
       "lines": [
         "<path d='M4 5H20M10 9.75H20M4 14.25H20M12 19H20'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "align-justify",
@@ -245,7 +298,11 @@
       "lines": [
         "<path d='M4 5H20M4 9.75H20M4 14.25H20M4 19H20'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "indent",
@@ -265,7 +322,11 @@
         "<path d='M4 5H20M11.5 9.75H20M11.5 14.25H20M4 19H20'/>",
         "<path d='M4.5 9 7.75 12 4.5 15z'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "outdent",
@@ -285,7 +346,11 @@
         "<path d='M4 5H20M11.5 9.75H20M11.5 14.25H20M4 19H20'/>",
         "<path d='M7.75 9 4.5 12l3.25 3z'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "list-bullet",
@@ -308,7 +373,11 @@
         "<circle cx='5.25' cy='18' r='1.25'/>",
         "<path d='M10 6H20M10 12H20M10 18H20'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "list-number",
@@ -327,7 +396,11 @@
         "<path d='M3.75 15.5a1.85 1.85 0 0 1 3.7 0c0 .7-.4 1.25-.95 1.75L3.75 20.25h3.75'/>",
         "<path d='M11 7h9M11 17.25h9'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "list-check",
@@ -348,7 +421,11 @@
         "<path d='M3.75 18.13l1.75 1.75 3 -3.25'/>",
         "<path d='M11.75 5.88H20.25M11.75 12.13H20.25M11.75 18.38H20.25'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "quote-block",
@@ -367,7 +444,11 @@
         "<rect x='3.5' y='3.5' width='3.5' height='17' rx='1.75'/>",
         "<path d='M11 6H20.5M11 12H20.5M11 18H17'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "code-block",
@@ -389,7 +470,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "code-inline",
@@ -406,7 +491,11 @@
         "<path d='M7.75 7.28 3.5 12l4.25 4.72M16.25 7.28 20.5 12l-4.25 4.72'/>",
         "<path d='M13.42 5.39 10.58 18.61'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "link-add",
@@ -431,7 +520,12 @@
       "over": [
         "<path d='M17.86 14.97v5.29M15.21 17.61h5.29'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "image-insert",
@@ -461,7 +555,12 @@
         1,
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "table-insert",
@@ -485,7 +584,11 @@
       "over": [
         "<path d='M17.2 14.66v4.87M14.77 17.1h4.87'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "divider",
@@ -504,7 +607,11 @@
         "<rect x='5.39' y='15.07' width='13.22' height='5.19' rx='2.12'/>",
         "<path d='M3.5 12h17'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "superscript",
@@ -521,7 +628,11 @@
         "<path d='M4 9.41l8 9.5M12 9.41l-8 9.5'/>",
         "<path d='M15.75 7.16a2.1 2.1 0 0 1 4.2 0.05c0 0.75 -0.4 1.3 -0.95 1.85L15.75 12.16h4.25'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "subscript",
@@ -538,7 +649,11 @@
         "<path d='M4 5l8 9.5M12 5l-8 9.5'/>",
         "<path d='M15.75 14a2.1 2.1 0 0 1 4.2 0.05c0 0.75 -0.4 1.3 -0.95 1.85L15.75 19h4.25'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "highlighter",
@@ -562,7 +677,12 @@
       "over": [
         "<path d='M3.73 20.5h6.52'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "text-color",
@@ -579,7 +699,11 @@
         "<path d='M6.66 15.16 12 3.5l5.34 11.66M8.5 11.03h6.99'/>",
         "<rect x='3.74' y='17.83' width='16.51' height='2.67' rx='1.34'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "clear-format",
@@ -596,7 +720,11 @@
         "<path d='M3.75 4.5h11.5M9.5 4.5v15'/>",
         "<path d='M15.25 14.5l5 5M20.25 14.5l-5 5'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "spellcheck",
@@ -613,7 +741,11 @@
         "<path d='M3.5 13.97 7.94 3.87 12.37 13.97M5.08 10.52h5.72'/>",
         "<path d='M11.63 17.17l2.96 2.96 5.91 -6.41'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "word-count",
@@ -635,7 +767,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "find-replace",
@@ -661,7 +797,12 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "line-height",
@@ -682,7 +823,11 @@
         "<path d='M6.25 4.5v15M3.5 7.25 6.25 4.5 9 7.25M3.5 16.75l2.75 2.75L9 16.75'/>",
         "<path d='M12 6H20.5M12 12H20.5M12 18H20.5'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "letter-spacing",
@@ -701,7 +846,11 @@
         "<path d='M7.75 13.42 12 3.5 16.25 13.42M9.26 10.11h5.48'/>",
         "<path d='M4.44 18.14h15.11M7.04 15.78 4.44 18.14l2.6 2.36M16.96 15.78 19.56 18.14l-2.6 2.36'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "columns-text",
@@ -723,7 +872,11 @@
       "lines": [
         "<path d='M3.5 5H10.5M3.5 9.75H10.5M3.5 14.25H10.5M3.5 19H10.5M13.5 5H20.5M13.5 9.75H20.5M13.5 14.25H20.5M13.5 19H17.5'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "page",
@@ -745,7 +898,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "page-add",
@@ -772,7 +929,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "page-remove",
@@ -799,7 +961,12 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "page-landscape",
@@ -821,7 +988,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "margin",
@@ -843,7 +1014,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "comment-add",
@@ -865,7 +1040,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "track-changes",
@@ -889,7 +1068,12 @@
         "<path d='M3.5 5.33h6.87M3.5 9.69h3.67'/>",
         "<path d='M3.5 18.85h5.96'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "version-history",
@@ -915,7 +1099,12 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pen-nib",
@@ -941,7 +1130,11 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "marker",
@@ -962,7 +1155,11 @@
         "<path d='M7.16 7.63h7.97' transform='rotate(45 11.14 12.86)' stroke-width='1.8'/>",
         "<path d='M7.16 15.95h7.97' transform='rotate(45 11.14 12.86)' stroke-width='1.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "crayon",
@@ -984,7 +1181,11 @@
         "<path d='M9.14 11.11h7M9.14 17.86h7' transform='rotate(45 12.64 11.36)' stroke-width='1.6'/>",
         "<path d='M9.14 7.46h7' transform='rotate(45 12.64 11.36)' stroke-width='1.4'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "text-cursor",
@@ -999,7 +1200,11 @@
       "lines": [
         "<path d='M8.25 3.75h1.25A2.5 2.5 0 0 1 12 6.25a2.5 2.5 0 0 1 2.5-2.5h1.25M8.25 20.25h1.25A2.5 2.5 0 0 0 12 17.75a2.5 2.5 0 0 0 2.5 2.5h1.25M12 6.25v11.5M9.5 12h5'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "keyboard-shortcut",
@@ -1014,7 +1219,11 @@
       "lines": [
         "<path d='M9.5 9.5H7.25a2.75 2.75 0 1 1 2.25-2.25v9.5a2.75 2.75 0 1 1-2.25-2.25h9.5a2.75 2.75 0 1 1-2.25 2.25v-9.5a2.75 2.75 0 1 1 2.25 2.25z'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

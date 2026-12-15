@@ -18,7 +18,12 @@
       "over": [
         "<path d='M9.33 3.5v4.61M14.67 3.5v4.61M12 17.83v2.67'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "socket",
@@ -46,7 +51,11 @@
         2,
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "outlet",
@@ -68,7 +77,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "light-switch",
@@ -93,7 +106,11 @@
         1,
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "fuse",
@@ -121,7 +138,12 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "circuit-breaker",
@@ -154,7 +176,11 @@
         3,
         4
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "generator",
@@ -180,7 +206,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "transformer",
@@ -206,7 +237,12 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "power-line",
@@ -227,7 +263,12 @@
       "over": [
         "<path d='M12 3.5V20.5M9.09 20.5h5.83M5.69 6.42V3.99M18.31 6.42V3.99'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "electric-tower",
@@ -250,7 +291,12 @@
       "over": [
         "<path d='M3.74 7.87h16.51M5.69 12.25h12.63'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "solar",
@@ -273,7 +319,12 @@
       "over": [
         "<path d='M12 13.69v6.07M8.86 19.75h6.29'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "solar-roof",
@@ -297,7 +348,11 @@
         "<path d='M5.86 11.29h12.28' stroke-width='1.5'/>",
         "<path d='M10.58 19.79v-2.36a1.42 1.42 0 0 1 2.83 0v2.36z' fill='black'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wind-farm",
@@ -329,7 +384,11 @@
       "over": [
         "<path d='M9.2 9.85V20.5M17.36 14.61V20.5M3.76 20.5h16.32'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "hydro",
@@ -351,7 +410,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "nuclear-plant",
@@ -372,7 +435,12 @@
       "over": [
         "<path d='M4.74 5.58a1.99 1.99 0 0 1 3.48 -1.39 1.99 1.99 0 0 1 3.48 1.39'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "oil-rig",
@@ -395,7 +463,11 @@
         "<path d='M5.86 7.63 18.61 4.32M18.14 4.56v3.78'/>",
         "<path d='M8.93 19.67 12.47 6.68 16.01 19.67M3.5 19.67h17M6.57 10.23v9.44'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "oil-barrel",
@@ -419,7 +491,11 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "gas-tank",
@@ -448,7 +524,12 @@
         1,
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "propane",
@@ -474,7 +555,12 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "coal",
@@ -497,7 +583,11 @@
       "cuts": [
         "<path d='M5.39 12.82 7.75 16.13h2.83M14.83 12.35l1.89 3.07h3.78M10.58 4.09 12 6.92h3.54' stroke-width='1.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "battery-full",
@@ -526,7 +616,12 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "battery-half",
@@ -555,7 +650,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "battery-empty",
@@ -577,7 +677,12 @@
       "over": [
         "<path d='M20.5 10.35v3.31'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "charging",
@@ -603,7 +708,12 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "ev-plug",
@@ -638,7 +748,12 @@
         4,
         5
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "energy-meter",
@@ -666,7 +781,11 @@
         2,
         3
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.5
+      }
     },
     {
       "name": "smart-meter",
@@ -694,7 +813,11 @@
         2,
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "thermostat",
@@ -716,7 +839,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "radiator",
@@ -742,7 +869,12 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "heater",
@@ -768,7 +900,12 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "boiler",
@@ -798,7 +935,11 @@
         3,
         4
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "water-heater",
@@ -826,7 +967,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "air-conditioner",
@@ -852,7 +998,12 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "ventilation",
@@ -880,7 +1031,11 @@
         2,
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "pipe-water",
@@ -897,7 +1052,11 @@
         "<path d='M4.75 3.87h9a5.5 5.5 0 0 1 5.5 5.5V13.12h-5v-3.75a0.5 0.5 0 0 0 -0.5 -0.5H4.75z'/>",
         "<path d='M16.75 16.12c0.9 1 1.5 1.75 1.5 2.5a1.5 1.5 0 0 1 -3 0c0 -0.75 0.6 -1.5 1.5 -2.5z'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "faucet",
@@ -918,7 +1077,12 @@
       "over": [
         "<path d='M9.87 7.88V4.88M6.62 3.63h6.5'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "water-tank",
@@ -944,7 +1108,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pump",
@@ -970,7 +1139,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "dam-energy",
@@ -996,7 +1169,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "lightbulb-led",
@@ -1020,7 +1198,12 @@
       "over": [
         "<path d='M9.5 15.38v5M14.5 15.38v3.75'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "lamp-energy",
@@ -1041,7 +1224,12 @@
       "over": [
         "<path d='M8.14 18.01 5.15 12.03l6.48 -5.48'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "energy-saving",
@@ -1067,7 +1255,12 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "eco-energy",
@@ -1093,7 +1286,12 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "carbon",
@@ -1121,7 +1319,11 @@
         2,
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "emissions",
@@ -1147,7 +1349,12 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "grid-power",
@@ -1181,7 +1388,12 @@
       "accent": [
         6
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "power-outage",
@@ -1203,7 +1415,12 @@
       "over": [
         "<path d='M4.42 4.42 19.58 19.58'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "voltage",
@@ -1225,7 +1442,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ampere",
@@ -1247,7 +1468,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wattage",
@@ -1269,7 +1494,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

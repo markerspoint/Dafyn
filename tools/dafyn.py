@@ -7,6 +7,8 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+import scale
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
 STYLES = ("line", "solid", "duo", "color")
@@ -105,12 +107,43 @@ def problems(icon: dict) -> list[str]:
     return found
 
 
+def with_width(element: str, width: float) -> str:
+    element = re.sub(r"\s+stroke-width='[^']*'", "", element)
+    return re.sub(r"\s*/>$", f" stroke-width='{width:g}'/>", element)
+
+
+def solid_rules(icon: dict) -> tuple[dict, float]:
+    """The icon as its solid is drawn by the design team's rules, from `solidFit` (written by
+    tools/solidify.py): grown by `grow`, line cuts `gap` wide, details beside the shape `over`
+    wide. With `whole`, the old solid is grown as one, gaps and all. Returns the icon and that
+    whole-shape scale (1 when not used)."""
+    fit = icon.get("solidFit")
+    if not fit or icon.get("solid"):
+        return icon, 1.0
+    if fit.get("whole"):
+        return icon, fit["grow"]
+    out = scale.scale_icon(icon, fit["grow"]) if fit["grow"] != 1 else dict(icon)
+    # Filled cuts are areas (a window) and wider cuts are clearance around a detail: those keep their size.
+    thin = lambda e: ET.fromstring(e).get("fill") != "black" and float(ET.fromstring(e).get("stroke-width", 2)) <= 2
+    out["cuts"] = [with_width(e, fit["gap"]) if thin(e) else e for e in out.get("cuts", [])]
+    if fit.get("over"):
+        out["over"] = [with_width(e, fit["over"]) for e in out.get("over", [])]
+    return out, 1.0
+
+
 def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
     """The SVG markup inside <svg>, for one style. `mask_id` names the solid's cut mask.
 
     `themable` lets inline icons take a second colour from CSS: --dafyn-secondary (line details,
     solid cut-outs, the two-tone fill) and --dafyn-secondary-opacity (the two-tone fill only). Only for inline use; SVG files keep plain attributes, since an
     <img> cannot see CSS variables and some tools mis-draw them."""
+    if style in ("solid", "color") and icon.get("solidFit") and not icon.get("solid"):
+        drawn, whole = solid_rules(icon)
+        out = inner({k: v for k, v in drawn.items() if k != "solidFit"}, style, mask_id, themable)
+        if whole == 1:
+            return out
+        c = scale.fmt(12 * (1 - whole))
+        return f'<g transform="matrix({scale.fmt(whole)} 0 0 {scale.fmt(whole)} {c} {c})">{out}</g>'
     if style == "line":
         accent = icon.get("accent", []) if themable else []
         if not accent:

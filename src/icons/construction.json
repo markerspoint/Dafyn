@@ -28,7 +28,11 @@
         "<path d='M18.38 10.47v3.07'/>",
         "<path d='M18.38 15.66v1.89a1.89 1.89 0 1 1 -3.78 0'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "excavator",
@@ -62,7 +66,12 @@
         4,
         5
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bulldozer",
@@ -96,7 +105,12 @@
         4,
         5
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "dump-truck",
@@ -129,7 +143,11 @@
       "accent": [
         5
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "concrete-mixer",
@@ -159,7 +177,11 @@
         "<circle cx='7.28' cy='17.32' r='0.76' fill='black' stroke='none'/>",
         "<circle cx='16.72' cy='17.32' r='0.76' fill='black' stroke='none'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "forklift",
@@ -191,7 +213,11 @@
         "<path d='M15.32 4.47V18.42h4.43'/>",
         "<path d='M13.99 12.89h1.33'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "backhoe",
@@ -226,7 +252,12 @@
       "over": [
         "<path d='M16.36 11.77l1.84 -5.97 2.07 4.14'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "road-roller",
@@ -259,7 +290,12 @@
       "accent": [
         3
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5,
+        "over": 1.5
+      }
     },
     {
       "name": "scaffold",
@@ -282,7 +318,12 @@
         "<path d='M5.86 3.97v2.83M18.14 3.97v2.83M5.86 9.64v3.78M18.14 9.64v3.78M5.86 16.25v3.78M18.14 16.25v3.78'/>",
         "<path d='M8.22 13.42l7.56 -3.78M8.22 20.03l7.56 -3.78'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "brick-wall",
@@ -301,7 +342,11 @@
       "cuts": [
         "<path d='M3.5 9.64h17M3.5 14.36h17M12 4.92v4.72M7.75 9.64v4.72M16.25 9.64v4.72M12 14.36v4.72' stroke-width='1.6'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bricks",
@@ -323,7 +368,11 @@
       "cuts": [
         "<path d='M12 12v6.14M7.75 12h8.5' stroke-width='2'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "trowel",
@@ -351,7 +400,12 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "hammer",
@@ -372,7 +426,11 @@
         "<path d='M7.94 10.06h4.32' transform='rotate(45 10.1 13.9)' stroke-width='1.5'/>",
         "<path d='M10.1 16.3v3.36' transform='rotate(45 10.1 13.9)' stroke-width='1.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "screwdriver",
@@ -400,7 +458,12 @@
       "accent": [
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "saw",
@@ -428,7 +491,12 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "drill",
@@ -459,7 +527,12 @@
       "accent": [
         4
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pliers",
@@ -492,7 +565,12 @@
         4,
         5
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "spanner",
@@ -511,7 +589,11 @@
       "cuts": [
         "<path d='M12 10.5v3' transform='rotate(45 12 12)' stroke-width='1.6'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tape-measure",
@@ -539,7 +621,12 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "level",
@@ -569,7 +656,11 @@
         2,
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ruler",
@@ -588,7 +679,11 @@
       "cuts": [
         "<path d='M8 8.5h2.5M8 12h4M8 15.5h2.5' transform='rotate(45 12 12)' stroke-width='1.6'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "set-square",
@@ -610,7 +705,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "shovel",
@@ -638,7 +737,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pickaxe",
@@ -658,7 +762,11 @@
       "cuts": [
         "<path d='M10.79 8.19h4' transform='rotate(-40 12.79 11.94)' stroke-width='1.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wheelbarrow",
@@ -682,7 +790,11 @@
       "over": [
         "<path d='M15.31 10.11L20.5 7.28M7.28 15.54L8.93 12.47M12.94 12.47l0.71 4.72'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "ladder",
@@ -703,7 +815,12 @@
       "over": [
         "<path d='M8.64 7.97h6.71M8.64 12h6.71M8.64 16.03h6.71'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "paint-roller",
@@ -724,7 +841,12 @@
       "over": [
         "<path d='M17.74 6.26h1.38a0.92 0.92 0 0 1 0.92 0.92v3.22a0.92 0.92 0 0 1 -0.92 0.92H13.15a0.92 0.92 0 0 0 -0.92 0.92V13.61'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "paint-brush",
@@ -747,7 +869,11 @@
         "<path d='M8.5 13.5h7' transform='rotate(45 12 12)' stroke-width='1.5'/>",
         "<path d='M8.5 10h7' transform='rotate(45 12 12)' stroke-width='1.5'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "paint-bucket",
@@ -770,7 +896,12 @@
       "over": [
         "<path d='M5.8 8.68a6.2 4.43 0 0 1 12.4 0'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "nail",
@@ -790,7 +921,11 @@
       "cuts": [
         "<path d='M12.42 7.67h2.5' transform='rotate(-45 13.67 13.67)' stroke-width='1.5'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "screw",
@@ -812,7 +947,11 @@
         "<path d='M9.7 10.85l4.59 -1.38M9.7 14.07l4.59 -1.38' stroke-width='1.5'/>",
         "<path d='M9.93 7.18h4.14' stroke-width='1.5'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bolt",
@@ -835,7 +974,11 @@
         "<path d='M10.06 3.5v4.86M13.94 3.5v4.86' stroke-width='1.5'/>",
         "<path d='M9.09 12.48h5.83M9.09 16.13h5.83' stroke-width='1.5'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cone",
@@ -857,7 +1000,11 @@
         "<path d='M5.39 10.58h13.22M5.39 13.89h13.22' stroke-width='1.75'/>",
         "<path d='M5.39 17.19h13.22' stroke-width='1.5'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "barrier",
@@ -880,7 +1027,12 @@
       "over": [
         "<path d='M6.63 11.56v7.16M17.37 11.56v7.16M4.84 18.72h3.58M15.58 18.72h3.58'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "blueprint",
@@ -905,7 +1057,11 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "plan",
@@ -924,7 +1080,11 @@
       "cuts": [
         "<path d='M10.63 4.25v5.01M4.25 12.91h4.1M11.54 12.91h8.21M14.28 12.91v6.84' stroke-width='1.6'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "beam",
@@ -939,7 +1099,11 @@
       "lines": [
         "<path d='M5.25 3.5h13.5a1.75 1.75 0 0 1 0 3.5h-5v10h5a1.75 1.75 0 0 1 0 3.5H5.25a1.75 1.75 0 0 1 0-3.5h5V7h-5a1.75 1.75 0 0 1 0-3.5z'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pipe",
@@ -958,7 +1122,11 @@
       "cuts": [
         "<path d='M8.5 4.75v5.5M14 15.25h5.5' stroke-width='1.6'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "valve",
@@ -983,7 +1151,12 @@
       "over": [
         "<path d='M12 6.18v3.58'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cement-bag",
@@ -1007,7 +1180,11 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "gloves",
@@ -1029,7 +1206,11 @@
         "<path d='M11.47 7.25v3.5M14.47 6.25v4.5M17.47 7.75v3' stroke-width='1.5'/>",
         "<path d='M7.97 17h10' stroke-width='1.5'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "safety-vest",
@@ -1050,7 +1231,11 @@
         "<path d='M3.79 13.37h16.41M3.79 16.56h16.41' stroke-width='1.6'/>",
         "<path d='M12 8.81v11.85' stroke-width='1.6'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "boots",
@@ -1071,7 +1256,11 @@
         "<path d='M3.5 17h17' stroke-width='1.5'/>",
         "<path d='M7.5 7h4M7.5 10.25h4' stroke-width='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "goggles",
@@ -1096,7 +1285,11 @@
         1,
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ear-protection",
@@ -1128,7 +1321,12 @@
         "<rect x='3.5' y='9.24' width='4.14' height='8.27' rx='2.07'/>",
         "<rect x='16.36' y='9.24' width='4.14' height='8.27' rx='2.07'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "mask",
@@ -1154,7 +1352,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "toolbox",
@@ -1182,7 +1385,12 @@
       "accent": [
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "workbench",
@@ -1211,7 +1419,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "welding",
@@ -1234,7 +1447,12 @@
         "<path d='M9.64 10.05c1.89 0.24 3.54 1.89 4.25 4.01l0.47 1.65'/>",
         "<path d='M16.72 14.3l1.89 -1.89M17.67 16.66h2.6M11.76 15.24l-1.65 -0.94'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "jackhammer",
@@ -1265,7 +1483,12 @@
       "accent": [
         4
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     }
   ]
 }

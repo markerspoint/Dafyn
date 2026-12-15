@@ -18,7 +18,12 @@
       "over": [
         "<path d='M18.93 12L20.5 12M16.9 16.9L18.01 18.01M12 18.93L12 20.5M7.1 16.9L5.99 18.01M5.07 12L3.5 12M7.1 7.1L5.99 5.99M12 5.07L12 3.5M16.9 7.1L18.01 5.99'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "moon",
@@ -33,7 +38,11 @@
       "lines": [
         "<path d='M10.93 3.54A8.5 8.5 0 1 0 20.46 13.07A7 7 0 0 1 10.93 3.54z'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cloud-sun",
@@ -60,7 +69,12 @@
       "overFill": [
         "<path d='M8.96 19.73H16.92A3.41 3.41 0 0 0 17.28 12.92A4.32 4.32 0 0 0 8.75 14.28A2.73 2.73 0 0 0 8.96 19.73z'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cloud-moon",
@@ -83,7 +97,11 @@
       "overFill": [
         "<path d='M7.99 19.99H16.74A3.75 3.75 0 0 0 17.14 12.52A4.75 4.75 0 0 0 7.77 14.01A3 3 0 0 0 7.99 19.99z'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cloudy",
@@ -106,7 +124,11 @@
       "overFill": [
         "<path d='M6.39 18.72H13.78A3.14 3.14 0 0 0 14 12.46A4.03 4.03 0 1 0 5.95 12.93A2.91 2.91 0 0 0 6.39 18.72z'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "rain",
@@ -125,7 +147,12 @@
       "over": [
         "<path d='M8.08 17.57l-0.98 2.93M12.47 17.57l-0.98 2.93M16.86 17.57l-0.98 2.93'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "drizzle",
@@ -144,7 +171,12 @@
       "over": [
         "<path d='M8.3 16.81l-0.46 0.92M12.45 16.81l-0.46 0.92M16.6 16.81l-0.46 0.92M10.15 19.58l-0.46 0.92M14.3 19.58l-0.46 0.92'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "storm",
@@ -166,7 +198,12 @@
       "over": [
         "<path d='M12.67 12.99l-2.73 3.87h3.64l-2.27 3.64'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "lightning",
@@ -181,7 +218,11 @@
       "lines": [
         "<path d='M13.99 4.06H9.87a0.88 0.88 0 0 0 -0.82 0.58l-2.72 7.8a0.88 0.88 0 0 0 0.82 1.17H10.4l-2.02 6.31c-0.15 0.46 0.44 0.79 0.75 0.42l8.41 -9.9a0.7 0.7 0 0 0 -0.53 -1.17H13.64l1.17 -4.91a0.7 0.7 0 0 0 -0.68 -0.87z'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "snow",
@@ -208,7 +249,12 @@
         "<circle cx='9.91' cy='20.31' r='1.11' fill='currentColor' stroke='none'/>",
         "<circle cx='14.07' cy='20.31' r='1.11' fill='currentColor' stroke='none'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "snowflake",
@@ -232,7 +278,11 @@
         "<path d='M12 3.5v17M4.64 7.75l14.73 8.5M4.64 16.25l14.73 -8.5'/>",
         "<path d='M12 6.86l-1.42 -1.42M12 6.86l1.42 -1.42M16.46 9.42l0.52 -1.94M16.46 9.42l1.94 0.52M16.46 14.58l1.94 -0.52M16.46 14.58l0.52 1.94M12 17.14l1.42 1.42M12 17.14l-1.42 1.42M7.54 14.58l-0.52 1.94M7.54 14.58l-1.94 -0.52M7.54 9.42l-1.94 0.52M7.54 9.42l-0.52 -1.94'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wind",
@@ -259,7 +309,11 @@
         "<path d='M3.5 13.95h14.09A2.91 2.91 0 1 1 14.67 16.86'/>",
         "<path d='M3.5 17.83h5.83'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tornado",
@@ -277,7 +331,11 @@
       "cuts": [
         "<path d='M2.56 6.33h18.89M2.56 10.11h18.89M2.56 13.89h18.89M2.56 17.67h18.89' stroke-width='1.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "fog",
@@ -296,7 +354,12 @@
       "over": [
         "<path d='M4.61 17.5h14.76M7.84 20.5h8.3'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "rainbow",
@@ -319,7 +382,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "umbrella",
@@ -338,7 +405,12 @@
       "over": [
         "<path d='M12 12.47v5.43a2.12 2.12 0 0 1 -4.25 0'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "thermometer",
@@ -365,7 +437,12 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "thermometer-hot",
@@ -392,7 +469,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "thermometer-cold",
@@ -419,7 +501,12 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "droplet",
@@ -441,7 +528,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "drops",
@@ -465,7 +556,11 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "humidity",
@@ -492,7 +587,11 @@
         1,
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sunrise-sky",
@@ -513,7 +612,11 @@
         "<path d='M6.01 15.25l-1.16 -0.67M17.99 15.25l1.16 -0.67M3.5 19.27h17'/>",
         "<path d='M12 4.73v4.92M9.76 6.97 12 4.73l2.24 2.24'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sunset-sky",
@@ -534,7 +637,11 @@
         "<path d='M6.01 15.25l-1.16 -0.67M17.99 15.25l1.16 -0.67M3.5 19.27h17'/>",
         "<path d='M12 4.73v4.92M9.76 7.42 12 9.65l2.24 -2.24'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "star-night",
@@ -551,7 +658,11 @@
         "<path d='M10.46 5.56A7.48 7.48 0 1 0 18.41 13.94A5.89 5.89 0 0 1 10.46 5.56z'/>",
         "<path d='M17.78 3.5c0.54 2.04 0.68 2.18 2.72 2.72c-2.04 0.54 -2.18 0.68 -2.72 2.72c-0.54 -2.04 -0.68 -2.18 -2.72 -2.72c2.04 -0.54 2.18 -0.68 2.72 -2.72z'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "stars",
@@ -568,7 +679,11 @@
         "<path d='M10.45 6.64L12.54 11.07L17.4 11.7L13.84 15.06L14.75 19.86L10.45 17.51L6.16 19.86L7.06 15.06L3.5 11.7L8.36 11.07z'/>",
         "<path d='M17.99 4.13c0.5 1.88 0.63 2.01 2.51 2.51c-1.88 0.5 -2.01 0.63 -2.51 2.51c-0.5 -1.88 -0.63 -2.01 -2.51 -2.51c1.88 -0.5 2.01 -0.63 2.51 -2.51z'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "leaf",
@@ -590,7 +705,12 @@
       "over": [
         "<path d='M4 20l2.25 -2.25'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "leaves",
@@ -615,7 +735,12 @@
       "over": [
         "<path d='M12 20.5V14.84'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flower",
@@ -643,7 +768,12 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "plant",
@@ -666,7 +796,12 @@
       "over": [
         "<path d='M12.12 13.98v-3.26'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sprout",
@@ -689,7 +824,12 @@
       "over": [
         "<path d='M12.25 17V12.25'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cactus",
@@ -711,7 +851,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "palm",
@@ -738,7 +882,12 @@
       "over": [
         "<path d='M6.81 20.39h9.44'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pine",
@@ -757,7 +906,12 @@
       "over": [
         "<path d='M12 18.24v2.27'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "mushroom",
@@ -785,7 +939,11 @@
         2,
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "seed",
@@ -807,7 +965,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "fire",
@@ -830,7 +992,12 @@
       "over": [
         "<path d='M5.11 17.74l13.78 2.76M18.89 17.74l-13.78 2.76'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flame",
@@ -849,7 +1016,11 @@
       "cuts": [
         "<path d='M12 20.5a2.6 2.6 0 0 1 -2.6 -2.6c0 -1.65 1.18 -3.07 2.6 -4.49 1.42 1.42 2.6 2.83 2.6 4.49A2.6 2.6 0 0 1 12 20.5z' fill='black' stroke-width='1.5'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "water",
@@ -868,7 +1039,12 @@
       "over": [
         "<path d='M3.5 19.55c1.42 -1.26 2.83 -1.26 4.25 0s2.83 1.26 4.25 0 2.83 -1.26 4.25 0 2.83 1.26 4.25 0'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "wave",
@@ -883,7 +1059,11 @@
       "lines": [
         "<path d='M3.5 19.56V18.14c2.83 0 4.25 -2.36 5.19 -5.67C9.88 7.75 12.47 4.45 16.25 4.45c2.6 0 4.25 1.65 4.25 3.78 0 1.65 -1.18 2.83 -2.83 2.83-1.18 0 -2.12 -0.71 -2.36 -1.65-1.89 0.94 -2.83 3.54 -2.83 5.9 0 2.36 1.65 4.25 4.25 4.25z'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "volcano",
@@ -906,7 +1086,12 @@
       "over": [
         "<path d='M12 7.04V3.5M8.46 7.51 7.04 5.15M15.54 7.51l1.42 -2.36'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "earthquake",
@@ -929,7 +1114,12 @@
       "over": [
         "<path d='M3.5 8.66v4.72M20.5 8.66v4.72'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flood",
@@ -948,7 +1138,12 @@
       "over": [
         "<path d='M3.5 15.08c1.42 -1.26 2.83 -1.26 4.25 0s2.83 1.26 4.25 0 2.83 -1.26 4.25 0 2.83 1.26 4.25 0M3.5 18.62c1.42 -1.26 2.83 -1.26 4.25 0s2.83 1.26 4.25 0 2.83 -1.26 4.25 0 2.83 1.26 4.25 0'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "typhoon",
@@ -974,7 +1169,12 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "air",
@@ -997,7 +1197,11 @@
       "over": [
         "<path d='M4.21 3.5v17'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "recycle",
@@ -1020,7 +1224,11 @@
       "over": [
         "<path d='M13.28 5.33A7.46 7.46 0 0 1 18.36 13.45M15.97 17.96A7.46 7.46 0 0 1 6.37 18.3M3.67 13.97A7.46 7.46 0 0 1 8.17 5.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "eco",
@@ -1045,7 +1253,11 @@
         1,
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "globe-leaf",
@@ -1072,7 +1284,11 @@
       "overFill": [
         "<path d='M15.31 8.69c0 -3.31 1.89 -5.19 5.19 -5.19 0 3.31 -1.89 5.19 -5.19 5.19z'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "solar-panel",
@@ -1095,7 +1311,12 @@
       "over": [
         "<path d='M12 14.47v4.53M9.11 19.01h5.77'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "wind-turbine",
@@ -1121,7 +1342,11 @@
       "cuts": [
         "<circle cx='12' cy='11.08' r='0.69' fill='black' stroke='none'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

@@ -28,7 +28,11 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "copier",
@@ -57,7 +61,11 @@
       "accent": [
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "fax",
@@ -86,7 +94,11 @@
         2,
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "shredder",
@@ -113,7 +125,12 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "stapler",
@@ -138,7 +155,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "paperclip",
@@ -154,7 +175,11 @@
       "lines": [
         "<path d='M10.11 9.17v5.67a1.89 1.89 0 0 0 3.78 0V7.28a3.78 3.78 0 0 0 -7.56 0v7.56a5.67 5.67 0 0 0 11.33 0V8.22'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pushpin",
@@ -181,7 +206,12 @@
       "over": [
         "<path d='M12 14.68V20.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sticky-note",
@@ -206,7 +236,11 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "envelope-office",
@@ -231,7 +265,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "letter",
@@ -259,7 +297,11 @@
       "accent": [
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "folder-office",
@@ -285,7 +327,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "binder",
@@ -313,7 +359,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "file-cabinet",
@@ -338,7 +388,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "drawer-office",
@@ -363,7 +417,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "inbox-tray",
@@ -391,7 +449,11 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "desk-lamp",
@@ -415,7 +477,12 @@
       "over": [
         "<path d='M9.22 17.01 6.26 11.86M6.84 9.38l7.15 -4.53'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "calendar-desk",
@@ -445,7 +512,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "clipboard-office",
@@ -473,7 +544,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ruler-office",
@@ -493,7 +568,11 @@
       "cuts": [
         "<path d='M7.08 7.75v2.68M10.43 7.75v4.03M13.79 7.75v2.68M17.14 7.75v4.03' stroke-width='1.7'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "scissors",
@@ -519,7 +598,12 @@
       "over": [
         "<path d='M9.42 8.99 20.5 16.61M9.42 15.01 20.5 7.39'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "tape",
@@ -544,7 +628,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "glue",
@@ -574,7 +662,12 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5,
+        "over": 1.5
+      }
     },
     {
       "name": "rubber-stamp",
@@ -599,7 +692,11 @@
       "cuts": [
         "<path d='M6.5 16.75h11' stroke-width='1.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ink",
@@ -625,7 +722,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pen",
@@ -650,7 +751,12 @@
       "over": [
         "<path d='M13.37 4.88H14.12a1 1 0 0 1 1 1v5' transform='rotate(45 11.12 12.63)'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pencil-office",
@@ -675,7 +781,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "eraser-office",
@@ -700,7 +810,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "highlighter-office",
@@ -725,7 +839,12 @@
       "over": [
         "<path d='M3.78 20.22h7'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "marker-office",
@@ -750,7 +869,11 @@
         "<path d='M8.16 9.09h6' stroke-width='1.6' transform='rotate(45 11.16 12.84)'/>",
         "<path d='M8.66 15.34h5' stroke-width='1.5' transform='rotate(45 11.16 12.84)'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "calculator-office",
@@ -779,7 +902,11 @@
         2,
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "coffee-cup",
@@ -804,7 +931,11 @@
         "<path d='M5.86 8.46h12.28' stroke-width='1.5'/>",
         "<path d='M6.81 12h10.39M7.18 15.55h9.63' stroke-width='1.7'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "water-cooler",
@@ -838,7 +969,11 @@
         4,
         5
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "badge-office",
@@ -868,7 +1003,11 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "lanyard",
@@ -898,7 +1037,12 @@
       "accent": [
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5,
+        "over": 1.5
+      }
     },
     {
       "name": "id-office",
@@ -930,7 +1074,11 @@
         3,
         4
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "meeting-room",
@@ -960,7 +1108,12 @@
       "over": [
         "<path d='M6.63 16.36v3.36M17.37 16.36v3.36'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "phone-desk",
@@ -985,7 +1138,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "headset-office",
@@ -1011,7 +1168,12 @@
         "<path d='M5.04 11.06V10.59a7.08 7.08 0 0 1 14.17 0v0.47'/>",
         "<path d='M6.22 17.67v0.24a1.42 1.42 0 0 0 1.42 1.42H11.18'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "laptop-office",
@@ -1036,7 +1198,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "monitor-office",
@@ -1062,7 +1228,12 @@
       "over": [
         "<path d='M12 15.02v2.68'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "chair-office",
@@ -1087,7 +1258,12 @@
       "over": [
         "<path d='M12 14.99v3.22M6.95 20.5 12 18.2l5.05 2.3'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "plant-office",
@@ -1113,7 +1289,11 @@
         "<path d='M7.47 13.7h9.07' stroke-width='1.5'/>",
         "<path d='M9.96 10.08v3.63M14.04 10.08v3.63' stroke-width='1.4'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "clock-office",
@@ -1139,7 +1319,11 @@
         1,
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "whiteboard-office",
@@ -1166,7 +1350,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "projector-office",
@@ -1198,7 +1387,12 @@
       "accent": [
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "presentation-board",
@@ -1225,7 +1419,12 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "elevator-office",
@@ -1254,7 +1453,11 @@
         2,
         3
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "visitor",
@@ -1280,7 +1483,11 @@
       "overFill": [
         "<rect x='13.53' y='12.47' width='6.61' height='8.03' rx='1.89'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "reception-desk",
@@ -1306,7 +1513,11 @@
         "<path d='M6.86 12.56h10.29' stroke-width='1.5'/>",
         "<path d='M5.29 15.24h13.42' stroke-width='1.5'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "mailroom",
@@ -1334,7 +1545,11 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     }
   ]
 }

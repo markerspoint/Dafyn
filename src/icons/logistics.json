@@ -25,7 +25,12 @@
       "over": [
         "<path d='M4 3.5v17M20 3.5v17M4 10h16M4 17.5h16'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "rack",
@@ -49,7 +54,12 @@
       "over": [
         "<path d='M4.68 4.25v15.5M19.32 4.25v15.5M4.68 10.92h14.64M4.68 18.46h14.64'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pallet-jack",
@@ -81,7 +91,12 @@
         "<circle cx='8.9' cy='18.75' r='1.13'/>",
         "<circle cx='18.36' cy='18.75' r='1.13'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "forklift-logistics",
@@ -115,7 +130,12 @@
         "<circle cx='6.03' cy='18.31' r='1.38'/>",
         "<circle cx='11.08' cy='18.31' r='1.38'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "conveyor",
@@ -148,7 +168,11 @@
         4,
         5
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "loading-dock",
@@ -174,7 +198,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "dock-door",
@@ -200,7 +228,12 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "shipping-container",
@@ -224,7 +257,11 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cargo-ship",
@@ -250,7 +287,11 @@
         "<path d='M11.11 9.54v3.13' stroke-width='1.5'/>",
         "<path d='M7.97 9.1h8.05' stroke-width='1.5'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cargo-plane",
@@ -277,7 +318,11 @@
       "accent": [
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "freight-truck",
@@ -309,7 +354,12 @@
         "<circle cx='6.63' cy='17.14' r='1.57'/>",
         "<circle cx='17.59' cy='17.14' r='1.57'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "delivery-van",
@@ -341,7 +391,11 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "courier",
@@ -365,7 +419,11 @@
         "<path d='M9.78 13.11v7.88' stroke-width='1.5'/>",
         "<path d='M15.94 11.63v2.46' stroke-width='1.6'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "parcel",
@@ -386,7 +444,11 @@
       "cuts": [
         "<path d='M12 7.2v12.31M4.71 12.67h14.59'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "box-open",
@@ -412,7 +474,11 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "box-closed",
@@ -436,7 +502,11 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "box-fragile",
@@ -461,7 +531,11 @@
         1,
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "box-stack",
@@ -483,7 +557,11 @@
         "<path d='M7 12.25h10' stroke-width='1.5'/>",
         "<path d='M12 12.75v2M12 4v2'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tape-box",
@@ -507,7 +585,11 @@
         "<circle cx='16.49' cy='16.02' r='1.18' fill='black'/>",
         "<path d='M10.11 4.45v2.83' stroke-width='1.6'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "label-shipping",
@@ -532,7 +614,11 @@
         1,
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "barcode-label",
@@ -557,7 +643,11 @@
         1,
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "scanner-hand",
@@ -583,7 +673,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "tracking",
@@ -612,7 +707,12 @@
         1,
         3
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "route-delivery",
@@ -636,7 +736,12 @@
       "over": [
         "<path d='M8.62 18.17h6.29a3.03 3.03 0 0 0 0 -6.05h-6.52a3.03 3.03 0 0 1 0 -6.05H13.51'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "address",
@@ -658,7 +763,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "signature-delivery",
@@ -683,7 +792,11 @@
         1,
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "proof-of-delivery",
@@ -707,7 +820,11 @@
         "<path d='M15.22 16.36l1.15 1.15 2.07 -2.3' stroke-width='1.8'/>",
         "<path d='M9.93 4.42v2.76' stroke-width='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "returns",
@@ -730,7 +847,12 @@
       "over": [
         "<path d='M19.12 15.14V9.7a3.35 3.35 0 0 0 -3.35 -3.35H9.07M11.16 4.25 9.07 6.35 11.16 8.44'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "exchange-item",
@@ -755,7 +877,12 @@
       "over": [
         "<path d='M13.84 5.57h2.07a2.76 2.76 0 0 1 2.76 2.76v1.84M16.82 8.55l1.84 1.84 1.84 -1.84M10.16 18.43H8.09a2.76 2.76 0 0 1 -2.76 -2.76v-1.84M3.5 15.45l1.84 -1.84 1.84 1.84'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "customs",
@@ -780,7 +907,12 @@
       "over": [
         "<path d='M4.71 20.5h14.57'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "border-check",
@@ -802,7 +934,11 @@
         "<path d='M7.5 6v4' stroke-width='1.5'/>",
         "<path d='M12.75 5.75l-2 4M17.25 5.75l-2 4' stroke-width='1.6'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "weight-cargo",
@@ -828,7 +964,12 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "dimensions",
@@ -851,7 +992,12 @@
       "over": [
         "<path d='M8.68 5.13h11.07M8.68 4.25v1.77M19.75 4.25v1.77M5.13 8.68v11.07M4.25 8.68h1.77M4.25 19.75h1.77'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "inventory-check",
@@ -881,7 +1027,11 @@
         2,
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "stock-level",
@@ -907,7 +1057,11 @@
       "accent": [
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "reorder",
@@ -931,7 +1085,11 @@
         "<path d='M5.07 10.14A7.18 7.18 0 0 1 18.93 10.14M18.93 13.86A7.18 7.18 0 0 1 5.07 13.86'/>",
         "<path d='M19.75 7.89L18.93 10.14L17.1 8.61M4.25 16.11L5.07 13.86L6.9 15.39'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "supplier-truck",
@@ -964,7 +1122,11 @@
         "<circle cx='7.08' cy='16.47' r='1.57'/>",
         "<circle cx='18.04' cy='16.47' r='1.57'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "distribution",
@@ -992,7 +1154,12 @@
       "over": [
         "<path d='M12 9.33v3.4M5.2 17.1v-2.67a1.7 1.7 0 0 1 1.7 -1.7h10.2A1.7 1.7 0 0 1 18.8 14.43V17.1M12 12.73V17.1'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "hub",
@@ -1022,7 +1189,12 @@
       "over": [
         "<path d='M9.64 9.64 6.81 6.81M14.36 9.64l2.83 -2.83M9.64 14.36l-2.83 2.83M14.36 14.36l2.83 2.83'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "fleet",
@@ -1053,7 +1225,11 @@
         "<circle cx='9.63' cy='17.49' r='1.51'/>",
         "<circle cx='17.6' cy='17.49' r='1.51'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "driver-route",
@@ -1089,7 +1265,12 @@
         1,
         4
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "gps-tracker",
@@ -1115,7 +1296,12 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "eta",
@@ -1144,7 +1330,11 @@
       "accent": [
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "on-time",
@@ -1172,7 +1362,11 @@
         2,
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "delayed",
@@ -1202,7 +1396,11 @@
         2,
         4
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "cold-chain",
@@ -1224,7 +1422,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "hazmat",
@@ -1246,7 +1448,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bill-of-lading",
@@ -1276,7 +1482,11 @@
         3,
         4
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "manifest",
@@ -1307,7 +1517,11 @@
         3,
         4
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "dispatch-center",
@@ -1330,7 +1544,12 @@
         "<path d='M5 12v-1a7 7 0 0 1 14 0v1'/>",
         "<path d='M18.5 17.25v0.25a2.5 2.5 0 0 1 -2.5 2.5h-2.5'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     }
   ]
 }

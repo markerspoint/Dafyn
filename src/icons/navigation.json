@@ -18,7 +18,11 @@
       "cuts": [
         "<path d='M9.75 19.98v-3.25a2.25 2.25 0 0 1 4.5 0v3.25z' fill='black'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "time-card",
@@ -46,7 +50,12 @@
         1,
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "scan-qr",
@@ -72,7 +81,12 @@
       "accent": [
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "clipboard",
@@ -99,7 +113,11 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "check-square",
@@ -121,7 +139,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "buildings",
@@ -146,7 +168,11 @@
       "accent": [
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "hard-hat",
@@ -168,7 +194,11 @@
         "<path d='M10.39 6.74v3.31M13.61 6.74v3.31' stroke-width='1.8'/>",
         "<path d='M5.11 13.96h13.78' stroke-width='1.5'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "wrench",
@@ -190,7 +220,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "gear",
@@ -212,7 +246,11 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "log-out",
@@ -231,7 +269,12 @@
       "over": [
         "<path d='M15.4 8.48 18.93 12l-3.52 3.52M18.69 12H10.47'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "menu",
@@ -248,7 +291,11 @@
       "lines": [
         "<path d='M4 6h16M4 12h16M4 18h16'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "menu-dots",
@@ -267,7 +314,11 @@
         "<circle cx='12' cy='12' r='1.7'/>",
         "<circle cx='18.8' cy='12' r='1.7'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "menu-dots-vertical",
@@ -286,7 +337,11 @@
         "<circle cx='12' cy='12' r='1.7'/>",
         "<circle cx='12' cy='18.8' r='1.7'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "grid",
@@ -307,7 +362,11 @@
         "<rect x='13.5' y='3.5' width='7' height='7' rx='2.5'/>",
         "<rect x='13.5' y='13.5' width='7' height='7' rx='2.5'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "list",
@@ -330,7 +389,11 @@
         "<circle cx='5' cy='18' r='1'/>",
         "<path d='M9.5 6H20M9.5 12H20M9.5 18H20'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "search",
@@ -352,7 +415,12 @@
       "over": [
         "<path d='M15.75 15.75 20.25 20.25'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bell",
@@ -371,7 +439,12 @@
       "over": [
         "<path d='M10.03 19.51c0.49 0.59 1.18 0.99 1.97 0.99s1.48 -0.39 1.97 -0.99'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bell-off",
@@ -395,7 +468,12 @@
         "<path d='M10.06 19.52c0.49 0.58 1.17 0.97 1.94 0.97s1.46 -0.39 1.94 -0.97'/>",
         "<path d='M3.99 3.5 20.01 19.52'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "user",
@@ -412,7 +490,11 @@
         "<circle cx='12' cy='7.75' r='4.25'/>",
         "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "users",
@@ -433,7 +515,12 @@
       "over": [
         "<path d='M15.07 4.66a3.54 3.54 0 0 1 0 6.89M17.9 14.11A4.72 4.72 0 0 1 20.5 18.5v0.94'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "log-in",
@@ -452,7 +539,11 @@
       "over": [
         "<path d='M8.24 8.48 11.76 12l-3.52 3.52M11.53 12H4.48'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "sidebar",
@@ -471,7 +562,11 @@
       "cuts": [
         "<rect x='11.09' y='6.07' width='7.29' height='11.85' rx='2.51' fill='black'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "layout",
@@ -490,7 +585,11 @@
       "cuts": [
         "<path d='M4.25 9.72h15.5M10.18 9.72v10.03' stroke-width='1.75'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "dashboard",
@@ -511,7 +610,11 @@
         "<rect x='13.25' y='11' width='7.25' height='9.5' rx='2.5'/>",
         "<rect x='3.5' y='15' width='7.25' height='5.5' rx='2.5'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "compass",
@@ -533,7 +636,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bookmark",
@@ -548,7 +655,11 @@
       "lines": [
         "<path d='M5.72 6.89A3.38 3.38 0 0 1 9.1 3.5h5.8a3.38 3.38 0 0 1 3.38 3.38v12.66c0 0.82 -0.97 1.26 -1.59 0.72L12 17.27l-4.69 3c-0.63 0.53 -1.59 0.1 -1.59 -0.72z'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bookmarks",
@@ -567,7 +678,12 @@
       "over": [
         "<path d='M8.82 4.25h7.04a3.18 3.18 0 0 1 3.18 3.18v9.54'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "heart",
@@ -582,7 +698,11 @@
       "lines": [
         "<path d='M12 19.65c-0.34 0 -0.68 -0.12 -0.97 -0.35C7.05 16.21 3.5 13 3.5 8.82A4.47 4.47 0 0 1 7.97 4.35c1.65 0 3.01 0.83 4.03 2.19C13.02 5.18 14.38 4.35 16.03 4.35a4.47 4.47 0 0 1 4.47 4.47c0 4.18 -3.55 7.38 -7.53 10.48-0.29 0.23 -0.63 0.35 -0.97 0.35z'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "star",
@@ -597,7 +717,11 @@
       "lines": [
         "<path d='M12.49 4.4L14.29 8.04Q14.76 9.02 15.84 9.18L19.87 9.76Q20.95 9.91 20.17 10.68L17.26 13.52Q16.47 14.28 16.65 15.35L17.35 19.36Q17.52 20.44 16.56 19.92L12.96 18.03Q12 17.53 11.04 18.03L7.44 19.92Q6.48 20.44 6.65 19.36L7.35 15.35Q7.53 14.28 6.74 13.52L3.83 10.68Q3.05 9.91 4.13 9.76L8.16 9.18Q9.24 9.02 9.71 8.04L11.51 4.4Q12 3.42 12.49 4.4z'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "flag",
@@ -616,7 +740,12 @@
       "over": [
         "<path d='M4.73 4.49V20.5'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "pin",
@@ -638,7 +767,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "inbox",
@@ -657,7 +790,11 @@
       "cuts": [
         "<path d='M6.07 12.91V8.81A2.28 2.28 0 0 1 8.35 6.53h7.29a2.28 2.28 0 0 1 2.28 2.28V12.91h-1.82l-1.14 2.05h-5.93L7.9 12.91z' fill='black'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "filter",
@@ -672,7 +809,11 @@
       "lines": [
         "<path d='M4.5 3.66h15c0.85 0 1.3 1 0.75 1.65l-5.75 6.6v6.35c0 0.4 -0.25 0.75 -0.6 0.9l-2.5 1.1c-0.65 0.3 -1.4 -0.2 -1.4 -0.9v-7.45L3.75 5.31C3.2 4.66 3.65 3.66 4.5 3.66z'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sliders",
@@ -693,7 +834,12 @@
       "over": [
         "<path d='M3.5 7.5h3.75M12.75 7.5h7.75M3.5 16.5h10M19 16.5h1.5'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sort",
@@ -711,7 +857,11 @@
         "<path d='M7.5 20V4M3.75 7.75 7.5 4l3.75 3.75'/>",
         "<path d='M16.5 4v16M12.75 16.25 16.5 20l3.75-3.75'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sort-up",
@@ -729,7 +879,11 @@
         "<path d='M17 20V4M13.75 7.25 17 4l3.25 3.25'/>",
         "<path d='M3.75 6.5h4.5M3.75 12h6.5M3.75 17.5h8.5'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "sort-down",
@@ -747,7 +901,11 @@
         "<path d='M17 4v16M13.75 16.75 17 20l3.25-3.25'/>",
         "<path d='M3.75 6.5h8.5M3.75 12h6.5M3.75 17.5h4.5'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "apps",
@@ -778,7 +936,11 @@
         "<rect x='10' y='16.5' width='4' height='4' rx='1.75'/>",
         "<rect x='16.5' y='16.5' width='4' height='4' rx='1.75'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "layers",
@@ -799,7 +961,12 @@
         "<path d='M3.5 12L10.96 15.84Q12 16.37 13.04 15.84L20.5 12'/>",
         "<path d='M3.5 16.13L10.96 19.97Q12 20.5 13.04 19.97L20.5 16.13'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "explore",
@@ -830,7 +997,12 @@
         3,
         4
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "history",
@@ -857,7 +1029,12 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "help",
@@ -882,7 +1059,11 @@
         1,
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "info",
@@ -907,7 +1088,11 @@
         1,
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "external-link",
@@ -929,7 +1114,12 @@
       "over": [
         "<path d='M14.25 3.75h6v6M19.75 4.25l-7.5 7.5'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "fullscreen",
@@ -951,7 +1141,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "fullscreen-exit",
@@ -973,7 +1167,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "zoom-in",
@@ -999,7 +1197,12 @@
       "accent": [
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "zoom-out",
@@ -1025,7 +1228,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "toggle-on",
@@ -1047,7 +1255,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "toggle-off",
@@ -1072,7 +1284,11 @@
       "accent": [
         1
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     }
   ]
 }

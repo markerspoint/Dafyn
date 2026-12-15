@@ -23,7 +23,11 @@
         "<ellipse cx='12' cy='12' rx='8.5' ry='3.45' transform='rotate(60 12 12)'/>",
         "<ellipse cx='12' cy='12' rx='8.5' ry='3.45' transform='rotate(120 12 12)'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "molecule",
@@ -49,7 +53,12 @@
       "over": [
         "<path d='M9.38 9.42L7.81 7.71M13.97 9.77L15.94 8.18M12.45 14.77L12.74 15.75'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "beaker",
@@ -75,7 +84,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "test-tubes",
@@ -99,7 +113,12 @@
       "over": [
         "<path d='M3.5 4.11h7.29M13.21 4.11h7.29'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flask-round",
@@ -122,7 +141,12 @@
       "over": [
         "<path d='M8.66 3.5h6.68'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "microscope-lab",
@@ -144,7 +168,12 @@
       "over": [
         "<path d='M12.7 7.88a5.84 5.84 0 0 1 3.27 10.05M7.79 15.12h5.14'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "telescope",
@@ -168,7 +197,12 @@
       "over": [
         "<path d='M12.75 11.65 8.5 20.4M12.75 11.65l4.25 8.75'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "magnet",
@@ -188,7 +222,11 @@
       "cuts": [
         "<path d='M2.5 8h8M13.5 8h8' stroke-width='1.6'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "magnifier",
@@ -217,7 +255,12 @@
       "accent": [
         3
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "dna-strand",
@@ -239,7 +282,11 @@
       "cuts": [
         "<path d='M9.4 12h5.19M10.11 5.15h3.78M10.11 18.85h3.78' stroke-width='1.6'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cell",
@@ -265,7 +312,11 @@
         1,
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "virus-science",
@@ -292,7 +343,12 @@
       "over": [
         "<path d='M10.37 17.94 6.64 20.5M13.63 17.94l3.73 2.56'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bacteria-science",
@@ -322,7 +378,11 @@
         2,
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "petri-dish",
@@ -350,7 +410,11 @@
         2,
         3
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "pipette",
@@ -373,7 +437,11 @@
       "cuts": [
         "<path d='M11.02 13.48v5.5' stroke-width='1.2' transform='rotate(45 11.02 12.98)'/>"
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "burner",
@@ -397,7 +465,12 @@
       "over": [
         "<path d='M14.1 15.61h3.26'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "scale-lab",
@@ -429,7 +502,11 @@
         3,
         4
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "thermometer-lab",
@@ -453,7 +530,11 @@
       "over": [
         "<path d='M15.34 5.92h2.25M15.34 9.42h1.5' transform='rotate(35 11.59 11.42)'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "radiation-science",
@@ -475,7 +556,11 @@
         "<path d='M13.86 8.46L16.64 4.18A8.51 8.51 0 0 1 20.5 10.87L15.4 11.14A3.4 3.4 0 0 0 13.86 8.46z'/>",
         "<circle cx='12' cy='11.32' r='1.22'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "nuclear",
@@ -497,7 +582,11 @@
       "cuts": [
         "<path d='M7.58 14.75h8.85' stroke-width='1.6'/>"
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "lightning-science",
@@ -520,7 +609,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "circuit",
@@ -555,7 +648,11 @@
         4,
         5
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "battery-science",
@@ -580,7 +677,11 @@
       "accent": [
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "bulb-science",
@@ -602,7 +703,11 @@
       "cuts": [
         "<path d='M10.44 16.49v-3.57l1.56 1.34 1.56 -1.34v3.57' stroke-width='1.6'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "prism",
@@ -622,7 +727,11 @@
       "over": [
         "<path d='M3.5 8.2L5.89 10.63M14.03 10.48L20.5 8.66M14.7 12.4L20.5 12.57M15.18 14.36L20.5 16.48'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "lens",
@@ -642,7 +751,11 @@
       "over": [
         "<path d='M3.5 8.55H7.18M3.5 15.45H7.18M15.22 8.55 20.5 12l-5.28 3.45'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "rocket-science",
@@ -671,7 +784,12 @@
       "accent": [
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "satellite-science",
@@ -698,7 +816,12 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "orbit",
@@ -720,7 +843,12 @@
       "over": [
         "<path d='M19.94 8.95A8.5 8.5 0 1 1 15.05 4.06'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "planet-ring",
@@ -743,7 +871,12 @@
       "over": [
         "<path d='M17.03 7.63L17.39 7.6L17.72 7.6L18.05 7.6L18.35 7.62L18.64 7.65L18.91 7.69L19.16 7.74L19.39 7.8L19.6 7.88L19.78 7.97L19.95 8.06L20.1 8.17L20.22 8.29L20.32 8.42L20.41 8.56L20.46 8.7L20.49 8.86L20.5 9.03L20.49 9.2L20.45 9.39L20.39 9.58L20.3 9.77L20.2 9.98L20.07 10.18L19.92 10.4L19.75 10.61L19.55 10.84L19.33 11.06L19.1 11.28L18.85 11.52L18.58 11.74L18.28 11.97L17.97 12.21L17.65 12.44L17.31 12.66L16.96 12.9L16.59 13.12L16.21 13.34L15.81 13.56L15.41 13.77L15 13.98L14.58 14.18L14.15 14.39L13.72 14.57L13.29 14.76L12.84 14.94L12.39 15.1L11.95 15.26L11.51 15.41L11.06 15.56L10.62 15.69L10.18 15.81L9.75 15.92L9.33 16.03L8.91 16.12L8.5 16.19L8.09 16.26L7.7 16.32L7.33 16.36L6.97 16.39L6.61 16.42L6.28 16.42L5.95 16.42L5.65 16.4L5.36 16.37L5.09 16.33L4.84 16.28L4.61 16.22L4.4 16.14L4.22 16.05L4.05 15.96L3.9 15.85L3.78 15.73L3.68 15.6L3.59 15.46L3.54 15.32L3.51 15.16L3.5 14.99L3.51 14.82L3.55 14.63L3.61 14.44L3.7 14.25L3.8 14.04L3.93 13.84L4.08 13.62L4.25 13.41L4.45 13.18L4.67 12.96L4.9 12.74L5.15 12.5L5.33 12.35'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "black-hole",
@@ -774,7 +907,12 @@
       "accent": [
         1
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "gravity",
@@ -796,7 +934,12 @@
         "<path d='M12 7c0 -1.4 0.7 -2.56 1.86 -3.49'/>",
         "<path d='M12 16.54v3.96M9.9 18.41 12 20.5l2.1 -2.1'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "formula-science",
@@ -825,7 +968,11 @@
         2,
         3
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.5
+      }
     },
     {
       "name": "periodic-table",
@@ -847,7 +994,11 @@
       "cuts": [
         "<path d='M7.99 7.87v7.56M16.01 7.87v7.56M3.5 11.64h17M12 11.64v3.78' stroke-width='1.4'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "element",
@@ -873,7 +1024,11 @@
         1,
         2
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "fossil",
@@ -896,7 +1051,11 @@
       "accent": [
         1
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "dinosaur",
@@ -916,7 +1075,11 @@
       "cuts": [
         "<circle cx='18.43' cy='5.45' r='0.69' fill='black' stroke='none'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "volcano-science",
@@ -943,7 +1106,11 @@
       "accent": [
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "seismograph",
@@ -966,7 +1133,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "weather-station",
@@ -995,7 +1166,12 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "wind-gauge",
@@ -1019,7 +1195,12 @@
       "over": [
         "<path d='M4.94 3.86v16.28M3.5 20.14h2.87'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "rain-gauge",
@@ -1045,7 +1226,11 @@
       "accent": [
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "solar-system",
@@ -1076,7 +1261,12 @@
         "<circle cx='6.18' cy='8.38' r='1.93'/>",
         "<circle cx='17.82' cy='16.08' r='1.47'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "astronaut",
@@ -1102,7 +1292,11 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "space-station",
@@ -1137,7 +1331,12 @@
       "accent": [
         6
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "lab-coat",
@@ -1157,7 +1356,11 @@
       "cuts": [
         "<path d='M9.26 4.25l2.74 5.24 2.74 -5.24M12 9.49v10.26M7.67 10.63v9.12M16.33 10.63v9.12' stroke-width='1.6'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "goggles-lab",
@@ -1183,7 +1386,11 @@
         1,
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "experiment",
@@ -1210,7 +1417,12 @@
       "over": [
         "<path d='M8.97 8.62h6.05'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "hypothesis",
@@ -1238,7 +1450,11 @@
         2,
         3
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "data-science",
@@ -1264,7 +1480,11 @@
         1,
         2
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     }
   ]
 }

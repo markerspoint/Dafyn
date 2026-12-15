@@ -28,7 +28,12 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "electric-guitar",
@@ -52,7 +57,12 @@
       "over": [
         "<path d='M12.17 12.45V5.33' transform='rotate(45 12.17 11.5)'/>"
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bass",
@@ -76,7 +86,12 @@
       "over": [
         "<path d='M12.94 14.82V5.64M10.65 2.3h-0.42M10.65 4.39h-0.42M15.23 2.3h0.42M15.23 4.39h0.42' transform='rotate(-45 12.94 12.94)'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "violin",
@@ -100,7 +115,12 @@
       "over": [
         "<path d='M12.33 8.62V4.78' transform='rotate(40 12.33 11.98)'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "cello",
@@ -124,7 +144,12 @@
       "over": [
         "<path d='M12 8.27V5.99M12 19.46v1.04'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "piano",
@@ -146,7 +171,11 @@
         "<path d='M6.3 5.39v5.93a1.37 1.37 0 0 0 1.37 1.37h1.37a1.37 1.37 0 0 0 1.37 -1.37v-5.93M11.77 5.39v5.93a1.37 1.37 0 0 0 1.37 1.37h1.37a1.37 1.37 0 0 0 1.37 -1.37v-5.93' stroke-width='1.5'/>",
         "<path d='M8.35 14.05v6.38M13.82 14.05v6.38' stroke-width='1.5'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "keyboard-music",
@@ -165,7 +194,11 @@
       "cuts": [
         "<path d='M7.08 9.76h0.01M9.76 9.76h0.01M13.34 9.76h3.58M7.53 12.89v5.37M12 12.89v5.37M16.47 12.89v5.37'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "drum",
@@ -188,7 +221,11 @@
       "over": [
         "<path d='M9.72 9.04 6.07 4.25M14.28 9.04l3.65 -4.79'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "drum-kit",
@@ -216,7 +253,12 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "trumpet",
@@ -235,7 +277,12 @@
       "over": [
         "<path d='M7.57 9.99V6.64M10.44 9.99V6.64M6.61 13.83v1.68a1.92 1.92 0 0 0 1.92 1.92h2.87a1.92 1.92 0 0 0 1.92 -1.92V13.83'/>"
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "saxophone",
@@ -258,7 +305,12 @@
       "over": [
         "<path d='M8.06 6.7C8.06 4.24 6.83 3.5 4.12 3.5'/>"
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "flute",
@@ -280,7 +332,11 @@
       "accent": [
         1
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "clarinet",
@@ -300,7 +356,11 @@
         "<path d='M11.01 6.7h3.34' stroke-width='1.5' transform='rotate(30 12.68 11.96)'/>",
         "<path d='M12.68 9.81h0.01M12.68 12.44h0.01M12.68 15.07h0.01' transform='rotate(30 12.68 11.96)'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "harmonica",
@@ -323,7 +383,11 @@
       "accent": [
         1
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "accordion-music",
@@ -346,7 +410,11 @@
         "<path d='M7.86 5.57v12.86M16.14 5.57v12.86' stroke-width='1.5'/>",
         "<path d='M10.62 7.41v9.19M13.38 7.41v9.19' stroke-width='1.6'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5
+      }
     },
     {
       "name": "harp",
@@ -368,7 +436,11 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "ukulele",
@@ -397,7 +469,11 @@
       "accent": [
         2
       ],
-      "hue": "green"
+      "hue": "green",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "banjo",
@@ -425,7 +501,12 @@
       "accent": [
         1
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "xylophone",
@@ -448,7 +529,11 @@
       "cuts": [
         "<path d='M5.4 6.25h.01M5.4 17.75h.01M12 8.25h.01M12 15.75h.01M18.6 10.25h.01M18.6 13.75h.01' stroke-width='1.8'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "tambourine",
@@ -472,7 +557,11 @@
       "accent": [
         2
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "maracas",
@@ -496,7 +585,12 @@
       "over": [
         "<path d='M9.57 9.93 15.4 20.38M14.43 9.93 8.6 20.38'/>"
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "triangle-music",
@@ -518,7 +612,12 @@
       "over": [
         "<path d='M20.12 5.25 15.87 10.75'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "microphone-stage",
@@ -543,7 +642,11 @@
       "over": [
         "<path d='M12 15.47v5.03M8.65 20.5h6.7'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     },
     {
       "name": "amplifier",
@@ -573,7 +676,11 @@
         2,
         3
       ],
-      "hue": "pink"
+      "hue": "pink",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "speaker-music",
@@ -603,7 +710,11 @@
         2,
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "headphones-music",
@@ -624,7 +735,12 @@
       "over": [
         "<path d='M3.5 15.5V12a8.5 8.5 0 0 1 17 0v3.5'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "earbuds",
@@ -648,7 +764,11 @@
       "accent": [
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "vinyl",
@@ -673,7 +793,11 @@
         1,
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cassette",
@@ -701,7 +825,11 @@
         1,
         2
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "cd",
@@ -726,7 +854,11 @@
         1,
         2
       ],
-      "hue": "orange"
+      "hue": "orange",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "radio-music",
@@ -753,7 +885,12 @@
       "accent": [
         1
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "boombox",
@@ -783,7 +920,12 @@
         1,
         2
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "metronome-music",
@@ -806,7 +948,12 @@
       "over": [
         "<path d='M12 16.5l5.5-10'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.5,
+        "over": 1.5
+      }
     },
     {
       "name": "tuning-fork",
@@ -827,7 +974,11 @@
         "<path d='M8.9 4.25V9.57a3.1 3.1 0 0 0 6.2 0V4.25M12 12.67v1.55'/>",
         "<path d='M5.36 5.58a5.31 5.31 0 0 0 0 4.43M18.64 5.58a5.31 5.31 0 0 1 0 4.43'/>"
       ],
-      "hue": "blue"
+      "hue": "blue",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "music-sheet",
@@ -852,7 +1003,11 @@
         1,
         2
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "treble-clef",
@@ -873,7 +1028,12 @@
       "over": [
         "<path d='M10.03 18.76a1.62 1.62 0 0 0 3.24 0.23L12.11 5.11C11.97 3.5 14.29 2.8 14.66 4.42C15.12 6.5 12.81 8.12 10.72 9.74'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "bass-clef",
@@ -895,7 +1055,11 @@
       "accent": [
         1
       ],
-      "hue": "violet"
+      "hue": "violet",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "note-eighth",
@@ -916,7 +1080,12 @@
       "over": [
         "<path d='M12.82 16.58V4.08'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "note-quarter",
@@ -935,7 +1104,12 @@
       "over": [
         "<path d='M15.25 16.45V3.7'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "notes-beamed",
@@ -958,7 +1132,12 @@
       "over": [
         "<path d='M9.89 17.42V8.22M19.58 15.43V6.24'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "sharp",
@@ -980,7 +1159,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "flat",
@@ -1002,7 +1185,11 @@
       "accent": [
         1
       ],
-      "hue": "amber"
+      "hue": "amber",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "rest",
@@ -1017,7 +1204,11 @@
       "lines": [
         "<path d='M9.46 3.55L14.88 9.22Q15.37 9.71 14.88 10.21L12.17 12.92L15.37 16.61Q15.86 17.35 14.88 17.1C12.66 16.61 11.18 17.6 12.66 20.06Q12.91 20.8 12.17 20.31C9.46 18.34 9.7 15.38 11.92 15.38L8.72 11.68Q8.22 11.19 8.72 10.7L11.18 7.99L8.96 4.29Q8.72 3.31 9.46 3.55z'/>"
       ],
-      "hue": "sky"
+      "hue": "sky",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "volume-up",
@@ -1036,7 +1227,12 @@
       "over": [
         "<path d='M15.64 12h4.86M18.07 9.57v4.86'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "volume-down",
@@ -1055,7 +1251,12 @@
       "over": [
         "<path d='M15.64 12h4.86'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "mute",
@@ -1074,7 +1275,12 @@
       "over": [
         "<path d='M15.64 9.57l4.86 4.86M20.5 9.57l-4.86 4.86'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0,
+        "over": 1.5
+      }
     },
     {
       "name": "equalizer-music",
@@ -1100,7 +1306,11 @@
       "accent": [
         3
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "gap": 1.0
+      }
     },
     {
       "name": "mixer",
@@ -1131,7 +1341,11 @@
         3,
         4
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1613,
+        "gap": 1.0
+      }
     },
     {
       "name": "turntable",
@@ -1157,7 +1371,11 @@
         1,
         2
       ],
-      "hue": "red"
+      "hue": "red",
+      "solidFit": {
+        "grow": 1.1429,
+        "whole": true
+      }
     },
     {
       "name": "concert",
@@ -1184,7 +1402,11 @@
       "over": [
         "<path d='M12.67 13.79V8.87l1.79 1.12'/>"
       ],
-      "hue": "teal"
+      "hue": "teal",
+      "solidFit": {
+        "grow": 1.0,
+        "whole": true
+      }
     }
   ]
 }
