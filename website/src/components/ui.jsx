@@ -243,6 +243,15 @@ export function FrameworkLogo({ id, size = 18 }) {
           <path d="M9.5 8.5 6 12l3.5 3.5M14.5 8.5 18 12l-3.5 3.5" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
+    case 'android':
+      return (
+        <svg {...common}>
+          <path d="M3 18a9 9 0 0 1 18 0z" fill="#3ddc84" />
+          <path d="m6.5 9.5-2-3M17.5 9.5l2-3" stroke="#3ddc84" strokeWidth="1.6" strokeLinecap="round" />
+          <circle cx="8.5" cy="14" r="1.1" fill="#fff" />
+          <circle cx="15.5" cy="14" r="1.1" fill="#fff" />
+        </svg>
+      );
     default:
       return (
         <svg {...common}>

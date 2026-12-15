@@ -155,6 +155,7 @@ export const FRAMEWORKS = {
   angular: { label: 'Angular' },
   web: { label: 'Web component' },
   svg: { label: 'Plain SVG' },
+  android: { label: 'Android' },
 };
 const fwListeners = new Set();
 let framework = (typeof localStorage !== 'undefined' && localStorage.getItem('dafyn-fw')) || 'react';

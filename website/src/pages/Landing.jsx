@@ -13,6 +13,12 @@ const SNIPPETS = {
   angular: `import 'dafyn/web/rocket';\n\n// schemas: [CUSTOM_ELEMENTS_SCHEMA]\n<dafyn-icon name="rocket" variant="solid" size="32"></dafyn-icon>`,
   web: `<script type="module" src="https://esm.sh/dafyn/web/rocket"></script>\n\n<dafyn-icon name="rocket" variant="solid" size="32"></dafyn-icon>`,
   svg: `<img src="/node_modules/dafyn/svg/solid/rocket.svg" width="32" height="32" alt="">`,
+  android: `// Jetpack Compose
+Icon(
+    painter = painterResource(R.drawable.dafyn_rocket_solid),
+    contentDescription = null,
+    modifier = Modifier.size(32.dp),
+)`,
 };
 
 const STYLE_SAMPLES = ['home', 'search', 'bell', 'heart', 'user', 'calendar', 'camera', 'folder', 'chat', 'star', 'lock', 'gear'];

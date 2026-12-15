@@ -17,6 +17,19 @@ export function usage(fw, props = {}, name = 'hard-hat', component = 'HardHatIco
       return `// main.ts: import each icon you use, once\nimport 'dafyn/web/${name}';\n\n// app.component.ts\n@Component({\n  selector: 'app-root',\n  schemas: [CUSTOM_ELEMENTS_SCHEMA],\n  template: \`<dafyn-icon name="${name}"${attrs}></dafyn-icon>\`,\n})\nexport class AppComponent {}`;
     case 'web':
       return `<script type="module">\n  import 'dafyn/web/${name}';\n</script>\n\n<dafyn-icon name="${name}"${attrs}></dafyn-icon>`;
+    case 'android': {
+      const imports = ['androidx.compose.material3.Icon', 'androidx.compose.ui.res.painterResource', 'com.markiandelacruz.dafyn.R'];
+      const args = [`painter = painterResource(R.drawable.dafyn_${name.replace(/-/g, '_')}_${props.variant ?? 'line'})`, `contentDescription = ${props.title ? `"${props.title}"` : 'null'}`];
+      if (props.size) {
+        args.push(`modifier = Modifier.size(${props.size}.dp)`);
+        imports.push('androidx.compose.foundation.layout.size', 'androidx.compose.ui.Modifier', 'androidx.compose.ui.unit.dp');
+      }
+      if (props.class) {
+        args.push('tint = MaterialTheme.colorScheme.primary');
+        imports.push('androidx.compose.material3.MaterialTheme');
+      }
+      return `${imports.sort().map((i) => `import ${i}`).join('\n')}\n\n@Composable\nfun Example() {\n    Icon(\n${args.map((a) => `        ${a},`).join('\n')}\n    )\n}`;
+    }
     default: {
       const variant = props.variant ?? 'line';
       const size = props.size ?? 24;
@@ -61,18 +74,19 @@ function agentPrompt(fw) {
     angular: `Use the <dafyn-icon name="home"> web component. Import each icon used once in src/main.ts (import 'dafyn/web/home';) and add CUSTOM_ELEMENTS_SCHEMA to every component that uses the element. Bind with [attr.name].`,
     web: `Use the <dafyn-icon name="home"> web component. Import each icon used once in the entry file (import 'dafyn/web/home';). Never import 'dafyn/web/all' in production code.`,
     svg: `Use the SVG files in node_modules/dafyn/svg/<style>/<name>.svg (style is line, solid or duo). Inline the SVG when it must take the text colour; an <img> cannot.`,
+    android: `Add the dependency implementation("com.github.markerspoint:Dafyn:v0.3.0") with maven("https://jitpack.io") in settings.gradle.kts. Each icon is a vector drawable R.drawable.dafyn_<name>_<style> (dashes become underscores; style is line, solid or duo), with R imported from com.markiandelacruz.dafyn. In Compose use Icon(painterResource(...), contentDescription); in XML use @drawable/....`,
   }[fw];
-  const props = fw === 'svg' ? '' : isElement(fw)
+  const props = fw === 'svg' || fw === 'android' ? '' : isElement(fw)
     ? `\n- Attributes: variant="line" | "solid" | "duo" (default line), size (default 24), label="..." for icons that stand alone.`
     : `\n- Props: variant="line" | "solid" | "duo" (default line), size={24}, title="..." for icons that stand alone. Other props go onto the <svg>.`;
   return `Use the Dafyn icon library (npm package "dafyn") for every icon in this ${FRAMEWORKS[fw].label} project.
 
 - If it is not installed, install it with the project's package manager.
 - ${how}
-- Before using an icon, look it up in node_modules/dafyn/icons.json (fields: name, component, category, tags). Only use names that exist there; search the tags to find the closest match. Never invent icon names.${props}
+- Before using an icon, look it up in ${fw === 'android' ? 'https://raw.githubusercontent.com/markerspoint/Dafyn/main/icons.json' : 'node_modules/dafyn/icons.json'} (fields: name, component, category, tags). Only use names that exist there; search the tags to find the closest match. Never invent icon names.${props}
 - Use line by default and solid for the active or selected state.
-- Icons use currentColor: set the colour with CSS color on the icon or its parent, never fill.
-- Icons are hidden from screen readers by default. For an icon-only button, put aria-label on the button.
+- ${fw === 'android' ? 'Icons take the tint: in Compose they follow LocalContentColor, or pass tint. Never edit the drawables.' : 'Icons use currentColor: set the colour with CSS color on the icon or its parent, never fill.'}
+- ${fw === 'android' ? 'Pass contentDescription = null for icons next to text, and a description for icons that stand alone.' : 'Icons are hidden from screen readers by default. For an icon-only button, put aria-label on the button.'}
 - Import only the icons you use; do not import the whole library.
 - Do not add another icon library, and replace icons from other libraries with their Dafyn match when you touch that code.
 
@@ -231,6 +245,59 @@ const SETUP = {
       ['The element is empty', <>That icon was not imported. Add <code>import 'dafyn/web/&lt;name&gt;'</code>, or check the name in the <Link key="l" to="/icons">icon browser</Link>.</>],
       ['Nothing shows on a server-rendered page', <>The element draws itself in the browser. Use <code>toSvg</code> for markup on the server.</>],
       ['Icon is the wrong colour', <>Icons use <code>currentColor</code>. Set <code>color</code> on the element or a parent.</>],
+    ],
+  },
+  android: {
+    lead: 'Add Dafyn icons to a native Android app in three steps. Every icon is a vector drawable, so it works in Jetpack Compose and in XML layouts, from Kotlin or Java.',
+    needs: ['Android 5.0 (API 21) or later.', 'Android Gradle Plugin 8 or later, with Kotlin DSL (build.gradle.kts) or Groovy.', 'Jetpack Compose (Material 3) or classic Views. Both work.'],
+    install: (
+      <>
+        <p>The library comes from JitPack, built straight from the Dafyn repository. First add JitPack to the repositories in <code>settings.gradle.kts</code>:</p>
+        <Code>{`dependencyResolutionManagement {\n    repositories {\n        google()\n        mavenCentral()\n        maven("https://jitpack.io")\n    }\n}`}</Code>
+        <p>Then add the library to your app module's <code>build.gradle.kts</code> and sync Gradle:</p>
+        <Code>{`dependencies {\n    implementation("com.github.markerspoint:Dafyn:v0.3.0")\n}`}</Code>
+        <p>Using Groovy? The same lines are <code>maven {'{'} url 'https://jitpack.io' {'}'}</code> and <code>implementation 'com.github.markerspoint:Dafyn:v0.3.0'</code>.</p>
+      </>
+    ),
+    setupTitle: 'Find your icon',
+    setup: (
+      <>
+        <p>Every icon comes as three drawables, one per style. Take the name from the <Link to="/icons">icon browser</Link>, change dashes to underscores, and add the style:</p>
+        <Table
+          head={['Icon', 'Line', 'Solid', 'Two-tone']}
+          rows={[[<code key="n">hard-hat</code>, <code key="l">dafyn_hard_hat_line</code>, <code key="s">dafyn_hard_hat_solid</code>, <code key="d">dafyn_hard_hat_duo</code>]]}
+        />
+        <p>They live in the library's <code>R</code> class: <code>import com.markiandelacruz.dafyn.R</code>. If your app module already imports its own <code>R</code>, refer to the library's as <code>com.markiandelacruz.dafyn.R.drawable.dafyn_hard_hat_line</code>, or import it under another name: <code>import com.markiandelacruz.dafyn.R as DafynR</code>.</p>
+      </>
+    ),
+    usageIntro: <p>In Jetpack Compose, pass the drawable to Material's <code>Icon</code>:</p>,
+    extra: (
+      <>
+        <H2 id="views">In XML layouts</H2>
+        <p>Use the drawable like any other. Set the colour with <code>app:tint</code>:</p>
+        <Code>{`<ImageView\n    android:layout_width="24dp"\n    android:layout_height="24dp"\n    android:src="@drawable/dafyn_hard_hat_line"\n    app:tint="?attr/colorPrimary"\n    android:contentDescription="@null" />`}</Code>
+        <p>In buttons and menus:</p>
+        <Code>{`<!-- res/menu/bottom_nav.xml -->\n<item\n    android:id="@+id/home"\n    android:icon="@drawable/dafyn_home_line"\n    android:title="@string/home" />\n\n<!-- Material button -->\n<com.google.android.material.button.MaterialButton\n    app:icon="@drawable/dafyn_gear_line"\n    android:text="@string/settings" />`}</Code>
+        <H2 id="colour-size">Colour and size</H2>
+        <Table
+          head={['', 'Compose', 'XML']}
+          rows={[
+            ['Colour', <>Follows <code>LocalContentColor</code>; pass <code>tint</code> to change it</>, <><code>app:tint</code>, or the theme's <code>colorControlNormal</code> by default</>],
+            ['Size', <><code>Modifier.size(32.dp)</code>; 24dp by default</>, <><code>layout_width</code> and <code>layout_height</code></>],
+            ['Style', <>Pick the <code>_line</code>, <code>_solid</code> or <code>_duo</code> drawable</>, 'Same'],
+          ]}
+        />
+        <H2 id="selected-state">Line for the rest, solid for the selected tab</H2>
+        <Code>{`NavigationBarItem(\n    selected = selected,\n    onClick = onClick,\n    icon = {\n        Icon(\n            painterResource(if (selected) R.drawable.dafyn_home_solid else R.drawable.dafyn_home_line),\n            contentDescription = null,\n        )\n    },\n    label = { Text("Home") },\n)`}</Code>
+        <H2 id="accessibility">Accessibility</H2>
+        <p>When an icon sits next to text, pass <code>contentDescription = null</code> so screen readers do not read it twice. When it stands alone, like an icon button, describe what it does: <code>contentDescription = "Settings"</code>.</p>
+      </>
+    ),
+    trouble: [
+      [<>Could not find <code>com.github.markerspoint:Dafyn</code></>, <>JitPack is missing from <code>settings.gradle.kts</code>, or Gradle has not synced. Add <code>maven("https://jitpack.io")</code> and sync again.</>],
+      [<>Unresolved reference <code>dafyn_…</code></>, <>You are using your app's own <code>R</code>. Import <code>com.markiandelacruz.dafyn.R</code>, or use its full name.</>],
+      ['Icon is the wrong colour', <>Compose's <code>Icon</code> tints with <code>LocalContentColor</code>; pass <code>tint</code>. To keep the drawable's own colour, use <code>Image</code> instead.</>],
+      ['The app got bigger', <>Turn on <code>isShrinkResources = true</code> for release builds; unused icons are then removed.</>],
     ],
   },
   svg: {
@@ -444,6 +511,7 @@ export const PAGES = [
         svelte: <>One component per icon, for Svelte 4 and Svelte 5. Props: <code>variant</code>, <code>size</code> and <code>title</code>; other attributes pass through.</>,
         angular: <>Angular uses the <code>&lt;dafyn-icon&gt;</code> web component. Import each icon you use once, then write the element in any template.</>,
         web: <>The <code>&lt;dafyn-icon&gt;</code> element works in any framework, Solid, Lit, Astro and plain HTML included. Import each icon you use, or <code>dafyn/web/all</code> for every one.</>,
+        android: <>Every icon is an Android vector drawable, for Jetpack Compose and Views, in Kotlin or Java. Three per icon: <code>dafyn_&lt;name&gt;_line</code>, <code>_solid</code> and <code>_duo</code>.</>,
         svg: <>Every icon is a file: <code>svg/line/&lt;name&gt;.svg</code>, <code>svg/solid/&lt;name&gt;.svg</code> and <code>svg/duo/&lt;name&gt;.svg</code>. Use them as images, inline them, or import them with your bundler.</>,
       }[fw];
       return (
@@ -470,16 +538,20 @@ export const PAGES = [
           <H2 id="requirements">Requirements</H2>
           <ul>{s.needs.map((n, i) => <li key={i}>{n}</li>)}</ul>
           <H2 id="install">1. Install</H2>
-          <p>Run this in your project folder (the one with <code>package.json</code>):</p>
-          <Install />
+          {s.install ?? (
+            <>
+              <p>Run this in your project folder (the one with <code>package.json</code>):</p>
+              <Install />
+            </>
+          )}
           {fw === 'svg' && <p>No npm? Copy the files you need from the <Link to="/icons">icon browser</Link> instead and skip to step 3.</p>}
           <H2 id="set-up">2. {s.setupTitle}</H2>
           {s.setup}
           <H2 id="usage">3. Add your first icon</H2>
           {s.usageIntro}
           <Code>{usage(fw)}</Code>
-          <p>Start your dev server and you should see a hard hat. Icon names come from the <Link to="/icons">icon browser</Link>{fw === 'react' || fw === 'vue' || fw === 'svelte' ? <>: <code>hard-hat</code> becomes <code>HardHatIcon</code></> : null}.</p>
-          {fw !== 'svg' && (
+          <p>{fw === 'android' ? 'Run the app' : 'Start your dev server'} and you should see a hard hat. Icon names come from the <Link to="/icons">icon browser</Link>{fw === 'react' || fw === 'vue' || fw === 'svelte' ? <>: <code>hard-hat</code> becomes <code>HardHatIcon</code></> : null}.</p>
+          {fw !== 'svg' && fw !== 'android' && (
             <>
               <H2 id="props">4. {isElement(fw) ? 'Attributes' : 'Props'}</H2>
               <Table
@@ -565,6 +637,7 @@ export const PAGES = [
             angular: `// <dafyn-icon> is typed on HTMLElementTagNameMap\nconst icon = document.querySelector('dafyn-icon'); // DafynIconElement`,
             web: `import { toSvg, type DafynVariant } from 'dafyn/web';`,
             svg: `// SVG files have no types. icons.json lists every name, category and tag.\nimport icons from 'dafyn/icons.json';`,
+            android: `// Kotlin: every drawable is a typed resource id, checked when you build\nval icon: Int = R.drawable.dafyn_home_solid`,
           }[fw]}
         </Code>
       </>
@@ -593,7 +666,7 @@ export const PAGES = [
     body: ({ fw }) => (
       <>
         <p className="lead">Every Dafyn icon is a plain <code>&lt;svg&gt;</code> that takes the text colour, so a little CSS styles them all.</p>
-        <Code>{isElement(fw) ? `dafyn-icon {\n  color: #2f7d3a;\n}\n\nbutton dafyn-icon {\n  vertical-align: -0.125em;\n}` : `/* Line icons up with text */\n.icon {\n  vertical-align: -0.125em;\n}`}</Code>
+        <Code>{fw === 'android' ? `// Compose: every icon inside takes this colour\nCompositionLocalProvider(LocalContentColor provides MaterialTheme.colorScheme.primary) {\n    Toolbar()\n}` : isElement(fw) ? `dafyn-icon {\n  color: #2f7d3a;\n}\n\nbutton dafyn-icon {\n  vertical-align: -0.125em;\n}` : `/* Line icons up with text */\n.icon {\n  vertical-align: -0.125em;\n}`}</Code>
         <p>To change every icon's default size or style, wrap it in your own component that passes the props you want.</p>
       </>
     ),
@@ -614,9 +687,10 @@ export const PAGES = [
             angular: `import 'dafyn/web/home';\nimport 'dafyn/web/gear';`,
             web: `import 'dafyn/web/home';\nimport 'dafyn/web/gear';\n\n// Every icon, for prototypes only:\nimport 'dafyn/web/all';`,
             svg: `<!-- Each file loads on its own -->\n<img src="/node_modules/dafyn/svg/line/home.svg" alt="">`,
+            android: `// app/build.gradle.kts: release builds drop every drawable you do not use\nandroid {\n    buildTypes {\n        release {\n            isMinifyEnabled = true\n            isShrinkResources = true\n        }\n    }\n}`,
           }[fw]}
         </Code>
-        <p>Avoid <code>import * as icons from 'dafyn'</code> in app code: it pulls in every icon.</p>
+        {fw !== 'android' && <p>Avoid <code>import * as icons from 'dafyn'</code> in app code: it pulls in every icon.</p>}
       </>
     ),
   },
@@ -635,6 +709,7 @@ export const PAGES = [
             angular: `<!-- The element takes its icon from an attribute -->\n<dafyn-icon [attr.name]="item.icon"></dafyn-icon>`,
             web: `<dafyn-icon name="home"></dafyn-icon>\n<script>\n  document.querySelector('dafyn-icon').setAttribute('name', 'gear');\n</script>`,
             svg: `<img :src="\`/node_modules/dafyn/svg/line/\${name}.svg\`" alt="">`,
+            android: `val icons = mapOf(\n    "home" to R.drawable.dafyn_home_line,\n    "gear" to R.drawable.dafyn_gear_line,\n)\n\n@Composable\nfun MenuIcon(name: String) {\n    Icon(painterResource(icons.getValue(name)), contentDescription = null)\n}`,
           }[fw]}
         </Code>
       </>
