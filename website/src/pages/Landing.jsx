@@ -1,34 +1,19 @@
 import { useMemo, useState } from 'react';
-import { Code, Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
-import { FRAMEWORKS, Glyph, Link, NamedGlyph, navigate, shorten, useFramework, useIcons } from '../lib.jsx';
+import { Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
+import { Glyph, Link, NamedGlyph, navigate, shorten, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
-const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour', 'Tonal'];
+// One narrow column: an icon to play with, a few short lines, the same icons in every style,
+// what you get, the code, questions and the license.
+
 const SPECIMENS = ['hard-hat', 'rocket', 'coffee', 'bell', 'camera', 'leaf', 'piggy-bank', 'gift'];
-
-const SNIPPETS = {
-  react: `import { RocketIcon } from 'dafyn';\n\n<RocketIcon variant="solid" size={32} />`,
-  vue: `<script setup>\nimport { RocketIcon } from 'dafyn/vue';\n</script>\n\n<RocketIcon variant="solid" :size="32" />`,
-  svelte: `<script>\n  import { RocketIcon } from 'dafyn/svelte';\n</script>\n\n<RocketIcon variant="solid" size={32} />`,
-  angular: `import 'dafyn/web/rocket';\n\n// schemas: [CUSTOM_ELEMENTS_SCHEMA]\n<dafyn-icon name="rocket" variant="solid" size="32"></dafyn-icon>`,
-  web: `<script type="module" src="https://esm.sh/dafyn/web/rocket"></script>\n\n<dafyn-icon name="rocket" variant="solid" size="32"></dafyn-icon>`,
-  svg: `<img src="/node_modules/dafyn/svg/solid/rocket.svg" width="32" height="32" alt="">`,
-  android: `// Jetpack Compose
-Icon(
-    painter = painterResource(R.drawable.dafyn_rocket_solid),
-    contentDescription = null,
-    modifier = Modifier.size(32.dp),
-)`,
-};
-
-const STYLE_SAMPLES = ['home', 'search', 'bell', 'heart', 'user', 'calendar', 'camera', 'folder', 'chat', 'star', 'lock', 'gear'];
-const STYLE_USES = [
-  'The default. Pages, buttons and lists.',
-  'The selected state, like the tab you are on.',
-  'A softer body for menus, tiles and empty states.',
-  'Full colour, each icon in its own hue: feature lists, tiles and onboarding.',
-  'Soft and in one colour: the shape light, its details full. Tiles, cards and empty states.',
+const SAMPLER = [
+  'heart', 'bell', 'camera', 'home', 'rocket', 'checkbox', 'chat-dots', 'umbrella', 'key', 'gift',
+  'music', 'folder', 'upload', 'clock', 'feather', 'cart', 'star', 'mail', 'leaf', 'download',
+  'coffee', 'headphones', 'globe', 'send', 'trophy', 'moon', 'calendar', 'glasses', 'door', 'bone',
+  'eye', 'briefcase', 'lock', 'bookmark', 'package', 'bug', 'sailboat', 'palette', 'robot', 'droplet',
 ];
+const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour', 'Tonal'];
 
 const LICENSE_YES = [
   'Use the icons anywhere, personal or commercial, for free.',
@@ -41,64 +26,38 @@ const LICENSE_NO = [
   'Suggest the Dafyn project made or endorses your work.',
 ];
 
-// Every section after the hero: a soft panel with a title, a line under it and one action, holding white cards.
-function Panel({ id, title, sub, action, children }) {
-  return (
-    <section className="wrap band reveal" aria-labelledby={`${id}-title`}>
-      <div className="panel">
-        <div className="panel-head">
-          <div>
-            <h2 id={`${id}-title`}>{title}</h2>
-            <p className="muted">{sub}</p>
-          </div>
-          {action}
-        </div>
-        {children}
-      </div>
-    </section>
-  );
-}
+const CODE = [
+  ['Install', 'pnpm add dafyn'],
+  ['React', '<RocketIcon variant="solid" />'],
+  ['Android', 'R.drawable.dafyn_rocket_solid'],
+  ['Flutter', 'DafynIcon(DafynIcons.rocket)'],
+];
+
+const FAQ = [
+  ['Which styles are there?', 'Line, solid, two-tone, colour and tonal. Every icon has all five, drawn from one source, so they always match.'],
+  ['Where does it work?', 'React, Vue, Svelte, Angular and plain HTML from one npm package, plain SVG files, Android vector drawables and a Flutter package.'],
+  ['How do I change the colour?', 'Line, solid, two-tone and tonal take the text colour, like text does. Set a second colour for details with --dafyn-secondary. The colour style keeps its own hues.'],
+  ['Are they accessible?', 'Icons are hidden from screen readers by default. Give an icon that stands alone a title and it is announced by that name.'],
+  ['Can I request an icon?', 'Yes. Open an issue on GitHub and say what you need it for.'],
+];
 
 export default function Landing() {
   const data = useIcons();
   const total = data ? data.icons.length.toLocaleString() : '…';
+  const [query, setQuery] = useState('');
+  const results = useMemo(() => (data ? searchIcons(data.icons, query).slice(0, 24) : []), [data, query]);
   const [specimen, setSpecimen] = useState('hard-hat');
   const [style, setStyle] = useState(1);
-  const [size, setSize] = useState(160);
-  const [query, setQuery] = useState('');
-  const [fw, setFw] = useFramework();
-
-  const results = useMemo(() => (data ? searchIcons(data.icons, query).slice(0, 30) : []), [data, query]);
+  const [size, setSize] = useState(140);
+  const sampler = data ? SAMPLER.filter((n) => data.byName.has(n)) : [];
 
   return (
     <>
       <div className="wrap">
         <Header />
       </div>
-      <main id="main">
-        {/* Hero: the pitch on the left, an icon you can play with on the right */}
-        <section className="wrap hero2">
-          <div className="hero2-text">
-            <p className="badge">
-              <span className="badge-new">New</span>
-              {total} icons, each in 5 styles
-            </p>
-            <h1>
-              Icons that feel <em>drawn by hand.</em>
-            </h1>
-            <p className="hero-sub">
-              Rounded SVG icons on one 24px grid, in five styles. Free to use in React, Vue, Svelte, Angular, plain
-              HTML, Android and Flutter.
-            </p>
-            <div className="actions">
-              <Link className="pill pill-ink pill-lg" to="/icons">
-                Browse icons <span aria-hidden="true">→</span>
-              </Link>
-              <Link className="pill pill-soft pill-lg" to="/docs">Read the docs</Link>
-            </div>
-            <InstallPill />
-          </div>
-
+      <main id="main" className="col">
+        <section className="intro" aria-label="Dafyn">
           <div className="specimen" aria-label="Try an icon">
             <div className="specimen-stage">
               <span className="specimen-size">{size}px</span>
@@ -126,119 +85,154 @@ export default function Landing() {
               ))}
             </div>
           </div>
+          <p>
+            <strong>Icons that feel drawn by hand.</strong> <span className="muted">{total} rounded SVG icons on one 24px grid, each in five styles.</span>
+          </p>
+          <p>
+            <strong>Works where you work.</strong> <span className="muted">React, Vue, Svelte, Angular, plain HTML, Android and Flutter, from one drawing.</span>{' '}
+            <Link to="/docs">Read the docs</Link>.
+          </p>
+          <div className="actions">
+            <Link className="pill pill-ink pill-lg" to="/icons">
+              Browse icons <span className="pill-count">{total}</span>
+            </Link>
+            <Link className="pill pill-soft pill-lg" to="/docs">Read the docs <span aria-hidden="true">→</span></Link>
+          </div>
+          <InstallPill />
         </section>
 
-        <Panel
-          id="find"
-          title="Find an icon."
-          sub={`Search ${total} icons by name or tag.`}
-          action={<Link className="pill pill-ink" to={query ? `/icons?q=${encodeURIComponent(query)}` : '/icons'}>Open the browser</Link>}
-        >
-          <div className="panel-card">
-            <form
-              className="search"
-              role="search"
-              onSubmit={(e) => {
-                e.preventDefault();
-                navigate(`/icons?q=${encodeURIComponent(query)}`);
-              }}
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                  <circle cx="10.5" cy="10.5" r="6.5" />
-                  <path d="m15.5 15.5 4.5 4.5" />
-                </g>
-              </svg>
-              <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={80} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
-            </form>
-            <div className="mini-grid" aria-live="polite">
-              {results.map((icon) => (
-                <Link key={icon.n} to={`/icons?${query ? `q=${encodeURIComponent(query)}&` : ''}icon=${icon.n}`} className="mini" title={icon.n} aria-label={`Open ${icon.n}`}>
-                  <Glyph icon={icon} size={24} />
-                </Link>
-              ))}
-              {data && results.length === 0 && (
-                <div className="mini-empty">
-                  <p>
-                    <strong>No icons match “{shorten(query)}”.</strong> <span className="muted">Try a simpler word, like “clock” or “truck”.</span>
-                  </p>
-                  <button className="pill pill-soft" type="button" onClick={() => setQuery('')}>Clear search</button>
-                </div>
-              )}
+        <section className="panel sampler" aria-labelledby="sampler-title">
+          <div className="panel-head">
+            <div>
+              <h2 id="sampler-title">Five styles, one drawing.</h2>
+              <p className="muted">The same {sampler.length} icons in every style.</p>
             </div>
+            <Link className="pill pill-ink" to="/docs/styles">Compare styles</Link>
           </div>
-        </Panel>
-
-        <Panel
-          id="styles"
-          title="Five styles, one drawing."
-          sub="Every icon in every style, so they always match."
-          action={<Link className="pill pill-ink" to="/docs/styles">Compare styles</Link>}
-        >
-          <div className="styles3">
+          <div className="sampler-grid">
             {STYLE_NAMES.map((label, s) => (
-              <article key={label} className="panel-card style-card" style={{ '--i': s }}>
-                <div className="style-icons">
-                  {STYLE_SAMPLES.map((name) => (
-                    <NamedGlyph key={name} data={data} name={name} style={s} size={24} />
+              <figure key={label} className="panel-card">
+                <div className="sampler-icons">
+                  {sampler.map((name) => (
+                    <NamedGlyph key={name} data={data} name={name} style={s} size={20} />
                   ))}
                 </div>
-                <h3>{label}</h3>
-                <p className="muted">{STYLE_USES[s]}</p>
-              </article>
+                <figcaption>{label}</figcaption>
+              </figure>
             ))}
           </div>
-        </Panel>
+        </section>
 
-        <Panel
-          id="fw"
-          title="Works where you work."
-          sub="React, Vue, Svelte, Angular, plain HTML, Android and Flutter."
-          action={<Link className="pill pill-ink" to={`/docs/${fw}/getting-started`}>{FRAMEWORKS[fw].label} guide</Link>}
-        >
-          <div className="panel-card">
-            <div className="fw-tabs" role="tablist" aria-label="Framework">
-              {Object.entries(FRAMEWORKS).map(([id, f]) => (
-                <button key={id} type="button" role="tab" aria-selected={fw === id} onClick={() => setFw(id)}>
-                  <FrameworkLogo id={id} />
-                  {f.label}
-                </button>
-              ))}
+        <section aria-labelledby="box-title">
+          <h2 id="box-title" className="label">In the box</h2>
+          <div className="bento">
+            <article className="tile tile-wide">
+              <form
+                className="search"
+                role="search"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  navigate(`/icons?q=${encodeURIComponent(query)}`);
+                }}
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                    <circle cx="10.5" cy="10.5" r="6.5" />
+                    <path d="m15.5 15.5 4.5 4.5" />
+                  </g>
+                </svg>
+                <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={80} placeholder={`Try “truck”, “calendar” or “coffee”`} aria-label="Search icons" />
+              </form>
+              <div className="mini-grid" aria-live="polite">
+                {results.map((icon) => (
+                  <Link key={icon.n} to={`/icons?${query ? `q=${encodeURIComponent(query)}&` : ''}icon=${icon.n}`} className="mini" title={icon.n} aria-label={`Open ${icon.n}`}>
+                    <Glyph icon={icon} size={22} />
+                  </Link>
+                ))}
+                {data && results.length === 0 && (
+                  <p className="mini-empty">
+                    <strong>No icons match “{shorten(query)}”.</strong> <span className="muted">Try a simpler word, like “clock”.</span>
+                  </p>
+                )}
+              </div>
+              <h3>{total} icons</h3>
+              <p className="muted">Interface, objects, people, nature, travel and more, in {data ? data.categories.length : 40} categories.</p>
+            </article>
+
+            <article className="tile">
+              <div className="tile-art">
+                {[0, 1, 2, 3, 4].map((s) => (
+                  <NamedGlyph key={s} data={data} name="bell" style={s} size={34} />
+                ))}
+              </div>
+              <h3>Five styles</h3>
+              <p className="muted">Line, solid, two-tone, colour and tonal, from one drawing.</p>
+            </article>
+
+            <article className="tile">
+              <div className="tile-art">
+                {['sailboat', 'briefcase', 'calendar'].map((name) => (
+                  <NamedGlyph key={name} data={data} name={name} style={3} size={40} />
+                ))}
+              </div>
+              <h3>Colour with depth</h3>
+              <p className="muted">Each icon in its own hue, front pieces strong over a light base.</p>
+            </article>
+
+            <article className="tile">
+              <div className="tile-art">
+                {['react', 'vue', 'svelte', 'angular', 'android'].map((id) => (
+                  <span key={id} className="tile-logo"><FrameworkLogo id={id} size={22} /></span>
+                ))}
+              </div>
+              <h3>Web and mobile</h3>
+              <p className="muted">One npm package for the web, vector drawables for Android and a Flutter package.</p>
+            </article>
+
+            <article className="tile">
+              <div className="tile-art">
+                <code className="tile-code">aria-hidden</code>
+                <code className="tile-code">title="Home"</code>
+              </div>
+              <h3>Kind to screen readers</h3>
+              <p className="muted">Quiet by default. Give a standalone icon a title and it is read by name.</p>
+            </article>
+          </div>
+        </section>
+
+        <section className="tile code-card" aria-labelledby="code-title">
+          <dl className="code-rows">
+            {CODE.map(([label, code]) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd><code>{code}</code></dd>
+              </div>
+            ))}
+          </dl>
+          <h3 id="code-title">Made to drop in</h3>
+          <p className="muted">Tree-shaken components for each framework, plain SVG files for everything else.</p>
+        </section>
+
+        <section aria-labelledby="faq-title">
+          <h2 id="faq-title" className="label">Questions</h2>
+          <div className="faq">
+            {FAQ.map(([q, a], i) => (
+              <details key={q} open={i === 0}>
+                <summary>{q}</summary>
+                <p className="muted">{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section className="panel" aria-labelledby="license-title">
+          <div className="panel-head">
+            <div>
+              <h2 id="license-title">Free and open source.</h2>
+              <p className="muted">The MIT License, in short.</p>
             </div>
-            <Code>{SNIPPETS[fw]}</Code>
+            <Link className="pill pill-ink" to="/docs/license">Read the license</Link>
           </div>
-        </Panel>
-
-        <Panel
-          id="cat"
-          title="Browse by category."
-          sub={data ? `${data.categories.length} categories, from animals to weather.` : ' '}
-          action={<Link className="pill pill-ink" to="/icons">All icons</Link>}
-        >
-          <div className="cats">
-            {data?.categories.slice(0, 10).map((c) => {
-              const sample = data.icons.filter((icon) => icon.c === c.id).slice(0, 4);
-              return (
-                <Link key={c.id} to={`/icons?cat=${c.id}`} className="panel-card cat">
-                  <span className="cat-icons">
-                    {sample.map((icon) => (
-                      <Glyph key={icon.n} icon={icon} size={20} />
-                    ))}
-                  </span>
-                  <span className="cat-name">{c.id.replace('-', ' & ')}</span>
-                  <span className="cat-count">{c.count}</span>
-                </Link>
-              );
-            })}
-          </div>
-        </Panel>
-
-        <Panel
-          id="license"
-          title="Free and open source."
-          sub="The MIT License, in short."
-          action={<Link className="pill pill-ink" to="/docs/license">Read the license</Link>}
-        >
           <div className="license-cols">
             <div className="panel-card">
               <h3>You may</h3>
@@ -253,7 +247,7 @@ export default function Landing() {
               </ul>
             </div>
           </div>
-        </Panel>
+        </section>
       </main>
       <div className="wrap">
         <Footer />
