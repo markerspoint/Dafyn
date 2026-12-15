@@ -23,6 +23,10 @@ One package works in every framework. Every icon takes the text colour (`current
 takes `variant` (`line`, `solid` or `duo`), `size` (24 by default) and `title` (a name for screen
 readers; without it the icon is hidden from them).
 
+Icons can take a second colour for their details, cut-outs or two-tone fill: set
+`--dafyn-secondary` in CSS (Flutter: `secondaryColor`). See
+[Multicolor](https://dafyn.markiandelacruz.com/docs/multicolor).
+
 ### React (and Preact through `preact/compat`)
 
 ```tsx

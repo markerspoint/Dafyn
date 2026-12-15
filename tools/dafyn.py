@@ -21,6 +21,8 @@ LINE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round
 SOLID = 'fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 # The two-tone's soft fill: the icon's own colour at 18%, so it works on any colour and in dark mode.
 DUO_OPACITY = ".18"
+# The second colour of two-colour icons; the icon's own colour when none is set.
+SECONDARY = "var(--dafyn-secondary,currentColor)"
 
 
 def load() -> list[tuple[str, list[dict]]]:
@@ -57,6 +59,9 @@ def problems(icon: dict) -> list[str]:
                     found.append(f"{name}.{layer}: only rotate/translate transforms")
                 if attribute in ("fill", "stroke") and value not in ("black", "currentColor", "none"):
                     found.append(f"{name}.{layer}: colour {value!r} is not allowed")
+    accent = icon.get("accent", [])
+    if not isinstance(accent, list) or any(not isinstance(i, int) or not 0 <= i < len(icon.get("lines", [])) for i in accent):
+        found.append(f"{name}: 'accent' must list indexes into 'lines'")
     if not isinstance(icon.get("tags", []), list):
         found.append(f"{name}: tags must be a list")
     return found
@@ -65,11 +70,20 @@ def problems(icon: dict) -> list[str]:
 def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
     """The SVG markup inside <svg>, for one style. `mask_id` names the solid's cut mask.
 
-    `themable` lets inline icons take a second colour from CSS: --dafyn-secondary and
-    --dafyn-secondary-opacity. Only for inline use; SVG files keep plain attributes, since an
+    `themable` lets inline icons take a second colour from CSS: --dafyn-secondary (line details,
+    solid cut-outs, the two-tone fill) and --dafyn-secondary-opacity (the two-tone fill only). Only for inline use; SVG files keep plain attributes, since an
     <img> cannot see CSS variables and some tools mis-draw them."""
     if style == "line":
-        return f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
+        accent = icon.get("accent", []) if themable else []
+        if not accent:
+            return f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
+        # Details take the second colour; with none set they draw exactly as before.
+        outline = [e for i, e in enumerate(icon["lines"]) if i not in accent]
+        details = [icon["lines"][i].replace("fill='currentColor'", f"style='fill:{SECONDARY}'") for i in accent]
+        return (
+            f"<g {LINE}>" + "".join(outline) + "</g>"
+            + f'<g {LINE} style="stroke:{SECONDARY}">' + "".join(details) + "</g>"
+        )
     if style == "duo":
         # The soft fill is painted without an outline: an outline would poke out past the line
         # drawing and read as a blurry halo, worst on thin glyphs like arrows and checks.
@@ -93,6 +107,10 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
             + "</g></mask>"
             + f'<g mask="url(#{mask_id})">'
         )
+    if cuts and themable:
+        # Under the cut body: the cut-out details, painted the second colour, see-through by default.
+        under = [e.replace(" fill='currentColor'", "") for e in icon["body"]]
+        out = f'<g fill="none" stroke="none" style="fill:var(--dafyn-secondary,transparent)">' + "".join(under) + "</g>" + out
     out += f"<g {SOLID}>" + "".join(icon["body"]) + "</g>"
     if cuts:
         out += "</g>"

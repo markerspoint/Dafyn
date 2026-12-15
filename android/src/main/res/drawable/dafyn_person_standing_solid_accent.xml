@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?android:attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M11.45 16.86Q11.49 16.76 11.58 16.68Q11.75 16.5 12 16.5Q12.25 16.5 12.42 16.68Q12.51 16.76 12.55 16.86C12.45 16.87 12.34 16.88 12.23 16.88H11.78C11.67 16.88 11.56 16.87 11.45 16.86Z" />
+</vector>

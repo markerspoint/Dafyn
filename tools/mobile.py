@@ -128,7 +128,10 @@ def flatten(icon: dict) -> dict[str, list[pathops.Path]]:
     solid = union([solid] + [outline(e, True, True) for e in icon.get("overFill", [])]
                   + [outline(e, False, True) for e in icon.get("over", [])])
     soft = union([outline(e, True, False) for e in icon["body"]])
-    return {"line": [line], "solid": [solid], "duo": [soft, line]}
+    # Two-colour layers: the line's details, and the solid's cut-outs (inside the shape, not in it).
+    line_accent = union([outline(icon["lines"][i], False, True) for i in icon.get("accent", [])])
+    solid_accent = op(soft, solid, pathops.PathOp.DIFFERENCE) if icon.get("cuts") else pathops.Path()
+    return {"line": [line], "solid": [solid], "duo": [soft, line], "line_accent": [line_accent], "solid_accent": [solid_accent]}
 
 
 def svg_d(path: pathops.Path) -> str:
@@ -146,7 +149,8 @@ def drawable(paths: list[pathops.Path], duo: bool) -> str:
     body = ""
     for index, path in enumerate(paths):
         alpha = f'\n        android:fillAlpha="0{DUO_OPACITY}"' if duo and index == 0 else ""
-        body += ANDROID_PATH.format(alpha=alpha, d=svg_d(path))
+        # An icon without that layer still gets the drawable, so every name exists; it draws nothing.
+        body += ANDROID_PATH.format(alpha=alpha, d=svg_d(path) or "M0 0")
     return (
         '<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
         '    android:width="24dp"\n    android:height="24dp"\n'
@@ -219,7 +223,8 @@ class DafynIcon extends StatelessWidget {
   final double? size;
   final Color? color;
 
-  /// The two-tone style's fill colour, used as given. Defaults to [color] at 18%%.
+  /// The second colour: the line's details, the solid's cut-outs and the two-tone fill, used as
+  /// given. Without it, line and solid are one colour and the two-tone fill is [color] at 18%%.
   final Color? secondaryColor;
 
   /// Names the icon for screen readers. Without it the icon is hidden from them.
@@ -230,8 +235,8 @@ class DafynIcon extends StatelessWidget {
     final color = this.color ?? IconTheme.of(context).color ?? const Color(0xFF000000);
     Widget glyph(IconData data, Color tint) => Icon(data, size: size, color: tint);
     final Widget drawn = switch (variant) {
-      DafynVariant.line => glyph(icon.line, color),
-      DafynVariant.solid => glyph(icon.solid, color),
+      DafynVariant.line => secondaryColor == null ? glyph(icon.line, color) : Stack(children: [glyph(icon.line, color), glyph(icon.lineAccent, secondaryColor!)]),
+      DafynVariant.solid => secondaryColor == null ? glyph(icon.solid, color) : Stack(children: [glyph(icon.solidAccent, secondaryColor!), glyph(icon.solid, color)]),
       DafynVariant.duo => Stack(children: [glyph(icon.duo, secondaryColor ?? color.withValues(alpha: color.a * 0%s)), glyph(icon.line, color)]),
     };
     final hidden = ExcludeSemantics(child: drawn);
@@ -241,13 +246,19 @@ class DafynIcon extends StatelessWidget {
 
 /// One icon's three glyphs. Use the constants on [DafynIcons].
 class DafynIconData {
-  const DafynIconData(this.line, this.solid, this.duo);
+  const DafynIconData(this.line, this.solid, this.duo, this.lineAccent, this.solidAccent);
 
   final IconData line;
   final IconData solid;
 
   /// The two-tone style's soft fill; [DafynIcon] draws the line on top.
   final IconData duo;
+
+  /// The line's details (a door, a lens) alone, for a second colour. Empty when it has none.
+  final IconData lineAccent;
+
+  /// The solid's cut-outs alone, for a second colour. Empty when it has none.
+  final IconData solidAccent;
 }
 """ % DUO_OPACITY
 
@@ -260,7 +271,8 @@ def main() -> int:
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
 
-    glyphs = {"line": [], "solid": [], "duo": []}
+    families = {"line": "DafynLine", "solid": "DafynSolid", "duo": "DafynDuo", "line_accent": "DafynLineAccent", "solid_accent": "DafynSolidAccent"}
+    glyphs = {style: [] for style in families}
     dart = []
     for index, icon in enumerate(icons):
         styles = flatten(icon)
@@ -275,12 +287,12 @@ def main() -> int:
         hex_code = f"0x{code:04X}"
         dart.append(
             f"  /// {icon['name']}\n"
-            f"  static const {camel(icon['name'])} = DafynIconData(IconData({hex_code}, fontFamily: 'DafynLine', fontPackage: 'dafyn'), "
-            f"IconData({hex_code}, fontFamily: 'DafynSolid', fontPackage: 'dafyn'), "
-            f"IconData({hex_code}, fontFamily: 'DafynDuo', fontPackage: 'dafyn'));"
+            f"  static const {camel(icon['name'])} = DafynIconData("
+            + ", ".join(f"IconData({hex_code}, fontFamily: '{family}', fontPackage: 'dafyn')" for family in families.values())
+            + ");"
         )
 
-    for style, family in (("line", "DafynLine"), ("solid", "DafynSolid"), ("duo", "DafynDuo")):
+    for style, family in families.items():
         build_font(fonts / f"{family}.ttf", family, glyphs[style])
 
     (ROOT / "flutter" / "lib").mkdir(parents=True, exist_ok=True)
@@ -294,7 +306,7 @@ def main() -> int:
     )
     names = [camel(icon["name"]) for icon in icons]
     assert len(set(names)) == len(names), "two icons share a Dart name"
-    print(f"{len(icons)} icons -> android/ ({len(icons) * 4} drawables), flutter/ (3 fonts)")
+    print(f"{len(icons)} icons -> android/ ({len(icons) * 6} drawables), flutter/ ({len(families)} fonts)")
     return 0
 
 
