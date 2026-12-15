@@ -434,7 +434,6 @@ export const PAGES = [
           <li>Soft corners: rounded squares over circles where a container is needed.</li>
           <li>At most three or four details inside an icon.</li>
         </ul>
-        <p>The full rules are in <Link to="https://github.com/markerspoint/Dafyn/blob/main/STYLE.md">STYLE.md</Link>.</p>
       </>
     ),
   },

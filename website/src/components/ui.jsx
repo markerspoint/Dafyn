@@ -20,7 +20,6 @@ export function Header({ current }) {
       <nav className="links" aria-label="Site">
         <Link to="/icons" aria-current={current === 'icons' ? 'page' : undefined}>Icons</Link>
         <Link to="/docs" aria-current={current === 'docs' ? 'page' : undefined}>Docs</Link>
-        <Link to="https://github.com/markerspoint/Dafyn">GitHub</Link>
         <ThemeButton />
       </nav>
     </header>
