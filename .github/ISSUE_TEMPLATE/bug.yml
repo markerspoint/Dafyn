@@ -1,0 +1,18 @@
+name: Something is broken
+description: A wrong-looking icon, a package that does not work, or a docs mistake.
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which icon or package?
+      description: For an icon, its name and style (line, solid or duo). For a package, React, Vue, Svelte, web component, SVG, Android or Flutter, and the version.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: A screenshot helps a lot for icons.
+    validations:
+      required: true

@@ -280,7 +280,8 @@ Browse, search and copy every icon at **[dafyn.markiandelacruz.com](https://dafy
 ## License
 
 Open source under the [MIT License](LICENSE.md): use, change and share it, personal or commercial.
-Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the original project.
+Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the original project
+([TRADEMARKS.md](TRADEMARKS.md)).
 
 ## The set
 

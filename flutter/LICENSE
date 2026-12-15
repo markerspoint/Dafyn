@@ -16,12 +16,3 @@ NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPO
 NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
 OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
----
-
-## The Dafyn name
-
-The MIT License covers the icons and code. It does not cover the name "Dafyn" or its logo.
-You may say your project uses Dafyn, or is based on it. A copy or fork that you change and publish
-must use a different name, and must not suggest that the Dafyn project made or endorses it.
-The official source is https://dafyn.markiandelacruz.com.

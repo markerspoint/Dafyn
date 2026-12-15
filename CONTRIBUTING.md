@@ -32,7 +32,7 @@ styles are built from one drawing.
 
    ```sh
    python3 tools/build.py                                              # web packages and SVGs
-   uv run --with skia-pathops --with fonttools python tools/mobile.py  # Android and Flutter
+   uv run --with skia-pathops==0.9.2 --with fonttools==4.69.1 python tools/mobile.py  # Android and Flutter
    ```
 
 5. Commit the source and the generated files together, and open a pull request with the preview

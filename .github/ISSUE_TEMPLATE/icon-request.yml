@@ -1,0 +1,23 @@
+name: Icon request
+description: Ask for an icon that Dafyn does not have yet.
+labels: ["icon request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Icon
+      description: What should it show? A one-line name, like "usage meter" or "solar panel".
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Where would you use it?
+      description: The button, menu or screen it is for. This decides how it should be drawn.
+    validations:
+      required: true
+  - type: input
+    id: closest
+    attributes:
+      label: Closest existing icon
+      description: Searched https://dafyn.markiandelacruz.com/icons? Name the nearest match, if any.

@@ -6,7 +6,7 @@
 Android vector drawables and Flutter have no SVG masks, so every style is first flattened to plain
 filled outlines: strokes become shapes and the solid style's cut-outs are subtracted for real.
 
-    uv run --with skia-pathops --with fonttools python tools/mobile.py
+    uv run --with skia-pathops==0.9.2 --with fonttools==4.69.1 python tools/mobile.py
 """
 
 from __future__ import annotations
@@ -179,6 +179,9 @@ def build_font(path: Path, family: str, glyphs: list[tuple[str, int, pathops.Pat
     fb.setupNameTable({"familyName": family, "styleName": "Regular"})
     fb.setupOS2(sTypoAscender=UPM, sTypoDescender=0, usWinAscent=UPM, usWinDescent=0)
     fb.setupPost()
+    # A fixed date (2026-01-01), so rebuilding unchanged icons gives byte-identical fonts.
+    fb.font.recalcTimestamp = False
+    fb.updateHead(created=3849984000, modified=3849984000)
     fb.save(str(path))
 
 
