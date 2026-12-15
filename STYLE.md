@@ -18,8 +18,19 @@ Every icon has three styles, built from one drawing:
 | Style | What you see | Built from |
 | --- | --- | --- |
 | **line** | the outline drawing, 2px | `lines` |
-| **solid** | the silhouette filled, with inner details cut out of it | `body` filled, minus `cuts`, plus `over` and `overFill` |
+| **solid** | the silhouette filled, with inner details cut out of it | `body` filled, minus `cuts`, plus `over` and `overFill` ; or the design team's drawing from `redesign/solid/`, which wins |
 | **duo** (two-tone) | a soft fill (18% of the colour) under the line drawing | `body` at 18%, then `lines` |
+
+### The solid style: the design team's rules
+
+The design team draws the solid style by hand (`redesign/solid/`, see its README). Those drawings are used as they are, and every new or redrawn solid follows the same rules:
+
+- **Built from pieces, not cut-outs.** A detail is a **1px gap** between separate filled pieces (the faces of a cube, the lid and body of a briefcase), not a line knocked out of one big shape.
+- **Details are 1.5 thick** with round ends (radius 0.75): a handle, a latch, a strap.
+- **Nested corners differ by 1.5.** A corner inside another is 1.5 tighter (handle: 2.75 outside, 1.25 inside). Big outer corners are around 3.5.
+- **Full size.** The solid fills the 2–22 safe area on its long side (a briefcase is 20 × 18) and sits in the middle of the frame. The 17.5/19 size rule above is for the line style; `tools/fit.py` does not resize imported solids.
+- Numbers on the 0.25 grid, 2 decimals at most (the team's tool exports 3.49 for 3.5; that is fine).
+- Files keep **Dafyn's names**: the team's `cube` is our `package`. The `jigg-` prefix and `-solid` suffix are dropped on import.
 
 ## How an icon is written
 
