@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Code, Footer, Header } from '../components/ui.jsx';
-import { Glyph, shorten, useCopy, useIcons } from '../lib.jsx';
+import { Glyph, MOD_KEY, shorten, useCopy, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
 const STYLES = ['line', 'solid', 'duo'];
@@ -37,7 +37,9 @@ export default function Icons() {
 
   useEffect(() => {
     const onKey = (event) => {
-      if (event.key === '/' && document.activeElement !== input.current && !dialog.current?.open) {
+      const modK = (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k';
+      if (dialog.current?.open) return;
+      if (modK || (event.key === '/' && document.activeElement !== input.current)) {
         event.preventDefault();
         input.current?.focus();
       }
@@ -103,7 +105,7 @@ export default function Icons() {
               }
             }}
             placeholder={`Search ${data ? data.icons.length.toLocaleString() : ''} icons`} aria-label="Search icons" />
-          <kbd>/</kbd>
+          <kbd>{MOD_KEY}</kbd>
         </div>
 
         <ScrollRow selected={category}>

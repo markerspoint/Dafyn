@@ -1,5 +1,8 @@
 import { createContext, useContext, useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
 
+// Shortcut hint: ⌘ on Apple devices, Ctrl elsewhere.
+export const MOD_KEY = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K';
+
 /* ---------- A tiny router: real paths, no library ---------- */
 const listeners = new Set();
 const subscribe = (fn) => {

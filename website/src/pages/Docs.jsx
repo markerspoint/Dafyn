@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { FrameworkPicker, Header } from '../components/ui.jsx';
-import { FRAMEWORKS, Link, navigate, useFramework, useIcons } from '../lib.jsx';
+import { FRAMEWORKS, Link, MOD_KEY, navigate, useFramework, useIcons } from '../lib.jsx';
 import { PAGES } from './docsContent.jsx';
 
 const routeOf = (page, fw) => (page.framework ? `/docs/${fw}/${page.id}` : `/docs/${page.id}`);
@@ -112,7 +112,7 @@ export default function Docs({ path }) {
             </g>
           </svg>
           <input ref={search} type="search" value={filter} onChange={(e) => setFilter(e.target.value)} placeholder="Search" aria-label="Search the docs" />
-          <kbd>Ctrl K</kbd>
+          <kbd>{MOD_KEY}</kbd>
         </label>
         <nav onClick={(e) => e.target.closest('a') && setMenuOpen(false)}>
           {groups.map(({ group, pages }) => (

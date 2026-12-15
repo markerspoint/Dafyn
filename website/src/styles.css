@@ -93,7 +93,8 @@ pre.code:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 .search input::placeholder { color: var(--muted); }
 .search input::-webkit-search-cancel-button { display: none; }
 .search kbd { font-size: 12px; color: var(--muted); background: var(--bg); border-radius: 6px; padding: 2px 7px; }
-@media (hover: none) { .search kbd { display: none; } }
+/* Shortcut hints are for desktop keyboards only. */
+@media (hover: none), (max-width: 1024px) { .search kbd, .side-search kbd { display: none; } }
 
 /* ---------- Landing ---------- */
 .eyebrow { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
