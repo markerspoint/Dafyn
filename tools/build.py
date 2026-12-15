@@ -142,10 +142,8 @@ def main() -> int:
 
 
 def write_readme(categories: list[tuple[str, list[dict]]], icons: int, files: int) -> None:
-    sections = "\n\n".join(
-        f"### {category.replace('-', ' ').capitalize()} ({len(items)})\n\n![{category}](previews/{category}.png)"
-        for category, items in categories
-    )
+    # A plain list, no preview images: the website is where people browse the icons.
+    sections = " · ".join(f"{category.replace('-', ' ').capitalize()} ({len(items)})" for category, items in categories)
     (ROOT / "README.md").write_text(f"""# Dafyn
 
 {icons:,} hand-drawn icons, each in three styles: **{files:,} icons** in all.
@@ -227,14 +225,53 @@ Every icon is also a file: `svg/line/<name>.svg`, `svg/solid/<name>.svg`, `svg/d
 
 Each icon is its own module in every framework, so a page only downloads the icons it uses.
 
-## Adding or changing an icon
+## Android (Kotlin, Jetpack Compose and Views)
 
-Icons are written in `src/icons/<category>.json` (see [STYLE.md](STYLE.md)), then:
+Every icon is a vector drawable. Add JitPack to `settings.gradle.kts`, then the library:
 
-```sh
-python3 tools/sheet.py src/icons/<category>.json   # preview one category
-python3 tools/build.py                             # check everything, rebuild svg/, react/ and this README
+```kotlin
+dependencyResolutionManagement {{
+    repositories {{ google(); mavenCentral(); maven("https://jitpack.io") }}
+}}
+
+dependencies {{
+    implementation("com.github.markerspoint:Dafyn:<version>")
+}}
 ```
+
+```kotlin
+// Compose
+Icon(painterResource(R.drawable.dafyn_hard_hat_solid), contentDescription = "Hard hat")
+```
+
+```xml
+<!-- Views -->
+<ImageView android:src="@drawable/dafyn_hard_hat_line" ... />
+```
+
+Drawables are named `dafyn_<name>_<line|solid|duo>`, with dashes as underscores. Import `R` from
+`com.markiandelacruz.dafyn`.
+
+## Flutter
+
+```yaml
+dependencies:
+  dafyn:
+    git:
+      url: https://github.com/markerspoint/Dafyn.git
+      path: flutter
+```
+
+```dart
+import 'package:dafyn/dafyn.dart';
+
+DafynIcon(DafynIcons.hardHat, variant: DafynVariant.solid, size: 32)
+```
+
+## Contributing
+
+New icons, fixes and ideas are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for how to request an
+icon, draw one to the [style rules](STYLE.md), check it, and open a pull request.
 
 ## Website
 
@@ -248,6 +285,8 @@ Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the
 ## The set
 
 {sections}
+
+Browse them all at [dafyn.markiandelacruz.com/icons](https://dafyn.markiandelacruz.com/icons).
 """)
 
 

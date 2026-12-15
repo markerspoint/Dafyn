@@ -79,14 +79,53 @@ Every icon is also a file: `svg/line/<name>.svg`, `svg/solid/<name>.svg`, `svg/d
 
 Each icon is its own module in every framework, so a page only downloads the icons it uses.
 
-## Adding or changing an icon
+## Android (Kotlin, Jetpack Compose and Views)
 
-Icons are written in `src/icons/<category>.json` (see [STYLE.md](STYLE.md)), then:
+Every icon is a vector drawable. Add JitPack to `settings.gradle.kts`, then the library:
 
-```sh
-python3 tools/sheet.py src/icons/<category>.json   # preview one category
-python3 tools/build.py                             # check everything, rebuild svg/, react/ and this README
+```kotlin
+dependencyResolutionManagement {
+    repositories { google(); mavenCentral(); maven("https://jitpack.io") }
+}
+
+dependencies {
+    implementation("com.github.markerspoint:Dafyn:<version>")
+}
 ```
+
+```kotlin
+// Compose
+Icon(painterResource(R.drawable.dafyn_hard_hat_solid), contentDescription = "Hard hat")
+```
+
+```xml
+<!-- Views -->
+<ImageView android:src="@drawable/dafyn_hard_hat_line" ... />
+```
+
+Drawables are named `dafyn_<name>_<line|solid|duo>`, with dashes as underscores. Import `R` from
+`com.markiandelacruz.dafyn`.
+
+## Flutter
+
+```yaml
+dependencies:
+  dafyn:
+    git:
+      url: https://github.com/markerspoint/Dafyn.git
+      path: flutter
+```
+
+```dart
+import 'package:dafyn/dafyn.dart';
+
+DafynIcon(DafynIcons.hardHat, variant: DafynVariant.solid, size: 32)
+```
+
+## Contributing
+
+New icons, fixes and ideas are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for how to request an
+icon, draw one to the [style rules](STYLE.md), check it, and open a pull request.
 
 ## Website
 
@@ -99,162 +138,6 @@ Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the
 
 ## The set
 
-### Actions (50)
+Actions (50) · Animals (50) · Arrows (50) · Buildings (50) · Business (50) · Celebration (50) · Commerce (50) · Communication (50) · Construction (50) · Data (56) · Development (50) · Devices (50) · Editor (50) · Education (50) · Energy (50) · Farming (50) · Fashion (50) · Files (50) · Food drink (50) · Gaming (50) · Health (50) · Home life (50) · Layout (50) · Logistics (50) · Maps (50) · Media (50) · Money (50) · Music (50) · Nature (50) · Navigation (50) · Office (50) · People (50) · Safety (50) · Science (50) · Security (50) · Sports (50) · Time (50) · Transport (50) · Travel (50) · Weather (50)
 
-![actions](previews/actions.png)
-
-### Animals (50)
-
-![animals](previews/animals.png)
-
-### Arrows (50)
-
-![arrows](previews/arrows.png)
-
-### Buildings (50)
-
-![buildings](previews/buildings.png)
-
-### Business (50)
-
-![business](previews/business.png)
-
-### Celebration (50)
-
-![celebration](previews/celebration.png)
-
-### Commerce (50)
-
-![commerce](previews/commerce.png)
-
-### Communication (50)
-
-![communication](previews/communication.png)
-
-### Construction (50)
-
-![construction](previews/construction.png)
-
-### Data (56)
-
-![data](previews/data.png)
-
-### Development (50)
-
-![development](previews/development.png)
-
-### Devices (50)
-
-![devices](previews/devices.png)
-
-### Editor (50)
-
-![editor](previews/editor.png)
-
-### Education (50)
-
-![education](previews/education.png)
-
-### Energy (50)
-
-![energy](previews/energy.png)
-
-### Farming (50)
-
-![farming](previews/farming.png)
-
-### Fashion (50)
-
-![fashion](previews/fashion.png)
-
-### Files (50)
-
-![files](previews/files.png)
-
-### Food drink (50)
-
-![food-drink](previews/food-drink.png)
-
-### Gaming (50)
-
-![gaming](previews/gaming.png)
-
-### Health (50)
-
-![health](previews/health.png)
-
-### Home life (50)
-
-![home-life](previews/home-life.png)
-
-### Layout (50)
-
-![layout](previews/layout.png)
-
-### Logistics (50)
-
-![logistics](previews/logistics.png)
-
-### Maps (50)
-
-![maps](previews/maps.png)
-
-### Media (50)
-
-![media](previews/media.png)
-
-### Money (50)
-
-![money](previews/money.png)
-
-### Music (50)
-
-![music](previews/music.png)
-
-### Nature (50)
-
-![nature](previews/nature.png)
-
-### Navigation (50)
-
-![navigation](previews/navigation.png)
-
-### Office (50)
-
-![office](previews/office.png)
-
-### People (50)
-
-![people](previews/people.png)
-
-### Safety (50)
-
-![safety](previews/safety.png)
-
-### Science (50)
-
-![science](previews/science.png)
-
-### Security (50)
-
-![security](previews/security.png)
-
-### Sports (50)
-
-![sports](previews/sports.png)
-
-### Time (50)
-
-![time](previews/time.png)
-
-### Transport (50)
-
-![transport](previews/transport.png)
-
-### Travel (50)
-
-![travel](previews/travel.png)
-
-### Weather (50)
-
-![weather](previews/weather.png)
+Browse them all at [dafyn.markiandelacruz.com/icons](https://dafyn.markiandelacruz.com/icons).
