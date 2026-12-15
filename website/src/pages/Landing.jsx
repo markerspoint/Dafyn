@@ -1,10 +1,16 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import { Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
+import { Footer, Header, InstallPill } from '../components/ui.jsx';
 import { Glyph, Link, NamedGlyph, navigate, shorten, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
 // Remotion only loads on this page, after it shows.
 const HeroReel = lazy(() => import('../components/HeroReel.jsx'));
+const BentoReel = lazy(() => import('../components/BentoReels.jsx'));
+const Reel = (props) => (
+  <Suspense fallback={<div className="tile-art" />}>
+    <BentoReel {...props} />
+  </Suspense>
+);
 
 // One narrow column: a short reel of the icons (Remotion), a few short lines, the same icons in every style,
 // what you get, the code, questions and the license.
@@ -184,40 +190,25 @@ export default function Landing() {
             </article>
 
             <article className="tile">
-              <div className="tile-art">
-                {[0, 1, 2, 3, 4].map((s) => (
-                  <NamedGlyph key={s} data={data} name="bell" style={s} size={34} />
-                ))}
-              </div>
+              <Reel scene="styles" data={data} />
               <h3>Five styles</h3>
               <p className="muted">Line, solid, two-tone, colour and tonal, from one drawing.</p>
             </article>
 
             <article className="tile">
-              <div className="tile-art">
-                {['sailboat', 'briefcase', 'calendar'].map((name) => (
-                  <NamedGlyph key={name} data={data} name={name} style={3} size={40} />
-                ))}
-              </div>
+              <Reel scene="depth" data={data} />
               <h3>Colour with depth</h3>
               <p className="muted">Each icon in its own hue, front pieces strong over a light base.</p>
             </article>
 
             <article className="tile">
-              <div className="tile-art">
-                {['react', 'vue', 'svelte', 'angular', 'android'].map((id) => (
-                  <span key={id} className="tile-logo"><FrameworkLogo id={id} size={22} /></span>
-                ))}
-              </div>
+              <Reel scene="platforms" data={data} />
               <h3>Web and mobile</h3>
               <p className="muted">One npm package for the web, vector drawables for Android and a Flutter package.</p>
             </article>
 
             <article className="tile">
-              <div className="tile-art">
-                <code className="tile-code">aria-hidden</code>
-                <code className="tile-code">title="Home"</code>
-              </div>
+              <Reel scene="readers" data={data} />
               <h3>Kind to screen readers</h3>
               <p className="muted">Quiet by default. Give a standalone icon a title and it is read by name.</p>
             </article>

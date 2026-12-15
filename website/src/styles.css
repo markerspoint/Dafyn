@@ -378,4 +378,11 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
 
 .reel { margin-bottom: 26px; background: var(--card); border-radius: 28px; overflow: hidden; aspect-ratio: 1200 / 640; }
+@media (max-width: 560px) { .reel { aspect-ratio: 820 / 640; border-radius: 22px; } }
 .sampler-icons svg { transition: transform .35s var(--ease); will-change: transform; }
+.tile-reel { display: block; min-height: 0; margin: -8px -8px 0; }
+/* Small phones: the header fits on one line. */
+@media (max-width: 420px) {
+  .links a { padding: 6px 7px; font-size: 13.5px; }
+  .brand { gap: 7px; }
+}

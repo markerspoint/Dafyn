@@ -13,20 +13,20 @@ const ICONS = [
   'package', 'mail', 'folder', 'eye', 'door', 'bone', 'droplet', 'robot', 'checkbox',
 ];
 const STYLES = ['Line', 'Solid', 'Two-tone', 'Colour', 'Tonal'];
-const COLS = 9;
 const FPS = 30;
 const IN = 40; // frames for the grid to spring in
 const STEP = 42; // frames each style holds
 const OUT_AT = IN + STEP * STYLES.length; // when the grid clears
 const DURATION = OUT_AT + 36;
-const WIDTH = 1200;
+// Wide: 9 columns of 36 icons. Phones: 6 columns of 24, on a narrower canvas, so icons stay big.
+const LAYOUTS = { wide: { cols: 9, count: 36, width: 1200 }, narrow: { cols: 6, count: 24, width: 820 } };
 const HEIGHT = 640;
 
-function Reel({ data }) {
+function Reel({ data, cols, count }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (!data) return null;
-  const icons = ICONS.map((n) => data.byName.get(n)).filter(Boolean);
+  const icons = ICONS.slice(0, count).map((n) => data.byName.get(n)).filter(Boolean);
   // The style the wave has reached at this frame, for an icon `delay` frames behind the wave front.
   const styleAt = (delay) => Math.max(0, Math.min(STYLES.length - 1, Math.floor((frame - IN - delay) / STEP) + 1));
   const label = styleAt(0);
@@ -35,10 +35,10 @@ function Reel({ data }) {
 
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', color: 'var(--ink)' }}>
-      <div style={{ display: 'grid', gridTemplateColumns: `repeat(${COLS}, 96px)`, gap: 26, marginTop: -40 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: `repeat(${cols}, 96px)`, gap: 26, marginTop: -40 }}>
         {icons.map((icon, i) => {
-          const col = i % COLS;
-          const row = Math.floor(i / COLS);
+          const col = i % cols;
+          const row = Math.floor(i / cols);
           const delay = (col + row) * 2; // a diagonal wave, top left first
           const pop = spring({ frame: frame - delay, fps, config: { damping: 14, stiffness: 160 } });
           const leave = spring({ frame: frame - OUT_AT - delay, fps, config: { damping: 200 } });
@@ -61,26 +61,31 @@ function Reel({ data }) {
   );
 }
 
-const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const subscribe = (fn) => {
-  const query = matchMedia('(prefers-reduced-motion: reduce)');
-  query.addEventListener('change', fn);
-  return () => query.removeEventListener('change', fn);
-};
+const useMedia = (query) =>
+  useSyncExternalStore(
+    (fn) => {
+      const list = matchMedia(query);
+      list.addEventListener('change', fn);
+      return () => list.removeEventListener('change', fn);
+    },
+    () => matchMedia(query).matches,
+  );
 
 export default function HeroReel({ data }) {
-  const still = useSyncExternalStore(subscribe, reduced);
+  const still = useMedia('(prefers-reduced-motion: reduce)');
+  const layout = LAYOUTS[useMedia('(max-width: 560px)') ? 'narrow' : 'wide'];
   return (
     <div className="reel" role="img" aria-label="Dafyn icons changing through the line, solid, two-tone, colour and tonal styles">
       {/* Made once the icons are here: started before, the player's first play stalls. */}
       {data && <Player
         component={Reel}
-        inputProps={{ data }}
+        key={layout.cols}
+        inputProps={{ data, cols: layout.cols, count: layout.count }}
         durationInFrames={DURATION}
         fps={FPS}
-        compositionWidth={WIDTH}
+        compositionWidth={layout.width}
         compositionHeight={HEIGHT}
-        style={{ width: '100%', aspectRatio: `${WIDTH} / ${HEIGHT}` }}
+        style={{ width: '100%', aspectRatio: `${layout.width} / ${HEIGHT}` }}
         // With reduced motion: one still frame, in the colour style.
         autoPlay={!still}
         loop
