@@ -1,12 +1,14 @@
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useMemo, useState } from 'react';
 import { Footer, FrameworkLogo, Header, InstallPill } from '../components/ui.jsx';
 import { Glyph, Link, NamedGlyph, navigate, shorten, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
 
-// One narrow column: an icon to play with, a few short lines, the same icons in every style,
+// Remotion only loads on this page, after it shows.
+const HeroReel = lazy(() => import('../components/HeroReel.jsx'));
+
+// One narrow column: a short reel of the icons (Remotion), a few short lines, the same icons in every style,
 // what you get, the code, questions and the license.
 
-const SPECIMENS = ['hard-hat', 'rocket', 'coffee', 'bell', 'camera', 'leaf', 'piggy-bank', 'gift'];
 const SAMPLER = [
   'heart', 'bell', 'camera', 'home', 'rocket', 'checkbox', 'chat-dots', 'umbrella', 'key', 'gift',
   'music', 'folder', 'upload', 'clock', 'feather', 'cart', 'star', 'mail', 'leaf', 'download',
@@ -46,9 +48,6 @@ export default function Landing() {
   const total = data ? data.icons.length.toLocaleString() : '…';
   const [query, setQuery] = useState('');
   const results = useMemo(() => (data ? searchIcons(data.icons, query).slice(0, 24) : []), [data, query]);
-  const [specimen, setSpecimen] = useState('hard-hat');
-  const [style, setStyle] = useState(1);
-  const [size, setSize] = useState(140);
   const sampler = data ? SAMPLER.filter((n) => data.byName.has(n)) : [];
 
   return (
@@ -58,33 +57,9 @@ export default function Landing() {
       </div>
       <main id="main" className="col">
         <section className="intro" aria-label="Dafyn">
-          <div className="specimen" aria-label="Try an icon">
-            <div className="specimen-stage">
-              <span className="specimen-size">{size}px</span>
-              <NamedGlyph data={data} name={specimen} style={style} size={size} className="specimen-icon" />
-              <span className="specimen-name">{specimen}</span>
-            </div>
-            <div className="specimen-controls">
-              <div className="segmented" role="radiogroup" aria-label="Style">
-                {STYLE_NAMES.map((label, i) => (
-                  <button key={label} type="button" role="radio" aria-checked={style === i} onClick={() => setStyle(i)}>
-                    {label}
-                  </button>
-                ))}
-              </div>
-              <label className="size-range">
-                <span className="sr-only">Size</span>
-                <input type="range" min="24" max="200" step="4" value={size} onChange={(e) => setSize(Number(e.target.value))} />
-              </label>
-            </div>
-            <div className="specimen-picks" role="group" aria-label="Pick an icon">
-              {SPECIMENS.map((name) => (
-                <button key={name} type="button" aria-pressed={name === specimen} aria-label={name} onClick={() => setSpecimen(name)}>
-                  <NamedGlyph data={data} name={name} style={style} size={22} />
-                </button>
-              ))}
-            </div>
-          </div>
+          <Suspense fallback={<div className="reel" />}>
+            <HeroReel data={data} />
+          </Suspense>
           <p>
             <strong>Icons that feel drawn by hand.</strong> <span className="muted">{total} rounded SVG icons on one 24px grid, each in five styles.</span>
           </p>
