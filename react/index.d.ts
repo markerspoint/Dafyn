@@ -504,6 +504,7 @@ export { default as UsageLowIcon } from './UsageLowIcon';
 export { default as UsageHalfIcon } from './UsageHalfIcon';
 export { default as UsageFullIcon } from './UsageFullIcon';
 export { default as UsageBarsIcon } from './UsageBarsIcon';
+export { default as UsageMeterIcon } from './UsageMeterIcon';
 export { default as CodeIcon } from './CodeIcon';
 export { default as TerminalIcon } from './TerminalIcon';
 export { default as CommandIcon } from './CommandIcon';

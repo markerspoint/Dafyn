@@ -503,6 +503,7 @@ export { default as UsageLowIcon } from './UsageLowIcon.js';
 export { default as UsageHalfIcon } from './UsageHalfIcon.js';
 export { default as UsageFullIcon } from './UsageFullIcon.js';
 export { default as UsageBarsIcon } from './UsageBarsIcon.js';
+export { default as UsageMeterIcon } from './UsageMeterIcon.js';
 export { default as CodeIcon } from './CodeIcon.js';
 export { default as TerminalIcon } from './TerminalIcon.js';
 export { default as CommandIcon } from './CommandIcon.js';

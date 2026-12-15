@@ -504,6 +504,7 @@ export declare const UsageLowIcon: typeof import('./types').DafynIcon;
 export declare const UsageHalfIcon: typeof import('./types').DafynIcon;
 export declare const UsageFullIcon: typeof import('./types').DafynIcon;
 export declare const UsageBarsIcon: typeof import('./types').DafynIcon;
+export declare const UsageMeterIcon: typeof import('./types').DafynIcon;
 export declare const CodeIcon: typeof import('./types').DafynIcon;
 export declare const TerminalIcon: typeof import('./types').DafynIcon;
 export declare const CommandIcon: typeof import('./types').DafynIcon;

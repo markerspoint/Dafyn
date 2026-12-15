@@ -1,6 +1,6 @@
 # Dafyn
 
-2,005 hand-drawn icons, each in three styles: **6,015 icons** in all.
+2,006 hand-drawn icons, each in three styles: **6,018 icons** in all.
 
 Every icon is drawn to one set of rules ([STYLE.md](STYLE.md)): chunky rounded shapes that fill a
 24px frame, soft squircle corners, a 2px round line, and three styles built from one drawing.
@@ -135,7 +135,7 @@ Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the
 
 ![construction](previews/construction.png)
 
-### Data (55)
+### Data (56)
 
 ![data](previews/data.png)
 

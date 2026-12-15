@@ -503,6 +503,7 @@ export { default as UsageLowIcon } from './UsageLowIcon.svelte';
 export { default as UsageHalfIcon } from './UsageHalfIcon.svelte';
 export { default as UsageFullIcon } from './UsageFullIcon.svelte';
 export { default as UsageBarsIcon } from './UsageBarsIcon.svelte';
+export { default as UsageMeterIcon } from './UsageMeterIcon.svelte';
 export { default as CodeIcon } from './CodeIcon.svelte';
 export { default as TerminalIcon } from './TerminalIcon.svelte';
 export { default as CommandIcon } from './CommandIcon.svelte';

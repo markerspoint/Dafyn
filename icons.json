@@ -5054,6 +5054,18 @@
     ]
   },
   {
+    "name": "usage-meter",
+    "component": "UsageMeterIcon",
+    "category": "data",
+    "tags": [
+      "usage",
+      "quota",
+      "credits",
+      "allowance",
+      "consumption"
+    ]
+  },
+  {
     "name": "code",
     "component": "CodeIcon",
     "category": "development",

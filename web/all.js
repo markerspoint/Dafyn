@@ -504,6 +504,7 @@ import './icons/usage-low.js';
 import './icons/usage-half.js';
 import './icons/usage-full.js';
 import './icons/usage-bars.js';
+import './icons/usage-meter.js';
 import './icons/code.js';
 import './icons/terminal.js';
 import './icons/command.js';
