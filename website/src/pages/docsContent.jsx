@@ -52,6 +52,150 @@ const IconRow = ({ data, name, labels = ['Line', 'Solid', 'Two-tone'] }) => (
 );
 const isElement = (fw) => fw === 'angular' || fw === 'web';
 
+/** Step-by-step setup, one entry per framework, for the Getting started page. */
+const SETUP = {
+  react: {
+    lead: 'Add Dafyn icons to a React app in three steps. Works with Vite, Next.js, Remix, Gatsby and anything else that runs React 18 or later.',
+    needs: ['React 18 or later (React 19 works too).', 'Any bundler: Vite, Next.js, webpack, Parcel, esbuild.', 'TypeScript is optional; types ship in the package.'],
+    setupTitle: 'Nothing to configure',
+    setup: <p>There is no provider, plugin or CSS file to add. Each icon is an ordinary React component that renders an <code>&lt;svg&gt;</code>, so you import it where you need it.</p>,
+    usageIntro: <p>Import the icon from <code>dafyn</code> and render it like any component:</p>,
+    extra: (
+      <>
+        <H2 id="nextjs">Next.js</H2>
+        <p>Icons work in both Server and Client Components, in the App Router and the Pages Router. No <code>'use client'</code> is needed just for an icon.</p>
+        <Code>{`// app/page.tsx\nimport { HomeIcon } from 'dafyn';\n\nexport default function Page() {\n  return (\n    <a href="/">\n      <HomeIcon size={20} /> Home\n    </a>\n  );\n}`}</Code>
+        <H2 id="preact">Preact</H2>
+        <p>Alias <code>react</code> to <code>preact/compat</code> in your bundler, as you would for any React library, then import from <code>dafyn</code> as above.</p>
+      </>
+    ),
+    trouble: [
+      [<>Cannot find module <code>'dafyn'</code></>, 'Run the install command again in the folder that has your package.json, then restart the dev server.'],
+      [<>Icon does not exist</>, <>Check the name in the <Link key="l" to="/icons">icon browser</Link>. Names are PascalCase plus <code>Icon</code>: <code>arrow-left</code> is <code>ArrowLeftIcon</code>.</>],
+      ['Icon is the wrong colour', <>Icons use <code>currentColor</code>. Set <code>color</code> on the icon or a parent, not <code>fill</code>.</>],
+    ],
+  },
+  vue: {
+    lead: 'Add Dafyn icons to a Vue 3 app in three steps. Works with Vite, Nuxt 3 and the Vue CLI.',
+    needs: ['Vue 3.3 or later.', 'Single-file components (.vue) or render functions.', 'TypeScript is optional; types ship in the package.'],
+    setupTitle: 'Nothing to configure',
+    setup: <p>There is no plugin to <code>app.use()</code>. Each icon is a Vue component you import where you need it, so only the icons you use end up in your bundle.</p>,
+    usageIntro: <p>Import the icon from <code>dafyn/vue</code> in <code>&lt;script setup&gt;</code> and use it in the template:</p>,
+    extra: (
+      <>
+        <H2 id="nuxt">Nuxt</H2>
+        <p>Import icons in your components the same way. They render on the server and hydrate with no extra module.</p>
+        <Code>{`<!-- pages/index.vue -->\n<script setup>\nimport { HomeIcon } from 'dafyn/vue';\n</script>\n\n<template>\n  <NuxtLink to="/"><HomeIcon :size="20" /> Home</NuxtLink>\n</template>`}</Code>
+        <H2 id="global">Register globally (optional)</H2>
+        <p>If you use a few icons everywhere, register them once in <code>main.js</code>:</p>
+        <Code>{`import { createApp } from 'vue';\nimport { HomeIcon, GearIcon } from 'dafyn/vue';\nimport App from './App.vue';\n\ncreateApp(App)\n  .component('HomeIcon', HomeIcon)\n  .component('GearIcon', GearIcon)\n  .mount('#app');`}</Code>
+      </>
+    ),
+    trouble: [
+      [<>Cannot find module <code>'dafyn/vue'</code></>, 'Run the install command again, then restart the dev server.'],
+      ['Size is ignored', <>Bind numbers with a colon: <code>:size="32"</code>. Without it Vue passes the string, which also works, but a typo will not be caught.</>],
+      ['Icon is the wrong colour', <>Icons use <code>currentColor</code>. Set <code>color</code> on the icon or a parent.</>],
+    ],
+  },
+  svelte: {
+    lead: 'Add Dafyn icons to a Svelte app in three steps. Works with SvelteKit and Vite, in Svelte 4 and Svelte 5.',
+    needs: ['Svelte 4 or 5.', <>A Svelte-aware bundler: SvelteKit, or Vite with <code>@sveltejs/vite-plugin-svelte</code>. The icons ship as <code>.svelte</code> files and are compiled with your app.</>, 'TypeScript is optional; types ship in the package.'],
+    setupTitle: 'Nothing to configure',
+    setup: <p>SvelteKit and the Vite Svelte template already compile <code>.svelte</code> files from <code>node_modules</code>, so there is nothing to add.</p>,
+    usageIntro: <p>Import the icon from <code>dafyn/svelte</code> and use it in your markup:</p>,
+    extra: (
+      <>
+        <H2 id="sveltekit">SvelteKit</H2>
+        <p>Icons render on the server and hydrate like your own components.</p>
+        <Code>{`<!-- src/routes/+page.svelte -->\n<script>\n  import { HomeIcon } from 'dafyn/svelte';\n</script>\n\n<a href="/"><HomeIcon size={20} /> Home</a>`}</Code>
+      </>
+    ),
+    trouble: [
+      [<>Unexpected token, or a <code>.svelte</code> file is not compiled</>, <>Your bundler is not running the Svelte plugin on <code>node_modules</code>. Use SvelteKit or <code>@sveltejs/vite-plugin-svelte</code>.</>],
+      [<>Cannot find module <code>'dafyn/svelte'</code></>, 'Run the install command again, then restart the dev server.'],
+      ['Icon is the wrong colour', <>Icons use <code>currentColor</code>. Set <code>color</code> on the icon or a parent.</>],
+    ],
+  },
+  angular: {
+    lead: 'Angular uses the <dafyn-icon> web component. Install the package, register the icons you use, and allow custom elements.',
+    needs: ['Angular 14 or later (standalone components or NgModules).', 'TypeScript, as in every Angular project.'],
+    setupTitle: 'Register icons and allow the element',
+    setup: (
+      <>
+        <p>First, import each icon you use once, in <code>src/main.ts</code>. Importing an icon registers it with the <code>&lt;dafyn-icon&gt;</code> element:</p>
+        <Code>{`// src/main.ts\nimport 'dafyn/web/hard-hat';\nimport 'dafyn/web/home';\n\nimport { bootstrapApplication } from '@angular/platform-browser';\nimport { AppComponent } from './app/app.component';\n\nbootstrapApplication(AppComponent);`}</Code>
+        <p>Then tell Angular that <code>&lt;dafyn-icon&gt;</code> is a custom element, by adding <code>CUSTOM_ELEMENTS_SCHEMA</code> to each standalone component that uses it:</p>
+        <Code>{`import { Component, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';\n\n@Component({\n  selector: 'app-root',\n  standalone: true,\n  schemas: [CUSTOM_ELEMENTS_SCHEMA],\n  templateUrl: './app.component.html',\n})\nexport class AppComponent {}`}</Code>
+        <p>Using NgModules? Add <code>schemas: [CUSTOM_ELEMENTS_SCHEMA]</code> to the module instead.</p>
+      </>
+    ),
+    usageIntro: <p>Now write the element in any template:</p>,
+    extra: (
+      <>
+        <H2 id="binding">Binding values</H2>
+        <p>Bind attributes with <code>[attr.…]</code>, since they are attributes, not inputs:</p>
+        <Code>{`<dafyn-icon [attr.name]="item.icon" [attr.variant]="active ? 'solid' : 'line'"></dafyn-icon>`}</Code>
+      </>
+    ),
+    trouble: [
+      [<><code>'dafyn-icon' is not a known element</code></>, <>Add <code>CUSTOM_ELEMENTS_SCHEMA</code> to the component or module that uses it.</>],
+      ['The element is empty', <>That icon was not imported. Add <code>import 'dafyn/web/&lt;name&gt;'</code> to <code>main.ts</code>.</>],
+      ['Icon is the wrong colour', <>Icons use <code>currentColor</code>. Set <code>color</code> on the element or a parent.</>],
+    ],
+  },
+  web: {
+    lead: 'The <dafyn-icon> element works anywhere HTML does: plain pages, Solid, Lit, Astro, Qwik, and with or without a build step.',
+    needs: ['Any modern browser (custom elements are supported everywhere).', 'A bundler like Vite, or no build at all with a CDN.'],
+    setupTitle: 'Register the icons you use',
+    setup: (
+      <>
+        <p>Importing an icon registers the <code>&lt;dafyn-icon&gt;</code> element and that icon. Do it once, in your entry file:</p>
+        <Code>{`// main.js\nimport 'dafyn/web/hard-hat';\nimport 'dafyn/web/home';`}</Code>
+        <p>Prototyping and want them all? <code>import 'dafyn/web/all'</code> registers every icon, at the cost of a much bigger download.</p>
+        <p>No build step? Load icons straight from a CDN:</p>
+        <Code>{`<script type="module" src="https://esm.sh/dafyn/web/hard-hat"></script>`}</Code>
+      </>
+    ),
+    usageIntro: <p>Then write the element in your HTML:</p>,
+    extra: (
+      <>
+        <H2 id="as-markup">As markup</H2>
+        <p>Need the SVG markup itself, say on a server? Use <code>toSvg</code>:</p>
+        <Code>{`import { toSvg } from 'dafyn/web';\nimport hardHat from 'dafyn/web/hard-hat';\n\nconst markup = toSvg(hardHat, { variant: 'solid', size: 32 });`}</Code>
+      </>
+    ),
+    trouble: [
+      ['The element is empty', <>That icon was not imported. Add <code>import 'dafyn/web/&lt;name&gt;'</code>, or check the name in the <Link key="l" to="/icons">icon browser</Link>.</>],
+      ['Nothing shows on a server-rendered page', <>The element draws itself in the browser. Use <code>toSvg</code> for markup on the server.</>],
+      ['Icon is the wrong colour', <>Icons use <code>currentColor</code>. Set <code>color</code> on the element or a parent.</>],
+    ],
+  },
+  svg: {
+    lead: 'Every icon is also a plain SVG file. Use them as images, inline them, or import them with your bundler. No JavaScript needed.',
+    needs: ['Nothing but a browser. A bundler helps but is optional.'],
+    setupTitle: 'Find the files',
+    setup: (
+      <>
+        <p>The files live in <code>node_modules/dafyn/svg</code>, one folder per style:</p>
+        <Code>{`node_modules/dafyn/svg/\n  line/hard-hat.svg\n  solid/hard-hat.svg\n  duo/hard-hat.svg`}</Code>
+        <p>With a bundler like Vite you can import a file to get its URL, or add <code>?raw</code> to get the markup:</p>
+        <Code>{`import hardHatUrl from 'dafyn/svg/line/hard-hat.svg';\nimport hardHatSvg from 'dafyn/svg/line/hard-hat.svg?raw';`}</Code>
+      </>
+    ),
+    usageIntro: <p>The simplest way is an image tag:</p>,
+    extra: (
+      <>
+        <H2 id="inline">Inline</H2>
+        <p>An <code>&lt;img&gt;</code> cannot take the text colour. To colour an icon with CSS, paste the SVG into your page instead: copy it from the <Link to="/icons">icon browser</Link> or open the file. It uses <code>currentColor</code>, so it takes the text colour.</p>
+      </>
+    ),
+    trouble: [
+      ['Image is broken', <>Check the path and the style folder: <code>svg/line/</code>, <code>svg/solid/</code> or <code>svg/duo/</code>. Most servers do not serve <code>node_modules</code>, so copy the files to your public folder if needed.</>],
+      ['Colour does not change', <>Icons in <code>&lt;img&gt;</code> are always black. Inline the SVG to colour it.</>],
+    ],
+  },
+};
+
 /** Every docs page. A framework page is rewritten for the framework picked. */
 export const PAGES = [
   {
@@ -171,48 +315,51 @@ export const PAGES = [
     id: 'getting-started',
     framework: true,
     title: (fw) => `Getting started with ${FRAMEWORKS[fw].label}`,
-    body: ({ fw }) => (
-      <>
-        <p className="lead">Install the package, then add an icon.</p>
-        <H2 id="install">Install</H2>
-        <Install />
-        <H2 id="usage">Usage</H2>
-        <Code>{usage(fw)}</Code>
-        {fw !== 'svg' && (
-          <>
-            <H2 id="props">{isElement(fw) ? 'Attributes' : 'Props'}</H2>
-            <Table
-              head={[isElement(fw) ? 'Attribute' : 'Prop', 'Type', 'Default', 'What it does']}
-              rows={[
-                ...(isElement(fw) ? [[<code key="n">name</code>, 'string', '', <>Which icon, like <code>hard-hat</code>.</>]] : []),
-                [<code key="v">variant</code>, <code key="v2">'line' | 'solid' | 'duo'</code>, <code key="v3">line</code>, 'The style.'],
-                [<code key="s">size</code>, 'number or string', <code key="s3">24</code>, 'Width and height.'],
-                [<code key="t">{isElement(fw) ? 'label' : 'title'}</code>, 'string', '', 'Names the icon for screen readers. Without it the icon is hidden from them.'],
-              ]}
-            />
-          </>
-        )}
-        {fw === 'angular' && (
-          <>
-            <H2 id="custom-elements">Allow custom elements</H2>
-            <p>Add <code>CUSTOM_ELEMENTS_SCHEMA</code> to the <code>schemas</code> of each component that uses <code>&lt;dafyn-icon&gt;</code>, or of your module.</p>
-          </>
-        )}
-        {fw === 'web' && (
-          <>
-            <H2 id="as-markup">As markup</H2>
-            <p>Need the SVG markup itself, say on a server? Use <code>toSvg</code>:</p>
-            <Code>{`import { toSvg } from 'dafyn/web';\nimport hardHat from 'dafyn/web/hard-hat';\n\nconst markup = toSvg(hardHat, { variant: 'solid', size: 32 });`}</Code>
-          </>
-        )}
-        {fw === 'svg' && (
-          <>
-            <H2 id="inline">Inline</H2>
-            <p>Open the file, or copy it from the <Link to="/icons">icon browser</Link>, and paste the SVG into your page. It uses <code>currentColor</code>, so it takes the text colour.</p>
-          </>
-        )}
-      </>
-    ),
+    body: ({ fw }) => {
+      const s = SETUP[fw];
+      return (
+        <>
+          <p className="lead">{s.lead}</p>
+          <H2 id="requirements">Requirements</H2>
+          <ul>{s.needs.map((n, i) => <li key={i}>{n}</li>)}</ul>
+          <H2 id="install">1. Install</H2>
+          <p>Run this in your project folder (the one with <code>package.json</code>):</p>
+          <Install />
+          {fw === 'svg' && <p>No npm? Copy the files you need from the <Link to="/icons">icon browser</Link> instead and skip to step 3.</p>}
+          <H2 id="set-up">2. {s.setupTitle}</H2>
+          {s.setup}
+          <H2 id="usage">3. Add your first icon</H2>
+          {s.usageIntro}
+          <Code>{usage(fw)}</Code>
+          <p>Start your dev server and you should see a hard hat. Icon names come from the <Link to="/icons">icon browser</Link>{fw === 'react' || fw === 'vue' || fw === 'svelte' ? <>: <code>hard-hat</code> becomes <code>HardHatIcon</code></> : null}.</p>
+          {fw !== 'svg' && (
+            <>
+              <H2 id="props">4. {isElement(fw) ? 'Attributes' : 'Props'}</H2>
+              <Table
+                head={[isElement(fw) ? 'Attribute' : 'Prop', 'Type', 'Default', 'What it does']}
+                rows={[
+                  ...(isElement(fw) ? [[<code key="n">name</code>, 'string', '', <>Which icon, like <code>hard-hat</code>.</>]] : []),
+                  [<code key="v">variant</code>, <code key="v2">'line' | 'solid' | 'duo'</code>, <code key="v3">line</code>, 'The style.'],
+                  [<code key="s">size</code>, 'number or string', <code key="s3">24</code>, 'Width and height.'],
+                  [<code key="t">{isElement(fw) ? 'label' : 'title'}</code>, 'string', '', 'Names the icon for screen readers. Without it the icon is hidden from them.'],
+                ]}
+              />
+              <p>Anything else{isElement(fw) ? ', like a class or style,' : <>, like <code>{fw === 'react' ? 'className' : 'class'}</code>, <code>style</code> or an event handler,</>} goes straight onto the {isElement(fw) ? 'element' : <code>&lt;svg&gt;</code>}.</p>
+              <Code>{usage(fw, { variant: 'solid', size: 32, class: 'text-orange-600' })}</Code>
+            </>
+          )}
+          {s.extra}
+          <H2 id="troubleshooting">Troubleshooting</H2>
+          <Table head={['Problem', 'Fix']} rows={s.trouble} />
+          <H2 id="next-steps">Next steps</H2>
+          <ul>
+            <li><Link to="/docs/color">Color</Link>: make icons match your brand.</li>
+            <li><Link to="/docs/sizing">Sizing</Link>: line icons up with your text.</li>
+            <li><Link to="/docs/accessibility">Accessibility</Link>: name icon-only buttons.</li>
+          </ul>
+        </>
+      );
+    },
   },
   {
     group: 'Basics',

@@ -34,7 +34,8 @@ export default function Docs({ path }) {
   const pickFramework = (next) => {
     setFw(next);
     setMenuOpen(false); // on phones the drawer would hide the change
-    if (page.framework) navigate(`/docs/${next}/${page.id}`);
+    // On a framework page, stay on it; anywhere else, go to that framework's setup guide.
+    navigate(`/docs/${next}/${page.framework ? page.id : 'getting-started'}`);
   };
 
   const index = PAGES.indexOf(page);
