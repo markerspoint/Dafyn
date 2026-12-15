@@ -6,5 +6,5 @@
     android:tint="?android:attr/colorControlNormal">
     <path
         android:fillColor="@android:color/white"
-        android:pathData="M6 15.75V6C6 4.9 6.9 4 8 4H11.75C12.58 4 13.25 4.67 13.25 5.5V10.25L17.1 11.6C18.09 11.96 18.75 12.9 18.75 13.95V15.75Z" />
+        android:pathData="M6.26 15.79V6.83C6.26 5.81 7.08 4.99 8.1 4.99H11.55C12.31 4.99 12.93 5.61 12.93 6.37V10.73L16.47 11.97C17.38 12.3 17.99 13.16 17.99 14.13V15.78Z" />
 </vector>

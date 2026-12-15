@@ -29,14 +29,14 @@
         "layout"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M9.25 3.5v17M14.75 3.5v17'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M9.49 4.25v15.5M14.51 4.25v15.5'/>"
       ],
       "cuts": [
-        "<path d='M9.25 3.5v17M14.75 3.5v17'/>"
+        "<path d='M9.49 4.25v15.5M14.51 4.25v15.5'/>"
       ]
     },
     {
@@ -47,14 +47,14 @@
         "layout"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 9.25h17M3.5 14.75h17'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.49h15.5M4.25 14.51h15.5'/>"
       ],
       "cuts": [
-        "<path d='M3.5 9.25h17M3.5 14.75h17'/>"
+        "<path d='M4.25 9.49h15.5M4.25 14.51h15.5'/>"
       ]
     },
     {
@@ -65,14 +65,14 @@
         "navigation"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M9.5 3.5v17'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M9.72 4.25v15.5'/>"
       ],
       "cuts": [
-        "<path d='M9.5 3.5v17'/>"
+        "<path d='M9.72 4.25v15.5'/>"
       ]
     },
     {
@@ -83,14 +83,14 @@
         "aside"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M14.5 3.5v17'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M14.28 4.25v15.5'/>"
       ],
       "cuts": [
-        "<path d='M14.5 3.5v17'/>"
+        "<path d='M14.28 4.25v15.5'/>"
       ]
     },
     {
@@ -101,14 +101,14 @@
         "layout"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 9.25h17'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.49h15.5'/>"
       ],
       "cuts": [
-        "<path d='M3.5 9.25h17'/>"
+        "<path d='M4.25 9.49h15.5'/>"
       ]
     },
     {
@@ -119,14 +119,14 @@
         "layout"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 14.75h17'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 14.51h15.5'/>"
       ],
       "cuts": [
-        "<path d='M3.5 14.75h17'/>"
+        "<path d='M4.25 14.51h15.5'/>"
       ]
     },
     {
@@ -137,12 +137,12 @@
         "compare"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3.5'/>",
-        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3.5'/>"
+        "<rect x='4.25' y='4.25' width='6.61' height='15.5' rx='3.19'/>",
+        "<rect x='13.14' y='4.25' width='6.61' height='15.5' rx='3.19'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3.5'/>",
-        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3.5'/>"
+        "<rect x='4.25' y='4.25' width='6.61' height='15.5' rx='3.19'/>",
+        "<rect x='13.14' y='4.25' width='6.61' height='15.5' rx='3.19'/>"
       ]
     },
     {
@@ -153,16 +153,16 @@
         "gallery"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='7.25' height='10' rx='2.75'/>",
-        "<rect x='3.5' y='15.5' width='7.25' height='5' rx='2'/>",
-        "<rect x='13.25' y='3.5' width='7.25' height='5' rx='2'/>",
-        "<rect x='13.25' y='10.5' width='7.25' height='10' rx='2.75'/>"
+        "<rect x='4.25' y='4.25' width='6.61' height='9.12' rx='2.51'/>",
+        "<rect x='4.25' y='15.19' width='6.61' height='4.56' rx='1.82'/>",
+        "<rect x='13.14' y='4.25' width='6.61' height='4.56' rx='1.82'/>",
+        "<rect x='13.14' y='10.63' width='6.61' height='9.12' rx='2.51'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='7.25' height='10' rx='2.75'/>",
-        "<rect x='3.5' y='15.5' width='7.25' height='5' rx='2'/>",
-        "<rect x='13.25' y='3.5' width='7.25' height='5' rx='2'/>",
-        "<rect x='13.25' y='10.5' width='7.25' height='10' rx='2.75'/>"
+        "<rect x='4.25' y='4.25' width='6.61' height='9.12' rx='2.51'/>",
+        "<rect x='4.25' y='15.19' width='6.61' height='4.56' rx='1.82'/>",
+        "<rect x='13.14' y='4.25' width='6.61' height='4.56' rx='1.82'/>",
+        "<rect x='13.14' y='10.63' width='6.61' height='9.12' rx='2.51'/>"
       ]
     },
     {
@@ -173,18 +173,18 @@
         "grid"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3'/>",
-        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3'/>"
+        "<rect x='4.25' y='4.25' width='6.61' height='15.5' rx='2.74'/>",
+        "<rect x='13.14' y='4.25' width='6.61' height='15.5' rx='2.74'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='7.25' height='17' rx='3'/>",
-        "<rect x='13.25' y='3.5' width='7.25' height='17' rx='3'/>",
-        "<path d='M3.5 12h7.25M13.25 12h7.25'/>",
-        "<path d='M6.25 16.25h1.75M16 16.25h1.75'/>"
+        "<rect x='4.25' y='4.25' width='6.61' height='15.5' rx='2.74'/>",
+        "<rect x='13.14' y='4.25' width='6.61' height='15.5' rx='2.74'/>",
+        "<path d='M4.25 12h6.61M13.14 12h6.61'/>",
+        "<path d='M6.76 15.88h1.6M15.65 15.88h1.6'/>"
       ],
       "cuts": [
-        "<path d='M3.5 12h7.25M13.25 12h7.25'/>",
-        "<path d='M6.25 16.25h1.75M16 16.25h1.75'/>"
+        "<path d='M4.25 12h6.61M13.14 12h6.61'/>",
+        "<path d='M6.76 15.88h1.6M15.65 15.88h1.6'/>"
       ]
     },
     {
@@ -195,20 +195,20 @@
         "desktop"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 8.75h17'/>",
-        "<circle cx='6.75' cy='6.1' r='0.55' fill='currentColor'/>",
-        "<circle cx='9.25' cy='6.1' r='0.55' fill='currentColor'/>",
-        "<circle cx='11.75' cy='6.1' r='0.55' fill='currentColor'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.04h15.5'/>",
+        "<circle cx='7.21' cy='6.62' r='0.5' fill='currentColor'/>",
+        "<circle cx='9.49' cy='6.62' r='0.5' fill='currentColor'/>",
+        "<circle cx='11.77' cy='6.62' r='0.5' fill='currentColor'/>"
       ],
       "cuts": [
-        "<path d='M3.5 8.75h17'/>",
-        "<circle cx='6.75' cy='6.1' r='1' fill='black' stroke='none'/>",
-        "<circle cx='9.25' cy='6.1' r='1' fill='black' stroke='none'/>",
-        "<circle cx='11.75' cy='6.1' r='1' fill='black' stroke='none'/>"
+        "<path d='M4.25 9.04h15.5'/>",
+        "<circle cx='7.21' cy='6.62' r='0.91' fill='black' stroke='none'/>",
+        "<circle cx='9.49' cy='6.62' r='0.91' fill='black' stroke='none'/>",
+        "<circle cx='11.77' cy='6.62' r='0.91' fill='black' stroke='none'/>"
       ]
     },
     {
@@ -219,16 +219,16 @@
         "open"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M12 11.75v5.5M9.25 14.5h5.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M12 11.77v5.01M9.49 14.28h5.01'/>"
       ],
       "cuts": [
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M12 11.75v5.5M9.25 14.5h5.5'/>"
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M12 11.77v5.01M9.49 14.28h5.01'/>"
       ]
     },
     {
@@ -239,16 +239,16 @@
         "dismiss"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M10 12.5l4 4M14 12.5l-4 4'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M10.18 12.46l3.65 3.65M13.82 12.46l-3.65 3.65'/>"
       ],
       "cuts": [
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M10 12.5l4 4M14 12.5l-4 4'/>"
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M10.18 12.46l3.65 3.65M13.82 12.46l-3.65 3.65'/>"
       ]
     },
     {
@@ -259,16 +259,16 @@
         "expand"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 8.75h17'/>",
-        "<rect x='8.25' y='11.75' width='7.5' height='5.25' rx='1.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.04h15.5'/>",
+        "<rect x='8.58' y='11.77' width='6.84' height='4.79' rx='1.37'/>"
       ],
       "cuts": [
-        "<path d='M3.5 8.75h17'/>",
-        "<rect x='8.25' y='11.75' width='7.5' height='5.25' rx='1.5'/>"
+        "<path d='M4.25 9.04h15.5'/>",
+        "<rect x='8.58' y='11.77' width='6.84' height='4.79' rx='1.37'/>"
       ]
     },
     {
@@ -279,16 +279,16 @@
         "collapse"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M9 16.25h6'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M9.26 15.88h5.47'/>"
       ],
       "cuts": [
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M9 16.25h6'/>"
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M9.26 15.88h5.47'/>"
       ]
     },
     {
@@ -299,18 +299,18 @@
         "site"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M9.5 6.1h7.5'/>",
-        "<circle cx='6.5' cy='6.1' r='0.55' fill='currentColor'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M9.72 6.62h6.84'/>",
+        "<circle cx='6.99' cy='6.62' r='0.5' fill='currentColor'/>"
       ],
       "cuts": [
-        "<path d='M3.5 8.75h17'/>",
-        "<path d='M9.5 6.1h7.5'/>",
-        "<circle cx='6.5' cy='6.1' r='1' fill='black' stroke='none'/>"
+        "<path d='M4.25 9.04h15.5'/>",
+        "<path d='M9.72 6.62h6.84'/>",
+        "<circle cx='6.99' cy='6.62' r='0.91' fill='black' stroke='none'/>"
       ]
     },
     {
@@ -321,14 +321,14 @@
         "section"
       ],
       "body": [
-        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>"
+        "<path d='M3.5 8.5V7.25a3.25 3.25 0 0 1 3.25 -3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V8.5h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1 -3.75 3.75H7.25a3.75 3.75 0 0 1 -3.75 -3.75z'/>"
       ],
       "lines": [
-        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>",
-        "<path d='M7.5 15h9'/>"
+        "<path d='M3.5 8.5V7.25a3.25 3.25 0 0 1 3.25 -3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V8.5h4.25a3.75 3.75 0 0 1 3.75 3.75v4a3.75 3.75 0 0 1 -3.75 3.75H7.25a3.75 3.75 0 0 1 -3.75 -3.75z'/>",
+        "<path d='M7.5 14.5h9'/>"
       ],
       "cuts": [
-        "<path d='M7.5 15h9'/>"
+        "<path d='M7.5 14.5h9'/>"
       ]
     },
     {
@@ -339,16 +339,16 @@
         "switch view"
       ],
       "body": [
-        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h1.25V8.5a2.25 2.25 0 0 1 2.25-2.25h2.25a2.25 2.25 0 0 1 2.25 2.25v8.25a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>"
+        "<path d='M4.25 8.8V7.67a2.96 2.96 0 0 1 2.96 -2.96h2.28a2.96 2.96 0 0 1 2.96 2.96V8.8h1.14V8.35a2.05 2.05 0 0 1 2.05 -2.05h2.05a2.05 2.05 0 0 1 2.05 2.05v7.52a3.42 3.42 0 0 1 -3.42 3.42H7.67a3.42 3.42 0 0 1 -3.42 -3.42z'/>"
       ],
       "lines": [
-        "<path d='M3.5 9V7.75a3.25 3.25 0 0 1 3.25-3.25h2.5a3.25 3.25 0 0 1 3.25 3.25V9h1.25V8.5a2.25 2.25 0 0 1 2.25-2.25h2.25a2.25 2.25 0 0 1 2.25 2.25v8.25a3.75 3.75 0 0 1-3.75 3.75H7.25a3.75 3.75 0 0 1-3.75-3.75z'/>",
-        "<path d='M13.75 9.25h6.75'/>",
-        "<path d='M7.5 15h9'/>"
+        "<path d='M4.25 8.8V7.67a2.96 2.96 0 0 1 2.96 -2.96h2.28a2.96 2.96 0 0 1 2.96 2.96V8.8h1.14V8.35a2.05 2.05 0 0 1 2.05 -2.05h2.05a2.05 2.05 0 0 1 2.05 2.05v7.52a3.42 3.42 0 0 1 -3.42 3.42H7.67a3.42 3.42 0 0 1 -3.42 -3.42z'/>",
+        "<path d='M13.6 9.03h6.15'/>",
+        "<path d='M7.9 14.28h8.21'/>"
       ],
       "cuts": [
-        "<path d='M13.75 9.25h6.75' stroke-width='1.6'/>",
-        "<path d='M7.5 15h9'/>"
+        "<path d='M13.6 9.03h6.15' stroke-width='1.6'/>",
+        "<path d='M7.9 14.28h8.21'/>"
       ]
     },
     {
@@ -359,18 +359,18 @@
         "window"
       ],
       "body": [
-        "<rect x='3.5' y='4.5' width='17' height='15' rx='4.5'/>"
+        "<rect x='4.25' y='5.16' width='15.5' height='13.68' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='4.5' width='17' height='15' rx='4.5'/>",
-        "<path d='M7.5 9h4.5'/>",
-        "<path d='M15 7.75l2.25 2.25M17.25 7.75L15 10'/>",
-        "<path d='M12.5 15.5h4.5'/>"
+        "<rect x='4.25' y='5.16' width='15.5' height='13.68' rx='4.1'/>",
+        "<path d='M7.9 9.26h4.1'/>",
+        "<path d='M14.74 8.12l2.05 2.05M16.79 8.12L14.74 10.18'/>",
+        "<path d='M12.46 15.19h4.1'/>"
       ],
       "cuts": [
-        "<path d='M7.5 9h4.5'/>",
-        "<path d='M15 7.75l2.25 2.25M17.25 7.75L15 10'/>",
-        "<path d='M12.5 15.5h4.5'/>"
+        "<path d='M7.9 9.26h4.1'/>",
+        "<path d='M14.74 8.12l2.05 2.05M16.79 8.12L14.74 10.18'/>",
+        "<path d='M12.46 15.19h4.1'/>"
       ]
     },
     {
@@ -381,16 +381,16 @@
         "slide up"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M3.5 10.5h17'/>",
-        "<path d='M10.25 13.5h3.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M4.25 10.63h15.5'/>",
+        "<path d='M10.4 13.37h3.19'/>"
       ],
       "cuts": [
-        "<path d='M3.5 10.5h17'/>",
-        "<path d='M10.25 13.5h3.5'/>"
+        "<path d='M4.25 10.63h15.5'/>",
+        "<path d='M10.4 13.37h3.19'/>"
       ]
     },
     {
@@ -401,16 +401,16 @@
         "message"
       ],
       "body": [
-        "<rect x='2.75' y='7' width='18.5' height='10' rx='5'/>"
+        "<rect x='3.5' y='7.41' width='17' height='9.19' rx='4.59'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='7' width='18.5' height='10' rx='5'/>",
-        "<circle cx='8' cy='12' r='1.75'/>",
-        "<path d='M12 12h5.25'/>"
+        "<rect x='3.5' y='7.41' width='17' height='9.19' rx='4.59'/>",
+        "<circle cx='8.32' cy='12' r='1.61'/>",
+        "<path d='M12 12h4.82'/>"
       ],
       "cuts": [
-        "<circle cx='8' cy='12' r='1.75' fill='black'/>",
-        "<path d='M12 12h5.25'/>"
+        "<circle cx='8.32' cy='12' r='1.61' fill='black'/>",
+        "<path d='M12 12h4.82'/>"
       ]
     },
     {
@@ -421,14 +421,14 @@
         "popover"
       ],
       "body": [
-        "<path d='M7.5 4h9a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-2L12 19.25 9.5 16h-2a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z'/>"
+        "<path d='M7.5 4.37h9a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-2L12 19.62 9.5 16.37h-2a4 4 0 0 1 -4 -4V8.37a4 4 0 0 1 4 -4z'/>"
       ],
       "lines": [
-        "<path d='M7.5 4h9a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-2L12 19.25 9.5 16h-2a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z'/>",
-        "<path d='M8.5 10h7'/>"
+        "<path d='M7.5 4.37h9a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-2L12 19.62 9.5 16.37h-2a4 4 0 0 1 -4 -4V8.37a4 4 0 0 1 4 -4z'/>",
+        "<path d='M8.5 10.37h7'/>"
       ],
       "cuts": [
-        "<path d='M8.5 10h7'/>"
+        "<path d='M8.5 10.37h7'/>"
       ]
     },
     {
@@ -439,18 +439,18 @@
         "list"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='7' rx='3.5'/>",
-        "<rect x='3.5' y='12.75' width='17' height='7.75' rx='3'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='6.38' rx='3.19'/>",
+        "<rect x='4.25' y='12.68' width='15.5' height='7.07' rx='2.74'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='7' rx='3.5'/>",
-        "<rect x='3.5' y='12.75' width='17' height='7.75' rx='3'/>",
-        "<path d='M13.75 6.1l2.25 1.75 2.25-1.75'/>",
-        "<path d='M7 16.6h7'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='6.38' rx='3.19'/>",
+        "<rect x='4.25' y='12.68' width='15.5' height='7.07' rx='2.74'/>",
+        "<path d='M13.6 6.62l2.05 1.6 2.05 -1.6'/>",
+        "<path d='M7.44 16.19h6.38'/>"
       ],
       "cuts": [
-        "<path d='M13.75 6.1l2.25 1.75 2.25-1.75'/>",
-        "<path d='M7 16.6h7'/>"
+        "<path d='M13.6 6.62l2.05 1.6 2.05 -1.6'/>",
+        "<path d='M7.44 16.19h6.38'/>"
       ]
     },
     {
@@ -461,20 +461,20 @@
         "sections"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='6.5' rx='3.25'/>",
-        "<rect x='3.5' y='12' width='17' height='8.5' rx='3.25'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='5.93' rx='2.96'/>",
+        "<rect x='4.25' y='12' width='15.5' height='7.75' rx='2.96'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='6.5' rx='3.25'/>",
-        "<rect x='3.5' y='12' width='17' height='8.5' rx='3.25'/>",
-        "<path d='M13.75 5.9l2.25 1.75 2.25-1.75'/>",
-        "<path d='M13.75 16.1l2.25-1.75 2.25 1.75'/>",
-        "<path d='M7 16.25h4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='5.93' rx='2.96'/>",
+        "<rect x='4.25' y='12' width='15.5' height='7.75' rx='2.96'/>",
+        "<path d='M13.6 6.44l2.05 1.6 2.05 -1.6'/>",
+        "<path d='M13.6 15.74l2.05 -1.6 2.05 1.6'/>",
+        "<path d='M7.44 15.88h4.1'/>"
       ],
       "cuts": [
-        "<path d='M13.75 5.9l2.25 1.75 2.25-1.75'/>",
-        "<path d='M13.75 16.1l2.25-1.75 2.25 1.75'/>",
-        "<path d='M7 16.25h4.5'/>"
+        "<path d='M13.6 6.44l2.05 1.6 2.05 -1.6'/>",
+        "<path d='M13.6 15.74l2.05 -1.6 2.05 1.6'/>",
+        "<path d='M7.44 15.88h4.1'/>"
       ]
     },
     {
@@ -485,14 +485,14 @@
         "slides"
       ],
       "body": [
-        "<rect x='7.25' y='4' width='9.5' height='16' rx='3'/>"
+        "<rect x='7.67' y='4.71' width='8.66' height='14.59' rx='2.74'/>"
       ],
       "lines": [
-        "<rect x='7.25' y='4' width='9.5' height='16' rx='3'/>",
-        "<path d='M3.5 7v10M20.5 7v10'/>"
+        "<rect x='7.67' y='4.71' width='8.66' height='14.59' rx='2.74'/>",
+        "<path d='M4.25 7.44v9.12M19.75 7.44v9.12'/>"
       ],
       "over": [
-        "<path d='M3.5 7v10M20.5 7v10'/>"
+        "<path d='M4.25 7.44v9.12M19.75 7.44v9.12'/>"
       ]
     },
     {
@@ -521,12 +521,12 @@
         "navigation"
       ],
       "body": [
-        "<path d='M4 8.5h6.25l3.25 3.5-3.25 3.5H4z'/>",
-        "<path d='M13 8.5h4.5l3 3.5-3 3.5H13l3-3.5z'/>"
+        "<path d='M3.75 8.5h6.25l3.25 3.5-3.25 3.5H3.75z'/>",
+        "<path d='M12.75 8.5h4.5l3 3.5-3 3.5H12.75l3 -3.5z'/>"
       ],
       "lines": [
-        "<path d='M4 8.5h6.25l3.25 3.5-3.25 3.5H4z'/>",
-        "<path d='M13 8.5h4.5l3 3.5-3 3.5H13l3-3.5z'/>"
+        "<path d='M3.75 8.5h6.25l3.25 3.5-3.25 3.5H3.75z'/>",
+        "<path d='M12.75 8.5h4.5l3 3.5-3 3.5H12.75l3 -3.5z'/>"
       ]
     },
     {
@@ -537,22 +537,22 @@
         "progress"
       ],
       "body": [
-        "<circle cx='6.25' cy='6.25' r='3'/>",
-        "<circle cx='6.25' cy='17.75' r='3'/>"
+        "<circle cx='6.53' cy='6.41' r='2.91'/>",
+        "<circle cx='6.53' cy='17.59' r='2.91'/>"
       ],
       "lines": [
-        "<circle cx='6.25' cy='6.25' r='3'/>",
-        "<circle cx='6.25' cy='17.75' r='3'/>",
-        "<circle cx='6.25' cy='6.25' r='0.5' fill='currentColor'/>",
-        "<path d='M6.25 11v1.5'/>",
-        "<path d='M12.25 6.25h8.25M12.25 17.75h5.5'/>"
+        "<circle cx='6.53' cy='6.41' r='2.91'/>",
+        "<circle cx='6.53' cy='17.59' r='2.91'/>",
+        "<circle cx='6.53' cy='6.41' r='0.49' fill='currentColor'/>",
+        "<path d='M6.53 11.03v1.46'/>",
+        "<path d='M12.36 6.41h8.01M12.36 17.59h5.34'/>"
       ],
       "cuts": [
-        "<circle cx='6.25' cy='17.75' r='1.5' fill='black'/>"
+        "<circle cx='6.53' cy='17.59' r='1.46' fill='black'/>"
       ],
       "over": [
-        "<path d='M6.25 11v1.5'/>",
-        "<path d='M12.25 6.25h8.25M12.25 17.75h5.5'/>"
+        "<path d='M6.53 11.03v1.46'/>",
+        "<path d='M12.36 6.41h8.01M12.36 17.59h5.34'/>"
       ]
     },
     {
@@ -563,18 +563,18 @@
         "percent"
       ],
       "body": [
-        "<rect x='2.75' y='11.5' width='18.5' height='8' rx='4'/>"
+        "<rect x='3.5' y='10.85' width='17' height='7.35' rx='3.68'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='11.5' width='18.5' height='8' rx='4'/>",
-        "<rect x='6' y='14' width='6.5' height='3' rx='1.5' fill='currentColor'/>",
-        "<path d='M4 6h7M17 6h3'/>"
+        "<rect x='3.5' y='10.85' width='17' height='7.35' rx='3.68'/>",
+        "<rect x='6.49' y='13.15' width='5.97' height='2.76' rx='1.38' fill='currentColor'/>",
+        "<path d='M4.65 5.8h6.43M16.59 5.8h2.76'/>"
       ],
       "cuts": [
-        "<rect x='13.5' y='14' width='5' height='3' rx='1.5' fill='black' stroke-width='1'/>"
+        "<rect x='13.38' y='13.15' width='4.59' height='2.76' rx='1.38' fill='black' stroke-width='1'/>"
       ],
       "over": [
-        "<path d='M4 6h7M17 6h3'/>"
+        "<path d='M4.65 5.8h6.43M16.59 5.8h2.76'/>"
       ]
     },
     {
@@ -585,24 +585,24 @@
         "wait"
       ],
       "body": [
-        "<circle cx='12.0' cy='4.5' r='1.5'/>",
-        "<circle cx='17.3' cy='6.7' r='1.37'/>",
-        "<circle cx='19.5' cy='12.0' r='1.24'/>",
-        "<circle cx='17.3' cy='17.3' r='1.11'/>",
-        "<circle cx='12.0' cy='19.5' r='0.98'/>",
-        "<circle cx='6.7' cy='17.3' r='0.85'/>",
-        "<circle cx='4.5' cy='12.0' r='0.72'/>",
-        "<circle cx='6.7' cy='6.7' r='0.59'/>"
+        "<circle cx='11.75' cy='4.96' r='1.46'/>",
+        "<circle cx='16.9' cy='7.1' r='1.33'/>",
+        "<circle cx='19.04' cy='12.25' r='1.21'/>",
+        "<circle cx='16.9' cy='17.4' r='1.08'/>",
+        "<circle cx='11.75' cy='19.54' r='0.95'/>",
+        "<circle cx='6.6' cy='17.4' r='0.83'/>",
+        "<circle cx='4.46' cy='12.25' r='0.7'/>",
+        "<circle cx='6.6' cy='7.1' r='0.57'/>"
       ],
       "lines": [
-        "<circle cx='12.0' cy='4.5' r='1.5' fill='currentColor'/>",
-        "<circle cx='17.3' cy='6.7' r='1.37' fill='currentColor'/>",
-        "<circle cx='19.5' cy='12.0' r='1.24' fill='currentColor'/>",
-        "<circle cx='17.3' cy='17.3' r='1.11' fill='currentColor'/>",
-        "<circle cx='12.0' cy='19.5' r='0.98' fill='currentColor'/>",
-        "<circle cx='6.7' cy='17.3' r='0.85' fill='currentColor'/>",
-        "<circle cx='4.5' cy='12.0' r='0.72' fill='currentColor'/>",
-        "<circle cx='6.7' cy='6.7' r='0.59' fill='currentColor'/>"
+        "<circle cx='11.75' cy='4.96' r='1.46' fill='currentColor'/>",
+        "<circle cx='16.9' cy='7.1' r='1.33' fill='currentColor'/>",
+        "<circle cx='19.04' cy='12.25' r='1.21' fill='currentColor'/>",
+        "<circle cx='16.9' cy='17.4' r='1.08' fill='currentColor'/>",
+        "<circle cx='11.75' cy='19.54' r='0.95' fill='currentColor'/>",
+        "<circle cx='6.6' cy='17.4' r='0.83' fill='currentColor'/>",
+        "<circle cx='4.46' cy='12.25' r='0.7' fill='currentColor'/>",
+        "<circle cx='6.6' cy='7.1' r='0.57' fill='currentColor'/>"
       ]
     },
     {
@@ -613,16 +613,16 @@
         "shimmer"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='8' rx='3'/>",
-        "<circle cx='6.75' cy='17' r='2.75'/>"
+        "<rect x='3.5' y='3.88' width='17' height='8' rx='3'/>",
+        "<circle cx='6.75' cy='17.38' r='2.75'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='8' rx='3'/>",
-        "<circle cx='6.75' cy='17' r='2.75'/>",
-        "<path d='M12.25 15.25h7.25M12.25 18.75h4.5'/>"
+        "<rect x='3.5' y='3.88' width='17' height='8' rx='3'/>",
+        "<circle cx='6.75' cy='17.38' r='2.75'/>",
+        "<path d='M12.25 15.63h7.25M12.25 19.13h4.5'/>"
       ],
       "over": [
-        "<path d='M12.25 15.25h7.25M12.25 18.75h4.5'/>"
+        "<path d='M12.25 15.63h7.25M12.25 19.13h4.5'/>"
       ]
     },
     {
@@ -655,16 +655,16 @@
         "tag"
       ],
       "body": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='5.05'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>",
-        "<path d='M6.75 12h4.5'/>",
-        "<path d='M14.5 10.25l3.5 3.5M18 10.25l-3.5 3.5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='5.05'/>",
+        "<path d='M7.18 12h4.14'/>",
+        "<path d='M14.3 10.39l3.22 3.22M17.51 10.39l-3.22 3.22'/>"
       ],
       "cuts": [
-        "<path d='M6.75 12h4.5'/>",
-        "<path d='M14.5 10.25l3.5 3.5M18 10.25l-3.5 3.5'/>"
+        "<path d='M7.18 12h4.14'/>",
+        "<path d='M14.3 10.39l3.22 3.22M17.51 10.39l-3.22 3.22'/>"
       ]
     },
     {
@@ -695,14 +695,14 @@
         "adjust"
       ],
       "body": [
-        "<circle cx='9.5' cy='12' r='3.75'/>"
+        "<circle cx='9.64' cy='12' r='3.54'/>"
       ],
       "lines": [
-        "<circle cx='9.5' cy='12' r='3.75'/>",
-        "<path d='M3 12h1.75M14.25 12h6.75'/>"
+        "<circle cx='9.64' cy='12' r='3.54'/>",
+        "<path d='M3.5 12h1.65M14.12 12h6.38'/>"
       ],
       "over": [
-        "<path d='M3 12h1.75M14.25 12h6.75'/>"
+        "<path d='M3.5 12h1.65M14.12 12h6.38'/>"
       ]
     },
     {
@@ -713,14 +713,14 @@
         "option"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M8 12.25l2.75 2.75 5.25-5.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M8.35 12.23l2.51 2.51 4.79 -5.01'/>"
       ],
       "cuts": [
-        "<path d='M8 12.25l2.75 2.75 5.25-5.5' stroke-width='2.2'/>"
+        "<path d='M8.35 12.23l2.51 2.51 4.79 -5.01' stroke-width='2.2'/>"
       ]
     },
     {
@@ -749,14 +749,14 @@
         "setting"
       ],
       "body": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='5.05'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>",
-        "<circle cx='15.75' cy='12' r='2.75'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='5.05'/>",
+        "<circle cx='15.45' cy='12' r='2.53'/>"
       ],
       "cuts": [
-        "<circle cx='15.75' cy='12' r='2.75' fill='black'/>"
+        "<circle cx='15.45' cy='12' r='2.53' fill='black'/>"
       ]
     },
     {
@@ -767,14 +767,14 @@
         "type"
       ],
       "body": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='3.22'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>",
-        "<path d='M7.25 9.5v5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='3.22'/>",
+        "<path d='M7.64 9.7v4.59'/>"
       ],
       "cuts": [
-        "<path d='M7.25 9.5v5'/>"
+        "<path d='M7.64 9.7v4.59'/>"
       ]
     },
     {
@@ -785,16 +785,16 @@
         "multiline"
       ],
       "body": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
       ],
       "lines": [
-        "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-        "<path d='M7.5 8.5h9M7.5 12h5.5'/>",
-        "<path d='M17 15l-2 2'/>"
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M7.9 8.81h8.21M7.9 12h5.01'/>",
+        "<path d='M16.56 14.74l-1.82 1.82'/>"
       ],
       "cuts": [
-        "<path d='M7.5 8.5h9M7.5 12h5.5'/>",
-        "<path d='M17 15l-2 2'/>"
+        "<path d='M7.9 8.81h8.21M7.9 12h5.01'/>",
+        "<path d='M16.56 14.74l-1.82 1.82'/>"
       ]
     },
     {
@@ -805,16 +805,16 @@
         "combo box"
       ],
       "body": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='3.22'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='3.5'/>",
-        "<path d='M6.5 12h5'/>",
-        "<path d='M13.5 11.1l2.25 1.75 2.25-1.75'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='3.22'/>",
+        "<path d='M6.95 12h4.59'/>",
+        "<path d='M13.38 11.17l2.07 1.61 2.07 -1.61'/>"
       ],
       "cuts": [
-        "<path d='M6.5 12h5'/>",
-        "<path d='M13.5 11.1l2.25 1.75 2.25-1.75'/>"
+        "<path d='M6.95 12h4.59'/>",
+        "<path d='M13.38 11.17l2.07 1.61 2.07 -1.61'/>"
       ]
     },
     {
@@ -825,18 +825,18 @@
         "field"
       ],
       "body": [
-        "<rect x='2.75' y='4.5' width='18.5' height='15' rx='4.5'/>"
+        "<rect x='3.5' y='5.11' width='17' height='13.78' rx='4.14'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='4.5' width='18.5' height='15' rx='4.5'/>",
-        "<path d='M6.25 12h3.5'/>",
-        "<rect x='12.25' y='8.25' width='6' height='7.5' rx='1.75'/>",
-        "<path d='M12.25 11h6'/>"
+        "<rect x='3.5' y='5.11' width='17' height='13.78' rx='4.14'/>",
+        "<path d='M6.72 12h3.22'/>",
+        "<rect x='12.23' y='8.55' width='5.51' height='6.89' rx='1.61'/>",
+        "<path d='M12.23 11.08h5.51'/>"
       ],
       "cuts": [
-        "<path d='M6.25 12h3.5'/>",
-        "<rect x='12.25' y='8.25' width='6' height='7.5' rx='1.75' stroke-width='1.6'/>",
-        "<path d='M12.25 11h6' stroke-width='1.6'/>"
+        "<path d='M6.72 12h3.22'/>",
+        "<rect x='12.23' y='8.55' width='5.51' height='6.89' rx='1.61' stroke-width='1.6'/>",
+        "<path d='M12.23 11.08h5.51' stroke-width='1.6'/>"
       ]
     },
     {
@@ -847,14 +847,14 @@
         "cta"
       ],
       "body": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='5.05'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='6.5' width='18.5' height='11' rx='5.5'/>",
-        "<path d='M8.5 12h7'/>"
+        "<rect x='3.5' y='6.95' width='17' height='10.11' rx='5.05'/>",
+        "<path d='M8.78 12h6.43'/>"
       ],
       "cuts": [
-        "<path d='M8.5 12h7'/>"
+        "<path d='M8.78 12h6.43'/>"
       ]
     },
     {
@@ -865,14 +865,14 @@
         "options"
       ],
       "body": [
-        "<rect x='2.75' y='7' width='18.5' height='10' rx='4'/>"
+        "<rect x='3.5' y='7.41' width='17' height='9.19' rx='3.68'/>"
       ],
       "lines": [
-        "<rect x='2.75' y='7' width='18.5' height='10' rx='4'/>",
-        "<path d='M8.75 7v10M15.25 7v10'/>"
+        "<rect x='3.5' y='7.41' width='17' height='9.19' rx='3.68'/>",
+        "<path d='M9.01 7.41v9.19M14.99 7.41v9.19'/>"
       ],
       "cuts": [
-        "<path d='M8.75 7v10M15.25 7v10' stroke-width='1.8'/>"
+        "<path d='M9.01 7.41v9.19M14.99 7.41v9.19' stroke-width='1.8'/>"
       ]
     },
     {
@@ -903,20 +903,20 @@
         "resize"
       ],
       "body": [
-        "<rect x='3.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
-        "<rect x='17.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
-        "<rect x='3.25' y='17.25' width='3.5' height='3.5' rx='1'/>",
-        "<rect x='17.25' y='17.25' width='3.5' height='3.5' rx='1'/>"
+        "<rect x='3.5' y='3.5' width='3.4' height='3.4' rx='0.97'/>",
+        "<rect x='17.1' y='3.5' width='3.4' height='3.4' rx='0.97'/>",
+        "<rect x='3.5' y='17.1' width='3.4' height='3.4' rx='0.97'/>",
+        "<rect x='17.1' y='17.1' width='3.4' height='3.4' rx='0.97'/>"
       ],
       "lines": [
-        "<rect x='3.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
-        "<rect x='17.25' y='3.25' width='3.5' height='3.5' rx='1'/>",
-        "<rect x='3.25' y='17.25' width='3.5' height='3.5' rx='1'/>",
-        "<rect x='17.25' y='17.25' width='3.5' height='3.5' rx='1'/>",
-        "<path d='M8.75 5h6.5M8.75 19h6.5M5 8.75v6.5M19 8.75v6.5'/>"
+        "<rect x='3.5' y='3.5' width='3.4' height='3.4' rx='0.97'/>",
+        "<rect x='17.1' y='3.5' width='3.4' height='3.4' rx='0.97'/>",
+        "<rect x='3.5' y='17.1' width='3.4' height='3.4' rx='0.97'/>",
+        "<rect x='17.1' y='17.1' width='3.4' height='3.4' rx='0.97'/>",
+        "<path d='M8.84 5.2h6.31M8.84 18.8h6.31M5.2 8.84v6.31M18.8 8.84v6.31'/>"
       ],
       "over": [
-        "<path d='M8.75 5h6.5M8.75 19h6.5M5 8.75v6.5M19 8.75v6.5'/>"
+        "<path d='M8.84 5.2h6.31M8.84 18.8h6.31M5.2 8.84v6.31M18.8 8.84v6.31'/>"
       ]
     },
     {
@@ -967,14 +967,14 @@
         "arrange"
       ],
       "body": [
-        "<rect x='8.75' y='6.5' width='6.5' height='11' rx='2.25'/>"
+        "<rect x='9.04' y='6.99' width='5.93' height='10.03' rx='2.05'/>"
       ],
       "lines": [
-        "<rect x='8.75' y='6.5' width='6.5' height='11' rx='2.25'/>",
-        "<path d='M3.5 3.5v17M20.5 3.5v17'/>"
+        "<rect x='9.04' y='6.99' width='5.93' height='10.03' rx='2.05'/>",
+        "<path d='M4.25 4.25v15.5M19.75 4.25v15.5'/>"
       ],
       "over": [
-        "<path d='M3.5 3.5v17M20.5 3.5v17'/>"
+        "<path d='M4.25 4.25v15.5M19.75 4.25v15.5'/>"
       ]
     },
     {
@@ -985,14 +985,14 @@
         "arrange"
       ],
       "body": [
-        "<rect x='6.5' y='8.75' width='11' height='6.5' rx='2.25'/>"
+        "<rect x='6.99' y='9.04' width='10.03' height='5.93' rx='2.05'/>"
       ],
       "lines": [
-        "<rect x='6.5' y='8.75' width='11' height='6.5' rx='2.25'/>",
-        "<path d='M3.5 3.5h17M3.5 20.5h17'/>"
+        "<rect x='6.99' y='9.04' width='10.03' height='5.93' rx='2.05'/>",
+        "<path d='M4.25 4.25h15.5M4.25 19.75h15.5'/>"
       ],
       "over": [
-        "<path d='M3.5 3.5h17M3.5 20.5h17'/>"
+        "<path d='M4.25 4.25h15.5M4.25 19.75h15.5'/>"
       ]
     }
   ]

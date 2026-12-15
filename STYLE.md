@@ -6,7 +6,7 @@ Every Dafyn icon is drawn by hand to these rules. They are what make 1,000 icons
 
 - Canvas: `viewBox="0 0 24 24"`. Keep all drawing inside **2–22** on both axes (the 2px margin is the padding).
 - Line: **2px**, round ends, round joins (`stroke-linecap="round" stroke-linejoin="round"`). Never thinner, never thicker, except cut-outs in the solid style, which may be 1.4–2.4.
-- Shapes are **chunky and friendly**: they fill the frame. A square-ish subject spans about 16–17 units (e.g. `x 3.5 → 20.5`); a tall one about 18 units high. Do not draw small shapes floating in the middle.
+- Shapes are **soft and friendly, never clunky**, and every icon has the same optical size. Measured on the line style with its 2px line, a squarish solid shape (a box, a phone, a calendar) is at most **17.5** across; anything else is at most **19** on its long side; and the drawing sits in the middle of the frame. Light glyphs like close or an arrow may be smaller. `tools/fit.py` resizes and centres icons to this rule, and CI checks it.
 - Corners are **soft**: rectangles get `rx` 2.5–5.5 (the bigger the shape, the rounder), never sharp corners. Prefer squircles (a rounded square with `rx` ≈ 5) over circles where a container is needed.
 - Coordinates on a 0.25 grid where possible (`3.5`, `12.25`), and at most 2 decimals.
 - Details are few and bold: at most 3–4 inner details per icon. If it needs more to read, simplify the subject.

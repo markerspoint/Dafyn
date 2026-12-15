@@ -1,1115 +1,1115 @@
 {
- "category": "business",
- "icons": [
-  {
-   "name": "briefcase",
-   "tags": [
-    "work",
-    "job",
-    "bag"
-   ],
-   "body": [
-    "<rect x='3' y='7' width='18' height='13.5' rx='4'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='7' width='18' height='13.5' rx='4'/>",
-    "<path d='M9 7V5.5a1.75 1.75 0 0 1 1.75-1.75h2.5A1.75 1.75 0 0 1 15 5.5V7'/>",
-    "<path d='M3 12.75h18M12 11.75v2'/>"
-   ],
-   "cuts": [
-    "<path d='M3 12.75h18' stroke-width='1.5'/>",
-    "<rect x='10.5' y='11' width='3' height='3.5' rx='1' fill='black' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M9 7V5.5a1.75 1.75 0 0 1 1.75-1.75h2.5A1.75 1.75 0 0 1 15 5.5V7'/>"
-   ],
-   "overFill": [
-    "<rect x='11' y='11.5' width='2' height='2.5' rx='.75'/>"
-   ]
-  },
-  {
-   "name": "handshake-deal",
-   "tags": [
-    "deal",
-    "agreement",
-    "partnership",
-    "close"
-   ],
-   "body": [
-    "<rect x='2.5' y='10.75' width='3' height='8' rx='1.5'/>",
-    "<rect x='18.5' y='11' width='3' height='8' rx='1.5'/>",
-    "<path d='M5.5 12.25 9 11.1l2.6-1.3a2.5 2.5 0 0 1 2.15-.05L18.5 12v6.25l-4.6 3a1.75 1.75 0 0 1-2.35-.15L5.5 17z'/>"
-   ],
-   "lines": [
-    "<rect x='2.5' y='10.75' width='3' height='8' rx='1.5'/>",
-    "<rect x='18.5' y='11' width='3' height='8' rx='1.5'/>",
-    "<path d='M5.5 12.25 9 11.1l2.6-1.3a2.5 2.5 0 0 1 2.15-.05L18.5 12v6.25l-4.6 3a1.75 1.75 0 0 1-2.35-.15L5.5 17z'/>",
-    "<path d='M18.5 12.75l-5.25 2.75'/>",
-    "<path d='M9.25 16l1.75 1.75'/>",
-    "<path d='M9.25 4.75l2 2L15 3'/>"
-   ],
-   "cuts": [
-    "<path d='M18.5 12.75l-5.25 2.75' stroke-width='1.6'/>",
-    "<path d='M5.5 10v9.5M18.5 10v9.5' stroke-width='1.6'/>",
-    "<path d='M9.25 16l1.75 1.75' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M9.25 4.75l2 2L15 3'/>"
-   ]
-  },
-  {
-   "name": "meeting",
-   "tags": [
-    "team",
-    "discussion",
-    "table"
-   ],
-   "body": [
-    "<circle cx='12' cy='6' r='2.5'/>",
-    "<circle cx='5.5' cy='8' r='2'/>",
-    "<circle cx='18.5' cy='8' r='2'/>",
-    "<path d='M8 14.5a4 4 0 0 1 8 0z'/>",
-    "<rect x='3' y='14.5' width='18' height='4' rx='2'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='6' r='2.5'/>",
-    "<circle cx='5.5' cy='8' r='2'/>",
-    "<circle cx='18.5' cy='8' r='2'/>",
-    "<path d='M8 14.5a4 4 0 0 1 8 0'/>",
-    "<rect x='3' y='14.5' width='18' height='4' rx='2'/>",
-    "<path d='M6.5 18.5v2M17.5 18.5v2'/>"
-   ],
-   "cuts": [
-    "<path d='M7 14.5h10' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M6.5 18.5v2M17.5 18.5v2'/>"
-   ]
-  },
-  {
-   "name": "presentation",
-   "tags": [
-    "slides",
-    "board",
-    "present"
-   ],
-   "body": [
-    "<rect x='3' y='3.5' width='18' height='12.5' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3.5' width='18' height='12.5' rx='3.5'/>",
-    "<path d='M12 16v4.5M8.5 20.5h7'/>",
-    "<path d='M7.25 12.25l3-3 2.25 2 4.25-4'/>"
-   ],
-   "cuts": [
-    "<path d='M7.25 12.25l3-3 2.25 2 4.25-4'/>"
-   ],
-   "over": [
-    "<path d='M12 16v4.5M8.5 20.5h7'/>"
-   ]
-  },
-  {
-   "name": "pitch",
-   "tags": [
-    "present",
-    "speaker",
-    "idea"
-   ],
-   "body": [
-    "<rect x='10.5' y='3' width='10.5' height='9.5' rx='2.75'/>",
-    "<circle cx='6.25' cy='9' r='2.5'/>",
-    "<path d='M2.75 20.5v-2.25a3.75 3.75 0 0 1 3.75-3.75h0a3.75 3.75 0 0 1 3.75 3.75v2.25z'/>"
-   ],
-   "lines": [
-    "<rect x='10.5' y='3' width='10.5' height='9.5' rx='2.75'/>",
-    "<circle cx='6.25' cy='9' r='2.5'/>",
-    "<path d='M2.75 20.5v-2.25a3.75 3.75 0 0 1 3.75-3.75h0a3.75 3.75 0 0 1 3.75 3.75v2.25z'/>",
-    "<path d='M9.25 15.5l3.5-2.25'/>",
-    "<path d='M13.5 9.75l1.75-1.75 1.5 1.25 1.75-2'/>"
-   ],
-   "cuts": [
-    "<path d='M13.5 9.75l1.75-1.75 1.5 1.25 1.75-2' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M9.25 15.5l3.5-2.25'/>"
-   ]
-  },
-  {
-   "name": "strategy",
-   "tags": [
-    "plan",
-    "tactics",
-    "play"
-   ],
-   "body": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>",
-    "<path d='M6.75 6.5l3 3M9.75 6.5l-3 3'/>",
-    "<path d='M11.25 8h1.5a3.5 3.5 0 0 1 3.5 3.5v4.25M13.75 13.5l2.5 2.5 2.5-2.5'/>"
-   ],
-   "cuts": [
-    "<path d='M6.75 6.5l3 3M9.75 6.5l-3 3' stroke-width='2.2'/>",
-    "<path d='M11.25 8h1.5a3.5 3.5 0 0 1 3.5 3.5v4.25M13.75 13.5l2.5 2.5 2.5-2.5' stroke-width='2.2'/>"
-   ]
-  },
-  {
-   "name": "goal",
-   "tags": [
-    "summit",
-    "objective",
-    "achieve"
-   ],
-   "body": [
-    "<path d='M2.75 20.5 11.1 8.4a1.1 1.1 0 0 1 1.8 0l8.35 12.1z'/>",
-    "<path d='M12 3.25h5.25l-1.5 2 1.5 2H12z'/>"
-   ],
-   "lines": [
-    "<path d='M2.75 20.5 11.1 8.4a1.1 1.1 0 0 1 1.8 0l8.35 12.1z'/>",
-    "<path d='M12 8.25v-5h5.25l-1.5 2 1.5 2H12'/>",
-    "<path d='M8.75 14l1.6 1.25L12 14l1.65 1.25L15.25 14'/>"
-   ],
-   "cuts": [
-    "<path d='M8.75 14l1.6 1.25L12 14l1.65 1.25L15.25 14' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M12 8.25v-5'/>"
-   ]
-  },
-  {
-   "name": "milestone",
-   "tags": [
-    "timeline",
-    "checkpoint",
-    "reached"
-   ],
-   "body": [
-    "<path d='M9 4h8.6a.9.9 0 0 1 .72 1.44L16.5 7.75l1.82 2.31a.9.9 0 0 1-.72 1.44H9z'/>"
-   ],
-   "lines": [
-    "<path d='M9 4h8.6a.9.9 0 0 1 .72 1.44L16.5 7.75l1.82 2.31a.9.9 0 0 1-.72 1.44H9z'/>",
-    "<path d='M9 4v15.5M3 19.5h18'/>",
-    "<path d='M11.5 7.75l1.25 1.25 2.25-2.5'/>"
-   ],
-   "cuts": [
-    "<path d='M11.75 7.75l1 1 2-2.25' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M9 4v15.5M3 19.5h18'/>"
-   ]
-  },
-  {
-   "name": "roadmap",
-   "tags": [
-    "route",
-    "plan",
-    "journey"
-   ],
-   "body": [
-    "<path d='M17.75 12.75s-3.75-3.4-3.75-6.25a3.75 3.75 0 0 1 7.5 0c0 2.85-3.75 6.25-3.75 6.25z'/>",
-    "<circle cx='4.75' cy='19.5' r='2'/>"
-   ],
-   "lines": [
-    "<path d='M17.75 12.75s-3.75-3.4-3.75-6.25a3.75 3.75 0 0 1 7.5 0c0 2.85-3.75 6.25-3.75 6.25z'/>",
-    "<circle cx='4.75' cy='19.5' r='2'/>",
-    "<path d='M7 19.5h6.25a3 3 0 0 0 0-6H8.5a3 3 0 0 1 0-6H11'/>",
-    "<circle cx='17.75' cy='6.5' r='1.25'/>"
-   ],
-   "cuts": [
-    "<circle cx='17.75' cy='6.5' r='1.4' fill='black' stroke='none'/>"
-   ],
-   "over": [
-    "<path d='M7 19.5h6.25a3 3 0 0 0 0-6H8.5a3 3 0 0 1 0-6H11'/>"
-   ]
-  },
-  {
-   "name": "kanban",
-   "tags": [
-    "board",
-    "columns",
-    "agile"
-   ],
-   "body": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='4.5'/>",
-    "<path d='M8 8v8M12 8v4.5M16 8v6'/>"
-   ],
-   "cuts": [
-    "<path d='M8 8v8M12 8v4.5M16 8v6' stroke-width='2.2'/>"
-   ]
-  },
-  {
-   "name": "task",
-   "tags": [
-    "todo",
-    "item",
-    "done"
-   ],
-   "body": [
-    "<rect x='3' y='4.5' width='18' height='15' rx='4.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='4.5' width='18' height='15' rx='4.5'/>",
-    "<path d='M7 12l1.75 1.75L12 10.5'/>",
-    "<path d='M14.75 10.5h2.25M14.75 13.75h2.25'/>"
-   ],
-   "cuts": [
-    "<path d='M7 12l1.75 1.75L12 10.5' stroke-width='2.2'/>",
-    "<path d='M14.75 10.5h2.25M14.75 13.75h2.25'/>"
-   ]
-  },
-  {
-   "name": "tasks",
-   "tags": [
-    "checklist",
-    "todo list",
-    "items"
-   ],
-   "body": [
-    "<rect x='3' y='3.5' width='6.5' height='6.5' rx='2.25'/>",
-    "<rect x='3' y='14' width='6.5' height='6.5' rx='2.25'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3.5' width='6.5' height='6.5' rx='2.25'/>",
-    "<rect x='3' y='14' width='6.5' height='6.5' rx='2.25'/>",
-    "<path d='M4.6 6.85l1.2 1.2 2.1-2.3M4.6 17.35l1.2 1.2 2.1-2.3'/>",
-    "<path d='M13 6.75h7.5M13 17.25h7.5'/>"
-   ],
-   "cuts": [
-    "<path d='M4.6 6.85l1.2 1.2 2.1-2.3M4.6 17.35l1.2 1.2 2.1-2.3' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M13 6.75h7.5M13 17.25h7.5'/>"
-   ]
-  },
-  {
-   "name": "project",
-   "tags": [
-    "folder",
-    "gantt",
-    "work"
-   ],
-   "body": [
-    "<path d='M3 7.5a3 3 0 0 1 3-3h3.1a2 2 0 0 1 1.48.66L11.8 6.5H18a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z'/>"
-   ],
-   "lines": [
-    "<path d='M3 7.5a3 3 0 0 1 3-3h3.1a2 2 0 0 1 1.48.66L11.8 6.5H18a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z'/>",
-    "<path d='M7.5 11.5h5M10.5 15.5h6'/>"
-   ],
-   "cuts": [
-    "<path d='M7.5 11.5h5M10.5 15.5h6'/>"
-   ]
-  },
-  {
-   "name": "portfolio",
-   "tags": [
-    "work samples",
-    "gallery",
-    "showcase"
-   ],
-   "body": [
-    "<rect x='3' y='7' width='14' height='13.5' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='7' width='14' height='13.5' rx='3.5'/>",
-    "<path d='M7 3.5h9.5a4.5 4.5 0 0 1 4.5 4.5v8.5'/>",
-    "<circle cx='7.75' cy='11.25' r='1.25'/>",
-    "<path d='M6.5 17.5l3-3 2 2 1.25-1.25 1.75 1.75'/>"
-   ],
-   "cuts": [
-    "<circle cx='7.75' cy='11.25' r='1.6' fill='black' stroke='none'/>",
-    "<path d='M6.5 17.5l3-3 2 2 1.25-1.25 1.75 1.75' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M7 3.5h9.5a4.5 4.5 0 0 1 4.5 4.5v8.5'/>"
-   ]
-  },
-  {
-   "name": "client",
-   "tags": [
-    "customer",
-    "account",
-    "business person"
-   ],
-   "body": [
-    "<circle cx='12' cy='7.5' r='4'/>",
-    "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='7.5' r='4'/>",
-    "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>",
-    "<path d='M10.25 14.5 12 16.5l1.75-2M12 16.5v4'/>"
-   ],
-   "cuts": [
-    "<path d='M10.25 14.25 12 16.5l1.75-2.25M12 16.5v4' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "contract-sign",
-   "tags": [
-    "signature",
-    "agreement",
-    "sign"
-   ],
-   "body": [
-    "<path d='M13.25 2.75H8.75a4 4 0 0 0-4 4v10.5a4 4 0 0 0 4 4h6.5a4 4 0 0 0 4-4V8.75z'/>"
-   ],
-   "lines": [
-    "<path d='M13.25 2.75H8.75a4 4 0 0 0-4 4v10.5a4 4 0 0 0 4 4h6.5a4 4 0 0 0 4-4V8.75z'/>",
-    "<path d='M13.25 3v3.25a2.5 2.5 0 0 0 2.5 2.5H19'/>",
-    "<path d='M8.5 12.25h7'/>",
-    "<path d='M8.25 17.25c.75-1.75 1.75-2 2-.5s1.25 1.25 2.25-.25c.5-.75 1.25-.5 1.75.5h1'/>"
-   ],
-   "cuts": [
-    "<path d='M13.25 3v3.25a2.5 2.5 0 0 0 2.5 2.5H19' stroke-width='1.75'/>",
-    "<path d='M8.5 12.25h7'/>",
-    "<path d='M8.25 17.25c.75-1.75 1.75-2 2-.5s1.25 1.25 2.25-.25c.5-.75 1.25-.5 1.75.5h1' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "proposal",
-   "tags": [
-    "idea",
-    "pitch document",
-    "offer"
-   ],
-   "body": [
-    "<rect x='4' y='2.75' width='16' height='18.5' rx='4'/>"
-   ],
-   "lines": [
-    "<rect x='4' y='2.75' width='16' height='18.5' rx='4'/>",
-    "<path d='M8.5 6.25h7'/>",
-    "<path d='M12 9a3 3 0 0 0-1.75 5.45V15.5h3.5v-1.05A3 3 0 0 0 12 9z'/>",
-    "<path d='M10.75 17.75h2.5'/>"
-   ],
-   "cuts": [
-    "<path d='M8.5 6.25h7'/>",
-    "<path d='M12 9a3 3 0 0 0-1.75 5.45V15.5h3.5v-1.05A3 3 0 0 0 12 9z' fill='black' stroke-width='1.5'/>",
-    "<path d='M10.75 17.75h2.5' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "invoice-send",
-   "tags": [
-    "bill",
-    "send",
-    "billing"
-   ],
-   "body": [
-    "<rect x='3' y='2.75' width='13' height='18.5' rx='3.75'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='2.75' width='13' height='18.5' rx='3.75'/>",
-    "<path d='M6.75 7h5.5M6.75 10.5h3.5'/>",
-    "<path d='M12 15.5h8.5M17.75 12.75l2.75 2.75-2.75 2.75'/>"
-   ],
-   "cuts": [
-    "<path d='M6.75 7h5.5M6.75 10.5h3.5'/>",
-    "<path d='M12 15.5h8.5M17.75 12.75l2.75 2.75-2.75 2.75' stroke-width='5'/>"
-   ],
-   "over": [
-    "<path d='M12 15.5h8.5M17.75 12.75l2.75 2.75-2.75 2.75'/>"
-   ]
-  },
-  {
-   "name": "quotation",
-   "tags": [
-    "quote",
-    "estimate",
-    "price"
-   ],
-   "body": [
-    "<path d='M9.25 21.25H7a4 4 0 0 1-4-4V6.75a4 4 0 0 1 4-4h4.5a4 4 0 0 1 4 4v3.5H12a2.75 2.75 0 0 0-2.75 2.75z'/>",
-    "<path d='M13.5 13.25h3.75l3.25 3.5-3.25 3.5H13.5a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z'/>"
-   ],
-   "lines": [
-    "<path d='M9.25 21.25H7a4 4 0 0 1-4-4V6.75a4 4 0 0 1 4-4h4.5a4 4 0 0 1 4 4v3.5'/>",
-    "<path d='M7 7.25h4.5M7 11h.5'/>",
-    "<path d='M13.5 13.25h3.75l3.25 3.5-3.25 3.5H13.5a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z'/>",
-    "<circle cx='14.75' cy='16.75' r='.85' fill='currentColor' stroke='none'/>"
-   ],
-   "cuts": [
-    "<path d='M7 7.25h4.5M7 11h.5'/>",
-    "<circle cx='14.75' cy='16.75' r='1.1' fill='black' stroke='none'/>"
-   ]
-  },
-  {
-   "name": "report-chart",
-   "tags": [
-    "report",
-    "analytics",
-    "stats"
-   ],
-   "body": [
-    "<rect x='4.5' y='4.5' width='15' height='17' rx='4'/>"
-   ],
-   "lines": [
-    "<path d='M8.75 4.5H8.5a4 4 0 0 0-4 4v9a4 4 0 0 0 4 4h7a4 4 0 0 0 4-4v-9a4 4 0 0 0-4-4h-.25'/>",
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875'/>",
-    "<path d='M8.75 17.25v-2.5M12 17.25V11.5M15.25 17.25V13.5'/>"
-   ],
-   "cuts": [
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875' stroke-width='4.5' fill='black'/>",
-    "<path d='M8.75 17.25v-2.5M12 17.25V11.5M15.25 17.25V13.5'/>"
-   ],
-   "overFill": [
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875'/>"
-   ]
-  },
-  {
-   "name": "growth",
-   "tags": [
-    "increase",
-    "rise",
-    "up trend"
-   ],
-   "body": [
-    "<rect x='3.5' y='16' width='4' height='4.5' rx='1.5'/>",
-    "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
-    "<rect x='16.5' y='10' width='4' height='10.5' rx='1.5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='16' width='4' height='4.5' rx='1.5'/>",
-    "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
-    "<rect x='16.5' y='10' width='4' height='10.5' rx='1.5'/>",
-    "<path d='M3.75 11.5 9 6.75l3 2.5 7.25-5.75M15.25 3.5h4v4'/>"
-   ],
-   "over": [
-    "<path d='M3.75 11.5 9 6.75l3 2.5 7.25-5.75M15.25 3.5h4v4'/>"
-   ]
-  },
-  {
-   "name": "decline",
-   "tags": [
-    "decrease",
-    "drop",
-    "down trend"
-   ],
-   "body": [
-    "<rect x='3.5' y='10' width='4' height='10.5' rx='1.5'/>",
-    "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
-    "<rect x='16.5' y='16' width='4' height='4.5' rx='1.5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='10' width='4' height='10.5' rx='1.5'/>",
-    "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
-    "<rect x='16.5' y='16' width='4' height='4.5' rx='1.5'/>",
-    "<path d='M3.75 3.5 9 8.25l3-2.5 7.25 5.75M15.25 11.5h4v-4'/>"
-   ],
-   "over": [
-    "<path d='M3.75 3.5 9 8.25l3-2.5 7.25 5.75M15.25 11.5h4v-4'/>"
-   ]
-  },
-  {
-   "name": "revenue",
-   "tags": [
-    "income",
-    "money in",
-    "earnings"
-   ],
-   "body": [
-    "<rect x='3' y='15.75' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='11' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='6.25' width='11.5' height='4.75' rx='2.375'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='15.75' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='11' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='6.25' width='11.5' height='4.75' rx='2.375'/>",
-    "<path d='M18.75 20.5V4.25M16 7l2.75-2.75L21.5 7'/>"
-   ],
-   "cuts": [
-    "<path d='M3 11h11.5M3 15.75h11.5' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M18.75 20.5V4.25M16 7l2.75-2.75L21.5 7'/>"
-   ]
-  },
-  {
-   "name": "expense",
-   "tags": [
-    "cost",
-    "money out",
-    "spending"
-   ],
-   "body": [
-    "<rect x='3' y='15.75' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='11' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='6.25' width='11.5' height='4.75' rx='2.375'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='15.75' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='11' width='11.5' height='4.75' rx='2.375'/>",
-    "<rect x='3' y='6.25' width='11.5' height='4.75' rx='2.375'/>",
-    "<path d='M18.75 3.5v16.25M16 17l2.75 2.75L21.5 17'/>"
-   ],
-   "cuts": [
-    "<path d='M3 11h11.5M3 15.75h11.5' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M18.75 3.5v16.25M16 17l2.75 2.75L21.5 17'/>"
-   ]
-  },
-  {
-   "name": "forecast",
-   "tags": [
-    "projection",
-    "predict",
-    "outlook"
-   ],
-   "body": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>",
-    "<path d='M7.25 16l3-3.25 2.25 1.75 1.25-1.25'/>",
-    "<circle cx='16.5' cy='10.5' r='1.1' fill='currentColor' stroke='none'/>",
-    "<circle cx='17.75' cy='8' r='1.1' fill='currentColor' stroke='none'/>"
-   ],
-   "cuts": [
-    "<path d='M7.25 16l3-3.25 2.25 1.75 1.25-1.25' stroke-width='2.2'/>",
-    "<circle cx='16.5' cy='10.5' r='1.15' fill='black' stroke='none'/>",
-    "<circle cx='17.75' cy='8' r='1.15' fill='black' stroke='none'/>"
-   ]
-  },
-  {
-   "name": "target-market",
-   "tags": [
-    "audience",
-    "segment",
-    "persona"
-   ],
-   "body": [
-    "<circle cx='12' cy='9.75' r='2.75'/>",
-    "<path d='M7.25 17.5a4.75 4.75 0 0 1 9.5 0z'/>"
-   ],
-   "lines": [
-    "<path d='M3.5 8.5v-1a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>",
-    "<circle cx='12' cy='9.75' r='2.75'/>",
-    "<path d='M7.25 17.5a4.75 4.75 0 0 1 9.5 0z'/>"
-   ],
-   "over": [
-    "<path d='M3.5 8.5v-1a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
-   ]
-  },
-  {
-   "name": "funnel",
-   "tags": [
-    "sales funnel",
-    "pipeline",
-    "conversion"
-   ],
-   "body": [
-    "<rect x='3' y='3.5' width='18' height='3.5' rx='1.75'/>",
-    "<rect x='6' y='10.25' width='12' height='3.5' rx='1.75'/>",
-    "<rect x='9' y='17' width='6' height='3.5' rx='1.75'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3.5' width='18' height='3.5' rx='1.75'/>",
-    "<rect x='6' y='10.25' width='12' height='3.5' rx='1.75'/>",
-    "<rect x='9' y='17' width='6' height='3.5' rx='1.75'/>"
-   ]
-  },
-  {
-   "name": "lead",
-   "tags": [
-    "prospect",
-    "attract",
-    "magnet"
-   ],
-   "body": [
-    "<path d='M3.5 9h4.5v3.75a4 4 0 0 0 8 0V9h4.5v3.75a8.5 8.5 0 0 1-17 0z'/>",
-    "<circle cx='12' cy='4.5' r='2.25'/>"
-   ],
-   "lines": [
-    "<path d='M3.5 9h4.5v3.75a4 4 0 0 0 8 0V9h4.5v3.75a8.5 8.5 0 0 1-17 0z'/>",
-    "<circle cx='12' cy='4.5' r='2.25'/>",
-    "<path d='M3.5 12.25h4.5M16 12.25h4.5'/>"
-   ],
-   "cuts": [
-    "<path d='M3.5 12.25h4.5M16 12.25h4.5' stroke-width='1.5'/>"
-   ]
-  },
-  {
-   "name": "customer",
-   "tags": [
-    "shopper",
-    "buyer",
-    "consumer"
-   ],
-   "body": [
-    "<circle cx='8' cy='7.75' r='3.75'/>",
-    "<path d='M2.5 20.5v-.5a4.75 4.75 0 0 1 4.75-4.75h1.5A4.75 4.75 0 0 1 13.5 20v.5z'/>",
-    "<path d='M16 12.5h4.25a1 1 0 0 1 1 1.1l-.5 5.4a1.75 1.75 0 0 1-1.74 1.5h-2.52a1.75 1.75 0 0 1-1.74-1.5l-.5-5.4a1 1 0 0 1 1-1.1z'/>"
-   ],
-   "lines": [
-    "<circle cx='8' cy='7.75' r='3.75'/>",
-    "<path d='M2.5 20.5v-.5a4.75 4.75 0 0 1 4.75-4.75h1.5A4.75 4.75 0 0 1 13.5 20v.5z'/>",
-    "<path d='M16 12.5h4.25a1 1 0 0 1 1 1.1l-.5 5.4a1.75 1.75 0 0 1-1.74 1.5h-2.52a1.75 1.75 0 0 1-1.74-1.5l-.5-5.4a1 1 0 0 1 1-1.1z'/>",
-    "<path d='M16.6 12.5v-.6a1.5 1.5 0 0 1 3 0v.6'/>"
-   ],
-   "over": [
-    "<path d='M16.6 12.5v-.6a1.5 1.5 0 0 1 3 0v.6'/>"
-   ]
-  },
-  {
-   "name": "support",
-   "tags": [
-    "help",
-    "lifebuoy",
-    "assistance"
-   ],
-   "body": [
-    "<circle cx='12' cy='12' r='8.75'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='12' r='8.75'/>",
-    "<circle cx='12' cy='12' r='3.75'/>",
-    "<path d='M9.35 9.35 5.8 5.8M14.65 9.35l3.55-3.55M14.65 14.65l3.55 3.55M9.35 14.65 5.8 18.2'/>"
-   ],
-   "cuts": [
-    "<circle cx='12' cy='12' r='3.75' fill='black'/>",
-    "<path d='M9.35 9.35 5.8 5.8M14.65 9.35l3.55-3.55M14.65 14.65l3.55 3.55M9.35 14.65 5.8 18.2' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "headset-support",
-   "tags": [
-    "agent",
-    "call center",
-    "helpdesk"
-   ],
-   "body": [
-    "<circle cx='12' cy='9.5' r='3.5'/>",
-    "<path d='M5 21v-.25a4.25 4.25 0 0 1 4.25-4.25h5.5A4.25 4.25 0 0 1 19 20.75V21z'/>",
-    "<rect x='4.5' y='8.75' width='2.75' height='4.75' rx='1.375'/>",
-    "<rect x='16.75' y='8.75' width='2.75' height='4.75' rx='1.375'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='9.5' r='3.5'/>",
-    "<path d='M5 21v-.25a4.25 4.25 0 0 1 4.25-4.25h5.5A4.25 4.25 0 0 1 19 20.75V21z'/>",
-    "<rect x='4.5' y='8.75' width='2.75' height='4.75' rx='1.375'/>",
-    "<rect x='16.75' y='8.75' width='2.75' height='4.75' rx='1.375'/>",
-    "<path d='M5.9 9V8.75a6.1 6.1 0 0 1 12.2 0V9M18.1 13.5v.25a1.75 1.75 0 0 1-1.75 1.75H14.5'/>"
-   ],
-   "over": [
-    "<path d='M5.9 9V8.75a6.1 6.1 0 0 1 12.2 0V9M18.1 13.5v.25a1.75 1.75 0 0 1-1.75 1.75H14.5'/>"
-   ]
-  },
-  {
-   "name": "ticket-support",
-   "tags": [
-    "helpdesk",
-    "issue",
-    "request"
-   ],
-   "body": [
-    "<path d='M3 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v1.25a2.75 2.75 0 0 0 0 5.5V16a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-1.25a2.75 2.75 0 0 0 0-5.5z'/>"
-   ],
-   "lines": [
-    "<path d='M3 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v1.25a2.75 2.75 0 0 0 0 5.5V16a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-1.25a2.75 2.75 0 0 0 0-5.5z'/>",
-    "<path d='M10.25 10.25a1.75 1.75 0 1 1 2.5 1.6c-.5.25-.75.6-.75 1.15v.25'/>",
-    "<circle cx='12' cy='15.75' r='.4' fill='currentColor'/>"
-   ],
-   "cuts": [
-    "<path d='M10.25 10.25a1.75 1.75 0 1 1 2.5 1.6c-.5.25-.75.6-.75 1.15v.25' stroke-width='1.8'/>",
-    "<circle cx='12' cy='15.75' r='1.1' fill='black' stroke='none'/>"
-   ]
-  },
-  {
-   "name": "feedback",
-   "tags": [
-    "review",
-    "rating",
-    "comment"
-   ],
-   "body": [
-    "<path d='M7.5 3.5h9a4 4 0 0 1 4 4v5.75a4 4 0 0 1-4 4h-4L8.25 20.5v-3.25H7.5a4 4 0 0 1-4-4V7.5a4 4 0 0 1 4-4z'/>"
-   ],
-   "lines": [
-    "<path d='M7.5 3.5h9a4 4 0 0 1 4 4v5.75a4 4 0 0 1-4 4h-4L8.25 20.5v-3.25H7.5a4 4 0 0 1-4-4V7.5a4 4 0 0 1 4-4z'/>",
-    "<path d='M12.00 7.20 L12.88 9.29 L15.14 9.48 L13.43 10.96 L13.94 13.17 L12.00 12.00 L10.06 13.17 L10.57 10.96 L8.86 9.48 L11.12 9.29z' fill='currentColor'/>"
-   ],
-   "cuts": [
-    "<path d='M12.00 7.20 L12.88 9.29 L15.14 9.48 L13.43 10.96 L13.94 13.17 L12.00 12.00 L10.06 13.17 L10.57 10.96 L8.86 9.48 L11.12 9.29z' fill='black'/>"
-   ]
-  },
-  {
-   "name": "survey",
-   "tags": [
-    "questionnaire",
-    "form",
-    "research"
-   ],
-   "body": [
-    "<rect x='4.5' y='4.5' width='15' height='17' rx='4'/>"
-   ],
-   "lines": [
-    "<path d='M8.75 4.5H8.5a4 4 0 0 0-4 4v9a4 4 0 0 0 4 4h7a4 4 0 0 0 4-4v-9a4 4 0 0 0-4-4h-.25'/>",
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875'/>",
-    "<circle cx='8.75' cy='11.75' r='.9' fill='currentColor'/>",
-    "<circle cx='8.75' cy='16.25' r='.9' fill='currentColor'/>",
-    "<path d='M12 11.75h3.5M12 16.25h3.5'/>"
-   ],
-   "cuts": [
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875' stroke-width='4.5' fill='black'/>",
-    "<circle cx='8.75' cy='11.75' r='1.3' fill='black' stroke='none'/>",
-    "<circle cx='8.75' cy='16.25' r='1.3' fill='black' stroke='none'/>",
-    "<path d='M12 11.75h3.5M12 16.25h3.5'/>"
-   ],
-   "overFill": [
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.875'/>"
-   ]
-  },
-  {
-   "name": "poll",
-   "tags": [
-    "results",
-    "options",
-    "percent"
-   ],
-   "body": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='5'/>",
-    "<path d='M8 8.25h8M8 12h4M8 15.75h6'/>"
-   ],
-   "cuts": [
-    "<path d='M8 8.25h8M8 12h4M8 15.75h6' stroke-width='2.2'/>"
-   ]
-  },
-  {
-   "name": "vote",
-   "tags": [
-    "ballot",
-    "election",
-    "elect"
-   ],
-   "body": [
-    "<rect x='7.25' y='3' width='9.5' height='7.25' rx='2'/>",
-    "<rect x='3.5' y='12.5' width='17' height='8' rx='3'/>"
-   ],
-   "lines": [
-    "<rect x='7.25' y='3' width='9.5' height='7.25' rx='2'/>",
-    "<rect x='3.5' y='12.5' width='17' height='8' rx='3'/>",
-    "<path d='M10.25 6.75l1.25 1.25 2.25-2.25'/>",
-    "<path d='M8.5 16.25h7'/>"
-   ],
-   "cuts": [
-    "<path d='M10.25 6.75l1.25 1.25 2.25-2.25' stroke-width='1.6'/>",
-    "<path d='M8.5 16.25h7'/>"
-   ]
-  },
-  {
-   "name": "award",
-   "tags": [
-    "seal",
-    "badge",
-    "excellence"
-   ],
-   "body": [
-    "<path d='M12.00 3.00 L12.58 3.18 L13.10 3.62 L13.57 4.09 L14.04 4.37 L14.59 4.37 L15.23 4.19 L15.91 4.07 L16.50 4.21 L16.91 4.65 L17.14 5.30 L17.32 5.94 L17.59 6.41 L18.06 6.68 L18.70 6.86 L19.35 7.09 L19.79 7.50 L19.93 8.09 L19.81 8.77 L19.63 9.41 L19.63 9.96 L19.91 10.43 L20.38 10.90 L20.82 11.42 L21.00 12.00 L20.82 12.58 L20.38 13.10 L19.91 13.57 L19.63 14.04 L19.63 14.59 L19.81 15.23 L19.93 15.91 L19.79 16.50 L19.35 16.91 L18.70 17.14 L18.06 17.32 L17.59 17.59 L17.32 18.06 L17.14 18.70 L16.91 19.35 L16.50 19.79 L15.91 19.93 L15.23 19.81 L14.59 19.63 L14.04 19.63 L13.57 19.91 L13.10 20.38 L12.58 20.82 L12.00 21.00 L11.42 20.82 L10.90 20.38 L10.43 19.91 L9.96 19.63 L9.41 19.63 L8.77 19.81 L8.09 19.93 L7.50 19.79 L7.09 19.35 L6.86 18.70 L6.68 18.06 L6.41 17.59 L5.94 17.32 L5.30 17.14 L4.65 16.91 L4.21 16.50 L4.07 15.91 L4.19 15.23 L4.37 14.59 L4.37 14.04 L4.09 13.57 L3.62 13.10 L3.18 12.58 L3.00 12.00 L3.18 11.42 L3.62 10.90 L4.09 10.43 L4.37 9.96 L4.37 9.41 L4.19 8.77 L4.07 8.09 L4.21 7.50 L4.65 7.09 L5.30 6.86 L5.94 6.68 L6.41 6.41 L6.68 5.94 L6.86 5.30 L7.09 4.65 L7.50 4.21 L8.09 4.07 L8.77 4.19 L9.41 4.37 L9.96 4.37 L10.43 4.09 L10.90 3.62 L11.42 3.18z'/>"
-   ],
-   "lines": [
-    "<path d='M12.00 3.00 L12.58 3.18 L13.10 3.62 L13.57 4.09 L14.04 4.37 L14.59 4.37 L15.23 4.19 L15.91 4.07 L16.50 4.21 L16.91 4.65 L17.14 5.30 L17.32 5.94 L17.59 6.41 L18.06 6.68 L18.70 6.86 L19.35 7.09 L19.79 7.50 L19.93 8.09 L19.81 8.77 L19.63 9.41 L19.63 9.96 L19.91 10.43 L20.38 10.90 L20.82 11.42 L21.00 12.00 L20.82 12.58 L20.38 13.10 L19.91 13.57 L19.63 14.04 L19.63 14.59 L19.81 15.23 L19.93 15.91 L19.79 16.50 L19.35 16.91 L18.70 17.14 L18.06 17.32 L17.59 17.59 L17.32 18.06 L17.14 18.70 L16.91 19.35 L16.50 19.79 L15.91 19.93 L15.23 19.81 L14.59 19.63 L14.04 19.63 L13.57 19.91 L13.10 20.38 L12.58 20.82 L12.00 21.00 L11.42 20.82 L10.90 20.38 L10.43 19.91 L9.96 19.63 L9.41 19.63 L8.77 19.81 L8.09 19.93 L7.50 19.79 L7.09 19.35 L6.86 18.70 L6.68 18.06 L6.41 17.59 L5.94 17.32 L5.30 17.14 L4.65 16.91 L4.21 16.50 L4.07 15.91 L4.19 15.23 L4.37 14.59 L4.37 14.04 L4.09 13.57 L3.62 13.10 L3.18 12.58 L3.00 12.00 L3.18 11.42 L3.62 10.90 L4.09 10.43 L4.37 9.96 L4.37 9.41 L4.19 8.77 L4.07 8.09 L4.21 7.50 L4.65 7.09 L5.30 6.86 L5.94 6.68 L6.41 6.41 L6.68 5.94 L6.86 5.30 L7.09 4.65 L7.50 4.21 L8.09 4.07 L8.77 4.19 L9.41 4.37 L9.96 4.37 L10.43 4.09 L10.90 3.62 L11.42 3.18z'/>",
-    "<path d='M12.00 8.75 L12.94 10.96 L15.33 11.17 L13.52 12.74 L14.06 15.08 L12.00 13.85 L9.94 15.08 L10.48 12.74 L8.67 11.17 L11.06 10.96z' fill='currentColor'/>"
-   ],
-   "cuts": [
-    "<path d='M12.00 8.75 L12.94 10.96 L15.33 11.17 L13.52 12.74 L14.06 15.08 L12.00 13.85 L9.94 15.08 L10.48 12.74 L8.67 11.17 L11.06 10.96z' fill='black'/>"
-   ]
-  },
-  {
-   "name": "trophy",
-   "tags": [
-    "winner",
-    "cup",
-    "champion"
-   ],
-   "body": [
-    "<path d='M7 3.5h10v5.75a5 5 0 0 1-10 0z'/>",
-    "<rect x='7.5' y='17.25' width='9' height='3.25' rx='1.5'/>"
-   ],
-   "lines": [
-    "<path d='M7 3.5h10v5.75a5 5 0 0 1-10 0z'/>",
-    "<rect x='7.5' y='17.25' width='9' height='3.25' rx='1.5'/>",
-    "<path d='M7 5.25H5.5a1.75 1.75 0 0 0-1.75 1.75v.25a3.5 3.5 0 0 0 3.5 3.5M17 5.25h1.5a1.75 1.75 0 0 1 1.75 1.75v.25a3.5 3.5 0 0 1-3.5 3.5M12 14.25v3'/>"
-   ],
-   "over": [
-    "<path d='M7 5.25H5.5a1.75 1.75 0 0 0-1.75 1.75v.25a3.5 3.5 0 0 0 3.5 3.5M17 5.25h1.5a1.75 1.75 0 0 1 1.75 1.75v.25a3.5 3.5 0 0 1-3.5 3.5M12 14.25v3'/>"
-   ]
-  },
-  {
-   "name": "medal",
-   "tags": [
-    "prize",
-    "first place",
-    "achievement"
-   ],
-   "body": [
-    "<path d='M5.5 3h3.75l2.75 5 2.75-5h3.75l-4 7.25h-5z'/>",
-    "<circle cx='12' cy='15' r='5.75'/>"
-   ],
-   "lines": [
-    "<path d='M5.5 3h3.75l2.75 5 2.75-5h3.75l-4 7.25h-5z'/>",
-    "<circle cx='12' cy='15' r='5.75'/>",
-    "<circle cx='12' cy='15' r='2.25'/>"
-   ],
-   "cuts": [
-    "<circle cx='12' cy='15' r='2.25' stroke-width='1.6'/>",
-    "<path d='M8 9.5h8' stroke-width='1.5'/>"
-   ]
-  },
-  {
-   "name": "ribbon",
-   "tags": [
-    "rosette",
-    "prize",
-    "first"
-   ],
-   "body": [
-    "<path d='M8.25 13.5 6.5 20.5l3-1.5 1.5 2 1-5.5z'/>",
-    "<path d='M15.75 13.5l1.75 7-3-1.5-1.5 2-1-5.5z'/>",
-    "<circle cx='12' cy='9.25' r='6.25'/>"
-   ],
-   "lines": [
-    "<path d='M8.25 13.5 6.5 20.5l3-1.5 1.5 2 1-5.5'/>",
-    "<path d='M15.75 13.5l1.75 7-3-1.5-1.5 2-1-5.5'/>",
-    "<circle cx='12' cy='9.25' r='6.25'/>",
-    "<circle cx='12' cy='9.25' r='2.5'/>"
-   ],
-   "cuts": [
-    "<circle cx='12' cy='9.25' r='2.5' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "certificate-award",
-   "tags": [
-    "certificate",
-    "diploma",
-    "accreditation"
-   ],
-   "body": [
-    "<rect x='3' y='3.5' width='18' height='14' rx='3'/>",
-    "<path d='M14.25 16.5v4.25l1.75-1.25 1.75 1.25V16.5z'/>"
-   ],
-   "lines": [
-    "<path d='M13.75 17.5H6a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3'/>",
-    "<path d='M14.25 16.5v4.25l1.75-1.25 1.75 1.25V16.5'/>",
-    "<circle cx='16' cy='12.75' r='2.5'/>",
-    "<path d='M6.75 8h7.5M6.75 11.5h4'/>"
-   ],
-   "cuts": [
-    "<circle cx='16' cy='12.75' r='2.5' stroke-width='1.6'/>",
-    "<path d='M6.75 8h7.5M6.75 11.5h4'/>",
-    "<path d='M14.25 17.5h3.5' stroke-width='1.2'/>"
-   ]
-  },
-  {
-   "name": "office-chair",
-   "tags": [
-    "chair",
-    "seat",
-    "workspace"
-   ],
-   "body": [
-    "<rect x='7' y='2.75' width='10' height='9' rx='3.25'/>",
-    "<rect x='4.75' y='12.25' width='14.5' height='3.5' rx='1.75'/>"
-   ],
-   "lines": [
-    "<rect x='7' y='2.75' width='10' height='9' rx='3.25'/>",
-    "<rect x='4.75' y='12.25' width='14.5' height='3.5' rx='1.75'/>",
-    "<path d='M12 15.75v3.5M7.5 20.75l4.5-1.5 4.5 1.5'/>"
-   ],
-   "cuts": [
-    "<path d='M6 12.25h12' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M12 15.75v3.5M7.5 20.75l4.5-1.5 4.5 1.5'/>"
-   ]
-  },
-  {
-   "name": "desk",
-   "tags": [
-    "workstation",
-    "office",
-    "table"
-   ],
-   "body": [
-    "<rect x='2.5' y='6.5' width='19' height='4' rx='2'/>",
-    "<rect x='13' y='10.5' width='8.5' height='10' rx='2.25'/>"
-   ],
-   "lines": [
-    "<rect x='2.5' y='6.5' width='19' height='4' rx='2'/>",
-    "<path d='M13 10.5v7.75a2.25 2.25 0 0 0 2.25 2.25h4a2.25 2.25 0 0 0 2.25-2.25V10.5'/>",
-    "<path d='M5.5 10.5v10M16 15.5h2.5'/>"
-   ],
-   "cuts": [
-    "<path d='M16 15.5h2.5'/>",
-    "<path d='M13 10.5h8.5' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M5.5 10.5v10'/>"
-   ]
-  },
-  {
-   "name": "conference",
-   "tags": [
-    "video call",
-    "webinar",
-    "remote meeting"
-   ],
-   "body": [
-    "<rect x='2.75' y='3.5' width='18.5' height='13' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='2.75' y='3.5' width='18.5' height='13' rx='3.5'/>",
-    "<path d='M12 16.5v4M8.75 20.5h6.5'/>",
-    "<circle cx='12' cy='8.75' r='2'/>",
-    "<path d='M8.5 13.5a3.5 3.5 0 0 1 7 0'/>"
-   ],
-   "cuts": [
-    "<circle cx='12' cy='8.75' r='2' fill='black'/>",
-    "<path d='M8.5 13.5a3.5 3.5 0 0 1 7 0z' fill='black'/>"
-   ],
-   "over": [
-    "<path d='M12 16.5v4M8.75 20.5h6.5'/>"
-   ]
-  },
-  {
-   "name": "org-structure",
-   "tags": [
-    "org chart",
-    "team structure",
-    "reporting"
-   ],
-   "body": [
-    "<circle cx='12' cy='5.25' r='2.5'/>",
-    "<circle cx='5.75' cy='18.25' r='2.5'/>",
-    "<circle cx='18.25' cy='18.25' r='2.5'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='5.25' r='2.5'/>",
-    "<circle cx='5.75' cy='18.25' r='2.5'/>",
-    "<circle cx='18.25' cy='18.25' r='2.5'/>",
-    "<path d='M12 8.25v3.25M5.75 15.25v-1.75a2 2 0 0 1 2-2h8.5a2 2 0 0 1 2 2v1.75'/>"
-   ],
-   "over": [
-    "<path d='M12 8.25v3.25M5.75 15.25v-1.75a2 2 0 0 1 2-2h8.5a2 2 0 0 1 2 2v1.75'/>"
-   ]
-  },
-  {
-   "name": "hierarchy",
-   "tags": [
-    "tree",
-    "levels",
-    "parent child"
-   ],
-   "body": [
-    "<rect x='3' y='3' width='8' height='5' rx='2'/>",
-    "<rect x='11.5' y='9.75' width='9.5' height='4.75' rx='2'/>",
-    "<rect x='11.5' y='16.25' width='9.5' height='4.75' rx='2'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3' width='8' height='5' rx='2'/>",
-    "<rect x='11.5' y='9.75' width='9.5' height='4.75' rx='2'/>",
-    "<rect x='11.5' y='16.25' width='9.5' height='4.75' rx='2'/>",
-    "<path d='M6.75 8v8.5a2 2 0 0 0 2 2h2.75M6.75 10.25a2 2 0 0 0 2 2h2.75'/>"
-   ],
-   "over": [
-    "<path d='M6.75 8v8.5a2 2 0 0 0 2 2h2.75M6.75 10.25a2 2 0 0 0 2 2h2.75'/>"
-   ]
-  },
-  {
-   "name": "workflow",
-   "tags": [
-    "automation",
-    "flow",
-    "steps"
-   ],
-   "body": [
-    "<rect x='3' y='3' width='6.75' height='6.5' rx='2.25'/>",
-    "<rect x='14.25' y='14.5' width='7' height='6.75' rx='2.25'/>",
-    "<circle cx='6.4' cy='17.75' r='3.25'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3' width='6.75' height='6.5' rx='2.25'/>",
-    "<rect x='14.25' y='14.5' width='7' height='6.75' rx='2.25'/>",
-    "<path d='M9.75 6.25h5.5a2.5 2.5 0 0 1 2.5 2.5v3.75M15.5 10.25l2.25 2.25 2.25-2.25'/>",
-    "<circle cx='6.4' cy='17.75' r='3.25'/>",
-    "<path d='M9.75 17.75h1.5'/>"
-   ],
-   "over": [
-    "<path d='M9.75 6.25h5.5a2.5 2.5 0 0 1 2.5 2.5v3.75M15.5 10.25l2.25 2.25 2.25-2.25'/>",
-    "<path d='M9.75 17.75h1.5'/>"
-   ]
-  },
-  {
-   "name": "process",
-   "tags": [
-    "steps",
-    "stages",
-    "sequence"
-   ],
-   "body": [
-    "<path d='M3.5 5.5h4.5l3.5 6.5-3.5 6.5H3.5l3.5-6.5z'/>",
-    "<path d='M12.5 5.5h4.5l3.5 6.5-3.5 6.5H12.5l3.5-6.5z'/>"
-   ],
-   "lines": [
-    "<path d='M3.5 5.5h4.5l3.5 6.5-3.5 6.5H3.5l3.5-6.5z'/>",
-    "<path d='M12.5 5.5h4.5l3.5 6.5-3.5 6.5H12.5l3.5-6.5z'/>"
-   ]
-  },
-  {
-   "name": "approval-flow",
-   "tags": [
-    "approve",
-    "sign off",
-    "review flow"
-   ],
-   "body": [
-    "<rect x='3' y='3' width='7' height='6.5' rx='2.25'/>",
-    "<circle cx='16.25' cy='16.75' r='4.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3' width='7' height='6.5' rx='2.25'/>",
-    "<circle cx='16.25' cy='16.75' r='4.5'/>",
-    "<path d='M14.25 16.75l1.4 1.4 2.6-2.75'/>",
-    "<path d='M6.5 10v4.25a2.5 2.5 0 0 0 2.5 2.5h1.25'/>"
-   ],
-   "cuts": [
-    "<path d='M14.25 16.75l1.4 1.4 2.6-2.75' stroke-width='1.8'/>"
-   ],
-   "over": [
-    "<path d='M6.5 10v4.25a2.5 2.5 0 0 0 2.5 2.5h1.25'/>"
-   ]
-  },
-  {
-   "name": "deadline-flag",
-   "tags": [
-    "due date",
-    "cutoff",
-    "time limit"
-   ],
-   "body": [
-    "<path d='M5 3.75h9.25a.9.9 0 0 1 .72 1.44L13.25 7.25l1.72 2.06a.9.9 0 0 1-.72 1.44H5z'/>",
-    "<circle cx='16.5' cy='16.5' r='4.25'/>"
-   ],
-   "lines": [
-    "<path d='M5 3.75h9.25a.9.9 0 0 1 .72 1.44L13.25 7.25l1.72 2.06a.9.9 0 0 1-.72 1.44H5z'/>",
-    "<path d='M5 3.75V21'/>",
-    "<circle cx='16.5' cy='16.5' r='4.25'/>",
-    "<path d='M16.5 14.5v2.25l1.25 1'/>"
-   ],
-   "cuts": [
-    "<path d='M16.5 14.5v2.25l1.25 1' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M5 3.75V21'/>"
-   ]
-  }
- ]
+  "category": "business",
+  "icons": [
+    {
+      "name": "briefcase",
+      "tags": [
+        "work",
+        "job",
+        "bag"
+      ],
+      "body": [
+        "<rect x='4.25' y='7.58' width='15.5' height='11.62' rx='3.44'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='7.58' width='15.5' height='11.62' rx='3.44'/>",
+        "<path d='M9.42 7.58V6.29a1.51 1.51 0 0 1 1.51 -1.51h2.15A1.51 1.51 0 0 1 14.58 6.29V7.58'/>",
+        "<path d='M4.25 12.54h15.5M12 11.67v1.72'/>"
+      ],
+      "cuts": [
+        "<path d='M4.25 12.54h15.5' stroke-width='1.5'/>",
+        "<rect x='10.71' y='11.03' width='2.58' height='3.01' rx='0.86' fill='black' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M9.42 7.58V6.29a1.51 1.51 0 0 1 1.51 -1.51h2.15A1.51 1.51 0 0 1 14.58 6.29V7.58'/>"
+      ],
+      "overFill": [
+        "<rect x='11.14' y='11.46' width='1.72' height='2.15' rx='0.65'/>"
+      ]
+    },
+    {
+      "name": "handshake-deal",
+      "tags": [
+        "deal",
+        "agreement",
+        "partnership",
+        "close"
+      ],
+      "body": [
+        "<rect x='3.5' y='10.6' width='2.68' height='7.16' rx='1.34'/>",
+        "<rect x='17.82' y='10.83' width='2.68' height='7.16' rx='1.34'/>",
+        "<path d='M6.18 11.94 9.32 10.91l2.33 -1.16a2.24 2.24 0 0 1 1.92 -0.04L17.82 11.72v5.59l-4.12 2.68a1.57 1.57 0 0 1 -2.1 -0.13L6.18 16.19z'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='10.6' width='2.68' height='7.16' rx='1.34'/>",
+        "<rect x='17.82' y='10.83' width='2.68' height='7.16' rx='1.34'/>",
+        "<path d='M6.18 11.94 9.32 10.91l2.33 -1.16a2.24 2.24 0 0 1 1.92 -0.04L17.82 11.72v5.59l-4.12 2.68a1.57 1.57 0 0 1 -2.1 -0.13L6.18 16.19z'/>",
+        "<path d='M17.82 12.39l-4.7 2.46'/>",
+        "<path d='M9.54 15.3l1.57 1.57'/>",
+        "<path d='M9.54 5.23l1.79 1.79L14.68 3.67'/>"
+      ],
+      "cuts": [
+        "<path d='M17.82 12.39l-4.7 2.46' stroke-width='1.6'/>",
+        "<path d='M6.18 9.93v8.5M17.82 9.93v8.5' stroke-width='1.6'/>",
+        "<path d='M9.54 15.3l1.57 1.57' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M9.54 5.23l1.79 1.79L14.68 3.67'/>"
+      ]
+    },
+    {
+      "name": "meeting",
+      "tags": [
+        "team",
+        "discussion",
+        "table"
+      ],
+      "body": [
+        "<circle cx='12' cy='6.33' r='2.36'/>",
+        "<circle cx='5.86' cy='8.22' r='1.89'/>",
+        "<circle cx='18.14' cy='8.22' r='1.89'/>",
+        "<path d='M8.22 14.36a3.78 3.78 0 0 1 7.56 0z'/>",
+        "<rect x='3.5' y='14.36' width='17' height='3.78' rx='1.89'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='6.33' r='2.36'/>",
+        "<circle cx='5.86' cy='8.22' r='1.89'/>",
+        "<circle cx='18.14' cy='8.22' r='1.89'/>",
+        "<path d='M8.22 14.36a3.78 3.78 0 0 1 7.56 0'/>",
+        "<rect x='3.5' y='14.36' width='17' height='3.78' rx='1.89'/>",
+        "<path d='M6.81 18.14v1.89M17.19 18.14v1.89'/>"
+      ],
+      "cuts": [
+        "<path d='M7.28 14.36h9.44' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M6.81 18.14v1.89M17.19 18.14v1.89'/>"
+      ]
+    },
+    {
+      "name": "presentation",
+      "tags": [
+        "slides",
+        "board",
+        "present"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.68' width='15.5' height='10.76' rx='3.01'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.68' width='15.5' height='10.76' rx='3.01'/>",
+        "<path d='M12 15.44v3.88M8.99 19.32h6.03'/>",
+        "<path d='M7.91 12.22l2.58 -2.58 1.94 1.72 3.66 -3.44'/>"
+      ],
+      "cuts": [
+        "<path d='M7.91 12.22l2.58 -2.58 1.94 1.72 3.66 -3.44'/>"
+      ],
+      "over": [
+        "<path d='M12 15.44v3.88M8.99 19.32h6.03'/>"
+      ]
+    },
+    {
+      "name": "pitch",
+      "tags": [
+        "present",
+        "speaker",
+        "idea"
+      ],
+      "body": [
+        "<rect x='10.72' y='3.85' width='9.78' height='8.85' rx='2.56'/>",
+        "<circle cx='6.76' cy='9.44' r='2.33'/>",
+        "<path d='M3.5 20.15v-2.1a3.49 3.49 0 0 1 3.49 -3.49h0a3.49 3.49 0 0 1 3.49 3.49v2.1z'/>"
+      ],
+      "lines": [
+        "<rect x='10.72' y='3.85' width='9.78' height='8.85' rx='2.56'/>",
+        "<circle cx='6.76' cy='9.44' r='2.33'/>",
+        "<path d='M3.5 20.15v-2.1a3.49 3.49 0 0 1 3.49 -3.49h0a3.49 3.49 0 0 1 3.49 3.49v2.1z'/>",
+        "<path d='M9.56 15.49l3.26 -2.1'/>",
+        "<path d='M13.52 10.13l1.63 -1.63 1.4 1.16 1.63 -1.86'/>"
+      ],
+      "cuts": [
+        "<path d='M13.52 10.13l1.63 -1.63 1.4 1.16 1.63 -1.86' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M9.56 15.49l3.26 -2.1'/>"
+      ]
+    },
+    {
+      "name": "strategy",
+      "tags": [
+        "plan",
+        "tactics",
+        "play"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.56'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.56'/>",
+        "<path d='M7.21 6.99l2.74 2.74M9.95 6.99l-2.74 2.74'/>",
+        "<path d='M11.32 8.35h1.37a3.19 3.19 0 0 1 3.19 3.19v3.88M13.6 13.37l2.28 2.28 2.28 -2.28'/>"
+      ],
+      "cuts": [
+        "<path d='M7.21 6.99l2.74 2.74M9.95 6.99l-2.74 2.74' stroke-width='2.2'/>",
+        "<path d='M11.32 8.35h1.37a3.19 3.19 0 0 1 3.19 3.19v3.88M13.6 13.37l2.28 2.28 2.28 -2.28' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "goal",
+      "tags": [
+        "summit",
+        "objective",
+        "achieve"
+      ],
+      "body": [
+        "<path d='M3.5 19.92 11.17 8.8a1.01 1.01 0 0 1 1.65 0l7.67 11.12z'/>",
+        "<path d='M12 4.07h4.82l-1.38 1.84 1.38 1.84H12z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 19.92 11.17 8.8a1.01 1.01 0 0 1 1.65 0l7.67 11.12z'/>",
+        "<path d='M12 8.66v-4.59h4.82l-1.38 1.84 1.38 1.84H12'/>",
+        "<path d='M9.01 13.95l1.47 1.15L12 13.95l1.52 1.15L14.99 13.95'/>"
+      ],
+      "cuts": [
+        "<path d='M9.01 13.95l1.47 1.15L12 13.95l1.52 1.15L14.99 13.95' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M12 8.66v-4.59'/>"
+      ]
+    },
+    {
+      "name": "milestone",
+      "tags": [
+        "timeline",
+        "checkpoint",
+        "reached"
+      ],
+      "body": [
+        "<path d='M9.42 5.33h7.41a0.78 0.78 0 0 1 0.62 1.24L15.88 8.56l1.57 1.99a0.78 0.78 0 0 1 -0.62 1.24H9.42z'/>"
+      ],
+      "lines": [
+        "<path d='M9.42 5.33h7.41a0.78 0.78 0 0 1 0.62 1.24L15.88 8.56l1.57 1.99a0.78 0.78 0 0 1 -0.62 1.24H9.42z'/>",
+        "<path d='M9.42 5.33v13.35M4.25 18.68h15.5'/>",
+        "<path d='M11.57 8.56l1.08 1.08 1.94 -2.15'/>"
+      ],
+      "cuts": [
+        "<path d='M11.78 8.56l0.86 0.86 1.72 -1.94' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M9.42 5.33v13.35M4.25 18.68h15.5'/>"
+      ]
+    },
+    {
+      "name": "roadmap",
+      "tags": [
+        "route",
+        "plan",
+        "journey"
+      ],
+      "body": [
+        "<path d='M17.1 12.57s-3.4 -3.08 -3.4 -5.67a3.4 3.4 0 0 1 6.8 0c0 2.58 -3.4 5.67 -3.4 5.67z'/>",
+        "<circle cx='5.32' cy='18.69' r='1.81'/>"
+      ],
+      "lines": [
+        "<path d='M17.1 12.57s-3.4 -3.08 -3.4 -5.67a3.4 3.4 0 0 1 6.8 0c0 2.58 -3.4 5.67 -3.4 5.67z'/>",
+        "<circle cx='5.32' cy='18.69' r='1.81'/>",
+        "<path d='M7.36 18.69h5.67a2.72 2.72 0 0 0 0 -5.44H8.72a2.72 2.72 0 0 1 0 -5.44H10.98'/>",
+        "<circle cx='17.1' cy='6.9' r='1.13'/>"
+      ],
+      "cuts": [
+        "<circle cx='17.1' cy='6.9' r='1.27' fill='black' stroke='none'/>"
+      ],
+      "over": [
+        "<path d='M7.36 18.69h5.67a2.72 2.72 0 0 0 0 -5.44H8.72a2.72 2.72 0 0 1 0 -5.44H10.98'/>"
+      ]
+    },
+    {
+      "name": "kanban",
+      "tags": [
+        "board",
+        "columns",
+        "agile"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.1'/>",
+        "<path d='M8.35 8.35v7.29M12 8.35v4.1M15.65 8.35v5.47'/>"
+      ],
+      "cuts": [
+        "<path d='M8.35 8.35v7.29M12 8.35v4.1M15.65 8.35v5.47' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "task",
+      "tags": [
+        "todo",
+        "item",
+        "done"
+      ],
+      "body": [
+        "<rect x='3.5' y='4.92' width='17' height='14.17' rx='4.25'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='4.92' width='17' height='14.17' rx='4.25'/>",
+        "<path d='M7.28 12l1.65 1.65L12 10.58'/>",
+        "<path d='M14.6 10.58h2.12M14.6 13.65h2.12'/>"
+      ],
+      "cuts": [
+        "<path d='M7.28 12l1.65 1.65L12 10.58' stroke-width='2.2'/>",
+        "<path d='M14.6 10.58h2.12M14.6 13.65h2.12'/>"
+      ]
+    },
+    {
+      "name": "tasks",
+      "tags": [
+        "checklist",
+        "todo list",
+        "items"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.74' width='6.31' height='6.31' rx='2.19'/>",
+        "<rect x='3.5' y='13.94' width='6.31' height='6.31' rx='2.19'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.74' width='6.31' height='6.31' rx='2.19'/>",
+        "<rect x='3.5' y='13.94' width='6.31' height='6.31' rx='2.19'/>",
+        "<path d='M5.05 7l1.17 1.17 2.04 -2.23M5.05 17.2l1.17 1.17 2.04 -2.23'/>",
+        "<path d='M13.21 6.9h7.29M13.21 17.1h7.29'/>"
+      ],
+      "cuts": [
+        "<path d='M5.05 7l1.17 1.17 2.04 -2.23M5.05 17.2l1.17 1.17 2.04 -2.23' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M13.21 6.9h7.29M13.21 17.1h7.29'/>"
+      ]
+    },
+    {
+      "name": "project",
+      "tags": [
+        "folder",
+        "gantt",
+        "work"
+      ],
+      "body": [
+        "<path d='M4.25 7.7a2.58 2.58 0 0 1 2.58 -2.58h2.67a1.72 1.72 0 0 1 1.27 0.57L11.83 6.83H17.17a2.58 2.58 0 0 1 2.58 2.58v6.89a2.58 2.58 0 0 1 -2.58 2.58H6.83a2.58 2.58 0 0 1 -2.58 -2.58z'/>"
+      ],
+      "lines": [
+        "<path d='M4.25 7.7a2.58 2.58 0 0 1 2.58 -2.58h2.67a1.72 1.72 0 0 1 1.27 0.57L11.83 6.83H17.17a2.58 2.58 0 0 1 2.58 2.58v6.89a2.58 2.58 0 0 1 -2.58 2.58H6.83a2.58 2.58 0 0 1 -2.58 -2.58z'/>",
+        "<path d='M8.12 11.14h4.31M10.71 14.58h5.17'/>"
+      ],
+      "cuts": [
+        "<path d='M8.12 11.14h4.31M10.71 14.58h5.17'/>"
+      ]
+    },
+    {
+      "name": "portfolio",
+      "tags": [
+        "work samples",
+        "gallery",
+        "showcase"
+      ],
+      "body": [
+        "<rect x='4.25' y='7.69' width='12.06' height='11.62' rx='3.01'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='7.69' width='12.06' height='11.62' rx='3.01'/>",
+        "<path d='M7.69 4.68h8.18a3.88 3.88 0 0 1 3.88 3.88v7.32'/>",
+        "<circle cx='8.34' cy='11.35' r='1.08'/>",
+        "<path d='M7.26 16.74l2.58 -2.58 1.72 1.72 1.08 -1.08 1.51 1.51'/>"
+      ],
+      "cuts": [
+        "<circle cx='8.34' cy='11.35' r='1.38' fill='black' stroke='none'/>",
+        "<path d='M7.26 16.74l2.58 -2.58 1.72 1.72 1.08 -1.08 1.51 1.51' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M7.69 4.68h8.18a3.88 3.88 0 0 1 3.88 3.88v7.32'/>"
+      ]
+    },
+    {
+      "name": "client",
+      "tags": [
+        "customer",
+        "account",
+        "business person"
+      ],
+      "body": [
+        "<circle cx='12' cy='7.5' r='4'/>",
+        "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='7.5' r='4'/>",
+        "<path d='M4.5 20.5v-.75a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v.75z'/>",
+        "<path d='M10.25 14.5 12 16.5l1.75-2M12 16.5v4'/>"
+      ],
+      "cuts": [
+        "<path d='M10.25 14.25 12 16.5l1.75-2.25M12 16.5v4' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "contract-sign",
+      "tags": [
+        "signature",
+        "agreement",
+        "sign"
+      ],
+      "body": [
+        "<path d='M13.15 3.5H9.01a3.68 3.68 0 0 0 -3.68 3.68v9.65a3.68 3.68 0 0 0 3.68 3.68h5.97a3.68 3.68 0 0 0 3.68 -3.68V9.01z'/>"
+      ],
+      "lines": [
+        "<path d='M13.15 3.5H9.01a3.68 3.68 0 0 0 -3.68 3.68v9.65a3.68 3.68 0 0 0 3.68 3.68h5.97a3.68 3.68 0 0 0 3.68 -3.68V9.01z'/>",
+        "<path d='M13.15 3.73v2.99a2.3 2.3 0 0 0 2.3 2.3H18.43'/>",
+        "<path d='M8.78 12.23h6.43'/>",
+        "<path d='M8.55 16.82c0.69 -1.61 1.61 -1.84 1.84 -0.46s1.15 1.15 2.07 -0.23c0.46 -0.69 1.15 -0.46 1.61 0.46h0.92'/>"
+      ],
+      "cuts": [
+        "<path d='M13.15 3.73v2.99a2.3 2.3 0 0 0 2.3 2.3H18.43' stroke-width='1.75'/>",
+        "<path d='M8.78 12.23h6.43'/>",
+        "<path d='M8.55 16.82c0.69 -1.61 1.61 -1.84 1.84 -0.46s1.15 1.15 2.07 -0.23c0.46 -0.69 1.15 -0.46 1.61 0.46h0.92' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "proposal",
+      "tags": [
+        "idea",
+        "pitch document",
+        "offer"
+      ],
+      "body": [
+        "<rect x='5.3' y='4.25' width='13.41' height='15.5' rx='3.35'/>"
+      ],
+      "lines": [
+        "<rect x='5.3' y='4.25' width='13.41' height='15.5' rx='3.35'/>",
+        "<path d='M9.07 7.18h5.86'/>",
+        "<path d='M12 9.49a2.51 2.51 0 0 0 -1.47 4.57V14.93h2.93v-0.88A2.51 2.51 0 0 0 12 9.49z'/>",
+        "<path d='M10.95 16.82h2.09'/>"
+      ],
+      "cuts": [
+        "<path d='M9.07 7.18h5.86'/>",
+        "<path d='M12 9.49a2.51 2.51 0 0 0 -1.47 4.57V14.93h2.93v-0.88A2.51 2.51 0 0 0 12 9.49z' fill='black' stroke-width='1.5'/>",
+        "<path d='M10.95 16.82h2.09' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "invoice-send",
+      "tags": [
+        "bill",
+        "send",
+        "billing"
+      ],
+      "body": [
+        "<rect x='4.67' y='4.25' width='10.89' height='15.5' rx='3.14'/>"
+      ],
+      "lines": [
+        "<rect x='4.67' y='4.25' width='10.89' height='15.5' rx='3.14'/>",
+        "<path d='M7.81 7.81h4.61M7.81 10.74h2.93'/>",
+        "<path d='M12.21 14.93h7.12M17.03 12.63l2.3 2.3-2.3 2.3'/>"
+      ],
+      "cuts": [
+        "<path d='M7.81 7.81h4.61M7.81 10.74h2.93'/>",
+        "<path d='M12.21 14.93h7.12M17.03 12.63l2.3 2.3-2.3 2.3' stroke-width='5'/>"
+      ],
+      "over": [
+        "<path d='M12.21 14.93h7.12M17.03 12.63l2.3 2.3-2.3 2.3'/>"
+      ]
+    },
+    {
+      "name": "quotation",
+      "tags": [
+        "quote",
+        "estimate",
+        "price"
+      ],
+      "body": [
+        "<path d='M9.7 20.5H7.64a3.68 3.68 0 0 1 -3.68 -3.68V7.18a3.68 3.68 0 0 1 3.68 -3.68h4.14a3.68 3.68 0 0 1 3.68 3.68v3.22H12.23a2.53 2.53 0 0 0 -2.53 2.53z'/>",
+        "<path d='M13.61 13.15h3.45l2.99 3.22-2.99 3.22H13.61a1.38 1.38 0 0 1 -1.38 -1.38v-3.68a1.38 1.38 0 0 1 1.38 -1.38z'/>"
+      ],
+      "lines": [
+        "<path d='M9.7 20.5H7.64a3.68 3.68 0 0 1 -3.68 -3.68V7.18a3.68 3.68 0 0 1 3.68 -3.68h4.14a3.68 3.68 0 0 1 3.68 3.68v3.22'/>",
+        "<path d='M7.64 7.64h4.14M7.64 11.08h0.46'/>",
+        "<path d='M13.61 13.15h3.45l2.99 3.22-2.99 3.22H13.61a1.38 1.38 0 0 1 -1.38 -1.38v-3.68a1.38 1.38 0 0 1 1.38 -1.38z'/>",
+        "<circle cx='14.76' cy='16.36' r='0.78' fill='currentColor' stroke='none'/>"
+      ],
+      "cuts": [
+        "<path d='M7.64 7.64h4.14M7.64 11.08h0.46'/>",
+        "<circle cx='14.76' cy='16.36' r='1.01' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "report-chart",
+      "tags": [
+        "report",
+        "analytics",
+        "stats"
+      ],
+      "body": [
+        "<rect x='5.2' y='5.09' width='13.6' height='15.41' rx='3.63'/>"
+      ],
+      "lines": [
+        "<path d='M9.05 5.09H8.83a3.63 3.63 0 0 0 -3.63 3.63v8.16a3.63 3.63 0 0 0 3.63 3.63h6.35a3.63 3.63 0 0 0 3.63 -3.63v-8.16a3.63 3.63 0 0 0 -3.63 -3.63h-0.23'/>",
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7'/>",
+        "<path d='M9.05 16.65v-2.27M12 16.65V11.44M14.95 16.65V13.25'/>"
+      ],
+      "cuts": [
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7' stroke-width='4.5' fill='black'/>",
+        "<path d='M9.05 16.65v-2.27M12 16.65V11.44M14.95 16.65V13.25'/>"
+      ],
+      "overFill": [
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7'/>"
+      ]
+    },
+    {
+      "name": "growth",
+      "tags": [
+        "increase",
+        "rise",
+        "up trend"
+      ],
+      "body": [
+        "<rect x='3.5' y='16' width='4' height='4.5' rx='1.5'/>",
+        "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
+        "<rect x='16.5' y='10' width='4' height='10.5' rx='1.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='16' width='4' height='4.5' rx='1.5'/>",
+        "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
+        "<rect x='16.5' y='10' width='4' height='10.5' rx='1.5'/>",
+        "<path d='M3.75 11.5 9 6.75l3 2.5 7.25-5.75M15.25 3.5h4v4'/>"
+      ],
+      "over": [
+        "<path d='M3.75 11.5 9 6.75l3 2.5 7.25-5.75M15.25 3.5h4v4'/>"
+      ]
+    },
+    {
+      "name": "decline",
+      "tags": [
+        "decrease",
+        "drop",
+        "down trend"
+      ],
+      "body": [
+        "<rect x='3.5' y='10' width='4' height='10.5' rx='1.5'/>",
+        "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
+        "<rect x='16.5' y='16' width='4' height='4.5' rx='1.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='10' width='4' height='10.5' rx='1.5'/>",
+        "<rect x='10' y='13' width='4' height='7.5' rx='1.5'/>",
+        "<rect x='16.5' y='16' width='4' height='4.5' rx='1.5'/>",
+        "<path d='M3.75 3.5 9 8.25l3-2.5 7.25 5.75M15.25 11.5h4v-4'/>"
+      ],
+      "over": [
+        "<path d='M3.75 3.5 9 8.25l3-2.5 7.25 5.75M15.25 11.5h4v-4'/>"
+      ]
+    },
+    {
+      "name": "revenue",
+      "tags": [
+        "income",
+        "money in",
+        "earnings"
+      ],
+      "body": [
+        "<rect x='4.25' y='14.83' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='10.85' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='6.87' width='9.64' height='3.98' rx='1.99'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='14.83' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='10.85' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='6.87' width='9.64' height='3.98' rx='1.99'/>",
+        "<path d='M17.45 18.81V5.2M15.14 7.5l2.3 -2.3L19.75 7.5'/>"
+      ],
+      "cuts": [
+        "<path d='M4.25 10.85h9.64M4.25 14.83h9.64' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M17.45 18.81V5.2M15.14 7.5l2.3 -2.3L19.75 7.5'/>"
+      ]
+    },
+    {
+      "name": "expense",
+      "tags": [
+        "cost",
+        "money out",
+        "spending"
+      ],
+      "body": [
+        "<rect x='4.25' y='15.14' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='11.16' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='7.18' width='9.64' height='3.98' rx='1.99'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='15.14' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='11.16' width='9.64' height='3.98' rx='1.99'/>",
+        "<rect x='4.25' y='7.18' width='9.64' height='3.98' rx='1.99'/>",
+        "<path d='M17.45 4.88v13.61M15.14 16.19l2.3 2.3L19.75 16.19'/>"
+      ],
+      "cuts": [
+        "<path d='M4.25 11.16h9.64M4.25 15.14h9.64' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M17.45 4.88v13.61M15.14 16.19l2.3 2.3L19.75 16.19'/>"
+      ]
+    },
+    {
+      "name": "forecast",
+      "tags": [
+        "projection",
+        "predict",
+        "outlook"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.56'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.56'/>",
+        "<path d='M7.67 15.65l2.74 -2.96 2.05 1.6 1.14 -1.14'/>",
+        "<circle cx='16.1' cy='10.63' r='1' fill='currentColor' stroke='none'/>",
+        "<circle cx='17.24' cy='8.35' r='1' fill='currentColor' stroke='none'/>"
+      ],
+      "cuts": [
+        "<path d='M7.67 15.65l2.74 -2.96 2.05 1.6 1.14 -1.14' stroke-width='2.2'/>",
+        "<circle cx='16.1' cy='10.63' r='1.05' fill='black' stroke='none'/>",
+        "<circle cx='17.24' cy='8.35' r='1.05' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "target-market",
+      "tags": [
+        "audience",
+        "segment",
+        "persona"
+      ],
+      "body": [
+        "<circle cx='12' cy='9.75' r='2.75'/>",
+        "<path d='M7.25 17.5a4.75 4.75 0 0 1 9.5 0z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 8.5v-1a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>",
+        "<circle cx='12' cy='9.75' r='2.75'/>",
+        "<path d='M7.25 17.5a4.75 4.75 0 0 1 9.5 0z'/>"
+      ],
+      "over": [
+        "<path d='M3.5 8.5v-1a4 4 0 0 1 4-4h1M15.5 3.5h1a4 4 0 0 1 4 4v1M20.5 15.5v1a4 4 0 0 1-4 4h-1M8.5 20.5h-1a4 4 0 0 1-4-4v-1'/>"
+      ]
+    },
+    {
+      "name": "funnel",
+      "tags": [
+        "sales funnel",
+        "pipeline",
+        "conversion"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.97' width='17' height='3.31' rx='1.65'/>",
+        "<rect x='6.33' y='10.35' width='11.33' height='3.31' rx='1.65'/>",
+        "<rect x='9.17' y='16.72' width='5.67' height='3.31' rx='1.65'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.97' width='17' height='3.31' rx='1.65'/>",
+        "<rect x='6.33' y='10.35' width='11.33' height='3.31' rx='1.65'/>",
+        "<rect x='9.17' y='16.72' width='5.67' height='3.31' rx='1.65'/>"
+      ]
+    },
+    {
+      "name": "lead",
+      "tags": [
+        "prospect",
+        "attract",
+        "magnet"
+      ],
+      "body": [
+        "<path d='M4.39 9.54h4.03v3.36a3.58 3.58 0 0 0 7.16 0V9.54h4.03v3.36a7.61 7.61 0 0 1 -15.21 0z'/>",
+        "<circle cx='12' cy='5.51' r='2.01'/>"
+      ],
+      "lines": [
+        "<path d='M4.39 9.54h4.03v3.36a3.58 3.58 0 0 0 7.16 0V9.54h4.03v3.36a7.61 7.61 0 0 1 -15.21 0z'/>",
+        "<circle cx='12' cy='5.51' r='2.01'/>",
+        "<path d='M4.39 12.44h4.03M15.58 12.44h4.03'/>"
+      ],
+      "cuts": [
+        "<path d='M4.39 12.44h4.03M15.58 12.44h4.03' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "customer",
+      "tags": [
+        "shopper",
+        "buyer",
+        "consumer"
+      ],
+      "body": [
+        "<circle cx='8.48' cy='7.92' r='3.4'/>",
+        "<path d='M3.5 19.47v-0.45a4.31 4.31 0 0 1 4.31 -4.31h1.36A4.31 4.31 0 0 1 13.47 19.02v0.45z'/>",
+        "<path d='M15.74 12.22h3.85a0.91 0.91 0 0 1 0.91 1l-0.45 4.89a1.59 1.59 0 0 1 -1.58 1.36h-2.28a1.59 1.59 0 0 1 -1.58 -1.36l-0.45 -4.89a0.91 0.91 0 0 1 0.91 -1z'/>"
+      ],
+      "lines": [
+        "<circle cx='8.48' cy='7.92' r='3.4'/>",
+        "<path d='M3.5 19.47v-0.45a4.31 4.31 0 0 1 4.31 -4.31h1.36A4.31 4.31 0 0 1 13.47 19.02v0.45z'/>",
+        "<path d='M15.74 12.22h3.85a0.91 0.91 0 0 1 0.91 1l-0.45 4.89a1.59 1.59 0 0 1 -1.58 1.36h-2.28a1.59 1.59 0 0 1 -1.58 -1.36l-0.45 -4.89a0.91 0.91 0 0 1 0.91 -1z'/>",
+        "<path d='M16.28 12.22v-0.54a1.36 1.36 0 0 1 2.72 0v0.54'/>"
+      ],
+      "over": [
+        "<path d='M16.28 12.22v-0.54a1.36 1.36 0 0 1 2.72 0v0.54'/>"
+      ]
+    },
+    {
+      "name": "support",
+      "tags": [
+        "help",
+        "lifebuoy",
+        "assistance"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='8.5'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='8.5'/>",
+        "<circle cx='12' cy='12' r='3.64'/>",
+        "<path d='M9.43 9.43 5.98 5.98M14.57 9.43l3.45 -3.45M14.57 14.57l3.45 3.45M9.43 14.57 5.98 18.02'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='3.64' fill='black'/>",
+        "<path d='M9.43 9.43 5.98 5.98M14.57 9.43l3.45 -3.45M14.57 14.57l3.45 3.45M9.43 14.57 5.98 18.02' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "headset-support",
+      "tags": [
+        "agent",
+        "call center",
+        "helpdesk"
+      ],
+      "body": [
+        "<circle cx='12' cy='9.84' r='3.24'/>",
+        "<path d='M5.51 20.5v-0.23a3.94 3.94 0 0 1 3.94 -3.94h5.1A3.94 3.94 0 0 1 18.49 20.27V20.5z'/>",
+        "<rect x='5.05' y='9.15' width='2.55' height='4.4' rx='1.27'/>",
+        "<rect x='16.4' y='9.15' width='2.55' height='4.4' rx='1.27'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='9.84' r='3.24'/>",
+        "<path d='M5.51 20.5v-0.23a3.94 3.94 0 0 1 3.94 -3.94h5.1A3.94 3.94 0 0 1 18.49 20.27V20.5z'/>",
+        "<rect x='5.05' y='9.15' width='2.55' height='4.4' rx='1.27'/>",
+        "<rect x='16.4' y='9.15' width='2.55' height='4.4' rx='1.27'/>",
+        "<path d='M6.35 9.38V9.15a5.65 5.65 0 0 1 11.3 0V9.38M17.65 13.55v0.23a1.62 1.62 0 0 1 -1.62 1.62H14.32'/>"
+      ],
+      "over": [
+        "<path d='M6.35 9.38V9.15a5.65 5.65 0 0 1 11.3 0V9.38M17.65 13.55v0.23a1.62 1.62 0 0 1 -1.62 1.62H14.32'/>"
+      ]
+    },
+    {
+      "name": "ticket-support",
+      "tags": [
+        "helpdesk",
+        "issue",
+        "request"
+      ],
+      "body": [
+        "<path d='M3.5 8.22a2.83 2.83 0 0 1 2.83 -2.83h11.33a2.83 2.83 0 0 1 2.83 2.83v1.18a2.6 2.6 0 0 0 0 5.19V15.78a2.83 2.83 0 0 1 -2.83 2.83H6.33a2.83 2.83 0 0 1 -2.83 -2.83v-1.18a2.6 2.6 0 0 0 0 -5.19z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 8.22a2.83 2.83 0 0 1 2.83 -2.83h11.33a2.83 2.83 0 0 1 2.83 2.83v1.18a2.6 2.6 0 0 0 0 5.19V15.78a2.83 2.83 0 0 1 -2.83 2.83H6.33a2.83 2.83 0 0 1 -2.83 -2.83v-1.18a2.6 2.6 0 0 0 0 -5.19z'/>",
+        "<path d='M10.35 10.35a1.65 1.65 0 1 1 2.36 1.51c-0.47 0.24 -0.71 0.57 -0.71 1.09v0.24'/>",
+        "<circle cx='12' cy='15.54' r='0.38' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M10.35 10.35a1.65 1.65 0 1 1 2.36 1.51c-0.47 0.24 -0.71 0.57 -0.71 1.09v0.24' stroke-width='1.8'/>",
+        "<circle cx='12' cy='15.54' r='1.04' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "feedback",
+      "tags": [
+        "review",
+        "rating",
+        "comment"
+      ],
+      "body": [
+        "<path d='M7.5 3.5h9a4 4 0 0 1 4 4v5.75a4 4 0 0 1-4 4h-4L8.25 20.5v-3.25H7.5a4 4 0 0 1-4-4V7.5a4 4 0 0 1 4-4z'/>"
+      ],
+      "lines": [
+        "<path d='M7.5 3.5h9a4 4 0 0 1 4 4v5.75a4 4 0 0 1-4 4h-4L8.25 20.5v-3.25H7.5a4 4 0 0 1-4-4V7.5a4 4 0 0 1 4-4z'/>",
+        "<path d='M12.00 7.20 L12.88 9.29 L15.14 9.48 L13.43 10.96 L13.94 13.17 L12.00 12.00 L10.06 13.17 L10.57 10.96 L8.86 9.48 L11.12 9.29z' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M12.00 7.20 L12.88 9.29 L15.14 9.48 L13.43 10.96 L13.94 13.17 L12.00 12.00 L10.06 13.17 L10.57 10.96 L8.86 9.48 L11.12 9.29z' fill='black'/>"
+      ]
+    },
+    {
+      "name": "survey",
+      "tags": [
+        "questionnaire",
+        "form",
+        "research"
+      ],
+      "body": [
+        "<rect x='5.2' y='5.09' width='13.6' height='15.41' rx='3.63'/>"
+      ],
+      "lines": [
+        "<path d='M9.05 5.09H8.83a3.63 3.63 0 0 0 -3.63 3.63v8.16a3.63 3.63 0 0 0 3.63 3.63h6.35a3.63 3.63 0 0 0 3.63 -3.63v-8.16a3.63 3.63 0 0 0 -3.63 -3.63h-0.23'/>",
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7'/>",
+        "<circle cx='9.05' cy='11.66' r='0.82' fill='currentColor'/>",
+        "<circle cx='9.05' cy='15.74' r='0.82' fill='currentColor'/>",
+        "<path d='M12 11.66h3.17M12 15.74h3.17'/>"
+      ],
+      "cuts": [
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7' stroke-width='4.5' fill='black'/>",
+        "<circle cx='9.05' cy='11.66' r='1.18' fill='black' stroke='none'/>",
+        "<circle cx='9.05' cy='15.74' r='1.18' fill='black' stroke='none'/>",
+        "<path d='M12 11.66h3.17M12 15.74h3.17'/>"
+      ],
+      "overFill": [
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7'/>"
+      ]
+    },
+    {
+      "name": "poll",
+      "tags": [
+        "results",
+        "options",
+        "percent"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.56'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='4.56'/>",
+        "<path d='M8.35 8.58h7.29M8.35 12h3.65M8.35 15.42h5.47'/>"
+      ],
+      "cuts": [
+        "<path d='M8.35 8.58h7.29M8.35 12h3.65M8.35 15.42h5.47' stroke-width='2.2'/>"
+      ]
+    },
+    {
+      "name": "vote",
+      "tags": [
+        "ballot",
+        "election",
+        "elect"
+      ],
+      "body": [
+        "<rect x='7.39' y='3.5' width='9.23' height='7.04' rx='1.94'/>",
+        "<rect x='3.74' y='12.73' width='16.51' height='7.77' rx='2.91'/>"
+      ],
+      "lines": [
+        "<rect x='7.39' y='3.5' width='9.23' height='7.04' rx='1.94'/>",
+        "<rect x='3.74' y='12.73' width='16.51' height='7.77' rx='2.91'/>",
+        "<path d='M10.3 7.14l1.21 1.21 2.19 -2.19'/>",
+        "<path d='M8.6 16.37h6.8'/>"
+      ],
+      "cuts": [
+        "<path d='M10.3 7.14l1.21 1.21 2.19 -2.19' stroke-width='1.6'/>",
+        "<path d='M8.6 16.37h6.8'/>"
+      ]
+    },
+    {
+      "name": "award",
+      "tags": [
+        "seal",
+        "badge",
+        "excellence"
+      ],
+      "body": [
+        "<path d='M12 3.5L12.55 3.67L13.04 4.09L13.48 4.53L13.93 4.79L14.45 4.79L15.05 4.62L15.69 4.51L16.25 4.64L16.64 5.06L16.85 5.67L17.02 6.28L17.28 6.72L17.72 6.98L18.33 7.15L18.94 7.36L19.36 7.75L19.49 8.31L19.38 8.95L19.21 9.55L19.21 10.07L19.47 10.52L19.91 10.96L20.33 11.45L20.5 12L20.33 12.55L19.91 13.04L19.47 13.48L19.21 13.93L19.21 14.45L19.38 15.05L19.49 15.69L19.36 16.25L18.94 16.64L18.33 16.85L17.72 17.02L17.28 17.28L17.02 17.72L16.85 18.33L16.64 18.94L16.25 19.36L15.69 19.49L15.05 19.38L14.45 19.21L13.93 19.21L13.48 19.47L13.04 19.91L12.55 20.33L12 20.5L11.45 20.33L10.96 19.91L10.52 19.47L10.07 19.21L9.55 19.21L8.95 19.38L8.31 19.49L7.75 19.36L7.36 18.94L7.15 18.33L6.98 17.72L6.72 17.28L6.28 17.02L5.67 16.85L5.06 16.64L4.64 16.25L4.51 15.69L4.62 15.05L4.79 14.45L4.79 13.93L4.53 13.48L4.09 13.04L3.67 12.55L3.5 12L3.67 11.45L4.09 10.96L4.53 10.52L4.79 10.07L4.79 9.55L4.62 8.95L4.51 8.31L4.64 7.75L5.06 7.36L5.67 7.15L6.28 6.98L6.72 6.72L6.98 6.28L7.15 5.67L7.36 5.06L7.75 4.64L8.31 4.51L8.95 4.62L9.55 4.79L10.07 4.79L10.52 4.53L10.96 4.09L11.45 3.67z'/>"
+      ],
+      "lines": [
+        "<path d='M12 3.5L12.55 3.67L13.04 4.09L13.48 4.53L13.93 4.79L14.45 4.79L15.05 4.62L15.69 4.51L16.25 4.64L16.64 5.06L16.85 5.67L17.02 6.28L17.28 6.72L17.72 6.98L18.33 7.15L18.94 7.36L19.36 7.75L19.49 8.31L19.38 8.95L19.21 9.55L19.21 10.07L19.47 10.52L19.91 10.96L20.33 11.45L20.5 12L20.33 12.55L19.91 13.04L19.47 13.48L19.21 13.93L19.21 14.45L19.38 15.05L19.49 15.69L19.36 16.25L18.94 16.64L18.33 16.85L17.72 17.02L17.28 17.28L17.02 17.72L16.85 18.33L16.64 18.94L16.25 19.36L15.69 19.49L15.05 19.38L14.45 19.21L13.93 19.21L13.48 19.47L13.04 19.91L12.55 20.33L12 20.5L11.45 20.33L10.96 19.91L10.52 19.47L10.07 19.21L9.55 19.21L8.95 19.38L8.31 19.49L7.75 19.36L7.36 18.94L7.15 18.33L6.98 17.72L6.72 17.28L6.28 17.02L5.67 16.85L5.06 16.64L4.64 16.25L4.51 15.69L4.62 15.05L4.79 14.45L4.79 13.93L4.53 13.48L4.09 13.04L3.67 12.55L3.5 12L3.67 11.45L4.09 10.96L4.53 10.52L4.79 10.07L4.79 9.55L4.62 8.95L4.51 8.31L4.64 7.75L5.06 7.36L5.67 7.15L6.28 6.98L6.72 6.72L6.98 6.28L7.15 5.67L7.36 5.06L7.75 4.64L8.31 4.51L8.95 4.62L9.55 4.79L10.07 4.79L10.52 4.53L10.96 4.09L11.45 3.67z'/>",
+        "<path d='M12 8.93L12.89 11.02L15.14 11.22L13.44 12.7L13.95 14.91L12 13.75L10.05 14.91L10.56 12.7L8.86 11.22L11.11 11.02z' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M12 8.93L12.89 11.02L15.14 11.22L13.44 12.7L13.95 14.91L12 13.75L10.05 14.91L10.56 12.7L8.86 11.22L11.11 11.02z' fill='black'/>"
+      ]
+    },
+    {
+      "name": "trophy",
+      "tags": [
+        "winner",
+        "cup",
+        "champion"
+      ],
+      "body": [
+        "<path d='M7 3.5h10v5.75a5 5 0 0 1-10 0z'/>",
+        "<rect x='7.5' y='17.25' width='9' height='3.25' rx='1.5'/>"
+      ],
+      "lines": [
+        "<path d='M7 3.5h10v5.75a5 5 0 0 1-10 0z'/>",
+        "<rect x='7.5' y='17.25' width='9' height='3.25' rx='1.5'/>",
+        "<path d='M7 5.25H5.5a1.75 1.75 0 0 0-1.75 1.75v.25a3.5 3.5 0 0 0 3.5 3.5M17 5.25h1.5a1.75 1.75 0 0 1 1.75 1.75v.25a3.5 3.5 0 0 1-3.5 3.5M12 14.25v3'/>"
+      ],
+      "over": [
+        "<path d='M7 5.25H5.5a1.75 1.75 0 0 0-1.75 1.75v.25a3.5 3.5 0 0 0 3.5 3.5M17 5.25h1.5a1.75 1.75 0 0 1 1.75 1.75v.25a3.5 3.5 0 0 1-3.5 3.5M12 14.25v3'/>"
+      ]
+    },
+    {
+      "name": "medal",
+      "tags": [
+        "prize",
+        "first place",
+        "achievement"
+      ],
+      "body": [
+        "<path d='M5.77 3.5h3.59l2.63 4.79 2.63 -4.79h3.59l-3.83 6.94h-4.79z'/>",
+        "<circle cx='12' cy='14.99' r='5.51'/>"
+      ],
+      "lines": [
+        "<path d='M5.77 3.5h3.59l2.63 4.79 2.63 -4.79h3.59l-3.83 6.94h-4.79z'/>",
+        "<circle cx='12' cy='14.99' r='5.51'/>",
+        "<circle cx='12' cy='14.99' r='2.15'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='14.99' r='2.15' stroke-width='1.6'/>",
+        "<path d='M8.17 9.73h7.66' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "ribbon",
+      "tags": [
+        "rosette",
+        "prize",
+        "first"
+      ],
+      "body": [
+        "<path d='M8.46 13.42 6.81 20.03l2.83 -1.42 1.42 1.89 0.94 -5.19z'/>",
+        "<path d='M15.54 13.42l1.65 6.61-2.83 -1.42-1.42 1.89-0.94 -5.19z'/>",
+        "<circle cx='12' cy='9.4' r='5.9'/>"
+      ],
+      "lines": [
+        "<path d='M8.46 13.42 6.81 20.03l2.83 -1.42 1.42 1.89 0.94 -5.19'/>",
+        "<path d='M15.54 13.42l1.65 6.61-2.83 -1.42-1.42 1.89-0.94 -5.19'/>",
+        "<circle cx='12' cy='9.4' r='5.9'/>",
+        "<circle cx='12' cy='9.4' r='2.36'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='9.4' r='2.36' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "certificate-award",
+      "tags": [
+        "certificate",
+        "diploma",
+        "accreditation"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.85' width='17' height='13.22' rx='2.83'/>",
+        "<path d='M14.12 16.13v4.01l1.65 -1.18 1.65 1.18V16.13z'/>"
+      ],
+      "lines": [
+        "<path d='M13.65 17.07H6.33a2.83 2.83 0 0 1 -2.83 -2.83v-7.56a2.83 2.83 0 0 1 2.83 -2.83h11.33a2.83 2.83 0 0 1 2.83 2.83v7.56a2.83 2.83 0 0 1 -2.83 2.83'/>",
+        "<path d='M14.12 16.13v4.01l1.65 -1.18 1.65 1.18V16.13'/>",
+        "<circle cx='15.78' cy='12.59' r='2.36'/>",
+        "<path d='M7.04 8.1h7.08M7.04 11.41h3.78'/>"
+      ],
+      "cuts": [
+        "<circle cx='15.78' cy='12.59' r='2.36' stroke-width='1.6'/>",
+        "<path d='M7.04 8.1h7.08M7.04 11.41h3.78'/>",
+        "<path d='M14.12 17.07h3.31' stroke-width='1.2'/>"
+      ]
+    },
+    {
+      "name": "office-chair",
+      "tags": [
+        "chair",
+        "seat",
+        "workspace"
+      ],
+      "body": [
+        "<rect x='7.28' y='3.5' width='9.44' height='8.5' rx='3.07'/>",
+        "<rect x='5.15' y='12.48' width='13.69' height='3.31' rx='1.65'/>"
+      ],
+      "lines": [
+        "<rect x='7.28' y='3.5' width='9.44' height='8.5' rx='3.07'/>",
+        "<rect x='5.15' y='12.48' width='13.69' height='3.31' rx='1.65'/>",
+        "<path d='M12 15.78v3.31M7.75 20.5l4.25 -1.42 4.25 1.42'/>"
+      ],
+      "cuts": [
+        "<path d='M6.33 12.48h11.33' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M12 15.78v3.31M7.75 20.5l4.25 -1.42 4.25 1.42'/>"
+      ]
+    },
+    {
+      "name": "desk",
+      "tags": [
+        "workstation",
+        "office",
+        "table"
+      ],
+      "body": [
+        "<rect x='3.5' y='5.74' width='17' height='3.58' rx='1.79'/>",
+        "<rect x='12.89' y='9.32' width='7.61' height='8.95' rx='2.01'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='5.74' width='17' height='3.58' rx='1.79'/>",
+        "<path d='M12.89 9.32v6.93a2.01 2.01 0 0 0 2.01 2.01h3.58a2.01 2.01 0 0 0 2.01 -2.01V9.32'/>",
+        "<path d='M6.18 9.32v8.95M15.58 13.79h2.24'/>"
+      ],
+      "cuts": [
+        "<path d='M15.58 13.79h2.24'/>",
+        "<path d='M12.89 9.32h7.61' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M6.18 9.32v8.95'/>"
+      ]
+    },
+    {
+      "name": "conference",
+      "tags": [
+        "video call",
+        "webinar",
+        "remote meeting"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.88' width='15.5' height='10.89' rx='2.93'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.88' width='15.5' height='10.89' rx='2.93'/>",
+        "<path d='M12 15.77v3.35M9.28 19.12h5.45'/>",
+        "<circle cx='12' cy='9.28' r='1.68'/>",
+        "<path d='M9.07 13.26a2.93 2.93 0 0 1 5.86 0'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='9.28' r='1.68' fill='black'/>",
+        "<path d='M9.07 13.26a2.93 2.93 0 0 1 5.86 0z' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M12 15.77v3.35M9.28 19.12h5.45'/>"
+      ]
+    },
+    {
+      "name": "org-structure",
+      "tags": [
+        "org chart",
+        "team structure",
+        "reporting"
+      ],
+      "body": [
+        "<circle cx='12' cy='5.87' r='2.36'/>",
+        "<circle cx='6.1' cy='18.14' r='2.36'/>",
+        "<circle cx='17.9' cy='18.14' r='2.36'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='5.87' r='2.36'/>",
+        "<circle cx='6.1' cy='18.14' r='2.36'/>",
+        "<circle cx='17.9' cy='18.14' r='2.36'/>",
+        "<path d='M12 8.7v3.07M6.1 15.31v-1.65a1.89 1.89 0 0 1 1.89 -1.89h8.03a1.89 1.89 0 0 1 1.89 1.89v1.65'/>"
+      ],
+      "over": [
+        "<path d='M12 8.7v3.07M6.1 15.31v-1.65a1.89 1.89 0 0 1 1.89 -1.89h8.03a1.89 1.89 0 0 1 1.89 1.89v1.65'/>"
+      ]
+    },
+    {
+      "name": "hierarchy",
+      "tags": [
+        "tree",
+        "levels",
+        "parent child"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='7.56' height='4.72' rx='1.89'/>",
+        "<rect x='11.53' y='9.88' width='8.97' height='4.49' rx='1.89'/>",
+        "<rect x='11.53' y='16.01' width='8.97' height='4.49' rx='1.89'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='7.56' height='4.72' rx='1.89'/>",
+        "<rect x='11.53' y='9.88' width='8.97' height='4.49' rx='1.89'/>",
+        "<rect x='11.53' y='16.01' width='8.97' height='4.49' rx='1.89'/>",
+        "<path d='M7.04 8.22v8.03a1.89 1.89 0 0 0 1.89 1.89h2.6M7.04 10.35a1.89 1.89 0 0 0 1.89 1.89h2.6'/>"
+      ],
+      "over": [
+        "<path d='M7.04 8.22v8.03a1.89 1.89 0 0 0 1.89 1.89h2.6M7.04 10.35a1.89 1.89 0 0 0 1.89 1.89h2.6'/>"
+      ]
+    },
+    {
+      "name": "workflow",
+      "tags": [
+        "automation",
+        "flow",
+        "steps"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.5' width='6.29' height='6.05' rx='2.1'/>",
+        "<rect x='13.98' y='14.21' width='6.52' height='6.29' rx='2.1'/>",
+        "<circle cx='6.66' cy='17.24' r='3.03'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='3.5' width='6.29' height='6.05' rx='2.1'/>",
+        "<rect x='13.98' y='14.21' width='6.52' height='6.29' rx='2.1'/>",
+        "<path d='M9.78 6.52h5.12a2.33 2.33 0 0 1 2.33 2.33v3.49M15.14 10.25l2.1 2.1 2.1 -2.1'/>",
+        "<circle cx='6.66' cy='17.24' r='3.03'/>",
+        "<path d='M9.78 17.24h1.4'/>"
+      ],
+      "over": [
+        "<path d='M9.78 6.52h5.12a2.33 2.33 0 0 1 2.33 2.33v3.49M15.14 10.25l2.1 2.1 2.1 -2.1'/>",
+        "<path d='M9.78 17.24h1.4'/>"
+      ]
+    },
+    {
+      "name": "process",
+      "tags": [
+        "steps",
+        "stages",
+        "sequence"
+      ],
+      "body": [
+        "<path d='M3.5 5.5h4.5l3.5 6.5-3.5 6.5H3.5l3.5-6.5z'/>",
+        "<path d='M12.5 5.5h4.5l3.5 6.5-3.5 6.5H12.5l3.5-6.5z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 5.5h4.5l3.5 6.5-3.5 6.5H3.5l3.5-6.5z'/>",
+        "<path d='M12.5 5.5h4.5l3.5 6.5-3.5 6.5H12.5l3.5-6.5z'/>"
+      ]
+    },
+    {
+      "name": "approval-flow",
+      "tags": [
+        "approve",
+        "sign off",
+        "review flow"
+      ],
+      "body": [
+        "<rect x='3.74' y='3.5' width='6.52' height='6.05' rx='2.1'/>",
+        "<circle cx='16.08' cy='16.3' r='4.19'/>"
+      ],
+      "lines": [
+        "<rect x='3.74' y='3.5' width='6.52' height='6.05' rx='2.1'/>",
+        "<circle cx='16.08' cy='16.3' r='4.19'/>",
+        "<path d='M14.22 16.3l1.3 1.3 2.42 -2.56'/>",
+        "<path d='M7 10.02v3.96a2.33 2.33 0 0 0 2.33 2.33h1.16'/>"
+      ],
+      "cuts": [
+        "<path d='M14.22 16.3l1.3 1.3 2.42 -2.56' stroke-width='1.8'/>"
+      ],
+      "over": [
+        "<path d='M7 10.02v3.96a2.33 2.33 0 0 0 2.33 2.33h1.16'/>"
+      ]
+    },
+    {
+      "name": "deadline-flag",
+      "tags": [
+        "due date",
+        "cutoff",
+        "time limit"
+      ],
+      "body": [
+        "<path d='M4.24 3.5h9.12a0.89 0.89 0 0 1 0.71 1.42L12.37 6.95l1.7 2.03a0.89 0.89 0 0 1 -0.71 1.42H4.24z'/>",
+        "<circle cx='15.57' cy='16.06' r='4.19'/>"
+      ],
+      "lines": [
+        "<path d='M4.24 3.5h9.12a0.89 0.89 0 0 1 0.71 1.42L12.37 6.95l1.7 2.03a0.89 0.89 0 0 1 -0.71 1.42H4.24z'/>",
+        "<path d='M4.24 3.5V20.5'/>",
+        "<circle cx='15.57' cy='16.06' r='4.19'/>",
+        "<path d='M15.57 14.09v2.22l1.23 0.99'/>"
+      ],
+      "cuts": [
+        "<path d='M15.57 14.09v2.22l1.23 0.99' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M4.24 3.5V20.5'/>"
+      ]
+    }
+  ]
 }

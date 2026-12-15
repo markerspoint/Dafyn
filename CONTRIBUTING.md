@@ -31,6 +31,7 @@ styles are built from one drawing.
 4. Build everything. This checks every icon and regenerates the packages:
 
    ```sh
+   npm run fit                                                         # same optical size as the rest
    python3 tools/build.py                                              # web packages and SVGs
    uv run --with skia-pathops==0.9.2 --with fonttools==4.69.1 python tools/mobile.py  # Android and Flutter
    ```

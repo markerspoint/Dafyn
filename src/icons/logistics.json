@@ -1,1189 +1,1189 @@
 {
- "category": "logistics",
- "icons": [
-  {
-   "name": "warehouse-shelf",
-   "tags": [
-    "shelving",
-    "storage",
-    "stock"
-   ],
-   "body": [
-    "<rect x='6.75' y='5' width='4.5' height='5' rx='1.25'/>",
-    "<rect x='13' y='6.5' width='4' height='3.5' rx='1.25'/>",
-    "<rect x='7.5' y='13.25' width='9' height='4.25' rx='1.25'/>"
-   ],
-   "lines": [
-    "<path d='M4 3.5v17M20 3.5v17M4 10h16M4 17.5h16'/>",
-    "<rect x='6.75' y='5' width='4.5' height='5' rx='1.25'/>",
-    "<rect x='13' y='6.5' width='4' height='3.5' rx='1.25'/>",
-    "<rect x='7.5' y='13.25' width='9' height='4.25' rx='1.25'/>"
-   ],
-   "cuts": [
-    "<path d='M12 13.25v2' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M4 3.5v17M20 3.5v17M4 10h16M4 17.5h16'/>"
-   ]
-  },
-  {
-   "name": "rack",
-   "tags": [
-    "pallet rack",
-    "racking",
-    "warehouse"
-   ],
-   "body": [
-    "<rect x='6.5' y='4.75' width='11' height='5.75' rx='1.5'/>",
-    "<rect x='6.5' y='13.5' width='11' height='5.75' rx='1.5'/>"
-   ],
-   "lines": [
-    "<path d='M3.5 3v18M20.5 3v18M3.5 10.75h17M3.5 19.5h17'/>",
-    "<rect x='6.5' y='4.75' width='11' height='5.75' rx='1.5'/>",
-    "<rect x='6.5' y='13.5' width='11' height='5.75' rx='1.5'/>"
-   ],
-   "cuts": [
-    "<path d='M12 4.75v2.25M12 13.5v2.25' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M3.5 3v18M20.5 3v18M3.5 10.75h17M3.5 19.5h17'/>"
-   ]
-  },
-  {
-   "name": "pallet-jack",
-   "tags": [
-    "hand truck",
-    "pallet",
-    "lift"
-   ],
-   "body": [
-    "<rect x='6.5' y='11.5' width='4.5' height='5.5' rx='1.5'/>",
-    "<rect x='6.5' y='15' width='15' height='2.75' rx='1.38'/>"
-   ],
-   "lines": [
-    "<rect x='6.5' y='11.5' width='4.5' height='5.5' rx='1.5'/>",
-    "<path d='M11 15h9.25a1.375 1.375 0 0 1 0 2.75H11'/>",
-    "<path d='M8 11.5 4.5 4M2.75 4.75l3.5-1.5'/>",
-    "<circle cx='8.75' cy='19.5' r='1.25'/>",
-    "<circle cx='19.25' cy='19.5' r='1.25'/>"
-   ],
-   "cuts": [
-    "<path d='M11 15v2.5' stroke-width='1.5'/>",
-    "<circle cx='8.75' cy='19.5' r='1.25' stroke-width='4' fill='black'/>",
-    "<circle cx='19.25' cy='19.5' r='1.25' stroke-width='4' fill='black'/>"
-   ],
-   "over": [
-    "<path d='M8 11.5 4.5 4M2.75 4.75l3.5-1.5'/>"
-   ],
-   "overFill": [
-    "<circle cx='8.75' cy='19.5' r='1.25'/>",
-    "<circle cx='19.25' cy='19.5' r='1.25'/>"
-   ]
-  },
-  {
-   "name": "forklift-logistics",
-   "tags": [
-    "forklift",
-    "lift",
-    "warehouse"
-   ],
-   "body": [
-    "<rect x='2.5' y='10' width='10' height='6.5' rx='2'/>",
-    "<rect x='16.25' y='11.5' width='4.75' height='5.75' rx='1.25'/>"
-   ],
-   "lines": [
-    "<rect x='2.5' y='10' width='10' height='6.5' rx='2'/>",
-    "<path d='M4.5 10V6a1.5 1.5 0 0 1 1.5-1.5h3.25L11 10'/>",
-    "<path d='M14.5 3.5v16h6M12.5 13.5h2'/>",
-    "<rect x='16.25' y='11.5' width='4.75' height='5.75' rx='1.25'/>",
-    "<circle cx='5.25' cy='18.75' r='1.5'/>",
-    "<circle cx='10.75' cy='18.75' r='1.5'/>"
-   ],
-   "cuts": [
-    "<path d='M18.62 11.5v2.25' stroke-width='1.6'/>",
-    "<circle cx='5.25' cy='18.75' r='1.5' stroke-width='4' fill='black'/>",
-    "<circle cx='10.75' cy='18.75' r='1.5' stroke-width='4' fill='black'/>"
-   ],
-   "over": [
-    "<path d='M4.5 10V6a1.5 1.5 0 0 1 1.5-1.5h3.25L11 10'/>",
-    "<path d='M14.5 3.5v16h6M12.5 13.5h2'/>"
-   ],
-   "overFill": [
-    "<circle cx='5.25' cy='18.75' r='1.5'/>",
-    "<circle cx='10.75' cy='18.75' r='1.5'/>"
-   ]
-  },
-  {
-   "name": "conveyor",
-   "tags": [
-    "belt",
-    "line",
-    "sorting"
-   ],
-   "body": [
-    "<rect x='2.5' y='14.5' width='19' height='5.5' rx='2.75'/>",
-    "<rect x='4.5' y='8' width='6.5' height='6.5' rx='1.5'/>",
-    "<rect x='13' y='5' width='6.5' height='9.5' rx='1.5'/>"
-   ],
-   "lines": [
-    "<rect x='2.5' y='14.5' width='19' height='5.5' rx='2.75'/>",
-    "<rect x='4.5' y='8' width='6.5' height='6.5' rx='1.5'/>",
-    "<rect x='13' y='5' width='6.5' height='9.5' rx='1.5'/>",
-    "<circle cx='6' cy='17.25' r='1' fill='currentColor' stroke='none'/>",
-    "<circle cx='12' cy='17.25' r='1' fill='currentColor' stroke='none'/>",
-    "<circle cx='18' cy='17.25' r='1' fill='currentColor' stroke='none'/>"
-   ],
-   "cuts": [
-    "<circle cx='6' cy='17.25' r='1.1' fill='black' stroke='none'/>",
-    "<circle cx='12' cy='17.25' r='1.1' fill='black' stroke='none'/>",
-    "<circle cx='18' cy='17.25' r='1.1' fill='black' stroke='none'/>",
-    "<path d='M3.5 14.5h17' stroke-width='1.5'/>"
-   ]
-  },
-  {
-   "name": "loading-dock",
-   "tags": [
-    "warehouse",
-    "dock",
-    "receiving"
-   ],
-   "body": [
-    "<path d='M3.5 10.2c0-.8.4-1.5 1.1-1.9l6.3-3.9a2.2 2.2 0 0 1 2.2 0l6.3 3.9c.7.4 1.1 1.1 1.1 1.9V18a2.5 2.5 0 0 1-2.5 2.5h-12A2.5 2.5 0 0 1 3.5 18z'/>"
-   ],
-   "lines": [
-    "<path d='M3.5 10.2c0-.8.4-1.5 1.1-1.9l6.3-3.9a2.2 2.2 0 0 1 2.2 0l6.3 3.9c.7.4 1.1 1.1 1.1 1.9V18a2.5 2.5 0 0 1-2.5 2.5h-12A2.5 2.5 0 0 1 3.5 18z'/>",
-    "<path d='M7.5 20.5v-7.25a1.5 1.5 0 0 1 1.5-1.5h6a1.5 1.5 0 0 1 1.5 1.5v7.25'/>",
-    "<rect x='10' y='16.25' width='4' height='4.25' rx='1'/>"
-   ],
-   "cuts": [
-    "<path d='M7.5 20.5v-7.25a1.5 1.5 0 0 1 1.5-1.5h6a1.5 1.5 0 0 1 1.5 1.5v7.25z' stroke-width='2' fill='black'/>"
-   ],
-   "overFill": [
-    "<rect x='10' y='16.25' width='4' height='4.25' rx='1'/>"
-   ]
-  },
-  {
-   "name": "dock-door",
-   "tags": [
-    "shutter",
-    "roll-up door",
-    "bay"
-   ],
-   "body": [
-    "<path d='M3.5 20.5V7a3.5 3.5 0 0 1 3.5-3.5h10A3.5 3.5 0 0 1 20.5 7v13.5z'/>"
-   ],
-   "lines": [
-    "<path d='M3.5 20.5V7a3.5 3.5 0 0 1 3.5-3.5h10A3.5 3.5 0 0 1 20.5 7v13.5'/>",
-    "<path d='M7.5 8.25h9M7.5 12h9M7.5 15.75h9'/>",
-    "<path d='M2.5 20.5h19'/>"
-   ],
-   "cuts": [
-    "<path d='M7.5 8.25h9M7.5 12h9M7.5 15.75h9'/>"
-   ],
-   "over": [
-    "<path d='M2.5 20.5h19'/>"
-   ]
-  },
-  {
-   "name": "shipping-container",
-   "tags": [
-    "container",
-    "cargo",
-    "intermodal"
-   ],
-   "body": [
-    "<rect x='3' y='4.5' width='18' height='15' rx='2.75'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='4.5' width='18' height='15' rx='2.75'/>",
-    "<path d='M12 4.5v15'/>",
-    "<path d='M8.25 8.5v7M15.75 8.5v7'/>"
-   ],
-   "cuts": [
-    "<path d='M12 5v14' stroke-width='1.6'/>",
-    "<path d='M8.25 8.5v7M15.75 8.5v7' stroke-width='1.8'/>"
-   ]
-  },
-  {
-   "name": "cargo-ship",
-   "tags": [
-    "vessel",
-    "freighter",
-    "sea freight"
-   ],
-   "body": [
-    "<path d='M2.5 13.5h19l-2.15 5.2A2 2 0 0 1 17.5 20h-11a2 2 0 0 1-1.85-1.3z'/>",
-    "<rect x='5' y='9' width='6' height='4.5' rx='1'/>",
-    "<rect x='11' y='9' width='6' height='4.5' rx='1'/>",
-    "<rect x='8' y='4.5' width='6' height='4.5' rx='1'/>"
-   ],
-   "lines": [
-    "<path d='M2.5 13.5h19l-2.15 5.2A2 2 0 0 1 17.5 20h-11a2 2 0 0 1-1.85-1.3z'/>",
-    "<rect x='5' y='9' width='6' height='4.5' rx='1'/>",
-    "<rect x='11' y='9' width='6' height='4.5' rx='1'/>",
-    "<rect x='8' y='4.5' width='6' height='4.5' rx='1'/>"
-   ],
-   "cuts": [
-    "<path d='M3.5 13.5h17' stroke-width='1.5'/>",
-    "<path d='M11 9.5v3.5' stroke-width='1.5'/>",
-    "<path d='M7.5 9h9' stroke-width='1.5'/>"
-   ]
-  },
-  {
-   "name": "cargo-plane",
-   "tags": [
-    "air freight",
-    "airplane",
-    "flight"
-   ],
-   "body": [
-    "<path d='M5 14a1.5 1.5 0 0 1-1.45-1.1L2.6 4.9A1.5 1.5 0 0 1 4.05 3h.7a1.5 1.5 0 0 1 1.2.6L9.5 7.5h8a3.25 3.25 0 0 1 0 6.5z'/>",
-    "<path d='M9.5 14 7.65 18.6a.75.75 0 0 0 .7 1.03h1.55a1 1 0 0 0 .78-.37L14.25 14z'/>",
-    "<rect x='16' y='16.75' width='5' height='4.25' rx='1.25'/>"
-   ],
-   "lines": [
-    "<path d='M5 14a1.5 1.5 0 0 1-1.45-1.1L2.6 4.9A1.5 1.5 0 0 1 4.05 3h.7a1.5 1.5 0 0 1 1.2.6L9.5 7.5h8a3.25 3.25 0 0 1 0 6.5z'/>",
-    "<path d='M9.5 14 7.65 18.6a.75.75 0 0 0 .7 1.03h1.55a1 1 0 0 0 .78-.37L14.25 14'/>",
-    "<rect x='16' y='16.75' width='5' height='4.25' rx='1.25'/>",
-    "<path d='M14.75 10.75h3'/>"
-   ],
-   "cuts": [
-    "<path d='M14.75 10.75h3' stroke-width='1.6'/>",
-    "<path d='M18.5 16.75v1.75' stroke-width='1.5'/>"
-   ]
-  },
-  {
-   "name": "freight-truck",
-   "tags": [
-    "semi truck",
-    "lorry",
-    "haulage"
-   ],
-   "body": [
-    "<rect x='2.5' y='4.5' width='11.5' height='11' rx='2.25'/>",
-    "<path d='M15.5 15.5V9a1.5 1.5 0 0 1 1.5-1.5h1.4a1.5 1.5 0 0 1 1.3.75l1.6 2.75c.13.23.2.49.2.75v3.75z'/>"
-   ],
-   "lines": [
-    "<rect x='2.5' y='4.5' width='11.5' height='11' rx='2.25'/>",
-    "<path d='M15.5 15.5V9a1.5 1.5 0 0 1 1.5-1.5h1.4a1.5 1.5 0 0 1 1.3.75l1.6 2.75c.13.23.2.49.2.75v3.75z'/>",
-    "<path d='M14 15.5h1.5'/>",
-    "<circle cx='6' cy='17.75' r='1.75'/>",
-    "<circle cx='18.25' cy='17.75' r='1.75'/>"
-   ],
-   "cuts": [
-    "<circle cx='6' cy='17.75' r='1.75' stroke-width='4.5' fill='black'/>",
-    "<circle cx='18.25' cy='17.75' r='1.75' stroke-width='4.5' fill='black'/>",
-    "<path d='M17.25 10.5h1.5' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M14 15.5h1.5'/>"
-   ],
-   "overFill": [
-    "<circle cx='6' cy='17.75' r='1.75'/>",
-    "<circle cx='18.25' cy='17.75' r='1.75'/>"
-   ]
-  },
-  {
-   "name": "delivery-van",
-   "tags": [
-    "van",
-    "courier",
-    "last mile"
-   ],
-   "body": [
-    "<path d='M4.5 17a2 2 0 0 1-2-2V7.5A2.5 2.5 0 0 1 5 5h9.25a2 2 0 0 1 1.6.8l3.9 5.2.4.15a2 2 0 0 1 1.35 1.9V15a2 2 0 0 1-2 2z'/>"
-   ],
-   "lines": [
-    "<path d='M4.5 17a2 2 0 0 1-2-2V7.5A2.5 2.5 0 0 1 5 5h9.25a2 2 0 0 1 1.6.8l3.9 5.2.4.15a2 2 0 0 1 1.35 1.9V15a2 2 0 0 1-2 2z'/>",
-    "<path d='M14.75 6v5h4.5'/>",
-    "<rect x='6' y='8.5' width='5' height='4.5' rx='1'/>",
-    "<circle cx='7' cy='17' r='2'/>",
-    "<circle cx='17' cy='17' r='2'/>"
-   ],
-   "cuts": [
-    "<circle cx='7' cy='17' r='2' stroke-width='5' fill='black'/>",
-    "<circle cx='17' cy='17' r='2' stroke-width='5' fill='black'/>",
-    "<path d='M14.75 6v5h4.5' stroke-width='1.6'/>",
-    "<rect x='6' y='8.5' width='5' height='4.5' rx='1' stroke-width='1.6'/>"
-   ],
-   "overFill": [
-    "<circle cx='7' cy='17' r='2'/>",
-    "<circle cx='17' cy='17' r='2'/>"
-   ]
-  },
-  {
-   "name": "courier",
-   "tags": [
-    "delivery person",
-    "messenger",
-    "carrier"
-   ],
-   "body": [
-    "<circle cx='8.5' cy='6' r='2.75'/>",
-    "<path d='M3.5 20.5V19a5.5 5.5 0 0 1 5.5-5.5h2.5v7z'/>",
-    "<rect x='11.5' y='11' width='9' height='9.5' rx='2'/>"
-   ],
-   "lines": [
-    "<circle cx='8.5' cy='6' r='2.75'/>",
-    "<path d='M3.5 20.5V19a5.5 5.5 0 0 1 5.5-5.5h1.5'/>",
-    "<rect x='11.5' y='11' width='9' height='9.5' rx='2'/>",
-    "<path d='M16 11v3'/>"
-   ],
-   "cuts": [
-    "<path d='M9.75 13v8' stroke-width='1.5'/>",
-    "<path d='M16 11.5v2.5' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "parcel",
-   "tags": [
-    "package",
-    "gift wrap",
-    "tied"
-   ],
-   "body": [
-    "<rect x='3.5' y='6.5' width='17' height='14' rx='3.5'/>",
-    "<path d='M12 6.5c-1.4-2.6-4.25-3.2-4.25-1.6S10.5 6.5 12 6.5zm0 0c1.4-2.6 4.25-3.2 4.25-1.6S13.5 6.5 12 6.5z'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='6.5' width='17' height='14' rx='3.5'/>",
-    "<path d='M12 6.5c-1.4-2.6-4.25-3.2-4.25-1.6S10.5 6.5 12 6.5zm0 0c1.4-2.6 4.25-3.2 4.25-1.6S13.5 6.5 12 6.5z'/>",
-    "<path d='M12 6.5v14M3.5 13h17'/>"
-   ],
-   "cuts": [
-    "<path d='M12 7v13.5M4 13h16'/>"
-   ]
-  },
-  {
-   "name": "box-open",
-   "tags": [
-    "unbox",
-    "carton",
-    "open"
-   ],
-   "body": [
-    "<path d='M4.5 10.5h15v7.5a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 18z'/>",
-    "<path d='M4.5 10.5 2.85 7.2a.8.8 0 0 1 .7-1.2H9.5l2.5 4.5z'/>",
-    "<path d='M19.5 10.5l1.65-3.3a.8.8 0 0 0-.7-1.2H14.5L12 10.5z'/>"
-   ],
-   "lines": [
-    "<path d='M4.5 10.5h15v7.5a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 18z'/>",
-    "<path d='M4.5 10.5 2.85 7.2a.8.8 0 0 1 .7-1.2H9.5l2.5 4.5M19.5 10.5l1.65-3.3a.8.8 0 0 0-.7-1.2H14.5L12 10.5'/>",
-    "<path d='M9.5 15h5'/>"
-   ],
-   "cuts": [
-    "<path d='M5 10.5h14' stroke-width='1.5'/>",
-    "<path d='M9.5 15h5'/>"
-   ]
-  },
-  {
-   "name": "box-closed",
-   "tags": [
-    "carton",
-    "sealed",
-    "package"
-   ],
-   "body": [
-    "<rect x='3.5' y='4.5' width='17' height='16' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='4.5' width='17' height='16' rx='3.5'/>",
-    "<path d='M10 4.5v5a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-5'/>",
-    "<path d='M7.25 16.75h3.5'/>"
-   ],
-   "cuts": [
-    "<path d='M10 4.5v5a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-5z' stroke-width='1.6' fill='black'/>",
-    "<path d='M7.25 16.75h3.5'/>"
-   ]
-  },
-  {
-   "name": "box-fragile",
-   "tags": [
-    "fragile",
-    "handle with care",
-    "glass"
-   ],
-   "body": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='4'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='4'/>",
-    "<path d='M9.25 7h5.5v2.25a2.75 2.75 0 0 1-5.5 0z'/>",
-    "<path d='M12 12v4.5M10 16.75h4'/>"
-   ],
-   "cuts": [
-    "<path d='M9.25 7h5.5v2.25a2.75 2.75 0 0 1-5.5 0z' fill='black'/>",
-    "<path d='M12 12v4.5M10 16.75h4'/>"
-   ]
-  },
-  {
-   "name": "box-stack",
-   "tags": [
-    "stacked boxes",
-    "pile",
-    "storage"
-   ],
-   "body": [
-    "<rect x='3.5' y='12.25' width='17' height='8.25' rx='2.5'/>",
-    "<rect x='6.5' y='3.5' width='11' height='8.75' rx='2.5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='12.25' width='17' height='8.25' rx='2.5'/>",
-    "<rect x='6.5' y='3.5' width='11' height='8.75' rx='2.5'/>",
-    "<path d='M12 12.25v2.5M12 3.5v2.5'/>"
-   ],
-   "cuts": [
-    "<path d='M7 12.25h10' stroke-width='1.5'/>",
-    "<path d='M12 12.75v2M12 4v2'/>"
-   ]
-  },
-  {
-   "name": "tape-box",
-   "tags": [
-    "packing tape",
-    "seal",
-    "packing"
-   ],
-   "body": [
-    "<rect x='3' y='4' width='14' height='13.5' rx='3'/>",
-    "<circle cx='16.75' cy='16.75' r='4.25'/>"
-   ],
-   "lines": [
-    "<path d='M17 11.5V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7.5a3 3 0 0 0 3 3h5.5'/>",
-    "<circle cx='16.75' cy='16.75' r='4.25'/>",
-    "<circle cx='16.75' cy='16.75' r='1.25'/>",
-    "<path d='M10 4v3.5'/>"
-   ],
-   "cuts": [
-    "<circle cx='16.75' cy='16.75' r='6' stroke-width='1.5'/>",
-    "<circle cx='16.75' cy='16.75' r='1.25' fill='black'/>",
-    "<path d='M10 4.5v3' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "label-shipping",
-   "tags": [
-    "shipping label",
-    "address label",
-    "sticker"
-   ],
-   "body": [
-    "<rect x='3' y='5' width='18' height='14' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='5' width='18' height='14' rx='3.5'/>",
-    "<path d='M6.75 10h6M6.75 14h4'/>",
-    "<rect x='14.75' y='8.75' width='2.75' height='3' rx='0.75'/>"
-   ],
-   "cuts": [
-    "<path d='M6.75 10h6M6.75 14h4'/>",
-    "<rect x='14.75' y='8.75' width='2.75' height='3' rx='0.75' fill='black'/>"
-   ]
-  },
-  {
-   "name": "barcode-label",
-   "tags": [
-    "barcode",
-    "sku",
-    "label"
-   ],
-   "body": [
-    "<rect x='3' y='4' width='18' height='16' rx='4'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='4' width='18' height='16' rx='4'/>",
-    "<path d='M7.25 8v5.5M10.5 8v5.5M13.75 8v5.5M17 8v5.5'/>",
-    "<path d='M7.25 16.5h9.75'/>"
-   ],
-   "cuts": [
-    "<path d='M7.25 8v5.5M10.5 8v5.5M13.75 8v5.5M17 8v5.5' stroke-width='1.8'/>",
-    "<path d='M7.25 16.5h9.75' stroke-width='1.8'/>"
-   ]
-  },
-  {
-   "name": "scanner-hand",
-   "tags": [
-    "barcode scanner",
-    "scan gun",
-    "reader"
-   ],
-   "body": [
-    "<path d='M5.5 3.75h8a2.75 2.75 0 0 1 2.75 2.75v.75A2.75 2.75 0 0 1 13.5 10h-1.75l-1.65 9.05A1.75 1.75 0 0 1 8.38 20.5H7.6a1.25 1.25 0 0 1-1.23-1.47L8 10H5.5a2.75 2.75 0 0 1-2.75-2.75V6.5A2.75 2.75 0 0 1 5.5 3.75z'/>"
-   ],
-   "lines": [
-    "<path d='M5.5 3.75h8a2.75 2.75 0 0 1 2.75 2.75v.75A2.75 2.75 0 0 1 13.5 10h-1.75l-1.65 9.05A1.75 1.75 0 0 1 8.38 20.5H7.6a1.25 1.25 0 0 1-1.23-1.47L8 10H5.5a2.75 2.75 0 0 1-2.75-2.75V6.5A2.75 2.75 0 0 1 5.5 3.75z'/>",
-    "<path d='M19.25 6.9h2M19 3.75l1.75-.75M19 10l1.75.75'/>",
-    "<path d='M6.25 6.9h5.5'/>"
-   ],
-   "cuts": [
-    "<path d='M6.25 6.9h5.5' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M19.25 6.9h2M19 3.75l1.75-.75M19 10l1.75.75'/>"
-   ]
-  },
-  {
-   "name": "tracking",
-   "tags": [
-    "track parcel",
-    "find shipment",
-    "search"
-   ],
-   "body": [
-    "<circle cx='10.5' cy='10.5' r='7'/>"
-   ],
-   "lines": [
-    "<circle cx='10.5' cy='10.5' r='7'/>",
-    "<rect x='7.75' y='8' width='5.5' height='5' rx='1'/>",
-    "<path d='M15.75 15.75 20.5 20.5'/>",
-    "<path d='M10.5 8v1.75'/>"
-   ],
-   "cuts": [
-    "<rect x='7.75' y='8' width='5.5' height='5' rx='1' stroke-width='1.6'/>",
-    "<path d='M10.5 8v1.75' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M15.75 15.75 20.5 20.5'/>"
-   ]
-  },
-  {
-   "name": "route-delivery",
-   "tags": [
-    "route",
-    "delivery path",
-    "directions"
-   ],
-   "body": [
-    "<circle cx='6' cy='18.5' r='2.5'/>",
-    "<rect x='15.25' y='2.75' width='6' height='5.5' rx='1.5'/>"
-   ],
-   "lines": [
-    "<circle cx='6' cy='18.5' r='2.5'/>",
-    "<rect x='15.25' y='2.75' width='6' height='5.5' rx='1.5'/>",
-    "<path d='M8.75 18.5h6.75a3.25 3.25 0 0 0 0-6.5h-7a3.25 3.25 0 0 1 0-6.5H14'/>"
-   ],
-   "cuts": [
-    "<circle cx='6' cy='18.5' r='0.9' fill='black' stroke='none'/>"
-   ],
-   "over": [
-    "<path d='M8.75 18.5h6.75a3.25 3.25 0 0 0 0-6.5h-7a3.25 3.25 0 0 1 0-6.5H14'/>"
-   ]
-  },
-  {
-   "name": "address",
-   "tags": [
-    "location",
-    "destination",
-    "ship to"
-   ],
-   "body": [
-    "<path d='M12 21.25c-.4 0-.8-.15-1.1-.45C8.5 18.6 4.75 14.6 4.75 10a7.25 7.25 0 0 1 14.5 0c0 4.6-3.75 8.6-6.15 10.8-.3.3-.7.45-1.1.45z'/>"
-   ],
-   "lines": [
-    "<path d='M12 21.25c-.4 0-.8-.15-1.1-.45C8.5 18.6 4.75 14.6 4.75 10a7.25 7.25 0 0 1 14.5 0c0 4.6-3.75 8.6-6.15 10.8-.3.3-.7.45-1.1.45z'/>",
-    "<path d='M9.25 13.25v-2.6l2.75-2.15 2.75 2.15v2.6z'/>"
-   ],
-   "cuts": [
-    "<path d='M9.25 13.25v-2.6l2.75-2.15 2.75 2.15v2.6z' fill='black'/>"
-   ]
-  },
-  {
-   "name": "signature-delivery",
-   "tags": [
-    "sign",
-    "e-signature",
-    "receipt"
-   ],
-   "body": [
-    "<rect x='3' y='4.5' width='18' height='15' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='4.5' width='18' height='15' rx='3.5'/>",
-    "<path d='M6.75 13c1.25-3 2.75-3.5 2.75-1.75 0 1.5-.5 2.5.75 2.5s1.75-2.25 3-2.25.75 1.5 1.75 1.5h1.25'/>",
-    "<path d='M6.75 16.25h10.5'/>"
-   ],
-   "cuts": [
-    "<path d='M6.75 13c1.25-3 2.75-3.5 2.75-1.75 0 1.5-.5 2.5.75 2.5s1.75-2.25 3-2.25.75 1.5 1.75 1.5h1.25' stroke-width='1.6'/>",
-    "<path d='M6.75 16.25h10.5' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "proof-of-delivery",
-   "tags": [
-    "delivered",
-    "confirmed",
-    "pod"
-   ],
-   "body": [
-    "<rect x='3' y='4' width='14' height='13.5' rx='3'/>",
-    "<circle cx='17.5' cy='17.5' r='4'/>"
-   ],
-   "lines": [
-    "<path d='M17 12V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7.5a3 3 0 0 0 3 3h6'/>",
-    "<circle cx='17.5' cy='17.5' r='4'/>",
-    "<path d='M15.75 17.5l1.25 1.25 2.25-2.5'/>",
-    "<path d='M10 4v3.5'/>"
-   ],
-   "cuts": [
-    "<circle cx='17.5' cy='17.5' r='5.75' stroke-width='1.5'/>",
-    "<path d='M15.75 17.5l1.25 1.25 2.25-2.5' stroke-width='1.8'/>",
-    "<path d='M10 4.5v3' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "returns",
-   "tags": [
-    "return",
-    "send back",
-    "rma"
-   ],
-   "body": [
-    "<rect x='3.5' y='10.5' width='13' height='10' rx='2.5'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='10.5' width='13' height='10' rx='2.5'/>",
-    "<path d='M20.5 15V8.5a4 4 0 0 0-4-4H8.5M11 2 8.5 4.5 11 7'/>",
-    "<path d='M10 10.5v3'/>"
-   ],
-   "cuts": [
-    "<path d='M10 11v2.5'/>"
-   ],
-   "over": [
-    "<path d='M20.5 15V8.5a4 4 0 0 0-4-4H8.5M11 2 8.5 4.5 11 7'/>"
-   ]
-  },
-  {
-   "name": "exchange-item",
-   "tags": [
-    "swap",
-    "replace",
-    "exchange"
-   ],
-   "body": [
-    "<rect x='3' y='3' width='8' height='8' rx='2'/>",
-    "<rect x='13' y='13' width='8' height='8' rx='2'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='3' width='8' height='8' rx='2'/>",
-    "<rect x='13' y='13' width='8' height='8' rx='2'/>",
-    "<path d='M14 5h2.25a3 3 0 0 1 3 3v2M17.25 8.25l2 2 2-2M10 19H7.75a3 3 0 0 1-3-3v-2M2.75 15.75l2-2 2 2'/>",
-    "<path d='M7 3v2.5M17 13v2.5'/>"
-   ],
-   "cuts": [
-    "<path d='M7 3.5v2M17 13.5v2' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M14 5h2.25a3 3 0 0 1 3 3v2M17.25 8.25l2 2 2-2M10 19H7.75a3 3 0 0 1-3-3v-2M2.75 15.75l2-2 2 2'/>"
-   ]
-  },
-  {
-   "name": "customs",
-   "tags": [
-    "stamp",
-    "clearance",
-    "duty"
-   ],
-   "body": [
-    "<circle cx='12' cy='5.25' r='2.5'/>",
-    "<path d='M10.25 7.5h3.5l.6 4.5H17a2.5 2.5 0 0 1 2.5 2.5v2h-15v-2A2.5 2.5 0 0 1 7 12h2.65z'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='5.25' r='2.5'/>",
-    "<path d='M10.25 7.5h3.5l.6 4.5H17a2.5 2.5 0 0 1 2.5 2.5v2h-15v-2A2.5 2.5 0 0 1 7 12h2.65z'/>",
-    "<path d='M4.5 20.25h15'/>"
-   ],
-   "cuts": [
-    "<path d='M9.5 7.75h5' stroke-width='1.5'/>",
-    "<path d='M5 16.5h14' stroke-width='1.5'/>"
-   ],
-   "over": [
-    "<path d='M4.5 20.25h15'/>"
-   ]
-  },
-  {
-   "name": "border-check",
-   "tags": [
-    "barrier",
-    "checkpoint",
-    "border"
-   ],
-   "body": [
-    "<rect x='3.5' y='6.5' width='4' height='14' rx='1.5'/>",
-    "<rect x='7.5' y='7.5' width='13' height='4' rx='2'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='6.5' width='4' height='14' rx='1.5'/>",
-    "<rect x='7.5' y='7.5' width='13' height='4' rx='2'/>",
-    "<path d='M12.5 7.75l-1.75 3.5M17 7.75l-1.75 3.5'/>"
-   ],
-   "cuts": [
-    "<path d='M7.5 7.5v4' stroke-width='1.5'/>",
-    "<path d='M12.75 7.25l-2 4M17.25 7.25l-2 4' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "weight-cargo",
-   "tags": [
-    "weight",
-    "scale",
-    "kg"
-   ],
-   "body": [
-    "<path d='M7.2 8.5h9.6a2 2 0 0 1 1.95 1.55l1.7 7.5a2.5 2.5 0 0 1-2.45 2.95H6a2.5 2.5 0 0 1-2.45-2.95l1.7-7.5A2 2 0 0 1 7.2 8.5z'/>"
-   ],
-   "lines": [
-    "<path d='M7.2 8.5h9.6a2 2 0 0 1 1.95 1.55l1.7 7.5a2.5 2.5 0 0 1-2.45 2.95H6a2.5 2.5 0 0 1-2.45-2.95l1.7-7.5A2 2 0 0 1 7.2 8.5z'/>",
-    "<circle cx='12' cy='5.25' r='2.25'/>",
-    "<path d='M9.5 14.5h5'/>"
-   ],
-   "cuts": [
-    "<path d='M9.5 14.5h5'/>"
-   ],
-   "over": [
-    "<circle cx='12' cy='5.25' r='2.25'/>"
-   ]
-  },
-  {
-   "name": "dimensions",
-   "tags": [
-    "measure",
-    "size",
-    "volume"
-   ],
-   "body": [
-    "<rect x='8' y='8' width='12.5' height='12.5' rx='2.5'/>"
-   ],
-   "lines": [
-    "<rect x='8' y='8' width='12.5' height='12.5' rx='2.5'/>",
-    "<path d='M8 4h12.5M8 3v2M20.5 3v2M4 8v12.5M3 8h2M3 20.5h2'/>",
-    "<path d='M14.25 8v3'/>"
-   ],
-   "cuts": [
-    "<path d='M14.25 8.5v2.5'/>"
-   ],
-   "over": [
-    "<path d='M8 4h12.5M8 3v2M20.5 3v2M4 8v12.5M3 8h2M3 20.5h2'/>"
-   ]
-  },
-  {
-   "name": "inventory-check",
-   "tags": [
-    "stock take",
-    "audit",
-    "checklist"
-   ],
-   "body": [
-    "<rect x='4.5' y='4.5' width='15' height='17' rx='4'/>"
-   ],
-   "lines": [
-    "<path d='M8.75 4.5H8.5a4 4 0 0 0-4 4v9a4 4 0 0 0 4 4h7a4 4 0 0 0 4-4v-9a4 4 0 0 0-4-4h-.25'/>",
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.88'/>",
-    "<path d='M8.75 12.5l2 2 4-4'/>",
-    "<path d='M8.75 17.5h6.5'/>"
-   ],
-   "cuts": [
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.88' stroke-width='4.5' fill='black'/>",
-    "<path d='M8.75 12.5l2 2 4-4' stroke-width='2'/>",
-    "<path d='M8.75 17.5h6.5'/>"
-   ],
-   "overFill": [
-    "<rect x='8.75' y='2.75' width='6.5' height='3.75' rx='1.88'/>"
-   ]
-  },
-  {
-   "name": "stock-level",
-   "tags": [
-    "inventory level",
-    "fill level",
-    "quantity"
-   ],
-   "body": [
-    "<rect x='3' y='7' width='11.5' height='13.5' rx='2.75'/>",
-    "<rect x='16.5' y='3.5' width='5' height='17' rx='2.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='7' width='11.5' height='13.5' rx='2.75'/>",
-    "<path d='M8.75 7v3.5'/>",
-    "<rect x='16.5' y='3.5' width='5' height='17' rx='2.5'/>",
-    "<rect x='18' y='12' width='2' height='7' rx='1' fill='currentColor' stroke='none'/>"
-   ],
-   "cuts": [
-    "<path d='M8.75 7.5v2.5' stroke-width='1.6'/>",
-    "<rect x='18' y='5' width='2' height='5.25' rx='1' fill='black' stroke='none'/>"
-   ]
-  },
-  {
-   "name": "reorder",
-   "tags": [
-    "restock",
-    "replenish",
-    "repeat order"
-   ],
-   "body": [
-    "<rect x='8.5' y='8.5' width='7' height='7' rx='1.75'/>"
-   ],
-   "lines": [
-    "<rect x='8.5' y='8.5' width='7' height='7' rx='1.75'/>",
-    "<path d='M4.03 9.86A8.25 8.25 0 0 1 19.97 9.86M19.97 14.14A8.25 8.25 0 0 1 4.03 14.14'/>",
-    "<path d='M20.91 7.28L19.97 9.86L17.86 8.1M3.09 16.72L4.03 14.14L6.14 15.9'/>"
-   ],
-   "cuts": [
-    "<path d='M12 9v2' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M4.03 9.86A8.25 8.25 0 0 1 19.97 9.86M19.97 14.14A8.25 8.25 0 0 1 4.03 14.14'/>",
-    "<path d='M20.91 7.28L19.97 9.86L17.86 8.1M3.09 16.72L4.03 14.14L6.14 15.9'/>"
-   ]
-  },
-  {
-   "name": "supplier-truck",
-   "tags": [
-    "supplier",
-    "vendor",
-    "flatbed"
-   ],
-   "body": [
-    "<rect x='2.5' y='13.5' width='12.5' height='2.5' rx='1'/>",
-    "<path d='M16.25 16V9.5a1.5 1.5 0 0 1 1.5-1.5h.9a1.5 1.5 0 0 1 1.3.75l1.35 2.35c.13.23.2.49.2.75V16z'/>",
-    "<rect x='4' y='6.5' width='9' height='7' rx='1.75'/>"
-   ],
-   "lines": [
-    "<rect x='2.5' y='13.5' width='12.5' height='2.5' rx='1'/>",
-    "<path d='M16.25 16V9.5a1.5 1.5 0 0 1 1.5-1.5h.9a1.5 1.5 0 0 1 1.3.75l1.35 2.35c.13.23.2.49.2.75V16z'/>",
-    "<rect x='4' y='6.5' width='9' height='7' rx='1.75'/>",
-    "<path d='M8.5 6.5v2.75'/>",
-    "<circle cx='6.5' cy='18.25' r='1.75'/>",
-    "<circle cx='18.75' cy='18.25' r='1.75'/>"
-   ],
-   "cuts": [
-    "<circle cx='6.5' cy='18.25' r='1.75' stroke-width='4.5' fill='black'/>",
-    "<circle cx='18.75' cy='18.25' r='1.75' stroke-width='4.5' fill='black'/>",
-    "<path d='M3.5 13.5h10.5' stroke-width='1.5'/>",
-    "<path d='M8.5 7v2.25' stroke-width='1.6'/>",
-    "<path d='M15.25 14.75h1' stroke-width='1.5'/>"
-   ],
-   "overFill": [
-    "<circle cx='6.5' cy='18.25' r='1.75'/>",
-    "<circle cx='18.75' cy='18.25' r='1.75'/>"
-   ]
-  },
-  {
-   "name": "distribution",
-   "tags": [
-    "distribute",
-    "dispatch",
-    "spread"
-   ],
-   "body": [
-    "<rect x='8.5' y='3' width='7' height='6' rx='1.75'/>",
-    "<circle cx='5' cy='18.75' r='1.75'/>",
-    "<circle cx='12' cy='18.75' r='1.75'/>",
-    "<circle cx='19' cy='18.75' r='1.75'/>"
-   ],
-   "lines": [
-    "<rect x='8.5' y='3' width='7' height='6' rx='1.75'/>",
-    "<path d='M12 9v3.5M5 17v-2.75a1.75 1.75 0 0 1 1.75-1.75h10.5A1.75 1.75 0 0 1 19 14.25V17M12 12.5V17'/>",
-    "<circle cx='5' cy='18.75' r='1.75'/>",
-    "<circle cx='12' cy='18.75' r='1.75'/>",
-    "<circle cx='19' cy='18.75' r='1.75'/>"
-   ],
-   "cuts": [
-    "<path d='M12 3.5v1.75' stroke-width='1.6'/>"
-   ],
-   "over": [
-    "<path d='M12 9v3.5M5 17v-2.75a1.75 1.75 0 0 1 1.75-1.75h10.5A1.75 1.75 0 0 1 19 14.25V17M12 12.5V17'/>"
-   ]
-  },
-  {
-   "name": "hub",
-   "tags": [
-    "network",
-    "center",
-    "node"
-   ],
-   "body": [
-    "<circle cx='12' cy='12' r='3.5'/>",
-    "<circle cx='5' cy='5' r='2'/>",
-    "<circle cx='19' cy='5' r='2'/>",
-    "<circle cx='5' cy='19' r='2'/>",
-    "<circle cx='19' cy='19' r='2'/>"
-   ],
-   "lines": [
-    "<circle cx='12' cy='12' r='3.5'/>",
-    "<circle cx='5' cy='5' r='2'/>",
-    "<circle cx='19' cy='5' r='2'/>",
-    "<circle cx='5' cy='19' r='2'/>",
-    "<circle cx='19' cy='19' r='2'/>",
-    "<path d='M9.5 9.5 6.5 6.5M14.5 9.5l3-3M9.5 14.5l-3 3M14.5 14.5l3 3'/>"
-   ],
-   "cuts": [
-    "<circle cx='12' cy='12' r='1.1' fill='black' stroke='none'/>"
-   ],
-   "over": [
-    "<path d='M9.5 9.5 6.5 6.5M14.5 9.5l3-3M9.5 14.5l-3 3M14.5 14.5l3 3'/>"
-   ]
-  },
-  {
-   "name": "fleet",
-   "tags": [
-    "vehicles",
-    "trucks",
-    "fleet management"
-   ],
-   "body": [
-    "<rect x='6' y='8.5' width='9' height='8.5' rx='2'/>",
-    "<path d='M16.5 17v-5.5a1.5 1.5 0 0 1 1.5-1.5h.4a1.5 1.5 0 0 1 1.3.75l1.1 1.9c.13.23.2.49.2.75V17z'/>"
-   ],
-   "lines": [
-    "<path d='M3 12.5V6a2 2 0 0 1 2-2h6.5a2 2 0 0 1 2 2v.75'/>",
-    "<rect x='6' y='8.5' width='9' height='8.5' rx='2'/>",
-    "<path d='M16.5 17v-5.5a1.5 1.5 0 0 1 1.5-1.5h.4a1.5 1.5 0 0 1 1.3.75l1.1 1.9c.13.23.2.49.2.75V17z'/>",
-    "<circle cx='9.25' cy='18.5' r='1.75'/>",
-    "<circle cx='18.5' cy='18.5' r='1.75'/>"
-   ],
-   "cuts": [
-    "<circle cx='9.25' cy='18.5' r='1.75' stroke-width='4.5' fill='black'/>",
-    "<circle cx='18.5' cy='18.5' r='1.75' stroke-width='4.5' fill='black'/>"
-   ],
-   "over": [
-    "<path d='M3 12.5V6a2 2 0 0 1 2-2h6.5a2 2 0 0 1 2 2v.75'/>"
-   ],
-   "overFill": [
-    "<circle cx='9.25' cy='18.5' r='1.75'/>",
-    "<circle cx='18.5' cy='18.5' r='1.75'/>"
-   ]
-  },
-  {
-   "name": "driver-route",
-   "tags": [
-    "driver",
-    "steering wheel",
-    "route"
-   ],
-   "body": [
-    "<circle cx='9.25' cy='14.5' r='6.25'/>",
-    "<path d='M17.5 12.5s-4-3.4-4-6.5a4 4 0 0 1 8 0c0 3.1-4 6.5-4 6.5z'/>"
-   ],
-   "lines": [
-    "<circle cx='9.25' cy='14.5' r='6.25'/>",
-    "<circle cx='9.25' cy='14.5' r='1.75'/>",
-    "<path d='M3 14.5h4.5M11 14.5h4.5M9.25 16.25V20.75'/>",
-    "<path d='M17.5 12.5s-4-3.4-4-6.5a4 4 0 0 1 8 0c0 3.1-4 6.5-4 6.5z'/>",
-    "<circle cx='17.5' cy='6' r='1.25'/>",
-    "<path d='M4 9.5V6.5A2.5 2.5 0 0 1 6.5 4h5.5'/>"
-   ],
-   "cuts": [
-    "<circle cx='9.25' cy='14.5' r='4' fill='black' stroke='none'/>",
-    "<circle cx='17.5' cy='6' r='1.25' fill='black'/>"
-   ],
-   "over": [
-    "<path d='M4 9.5V6.5A2.5 2.5 0 0 1 6.5 4h5.5'/>"
-   ],
-   "overFill": [
-    "<circle cx='9.25' cy='14.5' r='1.75'/>",
-    "<path d='M3 14.5h4.5M11 14.5h4.5M9.25 16.25V20.75'/>"
-   ]
-  },
-  {
-   "name": "gps-tracker",
-   "tags": [
-    "tracker",
-    "beacon",
-    "gps"
-   ],
-   "body": [
-    "<rect x='3' y='9' width='12' height='12' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='3' y='9' width='12' height='12' rx='3.5'/>",
-    "<circle cx='9' cy='15' r='2'/>",
-    "<path d='M15 5.5a3.5 3.5 0 0 1 3.5 3.5M15 2.5A6.5 6.5 0 0 1 21.5 9'/>"
-   ],
-   "cuts": [
-    "<circle cx='9' cy='15' r='2' fill='black'/>"
-   ],
-   "over": [
-    "<path d='M15 5.5a3.5 3.5 0 0 1 3.5 3.5M15 2.5A6.5 6.5 0 0 1 21.5 9'/>"
-   ]
-  },
-  {
-   "name": "eta",
-   "tags": [
-    "arrival time",
-    "estimated",
-    "due"
-   ],
-   "body": [
-    "<circle cx='10.5' cy='13' r='7.5'/>",
-    "<path d='M17.25 13.25s-4.25-3.6-4.25-6.75a4.25 4.25 0 0 1 8.5 0c0 3.15-4.25 6.75-4.25 6.75z'/>"
-   ],
-   "lines": [
-    "<path d='M17.99 12.7A7.5 7.5 0 1 1 11.37 5.55'/>",
-    "<path d='M17.25 13.25s-4.25-3.6-4.25-6.75a4.25 4.25 0 0 1 8.5 0c0 3.15-4.25 6.75-4.25 6.75z'/>",
-    "<circle cx='17.25' cy='6.5' r='1.1'/>",
-    "<path d='M10.5 9.5v3.5l2.25 1.5'/>"
-   ],
-   "cuts": [
-    "<path d='M17.25 13.25s-4.25-3.6-4.25-6.75a4.25 4.25 0 0 1 8.5 0c0 3.15-4.25 6.75-4.25 6.75z' stroke-width='3.5' fill='black'/>",
-    "<path d='M10.5 9.5v3.5l2.25 1.5'/>"
-   ],
-   "overFill": [
-    "<path d='M17.25 13.25s-4.25-3.6-4.25-6.75a4.25 4.25 0 0 1 8.5 0c0 3.15-4.25 6.75-4.25 6.75zM17.25 4.4a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 1 0 0-4.2z'/>"
-   ]
-  },
-  {
-   "name": "on-time",
-   "tags": [
-    "punctual",
-    "delivered on time",
-    "schedule"
-   ],
-   "body": [
-    "<circle cx='10.5' cy='10.5' r='7.5'/>",
-    "<circle cx='17.5' cy='17.5' r='4'/>"
-   ],
-   "lines": [
-    "<path d='M11.76 17.89A7.5 7.5 0 1 1 17.89 11.76'/>",
-    "<circle cx='17.5' cy='17.5' r='4'/>",
-    "<path d='M10.5 6.75v3.75l2.25 1.5'/>",
-    "<path d='M15.75 17.5l1.25 1.25 2.25-2.5'/>"
-   ],
-   "cuts": [
-    "<circle cx='17.5' cy='17.5' r='5.75' stroke-width='1.5'/>",
-    "<path d='M10.5 6.75v3.75l2.25 1.5'/>",
-    "<path d='M15.75 17.5l1.25 1.25 2.25-2.5' stroke-width='1.8'/>"
-   ]
-  },
-  {
-   "name": "delayed",
-   "tags": [
-    "late",
-    "delay",
-    "overdue"
-   ],
-   "body": [
-    "<circle cx='10.5' cy='10.5' r='7.5'/>",
-    "<circle cx='17.5' cy='17.5' r='4'/>"
-   ],
-   "lines": [
-    "<path d='M11.76 17.89A7.5 7.5 0 1 1 17.89 11.76'/>",
-    "<circle cx='17.5' cy='17.5' r='4'/>",
-    "<path d='M10.5 6.75v3.75l2.25 1.5'/>",
-    "<path d='M17.5 15.75v1.75'/>",
-    "<circle cx='17.5' cy='19.6' r='0.35' fill='currentColor' stroke='none'/>"
-   ],
-   "cuts": [
-    "<circle cx='17.5' cy='17.5' r='5.75' stroke-width='1.5'/>",
-    "<path d='M10.5 6.75v3.75l2.25 1.5'/>",
-    "<path d='M17.5 15.6v1.9' stroke-width='1.8'/>",
-    "<circle cx='17.5' cy='19.6' r='1' fill='black' stroke='none'/>"
-   ]
-  },
-  {
-   "name": "cold-chain",
-   "tags": [
-    "refrigerated",
-    "frozen",
-    "temperature"
-   ],
-   "body": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='4'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='3.5' width='17' height='17' rx='4'/>",
-    "<path d='M12 7.75v8.5M8.3 9.85l7.4 4.3M8.3 14.15l7.4-4.3'/>"
-   ],
-   "cuts": [
-    "<path d='M12 7.75v8.5M8.3 9.85l7.4 4.3M8.3 14.15l7.4-4.3' stroke-width='1.8'/>"
-   ]
-  },
-  {
-   "name": "hazmat",
-   "tags": [
-    "hazardous",
-    "dangerous goods",
-    "flammable"
-   ],
-   "body": [
-    "<rect x='5.25' y='5.25' width='13.5' height='13.5' rx='3' transform='rotate(45 12 12)'/>"
-   ],
-   "lines": [
-    "<rect x='5.25' y='5.25' width='13.5' height='13.5' rx='3' transform='rotate(45 12 12)'/>",
-    "<path d='M12 7.75c1.85 1.85 3.15 3.55 3.15 5.45a3.15 3.15 0 0 1-6.3 0c0-1.1.5-1.95 1.05-2.45.3.8.8 1.3 1.3 1.3 0-1.6.3-3 .8-4.3z'/>"
-   ],
-   "cuts": [
-    "<path d='M12 7.75c1.85 1.85 3.15 3.55 3.15 5.45a3.15 3.15 0 0 1-6.3 0c0-1.1.5-1.95 1.05-2.45.3.8.8 1.3 1.3 1.3 0-1.6.3-3 .8-4.3z' fill='black' stroke-width='1.4'/>"
-   ]
-  },
-  {
-   "name": "bill-of-lading",
-   "tags": [
-    "b/l",
-    "shipping document",
-    "consignment"
-   ],
-   "body": [
-    "<path d='M14 3H8a3.5 3.5 0 0 0-3.5 3.5v11A3.5 3.5 0 0 0 8 21h8a3.5 3.5 0 0 0 3.5-3.5V8.5z'/>"
-   ],
-   "lines": [
-    "<path d='M14 3H8a3.5 3.5 0 0 0-3.5 3.5v11A3.5 3.5 0 0 0 8 21h8a3.5 3.5 0 0 0 3.5-3.5V8.5z'/>",
-    "<path d='M14 3v3.5a2 2 0 0 0 2 2h3.5'/>",
-    "<path d='M8 7.75h3'/>",
-    "<path d='M7.75 14.5h8.5l-1.3 2.6a1 1 0 0 1-.9.55H9.95a1 1 0 0 1-.9-.55z'/>",
-    "<rect x='9.75' y='11.25' width='4.5' height='3.25' rx='0.75'/>"
-   ],
-   "cuts": [
-    "<path d='M14 3v3.5a2 2 0 0 0 2 2h3.5' stroke-width='1.6'/>",
-    "<path d='M8 7.75h3'/>",
-    "<path d='M7.75 14.5h8.5l-1.3 2.6a1 1 0 0 1-.9.55H9.95a1 1 0 0 1-.9-.55z' fill='black' stroke-width='1.6'/>",
-    "<rect x='9.75' y='11.25' width='4.5' height='3.25' rx='0.75' fill='black' stroke-width='1.6'/>"
-   ]
-  },
-  {
-   "name": "manifest",
-   "tags": [
-    "cargo list",
-    "packing list",
-    "load sheet"
-   ],
-   "body": [
-    "<rect x='4.5' y='3' width='15' height='18' rx='3.5'/>"
-   ],
-   "lines": [
-    "<rect x='4.5' y='3' width='15' height='18' rx='3.5'/>",
-    "<path d='M11 8h5M11 12h5M11 16h5'/>",
-    "<circle cx='8' cy='8' r='0.6' fill='currentColor' />",
-    "<circle cx='8' cy='12' r='0.6' fill='currentColor' />",
-    "<circle cx='8' cy='16' r='0.6' fill='currentColor' />"
-   ],
-   "cuts": [
-    "<path d='M11 8h5M11 12h5M11 16h5'/>",
-    "<circle cx='8' cy='8' r='1.1' fill='black' stroke='none'/>",
-    "<circle cx='8' cy='12' r='1.1' fill='black' stroke='none'/>",
-    "<circle cx='8' cy='16' r='1.1' fill='black' stroke='none'/>"
-   ]
-  },
-  {
-   "name": "dispatch-center",
-   "tags": [
-    "dispatch",
-    "headset",
-    "control room"
-   ],
-   "body": [
-    "<rect x='3.5' y='12' width='4' height='6.5' rx='2'/>",
-    "<rect x='16.5' y='12' width='4' height='6.5' rx='2'/>"
-   ],
-   "lines": [
-    "<rect x='3.5' y='12' width='4' height='6.5' rx='2'/>",
-    "<rect x='16.5' y='12' width='4' height='6.5' rx='2'/>",
-    "<path d='M5 13v-1a7 7 0 0 1 14 0v1'/>",
-    "<path d='M18.5 18.25v.25a2.5 2.5 0 0 1-2.5 2.5h-2.5'/>"
-   ],
-   "over": [
-    "<path d='M5 13v-1a7 7 0 0 1 14 0v1'/>",
-    "<path d='M18.5 18.25v.25a2.5 2.5 0 0 1-2.5 2.5h-2.5'/>"
-   ]
-  }
- ]
+  "category": "logistics",
+  "icons": [
+    {
+      "name": "warehouse-shelf",
+      "tags": [
+        "shelving",
+        "storage",
+        "stock"
+      ],
+      "body": [
+        "<rect x='6.75' y='5' width='4.5' height='5' rx='1.25'/>",
+        "<rect x='13' y='6.5' width='4' height='3.5' rx='1.25'/>",
+        "<rect x='7.5' y='13.25' width='9' height='4.25' rx='1.25'/>"
+      ],
+      "lines": [
+        "<path d='M4 3.5v17M20 3.5v17M4 10h16M4 17.5h16'/>",
+        "<rect x='6.75' y='5' width='4.5' height='5' rx='1.25'/>",
+        "<rect x='13' y='6.5' width='4' height='3.5' rx='1.25'/>",
+        "<rect x='7.5' y='13.25' width='9' height='4.25' rx='1.25'/>"
+      ],
+      "cuts": [
+        "<path d='M12 13.25v2' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M4 3.5v17M20 3.5v17M4 10h16M4 17.5h16'/>"
+      ]
+    },
+    {
+      "name": "rack",
+      "tags": [
+        "pallet rack",
+        "racking",
+        "warehouse"
+      ],
+      "body": [
+        "<rect x='7.26' y='5.76' width='9.47' height='4.95' rx='1.29'/>",
+        "<rect x='7.26' y='13.29' width='9.47' height='4.95' rx='1.29'/>"
+      ],
+      "lines": [
+        "<path d='M4.68 4.25v15.5M19.32 4.25v15.5M4.68 10.92h14.64M4.68 18.46h14.64'/>",
+        "<rect x='7.26' y='5.76' width='9.47' height='4.95' rx='1.29'/>",
+        "<rect x='7.26' y='13.29' width='9.47' height='4.95' rx='1.29'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.76v1.94M12 13.29v1.94' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M4.68 4.25v15.5M19.32 4.25v15.5M4.68 10.92h14.64M4.68 18.46h14.64'/>"
+      ]
+    },
+    {
+      "name": "pallet-jack",
+      "tags": [
+        "hand truck",
+        "pallet",
+        "lift"
+      ],
+      "body": [
+        "<rect x='6.88' y='11.55' width='4.05' height='4.95' rx='1.35'/>",
+        "<rect x='6.88' y='14.7' width='13.51' height='2.48' rx='1.24'/>"
+      ],
+      "lines": [
+        "<rect x='6.88' y='11.55' width='4.05' height='4.95' rx='1.35'/>",
+        "<path d='M10.93 14.7h8.33a1.24 1.24 0 0 1 0 2.48H10.93'/>",
+        "<path d='M8.23 11.55 5.08 4.79M3.5 5.47l3.15 -1.35'/>",
+        "<circle cx='8.9' cy='18.75' r='1.13'/>",
+        "<circle cx='18.36' cy='18.75' r='1.13'/>"
+      ],
+      "cuts": [
+        "<path d='M10.93 14.7v2.25' stroke-width='1.5'/>",
+        "<circle cx='8.9' cy='18.75' r='1.13' stroke-width='4' fill='black'/>",
+        "<circle cx='18.36' cy='18.75' r='1.13' stroke-width='4' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M8.23 11.55 5.08 4.79M3.5 5.47l3.15 -1.35'/>"
+      ],
+      "overFill": [
+        "<circle cx='8.9' cy='18.75' r='1.13'/>",
+        "<circle cx='18.36' cy='18.75' r='1.13'/>"
+      ]
+    },
+    {
+      "name": "forklift-logistics",
+      "tags": [
+        "forklift",
+        "lift",
+        "warehouse"
+      ],
+      "body": [
+        "<rect x='3.5' y='10.27' width='9.19' height='5.97' rx='1.84'/>",
+        "<rect x='16.14' y='11.65' width='4.36' height='5.28' rx='1.15'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='10.27' width='9.19' height='5.97' rx='1.84'/>",
+        "<path d='M5.34 10.27V6.6a1.38 1.38 0 0 1 1.38 -1.38h2.99L11.31 10.27'/>",
+        "<path d='M14.53 4.3v14.7h5.51M12.69 13.49h1.84'/>",
+        "<rect x='16.14' y='11.65' width='4.36' height='5.28' rx='1.15'/>",
+        "<circle cx='6.03' cy='18.31' r='1.38'/>",
+        "<circle cx='11.08' cy='18.31' r='1.38'/>"
+      ],
+      "cuts": [
+        "<path d='M18.31 11.65v2.07' stroke-width='1.6'/>",
+        "<circle cx='6.03' cy='18.31' r='1.38' stroke-width='4' fill='black'/>",
+        "<circle cx='11.08' cy='18.31' r='1.38' stroke-width='4' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M5.34 10.27V6.6a1.38 1.38 0 0 1 1.38 -1.38h2.99L11.31 10.27'/>",
+        "<path d='M14.53 4.3v14.7h5.51M12.69 13.49h1.84'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.03' cy='18.31' r='1.38'/>",
+        "<circle cx='11.08' cy='18.31' r='1.38'/>"
+      ]
+    },
+    {
+      "name": "conveyor",
+      "tags": [
+        "belt",
+        "line",
+        "sorting"
+      ],
+      "body": [
+        "<rect x='3.5' y='13.79' width='17' height='4.92' rx='2.46'/>",
+        "<rect x='5.29' y='7.97' width='5.82' height='5.82' rx='1.34'/>",
+        "<rect x='12.89' y='5.29' width='5.82' height='8.5' rx='1.34'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='13.79' width='17' height='4.92' rx='2.46'/>",
+        "<rect x='5.29' y='7.97' width='5.82' height='5.82' rx='1.34'/>",
+        "<rect x='12.89' y='5.29' width='5.82' height='8.5' rx='1.34'/>",
+        "<circle cx='6.63' cy='16.25' r='0.89' fill='currentColor' stroke='none'/>",
+        "<circle cx='12' cy='16.25' r='0.89' fill='currentColor' stroke='none'/>",
+        "<circle cx='17.37' cy='16.25' r='0.89' fill='currentColor' stroke='none'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.63' cy='16.25' r='0.98' fill='black' stroke='none'/>",
+        "<circle cx='12' cy='16.25' r='0.98' fill='black' stroke='none'/>",
+        "<circle cx='17.37' cy='16.25' r='0.98' fill='black' stroke='none'/>",
+        "<path d='M4.39 13.79h15.21' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "loading-dock",
+      "tags": [
+        "warehouse",
+        "dock",
+        "receiving"
+      ],
+      "body": [
+        "<path d='M3.5 9.9c0 -0.8 0.4 -1.5 1.1 -1.9l6.3 -3.9a2.2 2.2 0 0 1 2.2 0l6.3 3.9c0.7 0.4 1.1 1.1 1.1 1.9V17.7a2.5 2.5 0 0 1 -2.5 2.5h-12A2.5 2.5 0 0 1 3.5 17.7z'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 9.9c0 -0.8 0.4 -1.5 1.1 -1.9l6.3 -3.9a2.2 2.2 0 0 1 2.2 0l6.3 3.9c0.7 0.4 1.1 1.1 1.1 1.9V17.7a2.5 2.5 0 0 1 -2.5 2.5h-12A2.5 2.5 0 0 1 3.5 17.7z'/>",
+        "<path d='M7.5 20.2v-7.25a1.5 1.5 0 0 1 1.5 -1.5h6a1.5 1.5 0 0 1 1.5 1.5v7.25'/>",
+        "<rect x='10' y='15.95' width='4' height='4.25' rx='1'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 20.2v-7.25a1.5 1.5 0 0 1 1.5 -1.5h6a1.5 1.5 0 0 1 1.5 1.5v7.25z' stroke-width='2' fill='black'/>"
+      ],
+      "overFill": [
+        "<rect x='10' y='15.95' width='4' height='4.25' rx='1'/>"
+      ]
+    },
+    {
+      "name": "dock-door",
+      "tags": [
+        "shutter",
+        "roll-up door",
+        "bay"
+      ],
+      "body": [
+        "<path d='M5.07 18.93V7.92a2.86 2.86 0 0 1 2.86 -2.86h8.16A2.86 2.86 0 0 1 18.93 7.92v11.01z'/>"
+      ],
+      "lines": [
+        "<path d='M5.07 18.93V7.92a2.86 2.86 0 0 1 2.86 -2.86h8.16A2.86 2.86 0 0 1 18.93 7.92v11.01'/>",
+        "<path d='M8.33 8.94h7.34M8.33 12h7.34M8.33 15.06h7.34'/>",
+        "<path d='M4.25 18.93h15.5'/>"
+      ],
+      "cuts": [
+        "<path d='M8.33 8.94h7.34M8.33 12h7.34M8.33 15.06h7.34'/>"
+      ],
+      "over": [
+        "<path d='M4.25 18.93h15.5'/>"
+      ]
+    },
+    {
+      "name": "shipping-container",
+      "tags": [
+        "container",
+        "cargo",
+        "intermodal"
+      ],
+      "body": [
+        "<rect x='3.5' y='4.92' width='17' height='14.17' rx='2.6'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='4.92' width='17' height='14.17' rx='2.6'/>",
+        "<path d='M12 4.92v14.17'/>",
+        "<path d='M8.46 8.69v6.61M15.54 8.69v6.61'/>"
+      ],
+      "cuts": [
+        "<path d='M12 5.39v13.22' stroke-width='1.6'/>",
+        "<path d='M8.46 8.69v6.61M15.54 8.69v6.61' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "cargo-ship",
+      "tags": [
+        "vessel",
+        "freighter",
+        "sea freight"
+      ],
+      "body": [
+        "<path d='M3.5 13.12h17l-1.92 4.65A1.79 1.79 0 0 1 16.92 18.94h-9.84a1.79 1.79 0 0 1 -1.66 -1.16z'/>",
+        "<rect x='5.74' y='9.1' width='5.37' height='4.03' rx='0.89'/>",
+        "<rect x='11.11' y='9.1' width='5.37' height='4.03' rx='0.89'/>",
+        "<rect x='8.42' y='5.07' width='5.37' height='4.03' rx='0.89'/>"
+      ],
+      "lines": [
+        "<path d='M3.5 13.12h17l-1.92 4.65A1.79 1.79 0 0 1 16.92 18.94h-9.84a1.79 1.79 0 0 1 -1.66 -1.16z'/>",
+        "<rect x='5.74' y='9.1' width='5.37' height='4.03' rx='0.89'/>",
+        "<rect x='11.11' y='9.1' width='5.37' height='4.03' rx='0.89'/>",
+        "<rect x='8.42' y='5.07' width='5.37' height='4.03' rx='0.89'/>"
+      ],
+      "cuts": [
+        "<path d='M4.39 13.12h15.21' stroke-width='1.5'/>",
+        "<path d='M11.11 9.54v3.13' stroke-width='1.5'/>",
+        "<path d='M7.97 9.1h8.05' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "cargo-plane",
+      "tags": [
+        "air freight",
+        "airplane",
+        "flight"
+      ],
+      "body": [
+        "<path d='M5.76 13.84a1.38 1.38 0 0 1 -1.34 -1.01L3.55 5.46A1.38 1.38 0 0 1 4.89 3.71h0.64a1.38 1.38 0 0 1 1.11 0.55L9.91 7.85h7.37a2.99 2.99 0 0 1 0 5.99z'/>",
+        "<path d='M9.91 13.84 8.2 18.08a0.69 0.69 0 0 0 0.64 0.95h1.43a0.92 0.92 0 0 0 0.72 -0.34L14.28 13.84z'/>",
+        "<rect x='15.89' y='16.38' width='4.61' height='3.91' rx='1.15'/>"
+      ],
+      "lines": [
+        "<path d='M5.76 13.84a1.38 1.38 0 0 1 -1.34 -1.01L3.55 5.46A1.38 1.38 0 0 1 4.89 3.71h0.64a1.38 1.38 0 0 1 1.11 0.55L9.91 7.85h7.37a2.99 2.99 0 0 1 0 5.99z'/>",
+        "<path d='M9.91 13.84 8.2 18.08a0.69 0.69 0 0 0 0.64 0.95h1.43a0.92 0.92 0 0 0 0.72 -0.34L14.28 13.84'/>",
+        "<rect x='15.89' y='16.38' width='4.61' height='3.91' rx='1.15'/>",
+        "<path d='M14.74 10.85h2.76'/>"
+      ],
+      "cuts": [
+        "<path d='M14.74 10.85h2.76' stroke-width='1.6'/>",
+        "<path d='M18.2 16.38v1.61' stroke-width='1.5'/>"
+      ]
+    },
+    {
+      "name": "freight-truck",
+      "tags": [
+        "semi truck",
+        "lorry",
+        "haulage"
+      ],
+      "body": [
+        "<rect x='3.5' y='5.29' width='10.29' height='9.84' rx='2.01'/>",
+        "<path d='M15.13 15.13V9.32a1.34 1.34 0 0 1 1.34 -1.34h1.25a1.34 1.34 0 0 1 1.16 0.67l1.43 2.46c0.12 0.21 0.18 0.44 0.18 0.67v3.36z'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='5.29' width='10.29' height='9.84' rx='2.01'/>",
+        "<path d='M15.13 15.13V9.32a1.34 1.34 0 0 1 1.34 -1.34h1.25a1.34 1.34 0 0 1 1.16 0.67l1.43 2.46c0.12 0.21 0.18 0.44 0.18 0.67v3.36z'/>",
+        "<path d='M13.79 15.13h1.34'/>",
+        "<circle cx='6.63' cy='17.14' r='1.57'/>",
+        "<circle cx='17.59' cy='17.14' r='1.57'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.63' cy='17.14' r='1.57' stroke-width='4.5' fill='black'/>",
+        "<circle cx='17.59' cy='17.14' r='1.57' stroke-width='4.5' fill='black'/>",
+        "<path d='M16.7 10.66h1.34' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M13.79 15.13h1.34'/>"
+      ],
+      "overFill": [
+        "<circle cx='6.63' cy='17.14' r='1.57'/>",
+        "<circle cx='17.59' cy='17.14' r='1.57'/>"
+      ]
+    },
+    {
+      "name": "delivery-van",
+      "tags": [
+        "van",
+        "courier",
+        "last mile"
+      ],
+      "body": [
+        "<path d='M5.29 16.47a1.79 1.79 0 0 1 -1.79 -1.79V7.97A2.24 2.24 0 0 1 5.74 5.74h8.28a1.79 1.79 0 0 1 1.43 0.72l3.49 4.65 0.36 0.13a1.79 1.79 0 0 1 1.21 1.7V14.68a1.79 1.79 0 0 1 -1.79 1.79z'/>"
+      ],
+      "lines": [
+        "<path d='M5.29 16.47a1.79 1.79 0 0 1 -1.79 -1.79V7.97A2.24 2.24 0 0 1 5.74 5.74h8.28a1.79 1.79 0 0 1 1.43 0.72l3.49 4.65 0.36 0.13a1.79 1.79 0 0 1 1.21 1.7V14.68a1.79 1.79 0 0 1 -1.79 1.79z'/>",
+        "<path d='M14.46 6.63v4.47h4.03'/>",
+        "<rect x='6.63' y='8.87' width='4.47' height='4.03' rx='0.89'/>",
+        "<circle cx='7.53' cy='16.47' r='1.79'/>",
+        "<circle cx='16.47' cy='16.47' r='1.79'/>"
+      ],
+      "cuts": [
+        "<circle cx='7.53' cy='16.47' r='1.79' stroke-width='5' fill='black'/>",
+        "<circle cx='16.47' cy='16.47' r='1.79' stroke-width='5' fill='black'/>",
+        "<path d='M14.46 6.63v4.47h4.03' stroke-width='1.6'/>",
+        "<rect x='6.63' y='8.87' width='4.47' height='4.03' rx='0.89' stroke-width='1.6'/>"
+      ],
+      "overFill": [
+        "<circle cx='7.53' cy='16.47' r='1.79'/>",
+        "<circle cx='16.47' cy='16.47' r='1.79'/>"
+      ]
+    },
+    {
+      "name": "courier",
+      "tags": [
+        "delivery person",
+        "messenger",
+        "carrier"
+      ],
+      "body": [
+        "<circle cx='8.55' cy='6.21' r='2.71'/>",
+        "<path d='M3.62 20.5V19.02a5.42 5.42 0 0 1 5.42 -5.42h2.46v6.9z'/>",
+        "<rect x='11.51' y='11.13' width='8.87' height='9.36' rx='1.97'/>"
+      ],
+      "lines": [
+        "<circle cx='8.55' cy='6.21' r='2.71'/>",
+        "<path d='M3.62 20.5V19.02a5.42 5.42 0 0 1 5.42 -5.42h1.48'/>",
+        "<rect x='11.51' y='11.13' width='8.87' height='9.36' rx='1.97'/>",
+        "<path d='M15.94 11.13v2.96'/>"
+      ],
+      "cuts": [
+        "<path d='M9.78 13.11v7.88' stroke-width='1.5'/>",
+        "<path d='M15.94 11.63v2.46' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "parcel",
+      "tags": [
+        "package",
+        "gift wrap",
+        "tied"
+      ],
+      "body": [
+        "<rect x='4.25' y='6.75' width='15.5' height='12.76' rx='3.19'/>",
+        "<path d='M12 6.75c-1.28 -2.37 -3.88 -2.92 -3.88 -1.46S10.63 6.75 12 6.75zm0 0c1.28 -2.37 3.88 -2.92 3.88 -1.46S13.37 6.75 12 6.75z'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='6.75' width='15.5' height='12.76' rx='3.19'/>",
+        "<path d='M12 6.75c-1.28 -2.37 -3.88 -2.92 -3.88 -1.46S10.63 6.75 12 6.75zm0 0c1.28 -2.37 3.88 -2.92 3.88 -1.46S13.37 6.75 12 6.75z'/>",
+        "<path d='M12 6.75v12.76M4.25 12.67h15.5'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7.2v12.31M4.71 12.67h14.59'/>"
+      ]
+    },
+    {
+      "name": "box-open",
+      "tags": [
+        "unbox",
+        "carton",
+        "open"
+      ],
+      "body": [
+        "<path d='M5.11 9.47h13.77v6.89a2.3 2.3 0 0 1 -2.3 2.3H7.41A2.3 2.3 0 0 1 5.11 16.36z'/>",
+        "<path d='M5.11 9.47 3.6 6.44a0.73 0.73 0 0 1 0.64 -1.1H9.7l2.3 4.13z'/>",
+        "<path d='M18.89 9.47l1.52 -3.03a0.73 0.73 0 0 0 -0.64 -1.1H14.3L12 9.47z'/>"
+      ],
+      "lines": [
+        "<path d='M5.11 9.47h13.77v6.89a2.3 2.3 0 0 1 -2.3 2.3H7.41A2.3 2.3 0 0 1 5.11 16.36z'/>",
+        "<path d='M5.11 9.47 3.6 6.44a0.73 0.73 0 0 1 0.64 -1.1H9.7l2.3 4.13M18.89 9.47l1.52 -3.03a0.73 0.73 0 0 0 -0.64 -1.1H14.3L12 9.47'/>",
+        "<path d='M9.7 13.6h4.59'/>"
+      ],
+      "cuts": [
+        "<path d='M5.57 9.47h12.85' stroke-width='1.5'/>",
+        "<path d='M9.7 13.6h4.59'/>"
+      ]
+    },
+    {
+      "name": "box-closed",
+      "tags": [
+        "carton",
+        "sealed",
+        "package"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.7' width='15.5' height='14.59' rx='3.19'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.7' width='15.5' height='14.59' rx='3.19'/>",
+        "<path d='M10.18 4.7v4.56a0.91 0.91 0 0 0 0.91 0.91h1.82a0.91 0.91 0 0 0 0.91 -0.91v-4.56'/>",
+        "<path d='M7.67 15.87h3.19'/>"
+      ],
+      "cuts": [
+        "<path d='M10.18 4.7v4.56a0.91 0.91 0 0 0 0.91 0.91h1.82a0.91 0.91 0 0 0 0.91 -0.91v-4.56z' stroke-width='1.6' fill='black'/>",
+        "<path d='M7.67 15.87h3.19'/>"
+      ]
+    },
+    {
+      "name": "box-fragile",
+      "tags": [
+        "fragile",
+        "handle with care",
+        "glass"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='3.65'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='3.65'/>",
+        "<path d='M9.49 7.44h5.01v2.05a2.51 2.51 0 0 1 -5.01 0z'/>",
+        "<path d='M12 12v4.1M10.18 16.33h3.65'/>"
+      ],
+      "cuts": [
+        "<path d='M9.49 7.44h5.01v2.05a2.51 2.51 0 0 1 -5.01 0z' fill='black'/>",
+        "<path d='M12 12v4.1M10.18 16.33h3.65'/>"
+      ]
+    },
+    {
+      "name": "box-stack",
+      "tags": [
+        "stacked boxes",
+        "pile",
+        "storage"
+      ],
+      "body": [
+        "<rect x='3.5' y='12.25' width='17' height='8.25' rx='2.5'/>",
+        "<rect x='6.5' y='3.5' width='11' height='8.75' rx='2.5'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='12.25' width='17' height='8.25' rx='2.5'/>",
+        "<rect x='6.5' y='3.5' width='11' height='8.75' rx='2.5'/>",
+        "<path d='M12 12.25v2.5M12 3.5v2.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7 12.25h10' stroke-width='1.5'/>",
+        "<path d='M12 12.75v2M12 4v2'/>"
+      ]
+    },
+    {
+      "name": "tape-box",
+      "tags": [
+        "packing tape",
+        "seal",
+        "packing"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.97' width='13.22' height='12.75' rx='2.83'/>",
+        "<circle cx='16.49' cy='16.02' r='4.01'/>"
+      ],
+      "lines": [
+        "<path d='M16.72 11.06V6.81a2.83 2.83 0 0 0 -2.83 -2.83H6.33a2.83 2.83 0 0 0 -2.83 2.83v7.08a2.83 2.83 0 0 0 2.83 2.83h5.19'/>",
+        "<circle cx='16.49' cy='16.02' r='4.01'/>",
+        "<circle cx='16.49' cy='16.02' r='1.18'/>",
+        "<path d='M10.11 3.97v3.31'/>"
+      ],
+      "cuts": [
+        "<circle cx='16.49' cy='16.02' r='5.67' stroke-width='1.5'/>",
+        "<circle cx='16.49' cy='16.02' r='1.18' fill='black'/>",
+        "<path d='M10.11 4.45v2.83' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "label-shipping",
+      "tags": [
+        "shipping label",
+        "address label",
+        "sticker"
+      ],
+      "body": [
+        "<rect x='3.5' y='5.39' width='17' height='13.22' rx='3.31'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='5.39' width='17' height='13.22' rx='3.31'/>",
+        "<path d='M7.04 10.11h5.67M7.04 13.89h3.78'/>",
+        "<rect x='14.6' y='8.93' width='2.6' height='2.83' rx='0.71'/>"
+      ],
+      "cuts": [
+        "<path d='M7.04 10.11h5.67M7.04 13.89h3.78'/>",
+        "<rect x='14.6' y='8.93' width='2.6' height='2.83' rx='0.71' fill='black'/>"
+      ]
+    },
+    {
+      "name": "barcode-label",
+      "tags": [
+        "barcode",
+        "sku",
+        "label"
+      ],
+      "body": [
+        "<rect x='4.25' y='5.11' width='15.5' height='13.78' rx='3.44'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='5.11' width='15.5' height='13.78' rx='3.44'/>",
+        "<path d='M7.91 8.56v4.74M10.71 8.56v4.74M13.51 8.56v4.74M16.31 8.56v4.74'/>",
+        "<path d='M7.91 15.88h8.4'/>"
+      ],
+      "cuts": [
+        "<path d='M7.91 8.56v4.74M10.71 8.56v4.74M13.51 8.56v4.74M16.31 8.56v4.74' stroke-width='1.8'/>",
+        "<path d='M7.91 15.88h8.4' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "scanner-hand",
+      "tags": [
+        "barcode scanner",
+        "scan gun",
+        "reader"
+      ],
+      "body": [
+        "<path d='M6.03 4.65h7.35a2.53 2.53 0 0 1 2.53 2.53v0.69A2.53 2.53 0 0 1 13.38 10.39h-1.61l-1.52 8.32A1.61 1.61 0 0 1 8.67 20.04H7.96a1.15 1.15 0 0 1 -1.13 -1.35L8.32 10.39H6.03a2.53 2.53 0 0 1 -2.53 -2.53V7.18A2.53 2.53 0 0 1 6.03 4.65z'/>"
+      ],
+      "lines": [
+        "<path d='M6.03 4.65h7.35a2.53 2.53 0 0 1 2.53 2.53v0.69A2.53 2.53 0 0 1 13.38 10.39h-1.61l-1.52 8.32A1.61 1.61 0 0 1 8.67 20.04H7.96a1.15 1.15 0 0 1 -1.13 -1.35L8.32 10.39H6.03a2.53 2.53 0 0 1 -2.53 -2.53V7.18A2.53 2.53 0 0 1 6.03 4.65z'/>",
+        "<path d='M18.66 7.54h1.84M18.43 4.65l1.61 -0.69M18.43 10.39l1.61 0.69'/>",
+        "<path d='M6.72 7.54h5.05'/>"
+      ],
+      "cuts": [
+        "<path d='M6.72 7.54h5.05' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M18.66 7.54h1.84M18.43 4.65l1.61 -0.69M18.43 10.39l1.61 0.69'/>"
+      ]
+    },
+    {
+      "name": "tracking",
+      "tags": [
+        "track parcel",
+        "find shipment",
+        "search"
+      ],
+      "body": [
+        "<circle cx='10.5' cy='10.5' r='7'/>"
+      ],
+      "lines": [
+        "<circle cx='10.5' cy='10.5' r='7'/>",
+        "<rect x='7.75' y='8' width='5.5' height='5' rx='1'/>",
+        "<path d='M15.75 15.75 20.5 20.5'/>",
+        "<path d='M10.5 8v1.75'/>"
+      ],
+      "cuts": [
+        "<rect x='7.75' y='8' width='5.5' height='5' rx='1' stroke-width='1.6'/>",
+        "<path d='M10.5 8v1.75' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M15.75 15.75 20.5 20.5'/>"
+      ]
+    },
+    {
+      "name": "route-delivery",
+      "tags": [
+        "route",
+        "delivery path",
+        "directions"
+      ],
+      "body": [
+        "<circle cx='6.06' cy='18.17' r='2.33'/>",
+        "<rect x='14.68' y='3.5' width='5.59' height='5.12' rx='1.4'/>"
+      ],
+      "lines": [
+        "<circle cx='6.06' cy='18.17' r='2.33'/>",
+        "<rect x='14.68' y='3.5' width='5.59' height='5.12' rx='1.4'/>",
+        "<path d='M8.62 18.17h6.29a3.03 3.03 0 0 0 0 -6.05h-6.52a3.03 3.03 0 0 1 0 -6.05H13.51'/>"
+      ],
+      "cuts": [
+        "<circle cx='6.06' cy='18.17' r='0.84' fill='black' stroke='none'/>"
+      ],
+      "over": [
+        "<path d='M8.62 18.17h6.29a3.03 3.03 0 0 0 0 -6.05h-6.52a3.03 3.03 0 0 1 0 -6.05H13.51'/>"
+      ]
+    },
+    {
+      "name": "address",
+      "tags": [
+        "location",
+        "destination",
+        "ship to"
+      ],
+      "body": [
+        "<path d='M12 20.5c-0.37 0 -0.74 -0.14 -1.01 -0.41C8.78 18.06 5.34 14.39 5.34 10.16a6.66 6.66 0 0 1 13.32 0c0 4.23 -3.45 7.9 -5.65 9.92-0.28 0.28 -0.64 0.41 -1.01 0.41z'/>"
+      ],
+      "lines": [
+        "<path d='M12 20.5c-0.37 0 -0.74 -0.14 -1.01 -0.41C8.78 18.06 5.34 14.39 5.34 10.16a6.66 6.66 0 0 1 13.32 0c0 4.23 -3.45 7.9 -5.65 9.92-0.28 0.28 -0.64 0.41 -1.01 0.41z'/>",
+        "<path d='M9.47 13.15v-2.39l2.53 -1.98 2.53 1.98v2.39z'/>"
+      ],
+      "cuts": [
+        "<path d='M9.47 13.15v-2.39l2.53 -1.98 2.53 1.98v2.39z' fill='black'/>"
+      ]
+    },
+    {
+      "name": "signature-delivery",
+      "tags": [
+        "sign",
+        "e-signature",
+        "receipt"
+      ],
+      "body": [
+        "<rect x='3.5' y='4.92' width='17' height='14.17' rx='3.31'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='4.92' width='17' height='14.17' rx='3.31'/>",
+        "<path d='M7.04 12.94c1.18 -2.83 2.6 -3.31 2.6 -1.65 0 1.42 -0.47 2.36 0.71 2.36s1.65 -2.12 2.83 -2.12 0.71 1.42 1.65 1.42h1.18'/>",
+        "<path d='M7.04 16.01h9.92'/>"
+      ],
+      "cuts": [
+        "<path d='M7.04 12.94c1.18 -2.83 2.6 -3.31 2.6 -1.65 0 1.42 -0.47 2.36 0.71 2.36s1.65 -2.12 2.83 -2.12 0.71 1.42 1.65 1.42h1.18' stroke-width='1.6'/>",
+        "<path d='M7.04 16.01h9.92' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "proof-of-delivery",
+      "tags": [
+        "delivered",
+        "confirmed",
+        "pod"
+      ],
+      "body": [
+        "<rect x='3.5' y='3.96' width='12.86' height='12.41' rx='2.76'/>",
+        "<circle cx='16.82' cy='16.36' r='3.68'/>"
+      ],
+      "lines": [
+        "<path d='M16.36 11.31V6.72a2.76 2.76 0 0 0 -2.76 -2.76H6.26a2.76 2.76 0 0 0 -2.76 2.76v6.89a2.76 2.76 0 0 0 2.76 2.76h5.51'/>",
+        "<circle cx='16.82' cy='16.36' r='3.68'/>",
+        "<path d='M15.22 16.36l1.15 1.15 2.07 -2.3'/>",
+        "<path d='M9.93 3.96v3.22'/>"
+      ],
+      "cuts": [
+        "<circle cx='16.82' cy='16.36' r='5.28' stroke-width='1.5'/>",
+        "<path d='M15.22 16.36l1.15 1.15 2.07 -2.3' stroke-width='1.8'/>",
+        "<path d='M9.93 4.42v2.76' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "returns",
+      "tags": [
+        "return",
+        "send back",
+        "rma"
+      ],
+      "body": [
+        "<rect x='4.88' y='11.37' width='10.89' height='8.38' rx='2.09'/>"
+      ],
+      "lines": [
+        "<rect x='4.88' y='11.37' width='10.89' height='8.38' rx='2.09'/>",
+        "<path d='M19.12 15.14V9.7a3.35 3.35 0 0 0 -3.35 -3.35H9.07M11.16 4.25 9.07 6.35 11.16 8.44'/>",
+        "<path d='M10.32 11.37v2.51'/>"
+      ],
+      "cuts": [
+        "<path d='M10.32 11.79v2.09'/>"
+      ],
+      "over": [
+        "<path d='M19.12 15.14V9.7a3.35 3.35 0 0 0 -3.35 -3.35H9.07M11.16 4.25 9.07 6.35 11.16 8.44'/>"
+      ]
+    },
+    {
+      "name": "exchange-item",
+      "tags": [
+        "swap",
+        "replace",
+        "exchange"
+      ],
+      "body": [
+        "<rect x='3.73' y='3.73' width='7.35' height='7.35' rx='1.84'/>",
+        "<rect x='12.92' y='12.92' width='7.35' height='7.35' rx='1.84'/>"
+      ],
+      "lines": [
+        "<rect x='3.73' y='3.73' width='7.35' height='7.35' rx='1.84'/>",
+        "<rect x='12.92' y='12.92' width='7.35' height='7.35' rx='1.84'/>",
+        "<path d='M13.84 5.57h2.07a2.76 2.76 0 0 1 2.76 2.76v1.84M16.82 8.55l1.84 1.84 1.84 -1.84M10.16 18.43H8.09a2.76 2.76 0 0 1 -2.76 -2.76v-1.84M3.5 15.45l1.84 -1.84 1.84 1.84'/>",
+        "<path d='M7.41 3.73v2.3M16.59 12.92v2.3'/>"
+      ],
+      "cuts": [
+        "<path d='M7.41 4.19v1.84M16.59 13.38v1.84' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M13.84 5.57h2.07a2.76 2.76 0 0 1 2.76 2.76v1.84M16.82 8.55l1.84 1.84 1.84 -1.84M10.16 18.43H8.09a2.76 2.76 0 0 1 -2.76 -2.76v-1.84M3.5 15.45l1.84 -1.84 1.84 1.84'/>"
+      ]
+    },
+    {
+      "name": "customs",
+      "tags": [
+        "stamp",
+        "clearance",
+        "duty"
+      ],
+      "body": [
+        "<circle cx='12' cy='5.93' r='2.43'/>",
+        "<path d='M10.3 8.12h3.4l0.58 4.37H16.86a2.43 2.43 0 0 1 2.43 2.43v1.94h-14.57v-1.94A2.43 2.43 0 0 1 7.14 12.49h2.57z'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='5.93' r='2.43'/>",
+        "<path d='M10.3 8.12h3.4l0.58 4.37H16.86a2.43 2.43 0 0 1 2.43 2.43v1.94h-14.57v-1.94A2.43 2.43 0 0 1 7.14 12.49h2.57z'/>",
+        "<path d='M4.71 20.5h14.57'/>"
+      ],
+      "cuts": [
+        "<path d='M9.57 8.36h4.86' stroke-width='1.5'/>",
+        "<path d='M5.2 16.86h13.6' stroke-width='1.5'/>"
+      ],
+      "over": [
+        "<path d='M4.71 20.5h14.57'/>"
+      ]
+    },
+    {
+      "name": "border-check",
+      "tags": [
+        "barrier",
+        "checkpoint",
+        "border"
+      ],
+      "body": [
+        "<rect x='3.5' y='5' width='4' height='14' rx='1.5'/>",
+        "<rect x='7.5' y='6' width='13' height='4' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='5' width='4' height='14' rx='1.5'/>",
+        "<rect x='7.5' y='6' width='13' height='4' rx='2'/>",
+        "<path d='M12.5 6.25l-1.75 3.5M17 6.25l-1.75 3.5'/>"
+      ],
+      "cuts": [
+        "<path d='M7.5 6v4' stroke-width='1.5'/>",
+        "<path d='M12.75 5.75l-2 4M17.25 5.75l-2 4' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "weight-cargo",
+      "tags": [
+        "weight",
+        "scale",
+        "kg"
+      ],
+      "body": [
+        "<path d='M7.75 9.12h8.5a1.77 1.77 0 0 1 1.73 1.37l1.51 6.64a2.21 2.21 0 0 1 -2.17 2.61H6.69a2.21 2.21 0 0 1 -2.17 -2.61l1.51 -6.64A1.77 1.77 0 0 1 7.75 9.12z'/>"
+      ],
+      "lines": [
+        "<path d='M7.75 9.12h8.5a1.77 1.77 0 0 1 1.73 1.37l1.51 6.64a2.21 2.21 0 0 1 -2.17 2.61H6.69a2.21 2.21 0 0 1 -2.17 -2.61l1.51 -6.64A1.77 1.77 0 0 1 7.75 9.12z'/>",
+        "<circle cx='12' cy='6.24' r='1.99'/>",
+        "<path d='M9.79 14.43h4.43'/>"
+      ],
+      "cuts": [
+        "<path d='M9.79 14.43h4.43'/>"
+      ],
+      "over": [
+        "<circle cx='12' cy='6.24' r='1.99'/>"
+      ]
+    },
+    {
+      "name": "dimensions",
+      "tags": [
+        "measure",
+        "size",
+        "volume"
+      ],
+      "body": [
+        "<rect x='8.68' y='8.68' width='11.07' height='11.07' rx='2.21'/>"
+      ],
+      "lines": [
+        "<rect x='8.68' y='8.68' width='11.07' height='11.07' rx='2.21'/>",
+        "<path d='M8.68 5.13h11.07M8.68 4.25v1.77M19.75 4.25v1.77M5.13 8.68v11.07M4.25 8.68h1.77M4.25 19.75h1.77'/>",
+        "<path d='M14.21 8.68v2.66'/>"
+      ],
+      "cuts": [
+        "<path d='M14.21 9.12v2.21'/>"
+      ],
+      "over": [
+        "<path d='M8.68 5.13h11.07M8.68 4.25v1.77M19.75 4.25v1.77M5.13 8.68v11.07M4.25 8.68h1.77M4.25 19.75h1.77'/>"
+      ]
+    },
+    {
+      "name": "inventory-check",
+      "tags": [
+        "stock take",
+        "audit",
+        "checklist"
+      ],
+      "body": [
+        "<rect x='5.2' y='5.09' width='13.6' height='15.41' rx='3.63'/>"
+      ],
+      "lines": [
+        "<path d='M9.05 5.09H8.83a3.63 3.63 0 0 0 -3.63 3.63v8.16a3.63 3.63 0 0 0 3.63 3.63h6.35a3.63 3.63 0 0 0 3.63 -3.63v-8.16a3.63 3.63 0 0 0 -3.63 -3.63h-0.23'/>",
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7'/>",
+        "<path d='M9.05 12.34l1.81 1.81 3.63 -3.63'/>",
+        "<path d='M9.05 16.88h5.89'/>"
+      ],
+      "cuts": [
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7' stroke-width='4.5' fill='black'/>",
+        "<path d='M9.05 12.34l1.81 1.81 3.63 -3.63' stroke-width='2'/>",
+        "<path d='M9.05 16.88h5.89'/>"
+      ],
+      "overFill": [
+        "<rect x='9.05' y='3.5' width='5.89' height='3.4' rx='1.7'/>"
+      ]
+    },
+    {
+      "name": "stock-level",
+      "tags": [
+        "inventory level",
+        "fill level",
+        "quantity"
+      ],
+      "body": [
+        "<rect x='3.5' y='7.41' width='10.57' height='12.41' rx='2.53'/>",
+        "<rect x='15.91' y='4.19' width='4.59' height='15.62' rx='2.3'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='7.41' width='10.57' height='12.41' rx='2.53'/>",
+        "<path d='M8.78 7.41v3.22'/>",
+        "<rect x='15.91' y='4.19' width='4.59' height='15.62' rx='2.3'/>",
+        "<rect x='17.28' y='12' width='1.84' height='6.43' rx='0.92' fill='currentColor' stroke='none'/>"
+      ],
+      "cuts": [
+        "<path d='M8.78 7.86v2.3' stroke-width='1.6'/>",
+        "<rect x='17.28' y='5.57' width='1.84' height='4.82' rx='0.92' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "reorder",
+      "tags": [
+        "restock",
+        "replenish",
+        "repeat order"
+      ],
+      "body": [
+        "<rect x='8.96' y='8.96' width='6.09' height='6.09' rx='1.52'/>"
+      ],
+      "lines": [
+        "<rect x='8.96' y='8.96' width='6.09' height='6.09' rx='1.52'/>",
+        "<path d='M5.07 10.14A7.18 7.18 0 0 1 18.93 10.14M18.93 13.86A7.18 7.18 0 0 1 5.07 13.86'/>",
+        "<path d='M19.75 7.89L18.93 10.14L17.1 8.61M4.25 16.11L5.07 13.86L6.9 15.39'/>"
+      ],
+      "cuts": [
+        "<path d='M12 9.39v1.74' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M5.07 10.14A7.18 7.18 0 0 1 18.93 10.14M18.93 13.86A7.18 7.18 0 0 1 5.07 13.86'/>",
+        "<path d='M19.75 7.89L18.93 10.14L17.1 8.61M4.25 16.11L5.07 13.86L6.9 15.39'/>"
+      ]
+    },
+    {
+      "name": "supplier-truck",
+      "tags": [
+        "supplier",
+        "vendor",
+        "flatbed"
+      ],
+      "body": [
+        "<rect x='3.5' y='12.22' width='11.18' height='2.24' rx='0.89'/>",
+        "<path d='M15.8 14.46V8.64a1.34 1.34 0 0 1 1.34 -1.34h0.81a1.34 1.34 0 0 1 1.16 0.67l1.21 2.1c0.12 0.21 0.18 0.44 0.18 0.67V14.46z'/>",
+        "<rect x='4.84' y='5.96' width='8.05' height='6.26' rx='1.57'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='12.22' width='11.18' height='2.24' rx='0.89'/>",
+        "<path d='M15.8 14.46V8.64a1.34 1.34 0 0 1 1.34 -1.34h0.81a1.34 1.34 0 0 1 1.16 0.67l1.21 2.1c0.12 0.21 0.18 0.44 0.18 0.67V14.46z'/>",
+        "<rect x='4.84' y='5.96' width='8.05' height='6.26' rx='1.57'/>",
+        "<path d='M8.87 5.96v2.46'/>",
+        "<circle cx='7.08' cy='16.47' r='1.57'/>",
+        "<circle cx='18.04' cy='16.47' r='1.57'/>"
+      ],
+      "cuts": [
+        "<circle cx='7.08' cy='16.47' r='1.57' stroke-width='4.5' fill='black'/>",
+        "<circle cx='18.04' cy='16.47' r='1.57' stroke-width='4.5' fill='black'/>",
+        "<path d='M4.39 12.22h9.39' stroke-width='1.5'/>",
+        "<path d='M8.87 6.41v2.01' stroke-width='1.6'/>",
+        "<path d='M14.91 13.34h0.89' stroke-width='1.5'/>"
+      ],
+      "overFill": [
+        "<circle cx='7.08' cy='16.47' r='1.57'/>",
+        "<circle cx='18.04' cy='16.47' r='1.57'/>"
+      ]
+    },
+    {
+      "name": "distribution",
+      "tags": [
+        "distribute",
+        "dispatch",
+        "spread"
+      ],
+      "body": [
+        "<rect x='8.6' y='3.5' width='6.8' height='5.83' rx='1.7'/>",
+        "<circle cx='5.2' cy='18.8' r='1.7'/>",
+        "<circle cx='12' cy='18.8' r='1.7'/>",
+        "<circle cx='18.8' cy='18.8' r='1.7'/>"
+      ],
+      "lines": [
+        "<rect x='8.6' y='3.5' width='6.8' height='5.83' rx='1.7'/>",
+        "<path d='M12 9.33v3.4M5.2 17.1v-2.67a1.7 1.7 0 0 1 1.7 -1.7h10.2A1.7 1.7 0 0 1 18.8 14.43V17.1M12 12.73V17.1'/>",
+        "<circle cx='5.2' cy='18.8' r='1.7'/>",
+        "<circle cx='12' cy='18.8' r='1.7'/>",
+        "<circle cx='18.8' cy='18.8' r='1.7'/>"
+      ],
+      "cuts": [
+        "<path d='M12 3.98v1.7' stroke-width='1.6'/>"
+      ],
+      "over": [
+        "<path d='M12 9.33v3.4M5.2 17.1v-2.67a1.7 1.7 0 0 1 1.7 -1.7h10.2A1.7 1.7 0 0 1 18.8 14.43V17.1M12 12.73V17.1'/>"
+      ]
+    },
+    {
+      "name": "hub",
+      "tags": [
+        "network",
+        "center",
+        "node"
+      ],
+      "body": [
+        "<circle cx='12' cy='12' r='3.31'/>",
+        "<circle cx='5.39' cy='5.39' r='1.89'/>",
+        "<circle cx='18.61' cy='5.39' r='1.89'/>",
+        "<circle cx='5.39' cy='18.61' r='1.89'/>",
+        "<circle cx='18.61' cy='18.61' r='1.89'/>"
+      ],
+      "lines": [
+        "<circle cx='12' cy='12' r='3.31'/>",
+        "<circle cx='5.39' cy='5.39' r='1.89'/>",
+        "<circle cx='18.61' cy='5.39' r='1.89'/>",
+        "<circle cx='5.39' cy='18.61' r='1.89'/>",
+        "<circle cx='18.61' cy='18.61' r='1.89'/>",
+        "<path d='M9.64 9.64 6.81 6.81M14.36 9.64l2.83 -2.83M9.64 14.36l-2.83 2.83M14.36 14.36l2.83 2.83'/>"
+      ],
+      "cuts": [
+        "<circle cx='12' cy='12' r='1.04' fill='black' stroke='none'/>"
+      ],
+      "over": [
+        "<path d='M9.64 9.64 6.81 6.81M14.36 9.64l2.83 -2.83M9.64 14.36l-2.83 2.83M14.36 14.36l2.83 2.83'/>"
+      ]
+    },
+    {
+      "name": "fleet",
+      "tags": [
+        "vehicles",
+        "trucks",
+        "fleet management"
+      ],
+      "body": [
+        "<rect x='6.83' y='8.88' width='7.75' height='7.32' rx='1.72'/>",
+        "<path d='M15.88 16.2v-4.74a1.29 1.29 0 0 1 1.29 -1.29h0.34a1.29 1.29 0 0 1 1.12 0.65l0.95 1.64c0.11 0.2 0.17 0.42 0.17 0.65V16.2z'/>"
+      ],
+      "lines": [
+        "<path d='M4.25 12.32V6.72a1.72 1.72 0 0 1 1.72 -1.72h5.6a1.72 1.72 0 0 1 1.72 1.72v0.65'/>",
+        "<rect x='6.83' y='8.88' width='7.75' height='7.32' rx='1.72'/>",
+        "<path d='M15.88 16.2v-4.74a1.29 1.29 0 0 1 1.29 -1.29h0.34a1.29 1.29 0 0 1 1.12 0.65l0.95 1.64c0.11 0.2 0.17 0.42 0.17 0.65V16.2z'/>",
+        "<circle cx='9.63' cy='17.49' r='1.51'/>",
+        "<circle cx='17.6' cy='17.49' r='1.51'/>"
+      ],
+      "cuts": [
+        "<circle cx='9.63' cy='17.49' r='1.51' stroke-width='4.5' fill='black'/>",
+        "<circle cx='17.6' cy='17.49' r='1.51' stroke-width='4.5' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M4.25 12.32V6.72a1.72 1.72 0 0 1 1.72 -1.72h5.6a1.72 1.72 0 0 1 1.72 1.72v0.65'/>"
+      ],
+      "overFill": [
+        "<circle cx='9.63' cy='17.49' r='1.51'/>",
+        "<circle cx='17.6' cy='17.49' r='1.51'/>"
+      ]
+    },
+    {
+      "name": "driver-route",
+      "tags": [
+        "driver",
+        "steering wheel",
+        "route"
+      ],
+      "body": [
+        "<circle cx='9.28' cy='14.84' r='5.67'/>",
+        "<path d='M16.76 13.02s-3.63 -3.08 -3.63 -5.89a3.63 3.63 0 0 1 7.25 0c0 2.81 -3.63 5.89 -3.63 5.89z'/>"
+      ],
+      "lines": [
+        "<circle cx='9.28' cy='14.84' r='5.67'/>",
+        "<circle cx='9.28' cy='14.84' r='1.59'/>",
+        "<path d='M3.61 14.84h4.08M10.86 14.84h4.08M9.28 16.42V20.5'/>",
+        "<path d='M16.76 13.02s-3.63 -3.08 -3.63 -5.89a3.63 3.63 0 0 1 7.25 0c0 2.81 -3.63 5.89 -3.63 5.89z'/>",
+        "<circle cx='16.76' cy='7.13' r='1.13'/>",
+        "<path d='M4.52 10.3V7.58A2.27 2.27 0 0 1 6.78 5.32h4.99'/>"
+      ],
+      "cuts": [
+        "<circle cx='9.28' cy='14.84' r='3.63' fill='black' stroke='none'/>",
+        "<circle cx='16.76' cy='7.13' r='1.13' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M4.52 10.3V7.58A2.27 2.27 0 0 1 6.78 5.32h4.99'/>"
+      ],
+      "overFill": [
+        "<circle cx='9.28' cy='14.84' r='1.59'/>",
+        "<path d='M3.61 14.84h4.08M10.86 14.84h4.08M9.28 16.42V20.5'/>"
+      ]
+    },
+    {
+      "name": "gps-tracker",
+      "tags": [
+        "tracker",
+        "beacon",
+        "gps"
+      ],
+      "body": [
+        "<rect x='4.25' y='9.7' width='10.05' height='10.05' rx='2.93'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='9.7' width='10.05' height='10.05' rx='2.93'/>",
+        "<circle cx='9.28' cy='14.72' r='1.68'/>",
+        "<path d='M14.3 6.76a2.93 2.93 0 0 1 2.93 2.93M14.3 4.25A5.45 5.45 0 0 1 19.75 9.7'/>"
+      ],
+      "cuts": [
+        "<circle cx='9.28' cy='14.72' r='1.68' fill='black'/>"
+      ],
+      "over": [
+        "<path d='M14.3 6.76a2.93 2.93 0 0 1 2.93 2.93M14.3 4.25A5.45 5.45 0 0 1 19.75 9.7'/>"
+      ]
+    },
+    {
+      "name": "eta",
+      "tags": [
+        "arrival time",
+        "estimated",
+        "due"
+      ],
+      "body": [
+        "<circle cx='10.39' cy='13.49' r='6.89'/>",
+        "<path d='M16.59 13.72s-3.9 -3.31 -3.9 -6.2a3.9 3.9 0 0 1 7.81 0c0 2.89 -3.9 6.2 -3.9 6.2z'/>"
+      ],
+      "lines": [
+        "<path d='M17.27 13.21A6.89 6.89 0 1 1 11.19 6.64'/>",
+        "<path d='M16.59 13.72s-3.9 -3.31 -3.9 -6.2a3.9 3.9 0 0 1 7.81 0c0 2.89 -3.9 6.2 -3.9 6.2z'/>",
+        "<circle cx='16.59' cy='7.52' r='1.01'/>",
+        "<path d='M10.39 10.27v3.22l2.07 1.38'/>"
+      ],
+      "cuts": [
+        "<path d='M16.59 13.72s-3.9 -3.31 -3.9 -6.2a3.9 3.9 0 0 1 7.81 0c0 2.89 -3.9 6.2 -3.9 6.2z' stroke-width='3.5' fill='black'/>",
+        "<path d='M10.39 10.27v3.22l2.07 1.38'/>"
+      ],
+      "overFill": [
+        "<path d='M16.59 13.72s-3.9 -3.31 -3.9 -6.2a3.9 3.9 0 0 1 7.81 0c0 2.89 -3.9 6.2 -3.9 6.2zM16.59 5.59a1.93 1.93 0 1 0 0 3.86 1.93 1.93 0 1 0 0 -3.86z'/>"
+      ]
+    },
+    {
+      "name": "on-time",
+      "tags": [
+        "punctual",
+        "delivered on time",
+        "schedule"
+      ],
+      "body": [
+        "<circle cx='10.39' cy='10.39' r='6.89'/>",
+        "<circle cx='16.82' cy='16.82' r='3.67'/>"
+      ],
+      "lines": [
+        "<path d='M11.55 17.18A6.89 6.89 0 1 1 17.18 11.55'/>",
+        "<circle cx='16.82' cy='16.82' r='3.67'/>",
+        "<path d='M10.39 6.95v3.45l2.07 1.38'/>",
+        "<path d='M15.22 16.82l1.15 1.15 2.07 -2.3'/>"
+      ],
+      "cuts": [
+        "<circle cx='16.82' cy='16.82' r='5.28' stroke-width='1.5'/>",
+        "<path d='M10.39 6.95v3.45l2.07 1.38'/>",
+        "<path d='M15.22 16.82l1.15 1.15 2.07 -2.3' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "delayed",
+      "tags": [
+        "late",
+        "delay",
+        "overdue"
+      ],
+      "body": [
+        "<circle cx='10.39' cy='10.39' r='6.89'/>",
+        "<circle cx='16.82' cy='16.82' r='3.67'/>"
+      ],
+      "lines": [
+        "<path d='M11.55 17.18A6.89 6.89 0 1 1 17.18 11.55'/>",
+        "<circle cx='16.82' cy='16.82' r='3.67'/>",
+        "<path d='M10.39 6.95v3.45l2.07 1.38'/>",
+        "<path d='M16.82 15.22v1.61'/>",
+        "<circle cx='16.82' cy='18.75' r='0.32' fill='currentColor' stroke='none'/>"
+      ],
+      "cuts": [
+        "<circle cx='16.82' cy='16.82' r='5.28' stroke-width='1.5'/>",
+        "<path d='M10.39 6.95v3.45l2.07 1.38'/>",
+        "<path d='M16.82 15.08v1.75' stroke-width='1.8'/>",
+        "<circle cx='16.82' cy='18.75' r='0.92' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "cold-chain",
+      "tags": [
+        "refrigerated",
+        "frozen",
+        "temperature"
+      ],
+      "body": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='3.65'/>"
+      ],
+      "lines": [
+        "<rect x='4.25' y='4.25' width='15.5' height='15.5' rx='3.65'/>",
+        "<path d='M12 8.12v7.75M8.63 10.04l6.75 3.92M8.63 13.96l6.75 -3.92'/>"
+      ],
+      "cuts": [
+        "<path d='M12 8.12v7.75M8.63 10.04l6.75 3.92M8.63 13.96l6.75 -3.92' stroke-width='1.8'/>"
+      ]
+    },
+    {
+      "name": "hazmat",
+      "tags": [
+        "hazardous",
+        "dangerous goods",
+        "flammable"
+      ],
+      "body": [
+        "<rect x='5.25' y='5.25' width='13.5' height='13.5' rx='3' transform='rotate(45 12 12)'/>"
+      ],
+      "lines": [
+        "<rect x='5.25' y='5.25' width='13.5' height='13.5' rx='3' transform='rotate(45 12 12)'/>",
+        "<path d='M12 7.75c1.85 1.85 3.15 3.55 3.15 5.45a3.15 3.15 0 0 1-6.3 0c0-1.1.5-1.95 1.05-2.45.3.8.8 1.3 1.3 1.3 0-1.6.3-3 .8-4.3z'/>"
+      ],
+      "cuts": [
+        "<path d='M12 7.75c1.85 1.85 3.15 3.55 3.15 5.45a3.15 3.15 0 0 1-6.3 0c0-1.1.5-1.95 1.05-2.45.3.8.8 1.3 1.3 1.3 0-1.6.3-3 .8-4.3z' fill='black' stroke-width='1.4'/>"
+      ]
+    },
+    {
+      "name": "bill-of-lading",
+      "tags": [
+        "b/l",
+        "shipping document",
+        "consignment"
+      ],
+      "body": [
+        "<path d='M13.89 3.5H8.22a3.31 3.31 0 0 0 -3.31 3.31v10.39A3.31 3.31 0 0 0 8.22 20.5h7.56a3.31 3.31 0 0 0 3.31 -3.31V8.69z'/>"
+      ],
+      "lines": [
+        "<path d='M13.89 3.5H8.22a3.31 3.31 0 0 0 -3.31 3.31v10.39A3.31 3.31 0 0 0 8.22 20.5h7.56a3.31 3.31 0 0 0 3.31 -3.31V8.69z'/>",
+        "<path d='M13.89 3.5v3.31a1.89 1.89 0 0 0 1.89 1.89h3.31'/>",
+        "<path d='M8.22 7.99h2.83'/>",
+        "<path d='M7.99 14.36h8.03l-1.23 2.46a0.94 0.94 0 0 1 -0.85 0.52H10.06a0.94 0.94 0 0 1 -0.85 -0.52z'/>",
+        "<rect x='9.88' y='11.29' width='4.25' height='3.07' rx='0.71'/>"
+      ],
+      "cuts": [
+        "<path d='M13.89 3.5v3.31a1.89 1.89 0 0 0 1.89 1.89h3.31' stroke-width='1.6'/>",
+        "<path d='M8.22 7.99h2.83'/>",
+        "<path d='M7.99 14.36h8.03l-1.23 2.46a0.94 0.94 0 0 1 -0.85 0.52H10.06a0.94 0.94 0 0 1 -0.85 -0.52z' fill='black' stroke-width='1.6'/>",
+        "<rect x='9.88' y='11.29' width='4.25' height='3.07' rx='0.71' fill='black' stroke-width='1.6'/>"
+      ]
+    },
+    {
+      "name": "manifest",
+      "tags": [
+        "cargo list",
+        "packing list",
+        "load sheet"
+      ],
+      "body": [
+        "<rect x='4.92' y='3.5' width='14.17' height='17' rx='3.31'/>"
+      ],
+      "lines": [
+        "<rect x='4.92' y='3.5' width='14.17' height='17' rx='3.31'/>",
+        "<path d='M11.06 8.22h4.72M11.06 12h4.72M11.06 15.78h4.72'/>",
+        "<circle cx='8.22' cy='8.22' r='0.57' fill='currentColor'/>",
+        "<circle cx='8.22' cy='12' r='0.57' fill='currentColor'/>",
+        "<circle cx='8.22' cy='15.78' r='0.57' fill='currentColor'/>"
+      ],
+      "cuts": [
+        "<path d='M11.06 8.22h4.72M11.06 12h4.72M11.06 15.78h4.72'/>",
+        "<circle cx='8.22' cy='8.22' r='1.04' fill='black' stroke='none'/>",
+        "<circle cx='8.22' cy='12' r='1.04' fill='black' stroke='none'/>",
+        "<circle cx='8.22' cy='15.78' r='1.04' fill='black' stroke='none'/>"
+      ]
+    },
+    {
+      "name": "dispatch-center",
+      "tags": [
+        "dispatch",
+        "headset",
+        "control room"
+      ],
+      "body": [
+        "<rect x='3.5' y='11' width='4' height='6.5' rx='2'/>",
+        "<rect x='16.5' y='11' width='4' height='6.5' rx='2'/>"
+      ],
+      "lines": [
+        "<rect x='3.5' y='11' width='4' height='6.5' rx='2'/>",
+        "<rect x='16.5' y='11' width='4' height='6.5' rx='2'/>",
+        "<path d='M5 12v-1a7 7 0 0 1 14 0v1'/>",
+        "<path d='M18.5 17.25v0.25a2.5 2.5 0 0 1 -2.5 2.5h-2.5'/>"
+      ],
+      "over": [
+        "<path d='M5 12v-1a7 7 0 0 1 14 0v1'/>",
+        "<path d='M18.5 17.25v0.25a2.5 2.5 0 0 1 -2.5 2.5h-2.5'/>"
+      ]
+    }
+  ]
 }
