@@ -103,7 +103,7 @@ export default function Landing() {
         </section>
 
         {/* Search, right on the home page */}
-        <section className="wrap band" aria-labelledby="find-title">
+        <section className="wrap band reveal" aria-labelledby="find-title">
           <div className="band-head">
             <h2 id="find-title">Find an icon</h2>
             <Link to={query ? `/icons?q=${encodeURIComponent(query)}` : '/icons'} className="quiet-link">
@@ -144,7 +144,7 @@ export default function Landing() {
         </section>
 
         {/* Frameworks */}
-        <section className="wrap band" aria-labelledby="fw-title">
+        <section className="wrap band reveal" aria-labelledby="fw-title">
           <div className="band-head">
             <h2 id="fw-title">Works where you work</h2>
             <Link to={`/docs/${fw}/getting-started`} className="quiet-link">
@@ -163,13 +163,13 @@ export default function Landing() {
         </section>
 
         {/* The three styles */}
-        <section className="wrap band" aria-labelledby="styles-title">
+        <section className="wrap band reveal" aria-labelledby="styles-title">
           <div className="band-head">
             <h2 id="styles-title">Three styles, one drawing</h2>
           </div>
           <div className="styles3">
             {STYLE_NAMES.map((label, s) => (
-              <article key={label} className="style-card">
+              <article key={label} className="style-card" style={{ '--i': s }}>
                 <div className="style-icons">
                   {STYLE_SAMPLES.map((name) => (
                     <NamedGlyph key={name} data={data} name={name} style={s} size={24} />
@@ -183,7 +183,7 @@ export default function Landing() {
         </section>
 
         {/* Categories */}
-        <section className="wrap band" aria-labelledby="cat-title">
+        <section className="wrap band reveal" aria-labelledby="cat-title">
           <div className="band-head">
             <h2 id="cat-title">Browse by category</h2>
             <span className="muted small">{data ? `${data.categories.length} categories` : ''}</span>
@@ -206,7 +206,7 @@ export default function Landing() {
           </div>
         </section>
 
-        <section className="wrap band">
+        <section className="wrap band reveal">
           <div className="closing" aria-labelledby="license-title">
             <div className="closing-head">
               <div>
