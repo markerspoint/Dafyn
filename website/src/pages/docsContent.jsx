@@ -73,7 +73,7 @@ function agentPrompt(fw) {
     svelte: `Import each icon as a component from 'dafyn/svelte', e.g. import { HomeIcon } from 'dafyn/svelte'; then <HomeIcon />.`,
     angular: `Use the <dafyn-icon name="home"> web component. Import each icon used once in src/main.ts (import 'dafyn/web/home';) and add CUSTOM_ELEMENTS_SCHEMA to every component that uses the element. Bind with [attr.name].`,
     web: `Use the <dafyn-icon name="home"> web component. Import each icon used once in the entry file (import 'dafyn/web/home';). Never import 'dafyn/web/all' in production code.`,
-    svg: `Use the SVG files in node_modules/dafyn/svg/<style>/<name>.svg (style is line, solid or duo). Inline the SVG when it must take the text colour; an <img> cannot.`,
+    svg: `Use the SVG files in node_modules/dafyn/svg/<style>/<name>.svg (style is line, solid, duo, color or tonal). Inline the SVG when it must take the text colour; an <img> cannot.`,
     android: `Add the dependency implementation("com.github.markerspoint:Dafyn:v0.4.0") with maven("https://jitpack.io") in settings.gradle.kts. Each icon is a vector drawable R.drawable.dafyn_<name>_<style> (dashes become underscores; style is line, solid, duo, color or tonal), with R imported from com.markiandelacruz.dafyn. In Compose use Icon(painterResource(...), contentDescription); in XML use @drawable/....`,
   }[fw];
   const props = fw === 'svg' || fw === 'android' ? '' : isElement(fw)
@@ -117,7 +117,7 @@ ${agentPrompt(fw)}
 
 ## Finding an icon
 
-1. Search node_modules/dafyn/icons.json for the word you need in "name" and "tags", e.g. "invoice" or "settings".
+1. Search ${fw === 'android' ? 'https://raw.githubusercontent.com/markerspoint/Dafyn/main/icons.json' : 'node_modules/dafyn/icons.json'} for the word you need in "name" and "tags", e.g. "invoice" or "settings".
 2. Pick the closest match. If none fits, say so and suggest the nearest one instead of inventing a name.
 3. Use the "component" field for the component name (React, Vue, Svelte) or "name" for the element and SVG files.
 
