@@ -77,6 +77,10 @@ p code, li code, td code { font-size: .86em; background: var(--card); padding: 2
 /* Code and install tabs */
 pre.code { margin: 0; padding: 14px 48px 14px 16px; background: var(--card); border-radius: 14px; overflow-x: auto; font-size: 13px; line-height: 1.65; }
 .code-box { position: relative; min-width: 0; }
+/* code colours: wrapped blocks are prompts in plain prose and stay uncoloured */
+pre.code { --c-c: #9a9a95; --c-s: #2e7d4f; --c-tag: #1d64b0; --c-k: #b0306a; --c-a: #9a5b00; --c-n: #c0392b; --c-t: #6c3fc0; }
+:root[data-theme="dark"] pre.code { --c-c: #6e6e69; --c-s: #7ccf9a; --c-tag: #6cb2f5; --c-k: #f08bb4; --c-a: #e8b46a; --c-n: #f28b7d; --c-t: #b79cf5; }
+.t-c { color: var(--c-c); font-style: italic; } .t-s { color: var(--c-s); } .t-tag { color: var(--c-tag); } .t-k { color: var(--c-k); } .t-a { color: var(--c-a); } .t-n { color: var(--c-n); } .t-t { color: var(--c-t); }
 pre.code.is-wrapped { white-space: pre-wrap; overflow-wrap: anywhere; }
 .code-copy { position: absolute; top: 8px; right: 8px; background: var(--bg); opacity: 0; transition: opacity .2s; }
 .code-box:hover .code-copy, .code-copy:focus-visible { opacity: 1; }

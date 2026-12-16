@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { FRAMEWORKS, Link, MANAGERS, useCopy, useManager } from '../lib.jsx';
+import { highlight } from '../highlight.js';
 
 export const CopyIcon = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -188,7 +189,7 @@ export function Code({ children, wrap = false }) {
   return (
     <div className="code-box">
       <pre className={wrap ? 'code is-wrapped' : 'code'}>
-        <code>{text}</code>
+        <code>{wrap ? text : highlight(text).map(([k, t], i) => (k ? <span key={i} className={`t-${k}`}>{t}</span> : t))}</code>
       </pre>
       <button className="copy code-copy" type="button" aria-label="Copy the code" onClick={() => copy(text, 'Code copied')}>
         <CopyIcon />
