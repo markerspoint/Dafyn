@@ -288,7 +288,8 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 
 /* The full license on the docs page: a calm reading card */
 .article .license-cols { margin: 10px 0 8px; }
-.article .license-cols > div { background: var(--card); }
+.article .license-cols > div { background: var(--card); border-radius: 16px; padding: 18px 20px; }
+.article .license-list { padding-left: 0; margin: 0; }
 .license-text { background: var(--card); border-radius: 20px; padding: 22px 24px; margin-top: 10px; }
 .license-text h3 { margin: 0 0 6px; font-size: 17px; }
 .license-text h4 { margin: 20px 0 6px; font-size: 14px; font-weight: 600; }
@@ -381,7 +382,11 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 .faq summary::after { content: ""; width: 12px; height: 12px; flex: none; background: linear-gradient(currentColor, currentColor) center / 12px 1.5px no-repeat, linear-gradient(currentColor, currentColor) center / 1.5px 12px no-repeat; color: var(--muted); transition: transform .25s var(--ease); }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { margin: -4px 0 16px; font-size: 14px; line-height: 1.6; max-width: 62ch; }
-@media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
+/* answers slide open where ::details-content is supported, elsewhere they just appear */
+.faq details { interpolate-size: allow-keywords; }
+.faq details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .3s var(--ease), opacity .3s var(--ease), content-visibility .3s allow-discrete; }
+.faq details[open]::details-content { block-size: auto; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .faq summary::after, .faq details::details-content { transition: none; } }
 
 .reel { margin-bottom: 26px; background: var(--card); border-radius: 28px; overflow: hidden; aspect-ratio: 1200 / 640; }
 @media (max-width: 560px) { .reel { aspect-ratio: 820 / 640; border-radius: 22px; } }
