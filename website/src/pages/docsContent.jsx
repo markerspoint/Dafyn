@@ -824,6 +824,10 @@ export const PAGES = [
           </div>
         </div>
 
+        <H2 id="credit">Credit</H2>
+        <p>Not required, but it helps the project. Put this line in your app’s credits, about page or README:</p>
+        <Code>{`Icons by Dafyn (https://dafyn.markiandelacruz.com), MIT License`}</Code>
+
         <H2 id="full-license">Full license</H2>
         <p className="muted">The same text ships with the package as <code>LICENSE.md</code>. If the summary above and this text ever disagree, this text wins.</p>
         <article className="license-text" aria-label="MIT License">

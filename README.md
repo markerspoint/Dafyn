@@ -144,6 +144,14 @@ Open source under the [MIT License](LICENSE.md): use, change and share it, perso
 Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the original project
 ([TRADEMARKS.md](TRADEMARKS.md)).
 
+### Credit
+
+Not required, but it helps the project. Put this in your app's credits, about page or README:
+
+```
+Icons by Dafyn (https://dafyn.markiandelacruz.com), MIT License
+```
+
 ## The set
 
 Actions (50) · Animals (50) · Arrows (50) · Buildings (50) · Business (50) · Celebration (50) · Commerce (50) · Communication (50) · Construction (50) · Data (56) · Development (50) · Devices (50) · Editor (50) · Education (50) · Energy (50) · Farming (50) · Fashion (50) · Files (50) · Food drink (50) · Gaming (50) · Health (50) · Home life (50) · Layout (50) · Logistics (50) · Maps (50) · Media (50) · Money (50) · Music (50) · Nature (50) · Navigation (50) · Office (50) · People (50) · Safety (50) · Science (50) · Security (50) · Sports (50) · Time (50) · Transport (50) · Travel (50) · Weather (50)
