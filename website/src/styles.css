@@ -381,7 +381,8 @@ th { font-weight: 600; font-size: 13px; color: var(--muted); }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: ""; width: 12px; height: 12px; flex: none; background: linear-gradient(currentColor, currentColor) center / 12px 1.5px no-repeat, linear-gradient(currentColor, currentColor) center / 1.5px 12px no-repeat; color: var(--muted); transition: transform .25s var(--ease); }
 .faq details[open] summary::after { transform: rotate(45deg); }
-.faq details p { margin: -4px 0 16px; font-size: 14px; line-height: 1.6; max-width: 62ch; }
+/* padding, not margins: margins collapse out of the clipped ::details-content and jump 12px at the start of opening and end of closing */
+.faq details p { margin: 0; padding-bottom: 12px; translate: 0 -4px; font-size: 14px; line-height: 1.6; max-width: 62ch; }
 /* answers slide open where ::details-content is supported, elsewhere they just appear */
 .faq details { interpolate-size: allow-keywords; }
 .faq details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .3s var(--ease), opacity .3s var(--ease), content-visibility .3s allow-discrete; }
