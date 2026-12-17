@@ -137,6 +137,7 @@ pre.code.is-wrapped { white-space: pre-wrap; overflow-wrap: anywhere; }
 @media (max-width: 720px) { .license-cols { grid-template-columns: minmax(0, 1fr); } .panel { padding: 20px 16px; } .panel-card { padding: 16px; } }
 
 .foot { display: flex; justify-content: space-between; gap: 16px; padding: 48px 0 48px; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
+.foot .credit { color: var(--ink); text-underline-offset: 3px; }
 
 /* ---------- Icon browser ---------- */
 .icons-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 20px; }

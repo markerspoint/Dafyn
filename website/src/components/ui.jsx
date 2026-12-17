@@ -59,7 +59,7 @@ function ThemeButton() {
 export function Footer() {
   return (
     <footer className="foot">
-      <span>© 2026 markerspoint · Dafyn</span>
+      <span>© 2026 markerspoint · Dafyn · Developed by <Link to="https://markiandelacruz.com" className="credit">Mark Ian Dela Cruz</Link></span>
       <span className="links">
         <Link to="/icons">Icons</Link>
         <Link to="/docs">Docs</Link>
