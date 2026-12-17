@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://dafynicons.cv/</loc><image:image><image:loc>https://dafynicons.cv/og.png</image:loc></image:image></url>
+  <url><loc>https://dafynicons.cv/icons</loc></url>
+  <url><loc>https://dafynicons.cv/docs</loc></url>
+  <url><loc>https://dafynicons.cv/docs/what-is-dafyn</loc></url>
+  <url><loc>https://dafynicons.cv/docs/installation</loc></url>
+  <url><loc>https://dafynicons.cv/docs/mobile</loc></url>
+  <url><loc>https://dafynicons.cv/docs/ai-agents</loc></url>
+  <url><loc>https://dafynicons.cv/docs/styles</loc></url>
+  <url><loc>https://dafynicons.cv/docs/react/getting-started</loc></url>
+  <url><loc>https://dafynicons.cv/docs/license</loc></url>
+  <url><loc>https://dafynicons.cv/docs/design-rules</loc></url>
+  <url><loc>https://dafynicons.cv/docs/request-an-icon</loc></url>
+</urlset>
