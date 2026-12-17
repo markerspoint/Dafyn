@@ -10,7 +10,7 @@ Thanks for helping. Pick the path that fits what you want to do:
 
 ## 1. Request an icon or report a problem
 
-First search the [icon browser](https://dafyn.markiandelacruz.com/icons) and the
+First search the [icon browser](https://dafynicons.cv/icons) and the
 [open issues](https://github.com/markerspoint/Dafyn/issues): the icon may already exist under
 another name.
 

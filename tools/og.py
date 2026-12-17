@@ -47,7 +47,7 @@ p {{ margin-top: 26px; font-size: 25px; line-height: 1.4; color: #6f6f6c; font-w
   <div class="brand"><span class="mark"></span>Dafyn</div>
   <h1>Icons that feel <span>drawn by hand.</span></h1>
   <p>{count:,} rounded SVG icons in five styles. Free and open source, for the web, Android and Flutter.</p>
-  <div class="url">dafyn.markiandelacruz.com</div>
+  <div class="url">dafynicons.cv</div>
 </div>
 <div class="panel">{tiles}</div>
 </body></html>"""

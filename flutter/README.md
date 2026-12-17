@@ -1,6 +1,6 @@
 # Dafyn for Flutter
 
-2,000 hand-drawn icons in three styles, as icon fonts. Full guide: https://dafyn.markiandelacruz.com/docs/flutter/getting-started
+2,000 hand-drawn icons in three styles, as icon fonts. Full guide: https://dafynicons.cv/docs/flutter/getting-started
 
 ```dart
 import 'package:dafyn/dafyn.dart';

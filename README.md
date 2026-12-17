@@ -28,7 +28,7 @@ readers; without it the icon is hidden from them).
 
 Icons can take a second colour for their details, cut-outs or two-tone fill: set
 `--dafyn-secondary` in CSS (Flutter: `secondaryColor`). See
-[Multicolor](https://dafyn.markiandelacruz.com/docs/multicolor).
+[Multicolor](https://dafynicons.cv/docs/multicolor).
 
 ### React (and Preact through `preact/compat`)
 
@@ -136,7 +136,7 @@ icon, draw one to the [style rules](STYLE.md), check it, and open a pull request
 
 ## Website
 
-Browse, search and copy every icon at **[dafyn.markiandelacruz.com](https://dafyn.markiandelacruz.com)**.
+Browse, search and copy every icon at **[dafynicons.cv](https://dafynicons.cv)**.
 
 ## License
 
@@ -149,11 +149,11 @@ Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the
 Not required, but it helps the project. Put this in your app's credits, about page or README:
 
 ```
-Icons by Dafyn (https://dafyn.markiandelacruz.com), MIT License
+Icons by Dafyn (https://dafynicons.cv), MIT License
 ```
 
 ## The set
 
 Actions (50) · Animals (50) · Arrows (50) · Buildings (50) · Business (50) · Celebration (50) · Commerce (50) · Communication (50) · Construction (50) · Data (56) · Development (50) · Devices (50) · Editor (50) · Education (50) · Energy (50) · Farming (50) · Fashion (50) · Files (50) · Food drink (50) · Gaming (50) · Health (50) · Home life (50) · Layout (50) · Logistics (50) · Maps (50) · Media (50) · Money (50) · Music (50) · Nature (50) · Navigation (50) · Office (50) · People (50) · Safety (50) · Science (50) · Security (50) · Sports (50) · Time (50) · Transport (50) · Travel (50) · Weather (50)
 
-Browse them all at [dafyn.markiandelacruz.com/icons](https://dafyn.markiandelacruz.com/icons).
+Browse them all at [dafynicons.cv/icons](https://dafynicons.cv/icons).

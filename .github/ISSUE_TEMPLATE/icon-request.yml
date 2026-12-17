@@ -20,4 +20,4 @@ body:
     id: closest
     attributes:
       label: Closest existing icon
-      description: Searched https://dafyn.markiandelacruz.com/icons? Name the nearest match, if any.
+      description: Searched https://dafynicons.cv/icons? Name the nearest match, if any.

@@ -174,7 +174,7 @@ readers; without it the icon is hidden from them).
 
 Icons can take a second colour for their details, cut-outs or two-tone fill: set
 `--dafyn-secondary` in CSS (Flutter: `secondaryColor`). See
-[Multicolor](https://dafyn.markiandelacruz.com/docs/multicolor).
+[Multicolor](https://dafynicons.cv/docs/multicolor).
 
 ### React (and Preact through `preact/compat`)
 
@@ -282,7 +282,7 @@ icon, draw one to the [style rules](STYLE.md), check it, and open a pull request
 
 ## Website
 
-Browse, search and copy every icon at **[dafyn.markiandelacruz.com](https://dafyn.markiandelacruz.com)**.
+Browse, search and copy every icon at **[dafynicons.cv](https://dafynicons.cv)**.
 
 ## License
 
@@ -294,7 +294,7 @@ Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the
 
 {sections}
 
-Browse them all at [dafyn.markiandelacruz.com/icons](https://dafyn.markiandelacruz.com/icons).
+Browse them all at [dafynicons.cv/icons](https://dafynicons.cv/icons).
 """)
 
 

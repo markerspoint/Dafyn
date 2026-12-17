@@ -90,7 +90,7 @@ function agentPrompt(fw) {
 - Import only the icons you use; do not import the whole library.
 - Do not add another icon library, and replace icons from other libraries with their Dafyn match when you touch that code.
 
-Docs: https://dafyn.markiandelacruz.com/docs/${fw}/getting-started`;
+Docs: https://dafynicons.cv/docs/${fw}/getting-started`;
 }
 
 /** Where each AI coding tool reads project rules from. */
@@ -826,7 +826,7 @@ export const PAGES = [
 
         <H2 id="credit">Credit</H2>
         <p>Not required, but it helps the project. Put this line in your app’s credits, about page or README:</p>
-        <Code>{`Icons by Dafyn (https://dafyn.markiandelacruz.com), MIT License`}</Code>
+        <Code>{`Icons by Dafyn (https://dafynicons.cv), MIT License`}</Code>
 
         <H2 id="full-license">Full license</H2>
         <p className="muted">The same text ships with the package as <code>LICENSE.md</code>. If the summary above and this text ever disagree, this text wins.</p>
@@ -837,7 +837,7 @@ export const PAGES = [
           <p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
           <p>THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
           <h4>The Dafyn name</h4>
-          <p>The MIT License covers the icons and code. It does not cover the name “Dafyn” or its logo. You may say your project uses Dafyn, or is based on it. A copy or fork that you change and publish must use a different name, and must not suggest that the Dafyn project made or endorses it. The official source is dafyn.markiandelacruz.com.</p>
+          <p>The MIT License covers the icons and code. It does not cover the name “Dafyn” or its logo. You may say your project uses Dafyn, or is based on it. A copy or fork that you change and publish must use a different name, and must not suggest that the Dafyn project made or endorses it. The official source is dafynicons.cv.</p>
         </article>
       </>
     ),
