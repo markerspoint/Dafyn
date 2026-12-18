@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Code, Footer, Header } from '../components/ui.jsx';
 import { Glyph, MOD_KEY, shorten, useCopy, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
@@ -92,12 +92,7 @@ export default function Icons() {
                 </button>
               ))}
             </div>
-            <label className="swatch" title="Icon colour">
-              <input type="color" value={color || '#18181b'} onChange={(e) => setColor(e.target.value)} aria-label="Icon colour" />
-            </label>
-            {color && (
-              <button className="pill pill-soft" type="button" onClick={() => setColor('')}>Reset</button>
-            )}
+            <ColorPicker color={color} onChange={setColor} />
           </div>
         </div>
 
@@ -250,5 +245,87 @@ function ScrollRow({ children, selected }) {
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </button>
     </div>
+  );
+}
+
+/* The hues of the colour style (PALETTE in tools/dafyn.py, Tailwind 500). */
+const PRESETS = [
+  ['Red', '#ef4444'], ['Orange', '#f97316'], ['Amber', '#f59e0b'], ['Green', '#22c55e'], ['Teal', '#14b8a6'],
+  ['Sky', '#0ea5e9'], ['Blue', '#3b82f6'], ['Violet', '#8b5cf6'], ['Pink', '#ec4899'],
+];
+
+/** The icon colour: a button that opens a panel of the palette's hues, a custom colour and a hex field. '' is the text colour. */
+function ColorPicker({ color, onChange }) {
+  const [open, setOpen] = useState(false);
+  const [hex, setHex] = useState(color.slice(1));
+  const [pos, setPos] = useState(null);
+  const button = useRef(null);
+  const panel = useRef(null);
+
+  useEffect(() => setHex(color.slice(1)), [color]);
+
+  // Keep the panel under the button and inside the window, also while the page scrolls.
+  const place = () => {
+    if (!button.current || !panel.current) return;
+    const b = button.current.getBoundingClientRect();
+    const width = panel.current.offsetWidth;
+    setPos({ top: b.bottom + 8, left: Math.max(12, Math.min(b.right - width, innerWidth - width - 12)) });
+  };
+  useLayoutEffect(() => {
+    if (open) place();
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    const close = () => setOpen(false);
+    const onDown = (e) => !panel.current?.contains(e.target) && !button.current?.contains(e.target) && close();
+    const onKey = (e) => {
+      if (e.key !== 'Escape') return;
+      close();
+      button.current?.focus();
+    };
+    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('keydown', onKey);
+    addEventListener('scroll', place, { passive: true });
+    addEventListener('resize', place);
+    return () => {
+      document.removeEventListener('pointerdown', onDown);
+      document.removeEventListener('keydown', onKey);
+      removeEventListener('scroll', place);
+      removeEventListener('resize', place);
+    };
+  }, [open]);
+
+  const typeHex = (value) => {
+    const clean = value.replace(/[^0-9a-f]/gi, '').slice(0, 6).toLowerCase();
+    setHex(clean);
+    if (clean.length === 6) onChange('#' + clean);
+  };
+  const custom = color && !PRESETS.some(([, value]) => value === color);
+
+  return (
+    <>
+      <button ref={button} className="pill pill-soft color-button" type="button" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <span className="dot" style={{ background: color || 'var(--ink)' }} aria-hidden="true" />
+        {color ? color.toUpperCase() : 'Colour'}
+      </button>
+      {open && (
+        <div ref={panel} className="color-panel" role="dialog" aria-label="Icon colour" style={pos ? { top: pos.top, left: pos.left } : { visibility: 'hidden' }}>
+          <div className="color-swatches">
+            <button type="button" className="color-swatch is-default" style={{ '--c': 'var(--ink)' }} aria-label="Default (text colour)" aria-pressed={!color} title="Default" onClick={() => onChange('')} />
+            {PRESETS.map(([name, value]) => (
+              <button key={value} type="button" className="color-swatch" style={{ '--c': value }} aria-label={name} aria-pressed={color === value} title={name} onClick={() => onChange(value)} />
+            ))}
+            <label className="color-swatch is-custom" title="Custom colour" data-on={custom || undefined}>
+              <input type="color" value={color || '#0b0b0b'} onChange={(e) => onChange(e.target.value)} aria-label="Custom colour" />
+            </label>
+          </div>
+          <label className="color-hex">
+            <span aria-hidden="true">#</span>
+            <input value={hex} onChange={(e) => typeHex(e.target.value)} placeholder="text colour" spellCheck="false" autoComplete="off" maxLength={7} aria-label="Hex colour" />
+          </label>
+        </div>
+      )}
+    </>
   );
 }
