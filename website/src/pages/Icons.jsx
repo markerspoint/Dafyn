@@ -73,6 +73,18 @@ export default function Icons() {
     }
   }, [data]);
 
+  // Colour only changes a CSS variable: keep the big grid out of the re-render while dragging the picker.
+  const grid = useMemo(() => (
+    <div className="grid">
+      {shown.map((icon) => (
+        <button key={icon.n} className="cell" type="button" title={icon.n} onClick={() => open(icon)}>
+          <Glyph icon={icon} style={style} size={26} />
+          <span>{icon.n}</span>
+        </button>
+      ))}
+    </div>
+  ), [shown, style]);
+
   return (
     <div className="wrap" style={color ? { '--icon': color } : undefined}>
       <Header current="icons" />
@@ -127,14 +139,7 @@ export default function Icons() {
           ))}
         </ScrollRow>
 
-        <div className="grid">
-          {shown.map((icon) => (
-            <button key={icon.n} className="cell" type="button" title={icon.n} onClick={() => open(icon)}>
-              <Glyph icon={icon} style={style} size={26} />
-              <span>{icon.n}</span>
-            </button>
-          ))}
-        </div>
+        {grid}
         {data && shown.length === 0 && (
           <div className="empty">
             <span className="empty-tile" aria-hidden="true">
