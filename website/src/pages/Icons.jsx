@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Children, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Code, Footer, Header } from '../components/ui.jsx';
 import { Glyph, MOD_KEY, shorten, useCopy, useIcons } from '../lib.jsx';
 import { searchIcons } from '../search.js';
@@ -225,7 +225,8 @@ function ScrollRow({ children, selected }) {
       el.removeEventListener('wheel', onWheel);
       resize.disconnect();
     };
-  }, [children]);
+    // Re-measure only when the chips change: reading scrollWidth on every render forced a full-page reflow per colour tick.
+  }, [Children.count(children[1])]);
 
   // Keep the picked chip in view, e.g. after opening /icons?cat=weather.
   useEffect(() => {
@@ -266,6 +267,31 @@ function ColorPicker({ color, onChange }) {
   const [pos, setPos] = useState(null);
   const button = useRef(null);
   const panel = useRef(null);
+  const dot = useRef(null);
+  const name = useRef(null);
+  const picker = useRef(null);
+  const frame = useRef(0);
+
+  // While the custom picker is dragged, paint straight to the page once a frame: a React update per tick
+  // (plus restyling ~2,000 icons) made it lag. State and the address catch up on release, the native 'change'.
+  const preview = (value) => {
+    cancelAnimationFrame(frame.current);
+    frame.current = requestAnimationFrame(() => {
+      button.current?.closest('.wrap')?.style.setProperty('--icon', value);
+      dot.current.style.background = value;
+      name.current.textContent = value.toUpperCase();
+    });
+  };
+  useEffect(() => {
+    const el = picker.current;
+    if (!el) return;
+    const commit = () => {
+      cancelAnimationFrame(frame.current);
+      onChange(el.value);
+    };
+    el.addEventListener('change', commit);
+    return () => el.removeEventListener('change', commit);
+  }, [open, onChange]);
 
   useEffect(() => setHex(color.slice(1)), [color]);
 
@@ -311,8 +337,8 @@ function ColorPicker({ color, onChange }) {
   return (
     <>
       <button ref={button} className="pill pill-soft color-button" type="button" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(!open)}>
-        <span className="dot" style={{ background: color || 'var(--ink)' }} aria-hidden="true" />
-        {color ? color.toUpperCase() : 'Colour'}
+        <span ref={dot} className="dot" style={{ background: color || 'var(--ink)' }} aria-hidden="true" />
+        <span ref={name}>{color ? color.toUpperCase() : 'Colour'}</span>
       </button>
       {open && (
         <div ref={panel} className="color-panel" role="dialog" aria-label="Icon colour" style={pos ? { top: pos.top, left: pos.left } : { visibility: 'hidden' }}>
@@ -322,7 +348,7 @@ function ColorPicker({ color, onChange }) {
               <button key={value} type="button" className="color-swatch" style={{ '--c': value }} aria-label={name} aria-pressed={color === value} title={name} onClick={() => onChange(value)} />
             ))}
             <label className="color-swatch is-custom" title="Custom colour" data-on={custom || undefined}>
-              <input type="color" value={color || '#0b0b0b'} onChange={(e) => onChange(e.target.value)} aria-label="Custom colour" />
+              <input ref={picker} key={color} type="color" defaultValue={color || '#0b0b0b'} onInput={(e) => preview(e.target.value)} aria-label="Custom colour" />
             </label>
           </div>
           <label className="color-hex">
