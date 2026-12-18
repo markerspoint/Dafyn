@@ -7,10 +7,12 @@ const STYLES = ['line', 'solid', 'duo', 'color', 'tonal'];
 const STYLE_NAMES = ['Line', 'Solid', 'Two-tone', 'Colour', 'Tonal'];
 const label = (id) => id.replace('-', ' & ').replace(/^./, (c) => c.toUpperCase());
 
-/** A standalone SVG file's markup for an icon. */
-const standalone = (icon, style) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">${icon.s[style].split('MASK').join(`dafyn-${icon.n}`)}</svg>`;
-const jsx = (icon, style) => `import { ${icon.k} } from 'dafyn';\n\n<${icon.k}${style ? ` variant="${STYLES[style]}"` : ''} />`;
+/** A standalone SVG file's markup for an icon, in the picked colour if there is one. */
+const standalone = (icon, style, color) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">${icon.s[style].split('MASK').join(`dafyn-${icon.n}`).split('currentColor').join(color || 'currentColor')}</svg>`;
+const jsx = (icon, style, color) =>
+  `import { ${icon.k} } from 'dafyn';\n\n<${icon.k}${style ? ` variant="${STYLES[style]}"` : ''}${color && STYLES[style] !== 'color' ? ` color="${color}"` : ''} />`;
+const HEX = /^#[0-9a-f]{6}$/;
 
 export default function Icons() {
   const data = useIcons();
@@ -18,6 +20,7 @@ export default function Icons() {
   const [query, setQuery] = useState(params.get('q') ?? '');
   const [category, setCategory] = useState(params.get('cat') ?? 'all');
   const [style, setStyle] = useState(Math.max(0, STYLES.indexOf(params.get('style') ?? 'line')));
+  const [color, setColor] = useState(HEX.test('#' + params.get('color')) ? '#' + params.get('color') : '');
   const [current, setCurrent] = useState(null);
   const [detailStyle, setDetailStyle] = useState(0);
   const dialog = useRef(null);
@@ -31,9 +34,10 @@ export default function Icons() {
     if (query) next.set('q', query);
     if (category !== 'all') next.set('cat', category);
     if (style) next.set('style', STYLES[style]);
+    if (color) next.set('color', color.slice(1));
     const search = next.toString();
     history.replaceState(null, '', `/icons${search ? `?${search}` : ''}`);
-  }, [query, category, style]);
+  }, [query, category, style, color]);
 
   useEffect(() => {
     const onKey = (event) => {
@@ -70,7 +74,7 @@ export default function Icons() {
   }, [data]);
 
   return (
-    <div className="wrap">
+    <div className="wrap" style={color ? { '--icon': color } : undefined}>
       <Header current="icons" />
       <main>
         <div className="icons-head">
@@ -80,12 +84,20 @@ export default function Icons() {
               {data ? `${shown.length.toLocaleString()} ${shown.length === 1 ? 'icon' : 'icons'} · ${STYLE_NAMES[style].toLowerCase()}` : 'Loading…'}
             </p>
           </div>
-          <div className="segmented" role="radiogroup" aria-label="Style">
-            {STYLE_NAMES.map((name, i) => (
-              <button key={name} type="button" role="radio" aria-checked={style === i} onClick={() => setStyle(i)}>
-                {name}
-              </button>
-            ))}
+          <div className="icons-tools">
+            <div className="segmented" role="radiogroup" aria-label="Style">
+              {STYLE_NAMES.map((name, i) => (
+                <button key={name} type="button" role="radio" aria-checked={style === i} onClick={() => setStyle(i)}>
+                  {name}
+                </button>
+              ))}
+            </div>
+            <label className="swatch" title="Icon colour">
+              <input type="color" value={color || '#18181b'} onChange={(e) => setColor(e.target.value)} aria-label="Icon colour" />
+            </label>
+            {color && (
+              <button className="pill pill-soft" type="button" onClick={() => setColor('')}>Reset</button>
+            )}
           </div>
         </div>
 
@@ -171,17 +183,17 @@ export default function Icons() {
               ))}
             </div>
             <div className="sheet-actions">
-              <button className="pill pill-ink" type="button" onClick={() => copy(standalone(current, detailStyle), 'SVG copied')}>Copy SVG</button>
-              <button className="pill pill-soft" type="button" onClick={() => copy(jsx(current, detailStyle), 'React code copied')}>Copy React</button>
+              <button className="pill pill-ink" type="button" onClick={() => copy(standalone(current, detailStyle, color), 'SVG copied')}>Copy SVG</button>
+              <button className="pill pill-soft" type="button" onClick={() => copy(jsx(current, detailStyle, color), 'React code copied')}>Copy React</button>
               <a
                 className="pill pill-soft"
-                href={'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(standalone(current, detailStyle))}
+                href={'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(standalone(current, detailStyle, color))}
                 download={`${current.n}${detailStyle ? `-${STYLES[detailStyle]}` : ''}.svg`}
               >
                 Download
               </a>
             </div>
-            <Code>{jsx(current, detailStyle)}</Code>
+            <Code>{jsx(current, detailStyle, color)}</Code>
           </div>
         )}
       </dialog>

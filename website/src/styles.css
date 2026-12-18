@@ -143,6 +143,14 @@ pre.code.is-wrapped { white-space: pre-wrap; overflow-wrap: anywhere; }
 .icons-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 20px; }
 .page-title { margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; }
 .icons-head .small { margin: 2px 0 0; }
+.icons-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.swatch { width: 40px; height: 40px; border-radius: 999px; background: var(--card); display: grid; place-items: center; cursor: pointer; }
+.swatch input { width: 24px; height: 24px; padding: 0; border: 0; border-radius: 999px; background: none; cursor: pointer; }
+.swatch input::-webkit-color-swatch-wrapper { padding: 0; }
+.swatch input::-webkit-color-swatch { border: 0; border-radius: 999px; }
+.swatch input::-moz-color-swatch { border: 0; border-radius: 999px; }
+.swatch:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
+.cell svg, .preview svg { color: var(--icon, currentColor); }
 .chips { display: flex; gap: 6px; margin-top: 12px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; }
 .chip { flex: none; border: 0; background: var(--card); color: var(--muted); font: 500 13px/1 "Inter", system-ui, sans-serif; padding: 9px 12px; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s; }
 .chip span { opacity: .6; margin-left: 4px; }
