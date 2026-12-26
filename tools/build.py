@@ -290,6 +290,14 @@ Open source under the [MIT License](LICENSE.md): use, change and share it, perso
 Keep the copyright notice. Forks must use their own name; "Dafyn" stays with the original project
 ([TRADEMARKS.md](TRADEMARKS.md)).
 
+### Credit
+
+Not required, but it helps the project. Put this in your app's credits, about page or README:
+
+```
+Icons by Dafyn (https://dafynicons.cv), MIT License
+```
+
 ## The set
 
 {sections}
