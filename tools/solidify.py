@@ -34,8 +34,13 @@ import pathops  # noqa: E402
 from dafyn import LINE_WIDTH, SOURCES, solid_rules  # noqa: E402
 
 GAP, DETAIL, SQUARE_SIZE = 1.0, 1.5, 20.0
+# Tonal details stay this far (px) from a front piece, and pieces of them under CRUMB px² are dropped.
+CLEAR, CRUMB = 1.25, 0.6
 # The team's line drawings reach 19-20 on their long side with the 1.5 line (bug 19, receipt 19.8, earth 20).
 LINE_SIZE = 19.75
+
+
+GENERATED = ("solidFit", "lineGrow", "colorFeature", "tonalDetail")
 
 
 def team_drawn() -> set[str]:
@@ -116,6 +121,52 @@ def color_feature(icon: dict) -> list[str]:
     return [f"<path d='{mobile.svg_d(top, 1)}'/>"]
 
 
+def filled(path: pathops.Path) -> pathops.Path:
+    """The path with its holes filled."""
+    contours = list(path.contours)
+    outer = max(contours, key=lambda c: abs(c.area)).clockwise
+    return mobile.union([c for c in contours if c.clockwise == outer])
+
+
+def tonal_detail(icon: dict) -> list[str]:
+    """The tonal style's cut-out details, painted full on the light shape. A detail inside a front
+    piece is left out, so it shows light on the dark piece instead of melting into it, and so is
+    the gap around a front piece. Stored before any whole-shape growth, like `colorFeature`."""
+    if icon.get("solid"):
+        body = mobile.union([mobile.outline(e, True, False) for e in icon["solidBack"]])
+        cuts = mobile.op(body, mobile.union([mobile.outline(e, True, False) for e in icon["solid"]]), pathops.PathOp.DIFFERENCE)
+    elif icon.get("cuts"):
+        src, _, _ = mobile.tonal_base(icon)
+        body = mobile.union([mobile.outline(e, True, True) for e in src["body"]])
+        cuts = mobile.op(mobile.union([mobile.outline(e, False, True) for e in src["cuts"]]), body, pathops.PathOp.INTERSECTION)
+    else:
+        return []
+    if icon.get("colorFeature"):
+        front = filled(mobile.union([mobile.outline(e, True, False) for e in icon["colorFeature"]]))
+        edge = pathops.Path(front)
+        edge.stroke(2 * CLEAR * mobile.SCALE, **mobile.ROUND)
+        edge.convertConicsToQuads(1)
+        edge.simplify(fix_winding=True)
+        cuts = mobile.op(cuts, mobile.union([front, edge]), pathops.PathOp.DIFFERENCE)
+    kept = mobile.union([c for c in split_parts(cuts) if abs(c.area) >= CRUMB * mobile.SCALE ** 2])
+    return [f"<path d='{mobile.svg_d(kept)}'/>"] if list(kept.contours) else []
+
+
+def split_parts(path: pathops.Path) -> list[pathops.Path]:
+    """The path's separate pieces, each with its holes."""
+    contours = list(path.contours)
+    if not contours:
+        return []
+    outer = max(contours, key=lambda c: abs(c.area)).clockwise
+    out = []
+    for c in contours:
+        if c.clockwise == outer:
+            c = pathops.Path(c)
+            c.simplify(fix_winding=True)
+            out.append(mobile.op(c, path, pathops.PathOp.INTERSECTION))
+    return out
+
+
 def solid(icon: dict, fit_: dict | None) -> pathops.Path:
     plain = {k: v for k, v in icon.items() if k not in ("solidFit", "solid", "solidBack")}
     return mobile.flatten({**plain, "solidFit": fit_} if fit_ else plain)["solid"][0]
@@ -155,14 +206,18 @@ def main() -> int:
             front = color_feature({**icon, **want})
             if front:
                 want["colorFeature"] = front
-            have = {k: icon[k] for k in ("solidFit", "lineGrow", "colorFeature") if k in icon}
+            plain = {k: v for k, v in icon.items() if k not in ("solidFit", "colorFeature", "tonalDetail")}
+            detail = tonal_detail({**plain, **want})
+            if detail:
+                want["tonalDetail"] = detail
+            have = {k: icon[k] for k in GENERATED if k in icon}
             if have == want and ("solid" in icon) == (icon["name"] in team):
                 continue
             stale += 1
             if check:
-                print(f"{icon['name']}: solidFit, lineGrow or colorFeature is out of date; run tools/solidify.py")
+                print(f"{icon['name']}: {", ".join(GENERATED)} out of date; run tools/solidify.py")
                 continue
-            for k in ("solidFit", "lineGrow", "colorFeature"):
+            for k in GENERATED:
                 icon.pop(k, None)
             if icon["name"] not in team:
                 icon.pop("solid", None)

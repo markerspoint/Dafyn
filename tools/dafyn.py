@@ -12,7 +12,7 @@ import scale
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "src" / "icons"
 STYLES = ("line", "solid", "duo", "color", "tonal")
-LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack", "colorFeature", "tonal")
+LAYERS = ("body", "lines", "cuts", "over", "overFill", "solid", "solidBack", "teamLine", "teamLineBack", "colorFeature", "colorFront", "tonal", "tonalDetail")
 ALLOWED_TAGS = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
 ALLOWED_ATTRS = {
     "d", "x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "x1", "y1", "x2", "y2",
@@ -194,7 +194,7 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
         return soft + f"<g {LINE}>" + "".join(icon["lines"]) + "</g>"
     if style == "color":
         main, light = PALETTE[icon["hue"]]
-        front = icon.get("colorFeature", [])
+        front = color_front(icon)
         solid = inner(icon, "solid", mask_id).replace("currentColor", light if front else main)
         if icon.get("solid"):
             under = icon["solidBack"]
@@ -238,15 +238,21 @@ def inner(icon: dict, style: str, mask_id: str, themable: bool = False) -> str:
     return out
 
 
+def color_front(icon: dict) -> list[str]:
+    """The colour style's main-shade pieces: drawn by hand (redesign/color/), or worked out by solidify."""
+    return icon.get("colorFront") or icon.get("colorFeature", [])
+
+
 def tonal(icon: dict, mask_id: str) -> str:
     front = icon.get("colorFeature", [])
     full = lambda elements: '<g fill="currentColor" stroke="none">' + "".join(elements) + "</g>"
     if icon.get("tonal"):
         return full(icon["tonal"])  # the team's drawing, its opacities as drawn
     if icon.get("solid"):
-        if not front:
+        detail = icon.get("tonalDetail", []) + front
+        if not detail:
             return inner(icon, "solid", mask_id)
-        return f'<g fill="currentColor" stroke="none" fill-opacity="{TONAL_OPACITY}">' + "".join(icon["solid"]) + "</g>" + full(front)
+        return f'<g fill="currentColor" stroke="none" fill-opacity="{TONAL_OPACITY}">' + "".join(icon["solidBack"]) + "</g>" + full(detail)
     # Details are cut-outs and front pieces. Lines and shapes outside the body (a bell's clapper,
     # a headphone band) belong to the shape: with no details, the icon is full, like the solid.
     if not (icon.get("cuts") or front):
@@ -260,17 +266,7 @@ def tonal(icon: dict, mask_id: str) -> str:
         f'<g opacity="{TONAL_OPACITY}"><g {SOLID}>' + "".join(src["body"] + src.get("overFill", [])) + "</g>"
         + (f"<g {OVER}>" + "".join(over) + "</g>" if over else "") + "</g>"
     )
-    cuts = [e.replace("'black'", "'currentColor'") for e in src.get("cuts", [])]
-    if cuts:
-        # Details drawn at the width they were cut, kept inside the shape.
-        body = [e.replace(" fill='currentColor'", "") for e in src["body"]]
-        out += (
-            f'<mask id="{mask_id}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">'
-            '<g fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-            + "".join(body) + "</g></mask>"
-            + f'<g mask="url(#{mask_id})"><g {OVER}>' + "".join(cuts) + "</g></g>"
-        )
-    out += full(front) if front else ""
+    out += full(icon.get("tonalDetail", []) + front)
     if whole == 1:
         return out
     c = scale.fmt(12 * (1 - whole))

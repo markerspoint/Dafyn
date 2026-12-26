@@ -28,7 +28,7 @@ from fontTools.svgLib.path import parse_path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scale  # noqa: E402
-from dafyn import DETAIL, DUO_OPACITY, LINE_WIDTH, TONAL_OPACITY, with_width, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
+from dafyn import color_front, DETAIL, DUO_OPACITY, LINE_WIDTH, TONAL_OPACITY, with_width, PALETTE, ROOT, line_rules, load, pascal, solid_rules  # noqa: E402
 
 SCALE = 100  # stroke at 100x: Skia's curve accuracy is relative to the coordinate size
 ROUND = dict(cap=pathops.LineCap.ROUND_CAP, join=pathops.LineJoin.ROUND_JOIN, miter_limit=4)
@@ -129,32 +129,36 @@ def grow(path: pathops.Path, s: float) -> pathops.Path:
 
 def front(icon: dict) -> pathops.Path:
     """The colour style's front piece, grown with the solid when it is grown as one."""
-    path = union([outline(e, True, False) for e in icon.get("colorFeature", [])])
+    path = union([outline(e, True, False) for e in color_front(icon)])
     _, whole = solid_rules(icon)
-    return grow(path, whole) if whole != 1 and icon.get("colorFeature") else path
+    return grow(path, whole) if whole != 1 and color_front(icon) else path
 
 
 def tonal(icon: dict, solid: pathops.Path) -> tuple[pathops.Path, pathops.Path]:
     """The tonal style as (shape at 35%, details at full), drawn as tools/dafyn.py draws it."""
-    front_ = front(icon)
     if icon.get("tonal"):
         light = [e for e in icon["tonal"] if "fill-opacity" in e]
         return (union([outline(e, True, False) for e in light]),
                 union([outline(e, True, False) for e in icon["tonal"] if e not in light]))
+    detail = union([outline(e, True, False) for e in icon.get("tonalDetail", []) + icon.get("colorFeature", [])])
     if icon.get("solid"):
-        return (solid, front_) if icon.get("colorFeature") else (pathops.Path(), solid)
+        if not detail.bounds or not list(detail.contours):
+            return pathops.Path(), solid
+        return union([outline(e, True, False) for e in icon["solidBack"]]), detail
     if not (icon.get("cuts") or icon.get("colorFeature")):
         return pathops.Path(), solid
+    src, whole, base = tonal_base(icon)
+    return (grow(base, whole), grow(detail, whole)) if whole != 1 else (base, detail)
+
+
+def tonal_base(icon: dict) -> tuple[dict, float, pathops.Path]:
+    """(the icon at its solid's size, its whole-shape scale, the tonal style's light shape)."""
     fit = icon.get("solidFit") or {}
     whole = fit["grow"] if fit.get("whole") else 1
     src = scale.scale_icon(icon, fit["grow"]) if fit and not fit.get("whole") and fit["grow"] != 1 else icon
     over = [with_width(e, fit["over"]) for e in src.get("over", [])] if fit.get("over") else src.get("over", [])
-    body = union([outline(e, True, True) for e in src["body"]])
-    base = union([body] + [outline(e, True, True) for e in src.get("overFill", [])] + [outline(e, False, True) for e in over])
-    detail = op(union([outline(e, False, True) for e in src.get("cuts", [])]), body, pathops.PathOp.INTERSECTION)
-    if whole != 1:
-        base, detail = grow(base, whole), grow(detail, whole)
-    return base, union([detail, front_])
+    base = union([outline(e, True, True) for e in src["body"] + src.get("overFill", [])] + [outline(e, False, True) for e in over])
+    return src, whole, base
 
 
 def flat_styles(styles: dict) -> list:
@@ -361,7 +365,7 @@ def main() -> int:
         # The colour style: white cut-outs, the solid, and its front piece in the main shade on top;
         # an icon in pieces has the rest in the light shade (see PALETTE in dafyn.py).
         styles["color_feature"] = [front(icon)]
-        shade = light if icon.get("colorFeature") else main
+        shade = light if color_front(icon) else main
         (android / f"dafyn_{res}_color.xml").write_text(
             drawable(styles["solid_accent"] + styles["solid"] + styles["color_feature"], False, [DETAIL, shade, main])
         )

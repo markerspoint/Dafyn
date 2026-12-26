@@ -19,7 +19,7 @@ Every icon has five styles, built from one drawing:
 | --- | --- | --- |
 | **line** | the outline drawing, 1.5px | `lines`, grown by `lineGrow`; or the team's drawing (`teamLine`) |
 | **solid** | the silhouette filled, with inner details cut out of it | `body` filled, minus `cuts`, plus `over` and `overFill` ; or the design team's drawing from `redesign/solid/`, which wins |
-| **tonal** | the shape at 35%, its details full, one colour | the solid's shapes: `body`, `cuts` and the colour style's front pieces; or the team's drawing (`tonal`) |
+| **tonal** | the shape at 35%, its details full, one colour | the solid's shapes: `body`, `cuts` and the colour style's front pieces; or the drawing in `redesign/tonal/` |
 | **duo** (two-tone) | a soft fill (18% of the colour) under the line drawing | `body` at 18%, then `lines` |
 
 ### The line style: the design team's rules
@@ -35,6 +35,8 @@ The design team draws lines by hand too (`redesign/line/`, see its README); thos
 The design team's tonal icons (`redesign/tonal/`) are one colour in two strengths: the shape at **35%**, its details at **full** strength.
 
 - Details are the solid's cut-outs (drawn at the width they were cut, inside the shape) and the colour style's front pieces. Lines and shapes outside the body (a bell's clapper, a headphone band) belong to the shape.
+- A detail inside a front piece shows light on it, and nothing is painted over the gap around it, so details never melt into the dark part.
+- Icons drawn by hand in `redesign/tonal/` win over the worked-out version. Their dark part is the one that carries the meaning, about 20-50% of the drawing: a badge full on a light subject, a slash full on a light glyph, cargo full over light wheels, a hat full on a light person. Rings and open holes stay open.
 - An icon with no details is full, like the solid (a heart, a star).
 - Like the line, solid and two-tone styles, it takes the text colour.
 
@@ -45,7 +47,9 @@ As in the team's colour icons, the solid gets depth from two shades of its hue (
 - An icon in pieces: the base (its lowest big piece, and any level with it) and small pieces in the **light** shade, every other big piece in the **main** shade on top: the sails over the hull, the lid over the case, a bear's ears over its face.
 - An icon in one piece: all **main** shade.
 - Cut-out details show **white**.
-- `npm run solidify` writes the front pieces as `colorFeature`; never edit it by hand. An icon gets more depth when it is drawn in pieces (1px gaps), as the team draws.
+- `redesign/color/<name>.svg` sets an icon's **main** pieces by hand, and wins over the worked-out ones: the page over its light fold, the bag over its light handle, the front of a stack over the back.
+- `hue` is the subject's natural or usual colour: water, sky and cold are sky; plants, money and success green; danger, medical and locks red; electricity, coins and warnings amber; tools, boxes and trucks orange; interface controls and arrows blue.
+- `npm run solidify` writes the front pieces as `colorFeature` and the tonal style's details as `tonalDetail`; never edit them by hand. An icon gets more depth when it is drawn in pieces (1px gaps), as the team draws.
 
 ### The solid style: the design team's rules
 
