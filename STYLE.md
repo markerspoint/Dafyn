@@ -48,7 +48,7 @@ As in the team's colour icons, the solid gets depth from two shades of its hue (
 - An icon in one piece: all **main** shade.
 - Cut-out details show **white**.
 - `redesign/color/<name>.svg` sets an icon's **main** pieces by hand, and wins over the worked-out ones: the page over its light fold, the bag over its light handle, the front of a stack over the back.
-- `hue` is the subject's natural or usual colour: water, sky and cold are sky; plants, money and success green; danger, medical and locks red; electricity, coins and warnings amber; tools, boxes and trucks orange; interface controls and arrows blue.
+- `hue` is the subject's natural or usual colour: water, sky and cold are sky; plants, money and success green; danger, medical and locks red; electricity, coins and warnings amber; tools, boxes and trucks orange; interface controls and arrows blue; metal, stone, roads, coal and grey animals gray.
 - `npm run solidify` writes the front pieces as `colorFeature` and the tonal style's details as `tonalDetail`; never edit them by hand. An icon gets more depth when it is drawn in pieces (1px gaps), as the team draws.
 
 ### The solid style: the design team's rules

@@ -257,7 +257,7 @@ function ScrollRow({ children, selected }) {
 /* The hues of the colour style (PALETTE in tools/dafyn.py, Tailwind 500). */
 const PRESETS = [
   ['Red', '#ef4444'], ['Orange', '#f97316'], ['Amber', '#f59e0b'], ['Green', '#22c55e'], ['Teal', '#14b8a6'],
-  ['Sky', '#0ea5e9'], ['Blue', '#3b82f6'], ['Violet', '#8b5cf6'], ['Pink', '#ec4899'],
+  ['Sky', '#0ea5e9'], ['Blue', '#3b82f6'], ['Violet', '#8b5cf6'], ['Pink', '#ec4899'], ['Grey', '#6b7280'],
 ];
 
 /** The icon colour: a button that opens a panel of the palette's hues, a custom colour and a hex field. '' is the text colour. */

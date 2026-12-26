@@ -1057,7 +1057,7 @@
         1,
         2
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
@@ -1097,7 +1097,7 @@
       "accent": [
         1
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0,
@@ -1286,7 +1286,7 @@
       "cuts": [
         "<path d='M12 4.92v2.12M12 10.58v2.83M12 16.96V20.5'/>"
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "whole": true

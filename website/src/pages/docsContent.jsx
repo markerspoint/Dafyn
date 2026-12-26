@@ -654,7 +654,7 @@ export const PAGES = [
             svg: `<img src="/node_modules/dafyn/svg/color/heart.svg" width="24" height="24" alt="">`,
             android: `// Image, not Icon: Icon would tint it a single colour\nImage(\n    painter = painterResource(R.drawable.dafyn_heart_color),\n    contentDescription = null,\n)`,
           }[fw]}</Code>
-          <p>The colour style keeps its own colours whatever the text colour is. The hues are red, orange, amber, green, teal, sky, blue, violet and pink. For colours of your own, use the solid style with a second colour, below.{fw === 'android' ? ' In XML layouts, use the drawable in an ImageView without app:tint.' : ''}</p>
+          <p>The colour style keeps its own colours whatever the text colour is. The hues are red, orange, amber, green, teal, sky, blue, violet, pink and grey. For colours of your own, use the solid style with a second colour, below.{fw === 'android' ? ' In XML layouts, use the drawable in an ImageView without app:tint.' : ''}</p>
           <H2 id="what-changes">What the second colour paints</H2>
           <Table
             head={['Style', 'Second colour', 'Without it']}

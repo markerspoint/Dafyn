@@ -46,6 +46,7 @@ PALETTE = {
     "blue": ("#3b82f6", "#93c5fd"),
     "violet": ("#8b5cf6", "#c4b5fd"),
     "pink": ("#ec4899", "#f9a8d4"),
+    "gray": ("#6b7280", "#d1d5db"),
 }
 # A first guess at a hue from what the icon shows; designers can change `hue` by hand.
 MEANING = [
@@ -58,6 +59,7 @@ MEANING = [
     ("blue", "user people team home house building office phone laptop computer file document folder settings gear info link"),
     ("violet", "magic wand game play video film camera photo image art palette brush smile emoji face"),
     ("pink", "gift party celebration cake baby flower beauty fashion shop bag cart"),
+    ("gray", "stone rock metal steel coal smoke road tire elephant wolf"),
 ]
 
 

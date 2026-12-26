@@ -495,7 +495,7 @@
       "over": [
         "<path d='M4.61 17.5h14.76M7.84 20.5h8.3'/>"
       ],
-      "hue": "sky",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0,

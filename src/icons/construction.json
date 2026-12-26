@@ -1262,7 +1262,7 @@
       "cuts": [
         "<path d='M12.42 7.67h2.5' transform='rotate(-45 13.67 13.67)' stroke-width='1.5'/>"
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
@@ -1296,7 +1296,7 @@
         "<path d='M9.7 10.85l4.59 -1.38M9.7 14.07l4.59 -1.38' stroke-width='1.5'/>",
         "<path d='M9.93 7.18h4.14' stroke-width='1.5'/>"
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
@@ -1336,7 +1336,7 @@
         "<path d='M10.06 3.5v4.86M13.94 3.5v4.86' stroke-width='1.5'/>",
         "<path d='M9.09 12.48h5.83M9.09 16.13h5.83' stroke-width='1.5'/>"
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
@@ -1517,7 +1517,7 @@
       "lines": [
         "<path d='M5.25 3.5h13.5a1.75 1.75 0 0 1 0 3.5h-5v10h5a1.75 1.75 0 0 1 0 3.5H5.25a1.75 1.75 0 0 1 0-3.5h5V7h-5a1.75 1.75 0 0 1 0-3.5z'/>"
       ],
-      "hue": "blue",
+      "hue": "gray",
       "solidFit": {
         "grow": 1.0,
         "gap": 1.0
